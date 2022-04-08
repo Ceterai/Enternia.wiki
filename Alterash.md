@@ -1,46 +1,107 @@
-A [[planet|Planets]] with temperate climate and slightly (ionized atmosphere), affected by constant (stardust fallouts).
-The high level of ions in the air is what makes this planet's atmosphere a magnet for (stardust). However, it also causes it to crystalize, resulting in beautiful prism-like (stardust crystals).
+A [[planet|Planets]] with temperate climate and slightly [[ionized atmosphere|Ionized Air]], affected by constant [[stardust fallouts|Stardust]].
+The high level of ions in the air is what makes this planet's atmosphere a magnet for [[stardust|Stardust]]. However, it also causes it to crystalize, resulting in beautiful [prism-like stardust crystals](https://starbounder.org/Prism_Shard).
+
+The planet is under full control of [[EDS]], and its territory is covered with defensive drones and other alta technology.
+
 
 ## Difficulty
 - Threat levels: [Extreme (Tier 5)](https://starbounder.org/Planets#Planet_Types)
 - Star types: [Gentle](https://starbounder.org/Stars#Gentle), [Temperate](https://starbounder.org/Stars#Temperate)
 - [EPP](https://starbounder.org/Protection_Pack) Required: None
-- [EPP](https://starbounder.org/Protection_Pack) Recommended: (Enter-EPP)
-- Planetary effects: (Ionized Air)
-- Prominent damage types: [Electric](https://starbounder.org/Weapons#Elemental_Damage)
+- [EPP](https://starbounder.org/Protection_Pack) Recommended: [[Enter-EPP]], [[Stardust EPP]]
+- Planetary effects: ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ctbiomeelectric/ctbiomeelectric.png) [[Ionized Air]]
+- Prominent damage types: <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage)
+- Ores: <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="16" height="16" /> <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="16" height="16" /> <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16" /> <img src="https://starbounder.org/mediawiki/images/3/34/Titanium_Ore.png" width="16" height="16" /> [[(more...)|Alterash#Ores]]
+- Weather: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_storm.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_glow_rain.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_crystal_fall.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_fall.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_storm.png" width="16" height="16"/> ionic-peak-icon [[(more...)|Alterash#Weather]]
+
+### Hazards
+The water throughout the planet is electrified, meaning it will constantly deal <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage. This effect can be blocked by [Electric Immunity](https://starbounder.org/Electric_Resistance).
+
+Other prominent hazards may include: [Stone Spikes](https://starbounder.org/Bone_Spike), [Tesla Spikes](https://starbounder.org/Tesla_Spike), [[Yaara Roots]], [[Nivera Roots]]
+
+### Dungeons
+- Surface (2-3): [Miniknog Test Facility](https://starbounder.org/Apex_Test_Facility), [Miniknog Base](https://starbounder.org/Apex_Miniknog_Base), [Hylotl Village](https://starbounder.org/Hylotl_Surface_City)
+- [[Underworld|Alterash#Underworld]] (3-4): [Miniknog Test Facility](https://starbounder.org/Apex_Test_Facility), [Miniknog Base](https://starbounder.org/Apex_Miniknog_Base), [Cultist Lair](https://starbounder.org/Cultist_Lair)
+
 
 ## Biomes
-
-This planet can contain in total 25 custom biomes.
+A total of 27 custom biomes can be found on this planet.
 
 ### Primary Biome
 The primary surface biome is (Alterash Gardens). It appears on all Alterash planets as the landing biome and cannot be found anywhere else on the planet.
 
 ### Secondary Biomes
-
 - Asteroid level (3):
-  - Common: (Enternia Asteroids), (Moonrock Space Islands)
-  - Uncommon: (Luminous Asteroids)
+  - Common: [[Enternia Asteroids]], [[Moonrock Space Islands]]
+  - Uncommon: [[Luminous Asteroids]]
 - Atmosphere level (2):
-  - Common: (Stardust Clouds), Air (standard biome)
+  - Common: [[Stardust Clouds]], Air (standard biome)
 - Surface level (8):
-  - Primary: (Alterash Gardens)
-  - Common: (Alterash Labs), (Alterash Riversides), (Enchanted Meadows)
-  - Uncommon: (Poptop Valley) (Alterash Haven), (Snowy Alterash Ridges)
-  - Rare: (Invertia)
+  - Primary: [[Alterash Gardens]]
+  - Common: [[Alterash Labs]], [[Alterash Riversides]], [[Enchanted Meadows]]
+  - Uncommon: [[Poptop Valley]], [[Alterash Haven]], [[Snowy Alterash Ridges]]
+  - Rare: [[Invertia]]
 - Subsurface level (1):
-  - Common: (Alterash Caves)
-- Underground1 level (4):
-  - Common: (Alterash Deep Caves), (Hive on Alterash), (Alterash Flooded Caves)
-  - Uncommon: (Yaara Groves)
-- Underground2 level (2):
-  - Common: (Deep Yaara Groves), (Crystal Caves)
-- Underground3 level (4):
-  - Common: (Alterash Underworld), (Underworld Spikes), (Alterash Warped Forest), (Starforest)
+  - Common: [[Alterash Caves]]
+- Shallow Underground level (4):
+  - Common: [[Alterash Deep Caves]], [[Hive on Alterash]], [[Alterash Flooded Caves]]
+  - Uncommon: [[Yaara Groves]]
+- Mid Underground level (2):
+  - Common: [[Deep Yaara Groves]], [[Crystal Caves]]
+- Deep Underground level (4):
+  - Common: [[Alterash Underworld]], [[Underworld Spikes]], [[Alterash Warped Forest]], [[Starforest]]
 - Core level (4):
-  - Common: (Alterash Core), (Obsidian Depths), (Starfields)
-  - Uncommon: (Alterash Haven Depths)
+  - Common: [[Alterash Core]], [[Obsidian Depths]], [[Starfields]]
+  - Uncommon: [[Alterash Haven Depths]]
 
-## Ores
+### Underworld
+Underworld is a surface-like place, located in the depths of the planet (at the Deep Underground layer).
 
-## Weather
+
+## Resources
+
+### Ores
+- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="16" height="16" /> [Prism Shards](https://starbounder.org/Prism_Shard)
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="16" height="16" /> [Crystals](https://starbounder.org/Crystal)
+- <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16" /> [Diamonds](https://starbounder.org/Diamond)
+- <img src="https://starbounder.org/mediawiki/images/3/34/Titanium_Ore.png" width="16" height="16" /> [Titanium](https://starbounder.org/Titanium_Ore)
+
+### Liquids
+- <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16" /> [Electrified Water](https://starbounder.org/Water)
+- <img src="https://starbounder.org/mediawiki/images/4/41/Healing_Water.png" width="16" height="16" /> [Healing Water](https://starbounder.org/Healing_Water)
+- <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16" /> [Poison](https://starbounder.org/Poison)
+- <img src="https://starbounder.org/mediawiki/images/5/55/Liquid_Erchius_Fuel.png" width="16" height="16" /> [Liquid Erchius Fuel](https://starbounder.org/Liquid_Erchius_Fuel)
+
+### Loot Chests
+Throughout the planet 4 main types of chests can be found:
+- Alterash Loot Tier 1 - can be found in form of [Pod Chests](https://starbounder.org/Pod_Chest) in all biomes on surface, subsurface, shallow underground and mid underground layers.
+- Alterash Loot Tier 2 - can be found in form of [Cargo Crates](https://starbounder.org/Short_Metal_Cargo_Crate) in all biomes on deep underground and core layers.
+- Alterash Shipping Containers - can be found in rare [Shipping Containers](https://starbounder.org/Large_Shipping_Container) around the core layer.
+- Minibiome chests.
+
+
+## [Weather](https://starbounder.org/Weather)
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png) [[Ionic Rain]]
+- <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16" height="16"/> [[Drizzle]]
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_storm.png) [[Ionic Storm]]
+-  [[Ionic Peak]]
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_glow_rain.png) [[Glowing Rain]]
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_crystal_fall.png) [[Crystal Fall]]
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_fall.png) [[Stardust Fall]]
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_storm.png) [[Stardust Storm]]
+
+### Possible Weather Combinations
+- Stable: <img src="https://starbounder.org/mediawiki/images/6/62/Clear.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_storm.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_glow_rain.png" width="16" height="16"/>
+- Crystal Planet: <img src="https://starbounder.org/mediawiki/images/6/62/Clear.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/d/d5/Drizzle.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_crystal_fall.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_glow_rain.png" width="16" height="16"/>
+- Rich on Stardust: <img src="https://starbounder.org/mediawiki/images/6/62/Clear.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_glow_rain.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_fall.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_storm.png" width="16" height="16"/>
+- Hazardous: <img src="https://starbounder.org/mediawiki/images/6/62/Clear.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_crystal_fall.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_storm.png" width="16" height="16"/> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_storm.png" width="16" height="16"/> ionic-peak-icon
+
+
+## [Navigation Console](https://starbounder.org/Navigation)
+- The forests of this planet are home to exotic fruits and creatures. Plasts of crystals and prisms can be found here, buried in the ground.
+- Scanners show this planet is covered in dense forests and rivers. Detected weak ionic impulses throughout the atmosphere. Be careful.
+- It seems like this planet is teeming with lifeforms. Scanners detect stardust in the atmosphere, as well as high levels of electric charges.
+- Planet is covered in stardust. Additionally, the data suggests it is best to not land there at night or during bad weather.
+- High sources of Alternia energy detected. Pieces of blue crystals are scattered among plasts of moonstone and moonrocks.
+- A stardust-compatible planet. Be cautious of high electricity levels in the air. Also, night and bad weather are not best for landing.
+- This planet is inhabited by lifeforms compatible with or immune to Alternia effects. The flora consists of rare crops and plants.
