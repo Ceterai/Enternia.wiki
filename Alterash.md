@@ -1,4 +1,4 @@
-A [planet](https://starbounder.org/Planets) with temperate climate and slightly (ionized atmosphere), affected by constant (stardust fallouts).
+A [[planet|Planets]] with temperate climate and slightly (ionized atmosphere), affected by constant (stardust fallouts).
 The high level of ions in the air is what makes this planet's atmosphere a magnet for (stardust). However, it also causes it to crystalize, resulting in beautiful prism-like (stardust crystals).
 
 ## Difficulty
