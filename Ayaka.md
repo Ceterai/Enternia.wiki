@@ -17,3 +17,4 @@ Ayaka is a family of growth, commonly found in form of [[trees|Plants#Trees]].
 
 ### [[Items]]
 - [[Aya]]
+- [[Ayaka Wood]]
