@@ -1,22 +1,31 @@
-![banner](https://starbounder.org/mediawiki/images/c/c9/Oasis_Biome_Banner.png)  
-Alterash Gardens are a planetary [[biome|Biomes]]. Can be found on [[Alterash]] planets as the [[primary biome|Alterash#primary-biome]] and is signified by lone [[garden ayaka trees|Garden Ayaka]] and fields filled with flowers and [[stardust|Stardust]].
+![banner](https://user-images.githubusercontent.com/61030725/172638499-8eb6a038-9677-4b86-abe0-c3b692e5d40a.png)
+
+Alterash Gardens are a planetary [[biome|Biomes]]. 
+A peaceful prairie on the surface of Alterash planets, filled with grass, colorful flowers and iridescent [[stardust]] crystals. Rare
+[[ayaka trees|Garden Ayaka]] are scattered around a surface, with ripe bright blue [[ayas|Aya]] hanging among their leaves.
+The underground here is filled with [[bushes|Ayaka Bush]] and rare [[ayaka roots|Ayaka Root]].
+
+You can find these gardens on every Alterash planet and is likely the first thing you'll see - this mostly plain terrain with little danger around is a great place for landing.
+
+What awaits you in the distance? What lies beneath the surface? What hides up high behind those clouds? Time to find out! **Welcome to Alterash.**
 
 
-## Biome Resources
+## Resources
 
-### Materials
+### [Blocks](https://starbounder.org/Blocks)
 - <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="16" height="16"/> [Moonstone](https://starbounder.org/Moonstone)
 - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="16" height="16"/> [Moonrock](https://starbounder.org/Moonrock)
 - <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="16" height="16"/> [Moondust](https://starbounder.org/Moondust)
 
-### Ores
+### [Ores](https://starbounder.org/Ore)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="16" height="16"/> [Prism Shards](https://starbounder.org/Prism_Shard)
 
-### Liquids
+### [Liquids](https://starbounder.org/Liquid)
 - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Electrified Water](https://starbounder.org/Water)
 
 ### [[Plants]]
-- [[Garden Ayaka]]
+- [[Fruitful Ayaka]]
+- [[Forest Ayaka]]
 - [[Ayaka Bush]]
 - [[Ayaka Roots]]
 
@@ -28,6 +37,12 @@ Alterash Gardens are a planetary [[biome|Biomes]]. Can be found on [[Alterash]] 
 - <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="16" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)
 - <img src="https://starbounder.org/mediawiki/images/9/9d/Blue_Flower.png" width="16" height="16"/> [Blue Flower](https://starbounder.org/Blue_Flower)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="16" height="16"/> [Prism Crystal](https://starbounder.org/Prism_Shard)
+
+### [[Items]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png" width="16" height="16"/> [[Aya]]
+
+### [[Loot Tables]]
+- [[Alta Pod Tier 1 Loot]]
 
 
 ## Wildlife
@@ -46,6 +61,11 @@ All randomly generated monsters have ocean colors.
 - [Bioluminescent Fireflies](https://starbounder.org/Bugs)
 
 
+## Trivia
+- Although this biome appears on all Alterash planets as the landing biome, it cannot be found anywhere else on the planet.
+
+
 ## Technical Information
+Planet types: [[Alterash]]  
 Biome ID: `ct_alterash_garden`  
-Region ID: `ct_alterash_garden`
+Region IDs: `ct_alterash_garden`
