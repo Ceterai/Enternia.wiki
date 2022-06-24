@@ -10,12 +10,12 @@ Ayas grow on trees and thus don't have seeds as a separate item.
 
 ### [[Objects]]
 
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_ayaka/ct_aya_fallen/icon.png) [[Fallen Aya]] - has a 20% chance to drop.
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_ayaka/ct_aya_pile/icon.png) [[Aya Pile]] - has a 25% chance to drop x1-2.
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) [[Fallen Aya]] - has a 20% chance to drop;
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[Aya Pile]] - has a 25% chance to drop x1-2.
 
 ### [[Plants]]
 
-- [[Fruitful Ayaka]] - can be gathered with a 60% chance when chopping down a fruitful ayaka.
+- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/sapling/saplingicon.png) [[Fruitful Ayaka]] - can be gathered with a 60% chance when chopping down a fruitful ayaka.
 
 ### [[Loot Tables]]
 
@@ -53,3 +53,8 @@ Can be left to ferment to turn into ![icon](https://raw.githubusercontent.com/Ce
 - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayabaked.png) [[Baked Aya]]
 - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayafresh.png) [[Aya Fresh]]
 - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayaicecream.png) [[Aya Ice Cream]]
+
+
+## Technical Information
+
+Item ID: `ctaya`
