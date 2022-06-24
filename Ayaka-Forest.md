@@ -80,5 +80,5 @@ All randomly generated monsters have ocean colors.
 ## Technical Information
 
 Planet types: [[Alterash]]  
-Biome ID: `ct_alterash_garden`  
-Region IDs: `ct_alterash_garden`
+Biome ID: `ct_alterash_forest`  
+Region IDs: `ct_alterash_forest`
