@@ -1,6 +1,6 @@
 Gil (![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png)) is a type of [[food|Food]]; it's also an ingredient in [cooking recipes](https://starbounder.org/Cooking).  
 
-Salty! At least on the outside. If you peel of it's tasty coat you'll reveal a sweet inside filled with small nutty seeds that are thankfully fully okay to swallow.  
+Salty! At least on the outside. If you peel off it's tasty coat you'll reveal sweet insides filled with small nutty seeds that are thankfully fully okay to swallow.  
 Together this fruit makes a pretty unique sweet and salty combination with a slight hint of a nut, making it hard to forget and pretty easy to distinquish.  
 The easily separated flavors of this fruit make it very convenient for cooking.
 
