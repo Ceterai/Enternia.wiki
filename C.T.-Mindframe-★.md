@@ -11,10 +11,10 @@ Can be crafted:
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*32*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*6*
     - `refinedferozium` x*6*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta_Upgrade_Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) [[ C.T. Alternia Visor|C.T.-Alternia-Visor ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*960*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation_Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
     - `cthead2` x*1*
 
 ### Technical Information

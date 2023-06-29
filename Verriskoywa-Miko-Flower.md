@@ -16,7 +16,7 @@ Race descriptions:
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) Verriskoywa Miko Flower x*2*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) Verriskoywa Miko Flower x*2*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]] x*1*
 
 Can be used to craft:

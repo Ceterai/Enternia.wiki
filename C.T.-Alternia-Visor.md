@@ -10,7 +10,7 @@ Can be crafted:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
     - `refinedferozium` x*6*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation_Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) C.T. Alternia Visor x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) C.T. Alternia Visor x*1*):
     - `cthead` x*1*
 
 Can be used to craft:

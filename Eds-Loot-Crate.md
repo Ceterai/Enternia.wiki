@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) **EDS Loot Crate** is an uncommon lvl.4 2-handed [[ spawn item|Items#spawn-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) **EDS Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|Items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from [[ EDS ]] pods.  
 
@@ -32,6 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
+Tags: `loot`  
 Level: 4  
 Loot table ID(s): `ct_eds_loot`  
 In-game ID: `ct_eds_loot`  

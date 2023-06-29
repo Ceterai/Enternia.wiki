@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_drone.png) **Elite Drone** is a legendary lvl.6 1-handed [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_drone.png) **Elite Drone** is a legendary lvl.6 1-handed [[ monster spawner|Items#monster-spawners ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tier 4 Drone.
 A reinforced drone with enhanced attack arsenal.  

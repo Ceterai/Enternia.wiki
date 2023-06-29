@@ -26,10 +26,16 @@ CATEGORIES = {
             'medicine': 'medicine item',
             'preparedFood': 'prepared food item',
             'drink': 'drink',
-
+        },
+        'throwable items': {
             'throwableItem': 'throwable item',
-
-            'mysteriousReward': 'spawn item',
+            'monsterspawner': 'monster spawner',
+        },
+        'loot items': {
+            'mysteriousReward': 'reward item',
+            'lootcrate': 'loot crate item',
+            'gsrpod': 'special loot pod',
+            'set': 'equipment set',
         },
         'active items': {
             'shield': 'shield',
@@ -139,19 +145,19 @@ RECIPE_PATHS = [
 ]
 
 RECIPE_SOURCES = {
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]]': [
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]': [
         'alta_constructor1', 'alta_constructor2', 'alta_constructor3', 'alta_constructor4', 'alta_constructor5', 'alta_constructor6',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta_Crafting_Station ]]': [
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]': [
         'alta_tier1', 'alta_tier2', 'alta_tier3', 'alta_tier4', 'alta_tier5', 'alta_tier6',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta_Datacenter ]]': [
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]': [
         'alta_codex',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation_Station ]]': [
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]]': [
         'ct_deprecation_station',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta_Upgrade_Station ]]': [
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
         'ct_alta_upg1', 'ct_alta_upg2',
     ],
     f'{link("Cooking Stations", "https://starbounder.org/Cooking#Meal_Prep_Stations", "https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png", 12, 8)}': [

@@ -185,8 +185,3 @@ The mod adds a total of 2 axes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/tungstenaxe.png) [[ Entermace|Entermace ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_gheablade.png) [[ Gheablade|Gheablade ]]
-
-## Whips
-
-The mod adds a total of 0 whips:
-

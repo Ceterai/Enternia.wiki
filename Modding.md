@@ -3,9 +3,9 @@ You can also see what this mod does to provide support for other mods.
 
 ### Supported Mods
 
-For a list of supported mods and how they are supported, visit [[ Modding: Mod Support|Modding_-_Mod_Support ]].
+For a list of supported mods and how they are supported, visit [[ Modding: Mod Support|Modding-Mod-Support ]].
 
-For a list of weapon abilities and shield mechanics, visit [[ Modding: Weapons|Modding_-_Weapons ]].
+For a list of weapon abilities and shield mechanics, visit [[ Modding: Weapons|Modding-Weapons ]].
 
 ### Items
 
@@ -13,11 +13,11 @@ Most items in this mod use a custom item builder. It extracts as much informatio
 
 It is currently used for:
 
-- [[ Crafting Materials & Cooking Ingredients|Items#Generic ]]
-- [[ Epp Augments & Pet Collars|Items#Enhancement ]]
-- [[ Active Items (Weapons, Shields, Loot Items)|Items#Active ]]
-- [[ Clothing|Items#Clothing ]]
-- [[ Codexes|Items#Codex ]]
+- [[ Crafting Materials & Cooking Ingredients|Generic-Items ]]
+- [[ Epp Augments & Pet Collars|Enhancement-Items ]]
+- [[ Active Items (Weapons, Shields, Loot Items)|Active-Items ]]
+- [[ Clothing|Clothing ]]
+- [[ Codexes|Codexes ]]
 
 The builder is located here: [[ /items/buildscripts/ct_alta_item_builder.lua|https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_item_builder.lua ]]
 
@@ -86,7 +86,7 @@ All listed parameters are optional.
 
 ### Consumable Items
 
-[[ Consumable items like Food, Medicine, etc.|Items#Consumable ]] in this mod use a custom item builder. It enhances the original **buildfood.lua**.
+[[ Consumable items like Food, Medicine, etc.|Consumable-Items ]] in this mod use a custom item builder. It enhances the original **buildfood.lua**.
 
 The builder is located here: [[ /items/buildscripts/ct_alta_food_builder.lua|https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_food_builder.lua ]]
 
@@ -111,4 +111,4 @@ All listed parameters are optional.
 
 Consumable items that have a `variants` parameter set and use an aging scripted called [[ /items/generic/food/ct_food_aging.lua|https://github.com/Ceterai/Enternia/blob/main/items/generic/food/ct_food_aging.lua ]] have a chance to turn into one of the variants shortly after crafting.
 
-This is mainly used for the [[ Perfectly Cooked Food|Food#Perfectly Cooked Food ]] mechanic.
+This is mainly used for the [[ Perfectly Cooked Food|Food#Perfectly-Cooked-Food ]] mechanic.

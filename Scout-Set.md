@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_scout_set.png) **Scout Set** is an uncommon lvl.3 1-handed [[ spawn item|Items#spawn-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_scout_set.png) **Scout Set** is an uncommon lvl.3 1-handed [[ equipment set|Items#equipment-sets ]].  
 Can be sold for *1280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta ]] scout, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
@@ -24,6 +24,7 @@ Contains following **treasure** loot:
 
 ### Technical Information
 
+Tags: `set`  
 Level: 3  
 Loot table ID(s): `ct_alta_scout_set`  
 In-game ID: `ct_alta_scout_set`  

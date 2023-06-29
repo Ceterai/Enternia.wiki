@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png) **Enviro Set** is a rare lvl.5 1-handed [[ spawn item|Items#spawn-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png) **Enviro Set** is a rare lvl.5 1-handed [[ equipment set|Items#equipment-sets ]].  
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta ]] A.R.C.O. researcher, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
@@ -25,6 +25,7 @@ Contains following **treasure** loot:
 
 ### Technical Information
 
+Tags: `set`  
 Level: 5  
 Loot table ID(s): `ct_alta_enviro_set`  
 In-game ID: `ct_alta_enviro_set`  

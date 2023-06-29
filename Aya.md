@@ -1,6 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) **Aya** is a common lvl.1 [[ food item|Items#food-items ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A very juicy, sweet fruit.  
+A very juicy, sweet fruit, that can be boiled, baked, squished, powdered and even canned.  
+Widely used by ^#b0e0fc;altas^reset; for all sorts of recipes.  
+When turned into powder, can be used to filter energy from certain crystals.
+
+Ayas grow on trees and thus don't have seeds as a separate item.  
 
 ### Crafting
 

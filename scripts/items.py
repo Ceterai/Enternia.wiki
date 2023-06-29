@@ -49,7 +49,7 @@ class WikiObject:
 
     def get_body(self, loot_lib: resources.LootLib, obj_lib: list, recipe_lib: resources.RecipeLib, main_cat: str) -> str:
         self.body = self.get_headline(main_cat)
-        # Race descriptions
+        # Racial descriptions
         self.races = [(k1, k2) for k1, k2 in [(key.replace('Description', ''), self.obj[key]) for key in self.obj if 'Description' in key] if k1 in config.RACE_LINKS]
         if self.races:
             self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {config.RACE_LINKS[k1]}: {k2}' for k1, k2 in self.races) + '\n'
@@ -150,7 +150,8 @@ class WikiObject:
         rarity = config.RARITIES[self.rarity] if self.rarity else 'a'
         level = f' lvl.{self.level}' if self.level else ''
         headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{body_cat_link}.'
-        return headline + (f'  \nCan be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else '  \n') + f'{self.desc}  \n'
+        long_desc = (self.obj.get('longdescription') + '  \n') if self.obj.get('longdescription') else ''
+        return headline + (f'  \nCan be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else '  \n') + f'{self.desc}  \n' + long_desc
 
 # CREATE OBJ
 
@@ -168,6 +169,10 @@ def get_desc(objs: list[dict]) -> str:
     return load.convert_str(get_attr(objs, ('description',), ''), '[[ ', ' ]]')
 
 def get_cat(file_path: str, cat: str, obj: dict) -> str:
+    if cat == 'throwableItem' and 'spawner' in (obj.get('itemTags', [])): return 'monsterspawner'
+    if cat == 'mysteriousReward' and 'loot' in (obj.get('itemTags', [])): return 'lootcrate'
+    if cat == 'mysteriousReward' and 'gsr' in (obj.get('itemTags', [])): return 'gsrpod'
+    if cat == 'mysteriousReward' and 'set' in (obj.get('itemTags', [])): return 'set'
     if file_path[-6:] == '.codex': return 'codex'
     elif file_path[-6:] == '.biome': return 'planetarybiome' if obj.get('weather') else 'minibiome' if obj.get('surfacePlaceables') else 'cavebiome'
     elif file_path[-13:] == '.statuseffect': return 'statuseffect'
