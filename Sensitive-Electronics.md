@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) **Sensitive Electronics** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) **Sensitive Electronics** is a [[ status effect|Status-Effects#status-effects ]].  
 If your health is lower than 50%, repeatedly damages enemies around you with electricity. The lower your health is, the more frequent the strikes are.  
 
 Effect parameters:

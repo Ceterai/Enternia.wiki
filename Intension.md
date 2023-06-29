@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_intension/ct_intension.png) **Intension** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_intension/ct_intension.png) **Intension** is a [[ status effect|Status-Effects#status-effects ]].  
   
 
 Blocking stat: `ionicStatusImmunity`

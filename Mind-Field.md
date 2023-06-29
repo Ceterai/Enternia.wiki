@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_mind.png) **Mind Field** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_mind.png) **Mind Field** is a [[ status effect|Status-Effects#status-effects ]].  
 Repeatedly damages enemies around you with electricity. Damage is dependant on your max energy.  
 
 Blocking stat: `emiJam`

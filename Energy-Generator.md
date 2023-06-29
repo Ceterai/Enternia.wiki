@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) **Energy Generator** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) **Energy Generator** is a [[ status effect|Status-Effects#status-effects ]].  
 Constantly heals you by 2% each second.  
 
 Blocking stat: `emiJam`

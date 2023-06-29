@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_enviro_protection.png) **Enviro Protection** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_enviro_protection.png) **Enviro Protection** is a [[ status effect|Status-Effects#status-effects ]].  
 Increases your fire and poison resistance by 15%.  
 
 Default duration: `30`

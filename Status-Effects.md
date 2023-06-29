@@ -1,6 +1,12 @@
-> Main page: [[ Effects|Effects ]]
+The mod adds a total of 57 status-effects.
 
-The mod adds a total of 57 status effects.
+## Navigation
+- [[ Status Effect List|Status-Effects#Status-Effect-List ]]
+  - [[ Status Effects|Status-Effects#Status-Effects ]]
+
+## Status Effect List
+
+There are 57 entries in this category.
 
 ### Status Effects
 
@@ -42,7 +48,7 @@ The mod adds a total of 57 status effects:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Energy Shield|Eds-Energy-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_tech_shield.png) [[ Tech Shield|Tech-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) [[ Enternia|Enternia ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) [[ Enternia Aura|Enternia-Aura ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) [[ Sleepy|Sleepy ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) [[ Autorepeller|Autorepeller ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/nova.png) [[ Thorn Burst|Thorn-Burst ]]

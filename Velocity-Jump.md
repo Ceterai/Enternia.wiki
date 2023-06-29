@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_velocity_jump.png) **Velocity Jump** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_velocity_jump.png) **Velocity Jump** is a [[ status effect|Status-Effects#status-effects ]].  
 Increases jump height and decreases fall damage by 50%.  
 
 Default duration: `5`

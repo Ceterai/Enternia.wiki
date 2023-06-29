@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/jumpboost.png) **Velocity Boost** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/jumpboost.png) **Velocity Boost** is a [[ status effect|Status-Effects#status-effects ]].  
 Increases jump height by 50%.  
 
 Default duration: `5`

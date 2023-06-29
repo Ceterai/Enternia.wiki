@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionic_stroke.png) **Ionic Stroke** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionic_stroke.png) **Ionic Stroke** is a [[ status effect|Status-Effects#status-effects ]].  
 Quickly degrades your energy. Once out of energy, damages you repeatedly with [[ enternia ]] electricity.  
 
 Blocking stat: `ionicStatusImmunity`

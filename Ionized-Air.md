@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionized_air.png) **Ionized Air** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionized_air.png) **Ionized Air** is a [[ status effect|Status-Effects#status-effects ]].  
 Slowly degrades your energy. Once out of energy, damages you repeatedly with [[ enternia ]] electricity.  
 
 Blocking stat: `ionicStatusImmunity`

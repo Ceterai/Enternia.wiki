@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud/ct_ionic_clouds.png) **Ionic Clouds** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud/ct_ionic_clouds.png) **Ionic Clouds** is a [[ status effect|Status-Effects#status-effects ]].  
 Periodically bursts with electric clouds.  
 
 Default duration: `60`

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Sleepy** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Sleepy** is a [[ status effect|Status-Effects#status-effects ]].  
   
 
 Blocking stat: `enterniaStatusImmunity`

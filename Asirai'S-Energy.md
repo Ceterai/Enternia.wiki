@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.png) **Asirai's Energy** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.png) **Asirai's Energy** is a [[ status effect|Status-Effects#status-effects ]].  
 Damages nearby enemies with electricity.  
 
 Default duration: `0.8`

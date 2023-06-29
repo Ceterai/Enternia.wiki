@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_electroblockade.png) **Electroblockade** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_electroblockade.png) **Electroblockade** is a [[ status effect|Status-Effects#status-effects ]].  
 Adds 20% electric resistance and [[ Electric Status Immunity ]].  
 
 Default duration: `5`

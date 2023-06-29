@@ -67,7 +67,7 @@ CATEGORIES = {
         },
     },
     'objects': {
-        'objects': {
+        'object list': {
             'breakable': 'breakable',
             'trap': 'trap',
             'seed': 'farmable',
@@ -81,8 +81,8 @@ CATEGORIES = {
             'crafting': 'crafting object',
         },
     },
-    'effects': {
-        'status effects': {
+    'status-effects': {
+        'status effect list': {
             'statuseffect': 'status effect',
         },
     },

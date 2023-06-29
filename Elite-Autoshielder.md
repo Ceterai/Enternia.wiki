@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) **Elite Autoshielder** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) **Elite Autoshielder** is a [[ status effect|Status-Effects#status-effects ]].  
 Applies [[ Static Shield ]] to you when your health is lower than 20%.  
 
 Blocking stat: `emiJam`

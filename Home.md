@@ -1,4 +1,4 @@
-![banner](../images/home_banner.png)
+![banner](images/home_banner.png)
 
 # My Enternia
 

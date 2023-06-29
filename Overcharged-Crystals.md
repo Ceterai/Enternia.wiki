@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_overcharged_crystals.png) **Overcharged Crystals** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_overcharged_crystals.png) **Overcharged Crystals** is a [[ status effect|Status-Effects#status-effects ]].  
 Repeatedly damages enemies around you with electricity.  
 
 Effect parameters:

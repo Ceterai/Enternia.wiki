@@ -1,8 +1,24 @@
 The mod adds a total of 244 objects.
 
-Categories:
-- [[ Objects|Objects ]] (244 objects)
+## Navigation
+- [[ Object List|Objects#Object-List ]]
+  - [[ Breakables|Objects#Breakables ]]
+  - [[ Traps|Objects#Traps ]]
+  - [[ Farmables|Objects#Farmables ]]
+  - [[ Others|Objects#Others ]]
+  - [[ Storage Objects|Objects#Storage-Objects ]]
+  - [[ Decorative Objects|Objects#Decorative-Objects ]]
+  - [[ Furniture Objects|Objects#Furniture-Objects ]]
+  - [[ Doors|Objects#Doors ]]
+  - [[ Wired Objects|Objects#Wired-Objects ]]
+  - [[ Lights|Objects#Lights ]]
+  - [[ Crafting Objects|Objects#Crafting-Objects ]]
 
+## Object List
+
+There are 244 entries in this category.
+
+### Breakables
 
 The mod adds a total of 51 breakables:
 

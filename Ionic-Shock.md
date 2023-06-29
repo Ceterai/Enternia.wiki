@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_ionic_shock.png) **Ionic Shock** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_ionic_shock.png) **Ionic Shock** is a [[ status effect|Status-Effects#status-effects ]].  
 Repeatedly damages you with [[ enternia ]] electricity. Having electric status immunity minimazes the damage.  
 
 Blocking stat: `ionicStatusImmunity`

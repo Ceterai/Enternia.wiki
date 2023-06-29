@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) **Autorepeller** is a [[ status effect|Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) **Autorepeller** is a [[ status effect|Status-Effects#status-effects ]].  
 Launches an [[ impulse ]] wave around you whenever you're hit.  
 
 Blocking stat: `emiJam`
