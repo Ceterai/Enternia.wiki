@@ -1,1 +1,0 @@
-Get this mod: <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg" width="16" height="16"/> [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2006558650)

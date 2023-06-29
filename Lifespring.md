@@ -1,27 +1,27 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifespring** is a common lvl.2 [[ prepared food item|Items#prepared-food-items ]].
-Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-Yava [[ alta ]] cuisine. A fresh alto koywa stuffed into a yaara spring. Looks like a heart!
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifespring** is a common lvl.2 [[ prepared food item|Items#prepared-food-items ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Yava [[ alta ]] cuisine. A fresh alto koywa stuffed into a yaara spring. Looks like a heart!  
 
-#### Item Upgrades
+### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifesapling** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].
-Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-Yava [[ alta ]] cuisine. The alto koywa merged perfectly with yaara roots, making it even more fulfilling.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifesapling** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].  
+Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Yava [[ alta ]] cuisine. The alto koywa merged perfectly with yaara roots, making it even more fulfilling.  
 
-#### Crafting
+### Crafting
 
 Can be crafted:
 
   - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) Lifespring x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa_Alto_Flower ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]] x*2*
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) [[ Onitti Cake|Onitti_Cake ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) [[ Onitti Cake|Onitti-Cake ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_palopias.png) [[ Palopias|Palopias ]]
 
-#### Technical Information
+### Technical Information
 
-Level: 2
-In-game ID: `ct_lifespring`
+Level: 2  
+In-game ID: `ct_lifespring`  

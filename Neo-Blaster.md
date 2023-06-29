@@ -1,0 +1,29 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.png) **Neo Blaster** is a legendary lvl.6 1-handed [Physical](https://starbounder.org/Damage) [[ pistol|Items#pistols ]].  
+Can be sold for *336* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A plasma blaster that can produce physical bullets from its own energy. Hold LMB for a charged shot.  
+
+### Primary Ability
+
+**Neoload**: A standard neo arsenal feature - press the button for short semiauto bursts of plasma, hold for a charged shotgun shot.
+
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.png) Neo Blaster x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*4*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+
+### Technical Information
+
+Tags: `weapon` `ranged` `pistol` `blaster` `neo` `peacekeepers`  
+Level: 6  
+In-game ID: `ct_neoblaster`  

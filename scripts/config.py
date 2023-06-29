@@ -84,7 +84,7 @@ CATEGORIES = {
         },
     },
     'effects': {
-        'status effect list': {
+        'status': {
             'statuseffect': 'status effect',
         },
     },

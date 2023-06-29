@@ -1,0 +1,32 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) **Gheatsyn Platform** is a common [[ decorative object|Objects#decorative-objects ]].  
+Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A floating [[ gheatsyn ]] platform.  
+
+Race descriptions:
+
+- [[ Alta ]]: I'll be honest with you, I have no idea how they made it float. Perhaps there's some special component inside.
+- [Apex](https://starbounder.org/Apex): A platform on the gheatsyn pillar.
+- [Avian](https://starbounder.org/Avian): A dark floating platform.
+- [Floran](https://starbounder.org/Floran): A sssturdy flying platform.
+- [Glitch](https://starbounder.org/Glitch): Peaceful. A flat platform.
+- [Human](https://starbounder.org/Human): A smooth platform. It's floating in the air!
+- [Hylotl](https://starbounder.org/Hylotl): A stylish levitating platform.
+- [Novakid](https://starbounder.org/Novakid): A solid lookin' flying platform.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) Gheatsyn Platform x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn-Crystal ]] x*4*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `gheatsyn`  
+In-game ID: `ct_gheatsyn_platform`  

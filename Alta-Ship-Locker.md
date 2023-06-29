@@ -1,0 +1,29 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Alta Ship Locker** is a legendary [[ storage object|Objects#storage-objects ]].  
+Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A locker. Store some stuff, why don't you?  
+
+Race descriptions:
+
+- [[ Alta ]]: A pretty spacey storage system designed for a ship.
+- [Apex](https://starbounder.org/Apex): The ship's storage system.
+- [Avian](https://starbounder.org/Avian): A device that holds many items for safe keeping.
+- [Floran](https://starbounder.org/Floran): Ssstorage.
+- [Glitch](https://starbounder.org/Glitch): Pleased. This ship's storage system is indeed useful.
+- [Human](https://starbounder.org/Human): A storage locker. That's handy!
+- [Hylotl](https://starbounder.org/Hylotl): An elegant storage solution.
+- [Novakid](https://starbounder.org/Novakid): A locker, for puttin' things in.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) Alta Ship Locker x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
+
+### Technical Information
+
+Tags: `alta` `alta_ship` `storage`  
+In-game ID: `ct_alta_ship_locker`  

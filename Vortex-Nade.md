@@ -1,0 +1,22 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) **Vortex Nade** is a rare [[ throwable item|Items#throwable-items ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A grenade that creates a localised vortex field that slows and damages enemies. Covered with signature [[ Faradea ]] stripes.  
+
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) Vortex Nade x*4*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+    - `wire` x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_vortex_nade`  

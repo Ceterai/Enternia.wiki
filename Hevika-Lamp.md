@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_lamp/icon.png) **Hevika Lamp** is a common [[ light|Objects#lights ]].  
+Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A glowing hevika lamp on a reinforced stand. The crystal energy is enough to produce light.  
+
+Race descriptions:
+
+- [[ Alta ]]: This powerful lamp produces light by creating a plasma sphere from pure energy. Neat.
+- [Apex](https://starbounder.org/Apex): This lamp was created in a very strange shape.
+- [Avian](https://starbounder.org/Avian): This crystal shines in pleasant pink colors.
+- [Floran](https://starbounder.org/Floran): Isss it a ssspear? Floran can hurt sssomeone with it?
+- [Glitch](https://starbounder.org/Glitch): Thoughtful. How is this crystal changes its color from purple to pink when I switch it on?
+- [Human](https://starbounder.org/Human): An elegant light source on a firm stand.
+- [Hylotl](https://starbounder.org/Hylotl): Is this a lamp? At first glance I thought it was some kind of a magical stuff or spear. Why would a lamp be shaped like that?
+- [Novakid](https://starbounder.org/Novakid): You can't hurt anyone, can you?
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_lamp/icon.png) Hevika Lamp x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - `wire` x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `hevika` `light`  
+In-game ID: `ct_hevika_lamp`  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Enternia** is a [[ status effect|Effects#status-effects ]].
-
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Enternia** is a [[ status effect|Effects#status-effects ]].  
+  
 
 Blocking stat: `enterniaStatusImmunity`
 
@@ -12,6 +12,6 @@ Effect parameters:
 - Energy Cost: `10`
 - Health Damage: `20`
 
-#### Technical Information
+### Technical Information
 
-In-game ID: `ctbiomeenternia`
+In-game ID: `ctbiomeenternia`  

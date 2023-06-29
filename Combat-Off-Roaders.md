@@ -1,0 +1,24 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_legwear/icon.png) **Combat Off-Roaders** is a rare lvl.5 [[ leg armor|Items#leg-armors ]].  
+Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+All [[ alta ]] combat units wear these boots to ease traversing any landscape.  
+
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_legwear/icon.png) Combat Off-Roaders x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_combat_set.png) [[ Combat Set|Combat-Set ]]
+
+### Technical Information
+
+Tags: `tier5armour`  
+Level: 5  
+In-game ID: `ct_alta_combat_legwear`  

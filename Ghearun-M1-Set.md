@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun M1 Set** is a legendary lvl.6 1-handed [[ spawn item|Items#spawn-items ]].  
+Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Contains full equipment set of an [[ alta ]] researcher from [[ gheatsyn ]] labs, including a lore codex of this set.
+Is cheaper to craft this way than separately.  
+
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) Ghearun M1 Set x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*10*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*34*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn-Crystal ]] x*72*
+
+### Loot
+
+Contains following **treasure** loot:
+
+- for level **1+**:
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_chest/icon.png) [[ Ghearun M1 Chest|Ghearun-M1-Chest ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[ Ghearun M1 Greaves|Ghearun-M1-Greaves ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) [[ Ghearun M1 Forcefield|Ghearun-M1-Forcefield ]] x*1* (weight: always present)
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+
+### Technical Information
+
+Level: 6  
+Loot table ID(s): `ct_ghearun_set`  
+In-game ID: `ct_ghearun_set`  

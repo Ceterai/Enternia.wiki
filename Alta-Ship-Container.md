@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) **Alta Ship Container** is a rare [[ storage object|Objects#storage-objects ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A small cargo crate. No doubt it has cargo in it.  
+
+Race descriptions:
+
+- [[ Alta ]]: A shipping cargo container. Highly reinforced to withstand the harshest environments.
+- [Apex](https://starbounder.org/Apex): A mysterious cargo crate.
+- [Avian](https://starbounder.org/Avian): I wonder what's in here.
+- [Floran](https://starbounder.org/Floran): Floran ship Floran in cargo crate. Leap out. Sssurprise!
+- [Glitch](https://starbounder.org/Glitch): Intrigued. A cargo container - anything could be inside.
+- [Human](https://starbounder.org/Human): Ooh, cargo!
+- [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
+- [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) Alta Ship Container x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `alta_ship` `storage` `commerce`  
+In-game ID: `ct_alta_ship_container`  

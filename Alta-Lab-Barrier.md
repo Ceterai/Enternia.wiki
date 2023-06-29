@@ -1,0 +1,29 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon [[ door|Objects#doors ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+It's some sort of electrical barrier. Looks dangerous...  
+
+Race descriptions:
+
+- [[ Alta ]]: Technically you could pass through this barrier... but I wouldn't recommend.
+- [Apex](https://starbounder.org/Apex): This current forms a shield to keep things from passing through.
+- [Avian](https://starbounder.org/Avian): A door fashioned from electricity? Remarkable.
+- [Floran](https://starbounder.org/Floran): Door sssizzless, Floran don't like electric doorss.
+- [Glitch](https://starbounder.org/Glitch): Unconcerned. The current here is completely grounded, there is no danger.
+- [Human](https://starbounder.org/Human): It's a gate made from electricity. Who makes a door like this?
+- [Hylotl](https://starbounder.org/Hylotl): The Hylotl are very cautious with electrical currents.
+- [Novakid](https://starbounder.org/Novakid): A big rowdy spark of electric energy.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) Alta Lab Barrier x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*4*
+
+### Technical Information
+
+Tags: `alta` `alta_lab` `door` `electronic` `hazard` `trap` `wired`  
+In-game ID: `ct_alta_lab_barrier`  

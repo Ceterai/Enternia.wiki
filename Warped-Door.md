@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) **Warped Door** is a common [[ door|Objects#doors ]].  
+Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A vine door that slightly glows in the dark. The bulb in the middle seems to be its own plant.  
+
+Race descriptions:
+
+- [[ Alta ]]: A warped door with a small gloworb. All those tiny little blue dots are settled warped flies.
+- [Apex](https://starbounder.org/Apex): A dreadful living door.
+- [Avian](https://starbounder.org/Avian): Ew, it's disgusting. Don't touch it.
+- [Floran](https://starbounder.org/Floran): Evil warpy door. Floran ssstab it open.
+- [Glitch](https://starbounder.org/Glitch): Abhorrenced. The most horrid door ever.
+- [Human](https://starbounder.org/Human): It's a pity that this bulb wasn't made from gold.
+- [Hylotl](https://starbounder.org/Hylotl): What a horrific door.
+- [Novakid](https://starbounder.org/Novakid): Poor door. Each time when it's closing it tries to hand over this egg to its another part but no way.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) Warped Door x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) [[ Warped Fumes|Warped-Fumes ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*16*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `warped` `door`  
+In-game ID: `ct_warped_door`  

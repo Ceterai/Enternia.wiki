@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) **Energizer** is a [[ status effect|Effects#status-effects ]].
-Constantly heals you by 0.5% each second.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) **Energizer** is a [[ status effect|Effects#status-effects ]].  
+Constantly heals you by 0.5% each second.  
 
 Blocking stat: `emiJam`
 
@@ -9,6 +9,6 @@ Effect parameters:
 
 - Heal Time: `1`
 
-#### Technical Information
+### Technical Information
 
-In-game ID: `ct_energizer`
+In-game ID: `ct_energizer`  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_overtension/ct_overtension.png) **Overtension** is a [[ status effect|Effects#status-effects ]].
-
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_overtension/ct_overtension.png) **Overtension** is a [[ status effect|Effects#status-effects ]].  
+  
 
 Blocking stat: `ionicStatusImmunity`
 
@@ -15,6 +15,6 @@ Effect parameters:
 - Fade Factor: `0.03`
 - Emission Rate Factor: `0.75`
 
-#### Technical Information
+### Technical Information
 
-In-game ID: `ct_overtension`
+In-game ID: `ct_overtension`  

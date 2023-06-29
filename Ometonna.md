@@ -1,14 +1,14 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Ometonna** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].
-Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-Nia [[ alta ]] cuisine. A delicious [[ tonna ]] omelette! Avoid the bionid parts when cooking.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Ometonna** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].  
+Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Nia [[ alta ]] cuisine. A delicious [[ tonna ]] omelette! Avoid the bionid parts when cooking.  
 
-#### Item Upgrades
+### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Caretaker's Ometonna** is a rare lvl.5 [[ prepared food item|Items#prepared-food-items ]].
-Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-Nia alta cuisine. Usually only the most proficient caretakers at elin gardens and [[ alta ]] corfals can cook it this good.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Caretaker's Ometonna** is a rare lvl.5 [[ prepared food item|Items#prepared-food-items ]].  
+Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Nia [[ alta ]] cuisine. Usually only the most proficient caretakers at elin gardens and [[ alta ]] corfals can cook it this good.  
 
-#### Crafting
+### Crafting
 
 Can be crafted:
 
@@ -17,7 +17,7 @@ Can be crafted:
     - `egg` x*1*
     - `cheese` x*1*
 
-#### Technical Information
+### Technical Information
 
-Level: 4
-In-game ID: `ct_ometonna`
+Level: 4  
+In-game ID: `ct_ometonna`  

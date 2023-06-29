@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) **Bishyn Lamp** is a common [[ light|Objects#lights ]].  
+Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A weirdly shaped crystal lamp.  
+
+Race descriptions:
+
+- [[ Alta ]]: A regular stacked indoors lamppost. This furniture style is often used for offices by some factions.
+- [Apex](https://starbounder.org/Apex): I wonder what source this crystal lamp uses.
+- [Avian](https://starbounder.org/Avian): This crystal lamp is hollow inside!
+- [Floran](https://starbounder.org/Floran): Thesse lamps are poisonousss. Floran puzzled.
+- [Glitch](https://starbounder.org/Glitch): Perplexed. Where is the power source for this lamp?
+- [Human](https://starbounder.org/Human): It's just a bunch of crystals placed one upon another. How do they even lit up?
+- [Hylotl](https://starbounder.org/Hylotl): With the way it glows, this crystal lamp somehow resembles a flashlight.
+- [Novakid](https://starbounder.org/Novakid): How is this grotesque lamp even workin'?
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) Bishyn Lamp x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - `wire` x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `bishyn` `light`  
+In-game ID: `ct_bishyn_lamp`  

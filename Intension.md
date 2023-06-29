@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_intension/ct_intension.png) **Intension** is a [[ status effect|Effects#status-effects ]].
-
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_intension/ct_intension.png) **Intension** is a [[ status effect|Effects#status-effects ]].  
+  
 
 Blocking stat: `ionicStatusImmunity`
 
@@ -10,6 +10,6 @@ Effect parameters:
 - Modified Stat: `electricResistance`
 - Modified Value: `0.1`
 
-#### Technical Information
+### Technical Information
 
-In-game ID: `ct_intension`
+In-game ID: `ct_intension`  

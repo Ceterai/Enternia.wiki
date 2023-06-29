@@ -1,20 +1,20 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_brontor.png) **Brontor** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [Ice](https://starbounder.org/Weapons#Elemental_Damage) [[ shotgun|Items#shotguns ]].
-Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-This armored beast was named after centenarian creatures able to survide under the tavriya snowlands of alterash.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_brontor.png) **Brontor** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [Ice](https://starbounder.org/Weapons#Elemental_Damage) [[ shotgun|Items#shotguns ]].  
+Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This armored beast was named after centenarian creatures able to survide under the tavriya snowlands of alterash.  
 
-#### Primary Ability
+### Primary Ability
 
 **Icy Spikes**: Sona energy flows within this tool.
 Press - a semiauto burst of ice plasma;
 Hold - launches an Ice Burster.
 
-#### Alt Ability
+### Alt Ability
 
 **Armored Crest**: Brontorous defences powered by impulses.
 Press - launches an impulse rocket;
 Hold - a shotgun burst of Sticky Plasma.
 
-#### Crafting
+### Crafting
 
 Can be crafted:
 
@@ -24,15 +24,15 @@ Can be crafted:
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
     - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
-#### Loot
+### Loot
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR_Pod ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona_Loot_Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
 
-#### Technical Information
+### Technical Information
 
-Tags: `weapon` `ranged` `shotgun` `cannon` `sona` `brontor` `tavriya` `ice` `alta` `impulse`
-Level: 6
-In-game ID: `ct_brontor`
+Tags: `weapon` `ranged` `shotgun` `cannon` `sona` `brontor` `tavriya` `ice` `alta` `impulse`  
+Level: 6  
+In-game ID: `ct_brontor`  

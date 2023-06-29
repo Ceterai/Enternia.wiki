@@ -2,7 +2,7 @@
 
 > Main page: [[ Ayaka ]]
 
-**Ayaka Forest** is a planetary [[biome|Biomes]].  
+**Ayaka Forest** is a planetary [[ biome|Biomes ]].  
 A piece of land overgrown with ayaka trees. The ground is strewn with long ripe ayas, and the dense caves are drowning in roots with
 ayaka sap soaking from every corner.
 

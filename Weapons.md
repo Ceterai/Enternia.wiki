@@ -2,44 +2,44 @@
 
 All weapons added by this mod have extended mechanics and additional functionality.
 
-### Mechanics
+## Mechanics
 
 Below is the list of all new mechanics that weapons can have in this mod. If you're a modder and like these features - here's some documentation on the scripts in use: [[ Modding - Weapons ]]
 
-#### Press & Hold
+### Press & Hold
 
 Most weapons can do different things if you press and if you hold a button. This means that a 1-handed weapon can do 2 different things, and a 2-handed can do at least 4.
 
-#### Firemodes
+### Firemodes
 
 Some weapons (mostly [[ rifles|#Rifles ]]) can have different firemodes that you can **switch between** using the alt ability.
 
-#### Attachments
+### Attachments
 
 Many weapons in this mod have special attachments, or acquire them after an [[ upgrade|Upgrades ]].  
 Some weapons, mostly [[ rifles|#Rifles ]], are able to **switch** between multiple attacments using the alt ability.
 
-##### Flashlight
+#### Flashlight
 
 <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_abils/utils/flashlight.png" width="12" height="10"/> A regular flashlight as a weapon attachment. Can have different power, range and color.
 
-##### Laser Pointer
+#### Laser Pointer
 
 <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_abils/utils/laser.png" width="12" height="10"/> A laser pointer that can have different length, visibility and color.
 
-##### Stabilizer
+#### Stabilizer
 
 <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_abils/utils/stabilizer.png" width="12" height="10"/>  A special attachment that increases damage by 1.25x times.
 
-##### Bipods
+#### Bipods
 
 <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_abils/utils/stand.png" width="16" height="16"/> A sizeable attachment that increases firerate and accuracy by 1.35x times.
 
-#### Upgrades
+### Upgrades
 
 All weapons under level 6 can be upgraded at a <img src="https://starbounder.org/mediawiki/images/3/38/Weapon_Upgrade_Anvil.png" width="12" height="9"/> [Weapon Upgrade Anvil](https://starbounder.org/Weapon_Upgrade_Anvil).
 
-This for [[ shields|#Shields ]] as well, and even for some [[ armor pieces|#Armor ]].
+This works for [[ shields|#Shields ]] as well, and even for some [[ armor pieces|#Armor ]].
 
 After upgrade they will have:
 
@@ -49,7 +49,7 @@ After upgrade they will have:
 - upgraded abilities and their names & descriptions;
 - a different skin (weapons only, at least for now).
 
-### Shield Mechanics
+## Shield Mechanics
 
 Shields now can:
 
@@ -61,13 +61,13 @@ Shields now can:
 
 They can also be [[ upgraded|Upgrades ]] now.
 
-### Weapon List
+## Weapon List
 
 Checkout full item list here: [[ Items ]]
 
-#### Ranged
+### Ranged
 
-##### Blasters
+#### Blasters
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster.png) [[ Scout Emergencer|Scout_Emergencer ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Scout Protector ★|Scout_Emergencer ]]
@@ -83,7 +83,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]]
 
-##### Wrist Blasters
+#### Wrist Blasters
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_pulsecutter.png) [[ Pulsecutter|Pulsecutter ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_pulsecutter_2.png) [[ Hyperblaster ★|Pulsecutter ]]
@@ -98,7 +98,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_oni_nerus.png) [[ Oni-Nerus ★|Oni-Nerus ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_starburst.png) [[ Starburst ★★|Starburst ]]
 
-##### Rifles
+#### Rifles
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4|Impulse_Rifle_NG4 ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_2.png) [[ Impulse Rifle NG4X ★|Impulse_Rifle_NG4 ]]
@@ -113,7 +113,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_entropy.png) [[ Entropy ★|Entropy ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia ]]
 
-##### Cannons
+#### Cannons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun.png) [[ Warped Gun|Warped_Gun ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun_2.png) [[ Biowarper ★|Warped_Gun ]]
@@ -128,7 +128,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_pulsar.png) [[ Pulsar|Pulsar ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai ]]
 
-##### Heavy Ranged
+#### Heavy Ranged
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_sky_lance.png) [[ Sky Lance|Sky_Lance ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_sky_lance_2.png) [[ Eva Linn ★|Sky_Lance ]]
@@ -141,7 +141,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000 ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase_Cannon ]]
 
-##### Unique Ranged
+#### Unique Ranged
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_alistraza.png) [[ Alistraza|Alistraza ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang|Ararang ]]
@@ -155,25 +155,25 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider ★|Ion_Collider ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_tsentarish.png) [[ Tsentarish ★|Tsentarish ]]
 
-#### Melee
+### Melee
 
-##### Light Melee
-
-
-
-##### Heavy Melee
+#### Light Melee
 
 
 
-##### Spears
+#### Heavy Melee
 
 
 
-##### Unique Melee
+#### Spears
 
 
 
-#### Shields
+#### Unique Melee
+
+
+
+### Shields
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's_Shield ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Eva Protos ★|Arknight's_Shield ]]
@@ -190,7 +190,7 @@ Checkout full item list here: [[ Items ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai_Protolaris ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter_Shield ]]
 
-#### Armor
+### Armor
 
 This section here only showcases upgradeable armor.
 

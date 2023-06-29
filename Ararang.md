@@ -1,24 +1,24 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) **Ararang** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].
-Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
-Made out of [[ aric ]] tissue, it glows dimly in the dark. Watch out for spores!
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) **Ararang** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].  
+Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Made out of [[ aric ]] tissue, it glows dimly in the dark. Watch out for spores!  
 
-#### Primary Ability
+### Primary Ability
 
 **Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.
 
-#### Item Upgrades
+### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].
-Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].  
+Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Fueled by [[ stardust ]], this thing is now blooming with [[ aric ]] lifeforms. So pretty!
 
-The shards now also inflict poison.
+The shards now also inflict poison.  
 
-##### Upgraded Primary Ability
+#### Upgraded Primary Ability
 
 **Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.
 
-#### Crafting
+### Crafting
 
 Can be crafted:
 
@@ -27,8 +27,8 @@ Can be crafted:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
     - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*16*
 
-#### Technical Information
+### Technical Information
 
-Tags: `weapon` `ranged` `boomerang` `poison` `upgradeableWeapon`
-Level: 5
-In-game ID: `ct_ararang`
+Tags: `weapon` `ranged` `boomerang` `poison` `upgradeableWeapon`  
+Level: 5  
+In-game ID: `ct_ararang`  

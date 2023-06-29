@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_defective.png) **Defective** is a [[ status effect|Effects#status-effects ]].
-Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_defective.png) **Defective** is a [[ status effect|Effects#status-effects ]].  
+Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.  
 
 Effect parameters:
 
@@ -9,6 +9,6 @@ Effect parameters:
 - Damage From Max Health Percent: `0.05`
 - Damage Clamp: `True`
 
-#### Technical Information
+### Technical Information
 
-In-game ID: `ct_defective`
+In-game ID: `ct_defective`  

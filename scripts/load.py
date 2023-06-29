@@ -50,7 +50,7 @@ def get_objects_flat(paths: list[str]) -> list[dict]:
     return obj_list
 
 def open_page(path: str, filename: str):
-    return open(os.path.join(config.ROOT_TARGET, path, f'{filename}.md'), 'w', encoding="utf-8")
+    return open(os.path.join(config.ROOT_TARGET, path, filename), 'w', encoding="utf-8")
 
 def convert_str(s: str, l: str = '', r: str = '') -> str:
     return re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', l + r'\2' + r, s).replace('', '★').replace('оЂ¤', '★')

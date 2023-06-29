@@ -1,6 +1,7 @@
 import config
 import load
 import resources
+import md
 
 
 class WikiObject:
@@ -19,12 +20,12 @@ class WikiObject:
 
         self.name = get_name((self.obj, self.obj_extra,))
         self.desc = get_desc((self.obj, self.obj_extra,))
-        self.name_wiki = self.name.replace('★', '').rstrip().replace(' ', '_').replace(':_', '_-_').replace('/', '_by_')
+        self.name_wiki = md.link(self.name)
 
         self.file_path = file_path
         self.file_path_relative = '/'.join(file_path.replace((config.ROOT_SOURCE + '/'), '').replace('\\', '/').split('/')[:-1])
         self.icon = get_icon(get_icon_link(self.obj, self.uid, self.file_path_relative))
-        self.link = f'{self.icon} [[ {self.name}|{self.name_wiki} ]]'
+        self.link = md.item(self.name, self.name_wiki, self.icon)
 
         self.abils: dict[str, dict] = {}
         for abil in ('primary', 'alt', 'passive',):
@@ -35,7 +36,7 @@ class WikiObject:
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path, 'upgradeParameters', upgrade))
         for variant in self.obj.get('variants', []):
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path, 'variants', variant))
-        self.list_item_upgrades = [f'- {obj.icon} [[ {obj.name}|{self.name_wiki} ]]\n' for obj in self.obj_upgrades]
+        self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
 
     def get_loot_uids(self):
         loot_uids: dict = (self.obj_extra.get('dropPools') or [{}])[0]
@@ -65,28 +66,28 @@ class WikiObject:
         # Abilities
         for abil in self.abils:
             if self.abils[abil]:
-                self.body = self.body + f'\n#### {abil.capitalize()} Ability\n'
+                self.body = self.body + f'\n### {abil.capitalize()} Ability\n'
                 self.body = self.body + f'\n**{self.abils[abil].get("name")}**: {get_desc([self.abils[abil]]) or "This ability has no description."}\n'
         # Codex
         self.codex = self.obj.get('contentPages', [])
         if self.codex:
             codex = load.convert_str('\n\n'.join(['\n'.join(page.split('  ')) for page in self.codex]))
-            self.body = self.body + f'\nContains following information:\n```\n{codex}\n```\n'
+            self.body = self.body + f'\nContains following information:  \n```\n{codex}\n```\n'
         # Upgrades
         if self.obj_upgrades:
-            self.body = self.body + f'\n#### Item Upgrades\n'
+            self.body = self.body + f'\n### Item Upgrades\n'
             for obj in self.obj_upgrades:
                 self.body = self.body + f'\n{obj.get_headline(main_cat)}'
                 for abil in obj.abils:
                     if obj.abils[abil]:
-                        self.body = self.body + f'\n##### Upgraded {abil.capitalize()} Ability\n'
+                        self.body = self.body + f'\n#### Upgraded {abil.capitalize()} Ability\n'
                         self.body = self.body + f'\n**{obj.abils[abil].get("name")}**: {get_desc([obj.abils[abil]]) or "This ability has no description."}\n'
         if self.file_path[-12:] != '.monstertype':
             # Crafting
             self.bps = recipe_lib.find_recipes_of_obj(self.uid)
             self.uses = recipe_lib.find_recipes_that_use_obj(self.uid)
             if self.bps or self.uses:
-                self.body = self.body + f'\n#### Crafting\n'
+                self.body = self.body + f'\n### Crafting\n'
             if self.bps:
                 self.body = self.body + f'\nCan be crafted:\n\n'
                 for bp in self.bps:
@@ -106,7 +107,7 @@ class WikiObject:
             self.loot_sources = loot_lib.find_loot_that_drops_obj(self.uid)
             self.loot_sources_objects = loot_lib.find_objs_that_drop_obj(self.uid, obj_lib)
             if self.loot_tables or self.loot_sources or self.loot_sources_objects:
-                self.body = self.body + f'\n#### Loot\n'
+                self.body = self.body + f'\n### Loot\n'
             if self.loot_tables:
                 for loot_table_name in self.loot_tables:
                     self.body = self.body + f'\nContains following **{loot_table_name}** loot:\n\n'
@@ -127,14 +128,14 @@ class WikiObject:
                     for item_obj in item_objs:
                         self.body = self.body + get_body_list_item(item_uid, item_obj)
         # Other
-        self.body = self.body + f'\n#### Technical Information\n\n'
+        self.body = self.body + f'\n### Technical Information\n\n'
         if self.tags:
-            self.body = self.body + f'Tags: `{"` `".join(self.tags)}`\n'
+            self.body = self.body + f'Tags: `{"` `".join(self.tags)}`  \n'
         if self.level:
-            self.body = self.body + f'Level: {self.level}\n'
+            self.body = self.body + f'Level: {self.level}  \n'
         if self.loot_uids:
-            self.body = self.body + f'Loot table ID(s): `{"` `".join(self.loot_uids.values())}`\n'
-        self.body = self.body + f'In-game ID: `{self.uid}`\n'
+            self.body = self.body + f'Loot table ID(s): `{"` `".join(self.loot_uids.values())}`  \n'
+        self.body = self.body + f'In-game ID: `{self.uid}`  \n'
         return self.body
 
     def get_headline(self, main_cat: str) -> str:
@@ -149,7 +150,7 @@ class WikiObject:
         rarity = config.RARITIES[self.rarity] if self.rarity else 'a'
         level = f' lvl.{self.level}' if self.level else ''
         headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{body_cat_link}.'
-        return headline + (f'\nCan be sold for *{int(self.price/5)}* {pixels}.\n' if self.price else '\n') + f'{self.desc}\n'
+        return headline + (f'  \nCan be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else '  \n') + f'{self.desc}  \n'
 
 # CREATE OBJ
 

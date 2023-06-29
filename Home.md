@@ -1,4 +1,4 @@
-![banner](/images/home_banner.png)
+![banner](../images/home_banner.png)
 
 # My Enternia
 
@@ -8,7 +8,7 @@ Welcome to the mod wiki! Here you can find all information and lore related to i
 ## Introduction
 
 - [Where to start](https://github.com/Ceterai/Enternia#where-to-start)
-- [[Mod Guide|Codexes#Guide]]
+- [[ Mod Guide|Guide-to-My-Enternia ]]
 
 
 ## Navigation

@@ -1,0 +1,54 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Shield** is a rare lvl.5 1-handed [[ shield|Items#shields ]].  
+Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A hand-held bastion that will protect you against all unknown threats awaiting in the dark.  
+
+Shield parameters:
+
+- health: 60
+- min time: 0.2
+- cooldown: 0.85
+- knockback: 10
+
+### Primary Ability
+
+**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.
+
+### Passive Ability
+
+**Protection Module**: Provides an [[ EDS Protection Module ]] status effect.
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Protector ★** is a legendary lvl.6 1-handed [[ shield|Items#shields ]].  
+Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Armor of this shield has beed encrusted with [[ stardust ]]. With more power come more powerful effects!  
+
+#### Upgraded Primary Ability
+
+**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.
+
+#### Upgraded Passive Ability
+
+**Protection Module**: Provides an [[ EDS Protection Module ]] status effect.
+
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) EDS Shield x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|Eds-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+
+### Technical Information
+
+Tags: `shield` `alta` `eds` `upgradeableWeapon`  
+Level: 5  
+In-game ID: `ct_eds_shield`  
