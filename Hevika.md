@@ -2,20 +2,20 @@
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika** is the name of areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
 
-##### Crystals
+#### Crystals
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shards are hevika crystals.
 Used by [[altas|alta ]] as a powerful energy source or as decoration.
 
-##### Visual Style
+#### Visual Style
 
 The energy hevika crystals produce is used everywhere, but can be primarily seen in certain alta [[ labs|Alta#Alta Labs ]], like [[ Hevika Ordis|Alta#Hevika Ordis ]] facilities. Thus, hevika decorations are mostly lab equipment with hevika crystals attached to it, made mostly from titanium with reinforced stands.
 
-##### [[ Energy ]]
+#### [[ Energy ]]
 
 Altas use alternia shards of hevika crystal as relatively powerful energy sources: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source ]]
 
-##### Hevikai
+#### Hevikai
 
 An alta decease that stems from exposure to overcharged ionic crystals. The energy imbalance causes them to "malfunction", lose their mind and even start developing crystals all over their bodies under extreme exposure.
 
@@ -27,7 +27,7 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 
 ### [[ Biomes ]]
 
-##### Main Biomes
+#### Main Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika ]]
 
@@ -38,11 +38,11 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal ]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) [[ Hevika Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) [[ Hevika Chair ]]
@@ -59,11 +59,11 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 
 ### [[ Items ]]
 
-##### Weapons
+#### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★ ]]
 
-##### Throwable
+#### Throwable
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin ]]
@@ -71,12 +71,12 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick ]]
 
-##### Materials
+#### Materials
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere ]]
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-##### Loot
+#### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate ]]

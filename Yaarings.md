@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Yaarings** is a common lvl.2 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Yaarings** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *66* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta ]] cuisine. Neat crunchy snacks made from throroughly baked yaara eyes.  
+Yava [[ alta|Alta ]] cuisine. Neat crunchy snacks made from throroughly baked yaara eyes.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Hot Yaarings** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Hot Yaarings** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *210* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta ]] cuisine. These yaarings are fresh from the oven! Quick, eat them while they're still soft on the inside!  
+Yava [[ alta|Alta ]] cuisine. These yaarings are fresh from the oven! Quick, eat them while they're still soft on the inside!  
 
 ### Crafting
 
@@ -19,6 +19,11 @@ Can be used to craft:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_palopias.png) [[ Palopias|Palopias ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) [[ Yaarizza Slice|Yaarizza-Slice ]]
+
+Unlocks following blueprints/recipes on pickup:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) [[ Yaara Tea|Yaara-Tea ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]]
 
 ### Technical Information
 

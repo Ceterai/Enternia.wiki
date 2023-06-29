@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_hatch/icon.png) **Hevika Hatch** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_hatch/icon.png) **Hevika Hatch** is a common [[ door|objects#doors ]].  
 Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vertical hatch doorway with multiple reinforced layers, providing additional protection.  
 
 Race descriptions:
 
-- [[ Alta ]]: These hatches are often used as protection doorways in elevator shafts in underground alta labs.
+- [[ Alta|Alta ]]: These hatches are often used as protection doorways in elevator shafts in underground alta labs.
 - [Apex](https://starbounder.org/Apex): This door looks bulky, but indeed it gives a proper protection for everything on the other side.
 - [Avian](https://starbounder.org/Avian): A massive rough hatch.
 - [Floran](https://starbounder.org/Floran): Floran can ssstare at how thiss hatch opensss all day.

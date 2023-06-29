@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) **Warped Chest** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) **Warped Chest** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chest-like growth with a natural compartment perfectly fit for some loot.  
 
 Race descriptions:
 
-- [[ Alta ]]: Warped chests are actually a bulbous growth called 'niishu'. It can slowly warp, or digest, stuff inside it.
+- [[ Alta|Alta ]]: Warped chests are actually a bulbous growth called 'niishu'. It can slowly warp, or digest, stuff inside it.
 - [Apex](https://starbounder.org/Apex): It's not just a chest, it's an organic creature.
 - [Avian](https://starbounder.org/Avian): Creepy growing chest.
 - [Floran](https://starbounder.org/Floran): Warpy chesst grew itssself on itss own. Floran Greenfinger hass to grow vine chesst by hand.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chest/icon.png) **Gheatsyn Chest** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chest/icon.png) **Gheatsyn Chest** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A simple dark [[ gheatsyn ]] chest.  
+A simple dark [[ gheatsyn|gheatsyn ]] chest.  
 
 Race descriptions:
 
-- [[ Alta ]]: This blast resistant storage unit uses crystals as a lock mechanism. Electrifiyng gheatsyn forces it to liquify, unlocking it.
+- [[ Alta|Alta ]]: This blast resistant storage unit uses crystals as a lock mechanism. Electrifiyng gheatsyn forces it to liquify, unlocking it.
 - [Apex](https://starbounder.org/Apex): A gheatsyn chest.
 - [Avian](https://starbounder.org/Avian): A common chest. I'm more curious about its content.
 - [Floran](https://starbounder.org/Floran): Sssome ordinary chessst.

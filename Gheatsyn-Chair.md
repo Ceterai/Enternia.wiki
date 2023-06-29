@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/icon.png) **Gheatsyn Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/icon.png) **Gheatsyn Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A simple chair with inlaid [[ gheatsyn ]] crystal in its back.  
+A simple chair with inlaid [[ gheatsyn|gheatsyn ]] crystal in its back.  
 
 Race descriptions:
 
-- [[ Alta ]]: Similar to other calin chairs, this one is not that comfortable, even if made from gheatsyn.
+- [[ Alta|Alta ]]: Similar to other calin chairs, this one is not that comfortable, even if made from gheatsyn.
 - [Apex](https://starbounder.org/Apex): An ordinary gheatsyn chair.
 - [Avian](https://starbounder.org/Avian): This chair has something attractive in it.
 - [Floran](https://starbounder.org/Floran): This chair looksss really sssturdy.

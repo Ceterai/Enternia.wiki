@@ -1,19 +1,19 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Izo Jam** is a common lvl.2 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Izo Jam** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A great way to prepare nia treats is with a good amount of cold izoslime jam.  
+Nia [[ alta|Alta ]] cuisine. A great way to prepare nia treats is with a good amount of cold izoslime jam.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Cryo Jam** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Cryo Jam** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. This iso jam turned out colder and purer than usual. Some say it tastes much better this way.  
+Nia [[ alta|Alta ]] cuisine. This iso jam turned out colder and purer than usual. Some say it tastes much better this way.  
 
 ### Crafting
 
 Can be crafted:
 
   - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) Izo Jam x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-Of-Isoslime ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*2*
     - `slime` x*1*
 
 Can be used to craft:
@@ -24,6 +24,12 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) [[ Nia Cocktail|Nia-Cocktail ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_risotto.png) [[ Ion Risotto|Ion-Risotto ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) [[ Niatto Motsu Soup|Niatto-Motsu-Soup ]]
+
+Unlocks following blueprints/recipes on pickup:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ Zandarm Tart|Zandarm-Tart ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]]
 
 ### Technical Information
 

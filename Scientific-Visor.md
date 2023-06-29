@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png) **Scientific Visor** is a rare [[ headwear|Items#headwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png) **Scientific Visor** is a rare [[ headwear|clothing#headwears ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Developed by Tserera, this device provides visual analysis right to your eyes!  
 

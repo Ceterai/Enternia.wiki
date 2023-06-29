@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) **Security Droid Set ★** is an uncommon lvl.4 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) **Security Droid Set ★** is an uncommon lvl.4 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta ]] security soldier, including a lore codex of this set.
+Contains full equipment set of an [[ alta|Alta ]] security soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting

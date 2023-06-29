@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) **Verriskoywa Miko Flower** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) **Verriskoywa Miko Flower** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, pink reed flower.  
 
@@ -25,7 +25,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed|Alta-Flower-Bed ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]]
   - `pinkdye`
-  - [[ Companion Drone ★★|Companion-Drone-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★|Companion-Drone-★★ ]]
 
 ### Loot
 

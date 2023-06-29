@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|Items#loot-crate-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from [[ gheatsyn ]] biome chests.  
+Contains random loot from [[ gheatsyn|gheatsyn ]] biome chests.  
 
 ### Crafting
 
@@ -29,7 +29,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) [[ Gheatsyn Hatch|Gheatsyn-Hatch ]] x*1* (weight: 0.025)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_lamp/icon.png) [[ Gheatsyn Lamp|Gheatsyn-Lamp ]] x*1* (weight: 0.025)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_light/icon.png) [[ Gheatsyn Light|Gheatsyn-Light ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) [[ Gheatsyn Fridge|Gheatsyn-Fridge ]] x*1* (weight: 0.025)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) [[ Gheatsyn Minifridge|Gheatsyn-Minifridge ]] x*1* (weight: 0.025)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) [[ Gheatsyn Platform|Gheatsyn-Platform ]] x*1* (weight: 0.025)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) [[ Gheatsyn Sample|Gheatsyn-Sample ]] x*1* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_shelf/icon.png) [[ Gheatsyn Shelf|Gheatsyn-Shelf ]] x*1* (weight: 0.025)

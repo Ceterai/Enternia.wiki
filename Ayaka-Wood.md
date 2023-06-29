@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) **Ayaka Wood** is a common lvl.1 [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) **Ayaka Wood** is a common lvl.1 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A piece of ayaka wood. Can be converted into regular wood or used as a crafting material due to good energy isolation.  
 
@@ -42,7 +42,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png) [[ Tidy Backpack|Tidy-Backpack ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/state_beret/icon.png) [[ State Beret|State-Beret ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|Vr-Headset ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png) [[ Protective Collar|Protective-Collar ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png) [[ Scientific Visor|Scientific-Visor ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png) [[ Scientific Backpack|Scientific-Backpack ]]
@@ -51,26 +51,26 @@ Can be used to craft:
   - <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)
   - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk)
   - <img src="https://starbounder.org/mediawiki/images/0/00/Medical_Syringe.png" width="7" height="15"/> [Medical Syringe](https://starbounder.org/Medical_Syringe)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_epp_augment.png) [[ Ceter-EPP Augment ★|Ceter-Epp-Augment-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_epp_augment.png) [[ Ceter-EPP Augment ★|Ceter-EPP-Augment-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment|Warped-Augment ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) [[ Poison Cloud Collar|Poison-Cloud-Collar ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]]
-  - [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
-  - [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare|Hevika-Flare ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped-Hive ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ Welcome to Alterash!|Welcome-To-Alterash! ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|Cen-Referencing-Guide ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Drones & Droids|Tech-Docs-Drones-&-Droids ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Energy|Tech-Docs-Energy ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Energy Mines|Energy-Mines ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Scout Set|Tech-Docs-Scout-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Security Set|Tech-Docs-Security-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Command Communication Log|Eds-Command-Communication-Log ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Server Connector Log|Eds-Server-Connector-Log ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Status Analysis|Eds-Status-Analysis ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Server Connector Log|EDS-Server-Connector-Log ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]]
   - <img src="https://starbounder.org/mediawiki/images/d/d8/Wooden_Log.png" width="16" height="9"/> [Wooden Log](https://starbounder.org/Wooden_Log)
 
 ### Loot

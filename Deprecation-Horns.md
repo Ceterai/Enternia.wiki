@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png) **Deprecation Horns** is a legendary [[ headwear|Items#headwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png) **Deprecation Horns** is a legendary [[ headwear|clothing#headwears ]].  
 Can be sold for *960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chaotic wig with horns and crystals. No one likes losing things.  
 

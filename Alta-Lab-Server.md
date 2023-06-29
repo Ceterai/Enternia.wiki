@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It looks like a server. I wonder what kind of games could be hosted on that.  
 
 Race descriptions:
 
-- [[ Alta ]]: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
+- [[ Alta|Alta ]]: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
 - [Apex](https://starbounder.org/Apex): A secure server. Inaccessible.
 - [Avian](https://starbounder.org/Avian): There are many blinking lights.
 - [Floran](https://starbounder.org/Floran): Box of lights makes clicky ssound.

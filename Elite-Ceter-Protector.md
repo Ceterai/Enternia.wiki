@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_protector/icon.png) **Elite Ceter-Protector** is a legendary lvl.6 [[ EPP|Items#EPPs ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_protector/icon.png) **Elite Ceter-Protector** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
 Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Automatically applies a static shield whenever HP is down to 20%. Provides a life support system. Has an augment slot.  
 

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) **Security Drone** is an uncommon lvl.4 1-handed [[ monster spawner|Items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) **Security Drone** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tier 2 Drone.
 An observer drone equipped with suppression tools.  
@@ -14,7 +14,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - [[ EDS Drone ★|Eds-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]]
 
 ### Loot
 

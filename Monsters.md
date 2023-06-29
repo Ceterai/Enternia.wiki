@@ -14,7 +14,7 @@ The mod adds a total of 5 organic monsters:
 
 The mod adds a total of 32 robotic monsters:
 
-- [[ EDS Droid ★|Eds-Droid-★ ]]
+- [[ EDS Droid ★|EDS-Droid-★ ]]
 - [[ Elite Droid|Elite-Droid ]]
 - [[ Spider Droid|Spider-Droid ]]
 - [[ Stalker Droid ★|Stalker-Droid-★ ]]
@@ -26,7 +26,7 @@ The mod adds a total of 32 robotic monsters:
 - [[ Companion Drone ★★|Companion-Drone-★★ ]]
 - [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
 - [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]]
-- [[ EDS Drone ★|Eds-Drone-★ ]]
+- [[ EDS Drone ★|EDS-Drone-★ ]]
 - [[ Elin Drone ★|Elin-Drone-★ ]]
 - [[ Elite Drone|Elite-Drone ]]
 - [[ Ionic Drone ★★|Ionic-Drone-★★ ]]
@@ -39,7 +39,7 @@ The mod adds a total of 32 robotic monsters:
 - [[ Minidrone|Minidrone ]]
 - [[ Engineer Drone ★★★|Engineer-Drone-★★★ ]]
 - [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]]
-- [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]]
+- [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
 - [[ Sentry Drone ★★★|Sentry-Drone-★★★ ]]
 - [[ Shieldrone ★★★|Shieldrone-★★★ ]]
 - [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]]

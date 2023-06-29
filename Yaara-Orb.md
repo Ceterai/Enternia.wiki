@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) **Yaara Glowing Orb** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) **Yaara Orb** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing orb. It looks like there's room to store things inside.  
 
 Race descriptions:
 
-- [[ Alta ]]: Yaara orbs are hollow on the inside, and if found in the wild you might just find something inside.
+- [[ Alta|Alta ]]: Yaara orbs are hollow on the inside, and if found in the wild you might just find something inside.
 - [Apex](https://starbounder.org/Apex): This round plant emits a blueish glow. I think I can see something inside.
 - [Avian](https://starbounder.org/Avian): A glowing plant, the orb is hollow inside.
 - [Floran](https://starbounder.org/Floran): Orb lightss make good containersss. Floran put trophiesss in to hide from electrogirlss.
@@ -17,7 +17,7 @@ Race descriptions:
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) Yaara Glowing Orb x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) Yaara Orb x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*4*
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 

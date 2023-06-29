@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) **Wild Gil Seeds** is a common [[ farmable|Objects#farmables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) **Wild Gil Seeds** is a common [[ farmable|objects#farmables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A natural source of salt, wow.  
 
 Race descriptions:
 
-- [[ Alta ]]: A wild gil plant! I should harvest it to get some gils.
+- [[ Alta|Alta ]]: A wild gil plant! I should harvest it to get some gils.
 - [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
 - [Avian](https://starbounder.org/Avian): The hardest seeds I've seen.
 - [Floran](https://starbounder.org/Floran): ... Sssssssssssssssssssalt.

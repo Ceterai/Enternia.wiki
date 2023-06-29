@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) **Alta Pod** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) **Alta Pod** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic pod that can be used as a chest.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic alta storage unit. This one is general purpose.
+- [[ Alta|Alta ]]: A basic alta storage unit. This one is general purpose.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
 - [Avian](https://starbounder.org/Avian): These chests are built strong, to protect the contents.
 - [Floran](https://starbounder.org/Floran): Let'ss get chesst open! Maybe food insside.

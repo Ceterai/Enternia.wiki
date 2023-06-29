@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) **Stardust Prism** is a legendary [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) **Stardust Prism** is a legendary [[ breakable|objects#breakables ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This prism is packed with uncrystallized [[ stardust ]]. Can be destroyed to extract it.  
+This prism is packed with uncrystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be destroyed to extract it.  
 
 Race descriptions:
 
-- [[ Alta ]]: That large prism in the middle contains pure stardust. I can just break it to get it.
+- [[ Alta|Alta ]]: That large prism in the middle contains pure stardust. I can just break it to get it.
 - [Apex](https://starbounder.org/Apex): Light is refracted as it passes through this prism.
 - [Avian](https://starbounder.org/Avian): This crystal refracts light into pretty patterns.
 - [Floran](https://starbounder.org/Floran): Colours burssst out of this rock. Makes Floran curious.

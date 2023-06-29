@@ -1,12 +1,12 @@
-> Main page: [[ Objects|Objects ]]
+> Main page: [[ Objects|objects ]]
 
 The mod adds a total of 18 wired objects:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source|Alta-Energy-Source ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) [[ Alta Terminal|Alta-Terminal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) [[ Alta Security Terminal|Alta-Security-Terminal ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|Eds-Terminal ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) [[ EDS Turret|Eds-Turret ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|EDS-Terminal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) [[ EDS Turret|EDS-Turret ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) [[ Alta Lab Console|Alta-Lab-Console ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) [[ Alta Ship Terminal|Alta-Ship-Terminal ]]

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) **Alta Security Pod** is an uncommon [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) **Alta Security Pod** is an uncommon [[ storage object|objects#storage-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored titanium pod that can be used as a chest.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic alta storage unit. This one is a security and transport storage unit.
+- [[ Alta|Alta ]]: A basic alta storage unit. This one is a security and transport storage unit.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
 - [Avian](https://starbounder.org/Avian): These chests are built strong, to protect the contents.
 - [Floran](https://starbounder.org/Floran): Let'ss get chesst open! Maybe food insside.

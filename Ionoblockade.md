@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_electroblockade.png) **Ionoblockade** is a [[ status effect|Status-Effects#status-effects ]].  
-Adds 20% electric resistance, [[ Electric Status Immunity ]] and [[ Ionic Status Immunity ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_electroblockade.png) **Ionoblockade** is a [[ status effect|status-effects ]].  
+Adds 20% electric resistance, [[ Electric Status Immunity|Electric-Status-Immunity ]] and [[ Ionic Status Immunity|Ionic-Status-Immunity ]].  
 
 Default duration: `5`
 

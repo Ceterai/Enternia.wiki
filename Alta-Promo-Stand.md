@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) **Alta Promo Stand** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) **Alta Promo Stand** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium platform with a holographic ad.  
 
 Race descriptions:
 
-- [[ Alta ]]: A promotion stand for new A.R.C.O. equipment.
+- [[ Alta|Alta ]]: A promotion stand for new A.R.C.O. equipment.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
 - [Avian](https://starbounder.org/Avian): This monitor sure is broken.
 - [Floran](https://starbounder.org/Floran): Iss thisss thing broken? Can Floran sssmash it?

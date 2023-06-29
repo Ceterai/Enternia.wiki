@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_enter.png) **A Secret Note** is a legendary [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_enter.png) **A Secret Note** is a legendary [[ codex item|codexes#codex-items ]].  
 This datamass contains some personal notes.  
 
 Contains following information:  

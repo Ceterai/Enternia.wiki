@@ -1,12 +1,12 @@
-> Main page: [[ Objects|Objects ]]
+> Main page: [[ Objects|objects ]]
 
 The mod adds a total of 17 traps:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|Eds-Haulter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Haulter|Broken-Eds-Haulter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Haulterfence|Eds-Haulterfence ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|Eds-Haulter-Wires ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|Eds-Defense-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|EDS-Haulter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Haulter|Broken-EDS-Haulter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Haulterfence|EDS-Haulterfence ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|EDS-Haulter-Wires ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|EDS-Defense-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Young Thorns|Nivera-Young-Thorns ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Rose Thorns|Nivera-Rose-Thorns ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Coral Thorns|Nivera-Coral-Thorns ]]

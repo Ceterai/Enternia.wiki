@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_ceiling1/icon.png) **Isoslime Driplet** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_ceiling1/icon.png) **Isoslime Driplet** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A glob of dripping [[ isoslime ]].  
+A glob of dripping [[ isoslime|isoslime ]].  
 
 Race descriptions:
 
-- [[ Alta ]]: An isoslime deposit. It's dripping a little bit.
+- [[ Alta|Alta ]]: An isoslime deposit. It's dripping a little bit.
 - [Apex](https://starbounder.org/Apex): A slime deposit. It appears to be dripping.
 - [Avian](https://starbounder.org/Avian): A disgusting slime ball.
 - [Floran](https://starbounder.org/Floran): Floran wants to avoid touching ssslime.
@@ -27,7 +27,7 @@ Can be crafted:
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds: x*0* (weight: 0.3), x*1* (weight: 0.6), x*2* (weight: 0.1)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-Of-Isoslime ]] x*1* (weight: 0.8)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 0.8)
 - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.15)
 - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.05)
 

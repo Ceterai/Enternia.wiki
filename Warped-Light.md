@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_light/icon.png) **Warped Light** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_light/icon.png) **Warped Light** is a common [[ light|objects#lights ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An organic biolight, that softly flickers in the dark.  
 
 Race descriptions:
 
-- [[ Alta ]]: A glowing bulb, another form of warped growth. This one can be used as a wall light.
+- [[ Alta|Alta ]]: A glowing bulb, another form of warped growth. This one can be used as a wall light.
 - [Apex](https://starbounder.org/Apex): A wall light, previously a part of a living being.
 - [Avian](https://starbounder.org/Avian): A pretty soft wall light.
 - [Floran](https://starbounder.org/Floran): Floran like plant lightss. Even warpy evil onesss.

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_plasma_burn.png) **Plasma Burn** is a [[ status effect|Status-Effects#status-effects ]].  
-Repeatedly damages you with [[ alternia ]] electricity.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_plasma_burn.png) **Plasma Burn** is a [[ status effect|status-effects ]].  
+Repeatedly damages you with [[ alternia|alternia ]] electricity.  
 
 Blocking stat: `plasmaStatusImmunity`
 

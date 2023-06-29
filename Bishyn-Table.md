@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) **Bishyn Table** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) **Bishyn Table** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ bishyn ]] table.  
+A [[ bishyn|bishyn ]] table.  
 
 Race descriptions:
 
-- [[ Alta ]]: The crystals at the bottom are functionally useless, except maybe as a mini shelf.
+- [[ Alta|Alta ]]: The crystals at the bottom are functionally useless, except maybe as a mini shelf.
 - [Apex](https://starbounder.org/Apex): An elegant crystal table.
 - [Avian](https://starbounder.org/Avian): A smooth ordinary table.
 - [Floran](https://starbounder.org/Floran): Floran wants to eat.

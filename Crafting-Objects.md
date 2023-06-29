@@ -1,4 +1,4 @@
-> Main page: [[ Objects|Objects ]]
+> Main page: [[ Objects|objects ]]
 
 The mod adds a total of 5 crafting objects:
 

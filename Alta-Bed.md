@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) **Alta Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) **Alta Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic titanium bed. Not too comfy.  
 
 Race descriptions:
 
-- [[ Alta ]]: This bed could use a matrass for maximum comfort.
+- [[ Alta|Alta ]]: This bed could use a matrass for maximum comfort.
 - [Apex](https://starbounder.org/Apex): A simple bed.
 - [Avian](https://starbounder.org/Avian): This bed looks rather basic.
 - [Floran](https://starbounder.org/Floran): Floran likes to ssleep!

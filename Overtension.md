@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_overtension/ct_overtension.png) **Overtension** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_overtension/ct_overtension.png) **Overtension** is a [[ status effect|status-effects ]].  
   
 
 Blocking stat: `ionicStatusImmunity`

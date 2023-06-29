@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) **Haven Storm** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|Items#rocket-launchers ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) **Haven Storm** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A powerful launcher that forms haven toxins into a poisonous energy ball.  
 
@@ -14,9 +14,9 @@ Hold to charge a slow powerful cloud.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm_2.png) **Haven Chaos ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|Items#rocket-launchers ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm_2.png) **Haven Chaos ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A powerful generator of haven toxins, now enhanced with [[ stardust ]] energy.  
+A powerful generator of haven toxins, now enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
 
 #### Upgraded Primary Ability
 
@@ -42,7 +42,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
 
 ### Technical Information

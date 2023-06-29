@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_thermomix_nade.png) **Thermomix** is an uncommon [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_thermomix_nade.png) **Thermomix** is an uncommon [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A highly flammable substance made with volatile powder contained in a blast device.  
 

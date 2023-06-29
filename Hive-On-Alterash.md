@@ -1,4 +1,4 @@
- **Hive on Alterash** is a [[ cave minibiome|Biomes#cave-minibiomes ]].  
+ **Hive on Alterash** is a [[ cave minibiome|biomes ]].  
   
 
 ### Technical Information

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Haulter** is an uncommon <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Haulter** is an uncommon <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A defensive [[ EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. Consists of a tanktrap and barbed wires. Electrified.  
+A defensive [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. Consists of a tanktrap and barbed wires. Electrified.  
 
 Race descriptions:
 
-- [[ Alta ]]: A haulter, better be careful. This one seems to be electrified.
+- [[ Alta|Alta ]]: A haulter, better be careful. This one seems to be electrified.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
 - [Avian](https://starbounder.org/Avian): These nails can stop a tank!
 - [Floran](https://starbounder.org/Floran): Tank trapsss!
@@ -18,7 +18,7 @@ Race descriptions:
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) EDS Haulter x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 
 ### Technical Information

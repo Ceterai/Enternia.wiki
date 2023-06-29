@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) **Verriskoywa Twin Alto Flower** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) **Verriskoywa Twin Alto Flower** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, blue reed flowers.  
 
 Race descriptions:
 
-- [[ Alta ]]: Blue 'skoywa flowers can be used as spices in some alta dishes. Nifty!
+- [[ Alta|Alta ]]: Blue 'skoywa flowers can be used as spices in some alta dishes. Nifty!
 - [Apex](https://starbounder.org/Apex): Reeds.
 - [Avian](https://starbounder.org/Avian): Just reeds.
 - [Floran](https://starbounder.org/Floran): Reedsss.

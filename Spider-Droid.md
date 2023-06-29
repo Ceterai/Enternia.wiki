@@ -1,7 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) **Spider Droid** is a rare lvl.5 1-handed [[ monster spawner|Items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) **Spider Droid** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tier 3 Droid
-This [[ alta ]] droid is fast and small, a patch of these can swarm you in seconds.  
+This [[ alta|Alta ]] droid is fast and small, a patch of these can swarm you in seconds.  
 
 ### Crafting
 

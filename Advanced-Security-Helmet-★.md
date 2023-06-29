@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_helmet_mk2/icon.png) **Advanced Security Helmet ★** is an uncommon lvl.4 [[ head armor|Items#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_helmet_mk2/icon.png) **Advanced Security Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
 Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A slightly upgraded version of [[ alta ]] security helmets.  
+A slightly upgraded version of [[ alta|Alta ]] security helmets.  
 
 ### Crafting
 

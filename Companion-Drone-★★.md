@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 1-handed [[ monster spawner|Items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This drone is now your personal companion! Treat it with care and support.  
 
@@ -8,7 +8,7 @@ This drone is now your personal companion! Treat it with care and support.
 
 ### Passive Ability
 
-**Scouting Drone**: Has status effects: [[ Sensitive Electronics ]], [[ Autoanalyzer ]], [[ Omniblue Vision ]].
+**Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]].
 Deals physical damage on touch.
 
 ### Crafting

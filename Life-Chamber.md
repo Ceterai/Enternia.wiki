@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) **Life Chamber** is a rare [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) **Life Chamber** is a rare [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A healing station made by [[ alta ]]s. Provides additional positive effects.  
+A healing station made by [[ alta|Alta ]]s. Provides additional positive effects.  
 
 Race descriptions:
 
-- [[ Alta ]]: Ah, a checkpoint! I can rest here.
+- [[ Alta|Alta ]]: Ah, a checkpoint! I can rest here.
 - [Apex](https://starbounder.org/Apex): Devices like these look out of place in the middle of nowhere.
 - [Avian](https://starbounder.org/Avian): Should I... Go inside?
 - [Floran](https://starbounder.org/Floran): Way smaller than thorn podsss on my planet.

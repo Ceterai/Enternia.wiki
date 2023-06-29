@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) **Alta Drone Station** is an uncommon [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) **Alta Drone Station** is an uncommon [[ breakable|objects#breakables ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This strange device contains [[ Scout Drone ]]s. They can be released via a node signal.  
+This strange device contains ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]s. They can be released via a node signal.  
 
 Race descriptions:
 
-- [[ Alta ]]: A scout drone dispenser. Harmful enough.
+- [[ Alta|Alta ]]: A scout drone dispenser. Harmful enough.
 - [Apex](https://starbounder.org/Apex): What's that moving inside...?
 - [Avian](https://starbounder.org/Avian): A green... thing. Wait, did I just spot something moving inside it?
 - [Floran](https://starbounder.org/Floran): Looks interesting... But sssmells funny!
@@ -21,7 +21,7 @@ Can be crafted:
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
-    - [[ Scout Drone|Scout-Drone ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] x*2*
 
 ### Technical Information
 

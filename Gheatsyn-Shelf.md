@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_shelf/icon.png) **Gheatsyn Shelf** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_shelf/icon.png) **Gheatsyn Shelf** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ gheatsyn ]] shelf used for displaying items.  
+A [[ gheatsyn|gheatsyn ]] shelf used for displaying items.  
 
 Race descriptions:
 
-- [[ Alta ]]: A mini shelf, that can be used as a walking platform. Gheatsyn here is purely decorative.
+- [[ Alta|Alta ]]: A mini shelf, that can be used as a walking platform. Gheatsyn here is purely decorative.
 - [Apex](https://starbounder.org/Apex): It's a wall shelf.
 - [Avian](https://starbounder.org/Avian): A simple wall shelf.
 - [Floran](https://starbounder.org/Floran): Boring shelf.

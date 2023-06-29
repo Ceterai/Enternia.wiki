@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) **Shiny Phospholion Deposit** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) **Shiny Phospholion Deposit** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation contains some sort of material.  
 
 Race descriptions:
 
-- [[ Alta ]]: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
+- [[ Alta|Alta ]]: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
 - [Apex](https://starbounder.org/Apex): A deposit of some sort of metallic material.
 - [Avian](https://starbounder.org/Avian): There's some kind of metal in it!
 - [Floran](https://starbounder.org/Floran): Ssshiny stone. Floran sees metal inside.

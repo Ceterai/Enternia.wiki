@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Pavolda Cake** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Pavolda Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *784* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. A crystally cake with a strange name. Most [[ alta ]]s love it anyway.  
+Calin [[ alta|Alta ]] cuisine. A crystally cake with a strange name. Most [[ alta|Alta ]]s love it anyway.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Celestia's Love ★** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Celestia's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1064* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. The mother of stars looks at you with love through the crystal specs in this masterpiece of a cake.  
+Calin [[ alta|Alta ]] cuisine. The mother of stars looks at you with love through the crystal specs in this masterpiece of a cake.  
 
 ### Crafting
 

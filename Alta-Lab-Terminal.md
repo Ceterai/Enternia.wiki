@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) **Alta Lab Terminal** is a rare [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) **Alta Lab Terminal** is a rare [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic terminal on a metal stand.  
 
 Race descriptions:
 
-- [[ Alta ]]: A lab terminal on a slim bion stand. I can use this to control something.
+- [[ Alta|Alta ]]: A lab terminal on a slim bion stand. I can use this to control something.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
 - [Avian](https://starbounder.org/Avian): A useful console with a large holographic interface.
 - [Floran](https://starbounder.org/Floran): Floran push buttons. Make thingsss happen!

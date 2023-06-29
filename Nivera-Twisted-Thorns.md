@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) **Nivera Twisted Thorns** is a rare <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) **Nivera Twisted Thorns** is a rare <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A giant twisted bush of hard thorny vines full of poison.  
 
 Race descriptions:
 
-- [[ Alta ]]: A particularly big nivera bush. As poisonous as you would think.
+- [[ Alta|Alta ]]: A particularly big nivera bush. As poisonous as you would think.
 - [Apex](https://starbounder.org/Apex): Sharp. I'd better avoid them.
 - [Avian](https://starbounder.org/Avian): If only I could fly.
 - [Floran](https://starbounder.org/Floran): Big bad ssspiky plant, warpy and evil. Hatess Floran.

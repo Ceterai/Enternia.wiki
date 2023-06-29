@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) **Alta Lab Tanks** is an uncommon [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) **Alta Lab Tanks** is an uncommon [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Empty interconnected tanks. The glass seems to be made out of crystals.  
 
 Race descriptions:
 
-- [[ Alta ]]: An energy filter. This is probably used to exctract ions from certain materials.
+- [[ Alta|Alta ]]: An energy filter. This is probably used to exctract ions from certain materials.
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
 - [Avian](https://starbounder.org/Avian): A pretty blue crystal.
 - [Floran](https://starbounder.org/Floran): Floran can try to sssmash thingss.

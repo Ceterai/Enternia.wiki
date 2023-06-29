@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) **Alta Shelf** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) **Alta Shelf** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic titanium shelf with small crystal markings.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular shelf you would often see in alta interiors.
+- [[ Alta|Alta ]]: A regular shelf you would often see in alta interiors.
 - [Apex](https://starbounder.org/Apex): It's a wall shelf.
 - [Avian](https://starbounder.org/Avian): A nice little shelf.
 - [Floran](https://starbounder.org/Floran): Cute shelf.

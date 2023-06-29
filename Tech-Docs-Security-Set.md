@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs: Security Set** is a common [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs Security Set** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A brief description of tier 4 alta equipment worn by [[ alta ]] security operatives.  
+A brief description of tier 4 alta equipment worn by [[ alta|Alta ]] security operatives.  
 
 Contains following information:  
 ```
@@ -11,14 +11,14 @@ Security Helmet - A full protection helmet utilizing visors to fully isolate the
 Security Armor - A medium set of titanium armor with a special tech - Autorepeller, which returns melee damage whenever the wearer is attacked.
 Security Greaves - A pair of armor-plated boots that provide additional safety to a security guard by halfing the fall damage.
 
-> Note: be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.
+> Note be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.
 ```
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) Tech Docs: Security Set x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) Tech Docs Security Set x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1*
 
@@ -30,7 +30,7 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ Security Set|Security-Set ]]
 
 ### Technical Information

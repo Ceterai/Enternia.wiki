@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) **Welcome to Alterash!** is a common [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) **Welcome to Alterash!** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A printed invitation to a... planet? Planets? Huh.  
 

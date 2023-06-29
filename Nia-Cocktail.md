@@ -1,24 +1,24 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Nia Cocktail** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Nia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A mistery dish that can have multiple tastes. Find out what you got!  
+Nia [[ alta|Alta ]] cuisine. A mistery dish that can have multiple tastes. Find out what you got!  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_ceternia_cocktail.png) **Ceternia Cocktail** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_ceternia_cocktail.png) **Ceternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A floaty drink that will make you feel alive. Nice addition to a full meal.  
+Nia [[ alta|Alta ]] cuisine. A floaty drink that will make you feel alive. Nice addition to a full meal.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_alternia_cocktail.png) **Alternia Cocktail** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_alternia_cocktail.png) **Alternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A nice middleground. You could say the same about the taste, but a lot of [[ alta ]]s like it this way.  
+Nia [[ alta|Alta ]] cuisine. A nice middleground. You could say the same about the taste, but a lot of [[ alta|Alta ]]s like it this way.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_enternia_cocktail.png) **Enternia Cocktail** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_enternia_cocktail.png) **Enternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A tingy cocktail full of enternia energy. Does not classify as an energy drink.  
+Nia [[ alta|Alta ]] cuisine. A tingy cocktail full of enternia energy. Does not classify as an energy drink.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Staris Cocktail ★** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Staris Cocktail ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta ]] cuisine. This soup is exceptionally nourishing! Only the best [[ alta ]] restaurants are able to make them taste this good.  
+Runeva [[ alta|Alta ]] cuisine. This soup is exceptionally nourishing! Only the best [[ alta|Alta ]] restaurants are able to make them taste this good.  
 
 ### Crafting
 

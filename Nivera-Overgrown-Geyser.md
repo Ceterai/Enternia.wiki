@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) **Nivera-Overgrown Geyser** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) **Nivera-Overgrown Geyser** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small geyser wrapped in growing nivera vines.  
 
 Race descriptions:
 
-- [[ Alta ]]: A natural geyser filled with wapred fumes. Or at least was. Not it's just overgrown with nivera.
+- [[ Alta|Alta ]]: A natural geyser filled with wapred fumes. Or at least was. Not it's just overgrown with nivera.
 - [Apex](https://starbounder.org/Apex): This small geyser doesn't seem to be active.
 - [Avian](https://starbounder.org/Avian): There's no steam rising from this geyser, so I think it's inactive.
 - [Floran](https://starbounder.org/Floran): Warpy plantss ssoak in power from this ssmall geysser. Floran wantss to sssmash it.

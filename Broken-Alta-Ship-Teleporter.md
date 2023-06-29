@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A massive teleportation portal, connects to bookmarked locations. Currently broken.  
 
 Race descriptions:
 
-- [[ Alta ]]: A broken piece of acquired tech. Lets you beam in and out pretty quickly.
+- [[ Alta|Alta ]]: A broken piece of acquired tech. Lets you beam in and out pretty quickly.
 - [Apex](https://starbounder.org/Apex): The ship's teleporter. I need to power it up.
 - [Avian](https://starbounder.org/Avian): The teleporter! If only this one was powered up.
 - [Floran](https://starbounder.org/Floran): Ship teleporter. This one dead.

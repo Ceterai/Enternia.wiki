@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) **Enchanted Chest** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) **Enchanted Chest** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A spherical natural growth with some space inside.  
 
 Race descriptions:
 
-- [[ Alta ]]: Fun fact: these things are alive. They slowly gather stuff around them, that's why sometimes there's loot inside.
+- [[ Alta|Alta ]]: Fun fact: these things are alive. They slowly gather stuff around them, that's why sometimes there's loot inside.
 - [Apex](https://starbounder.org/Apex): A pretty vile yet colorful chest.
 - [Avian](https://starbounder.org/Avian): This chest sounds shivers down my spine.
 - [Floran](https://starbounder.org/Floran): Floran want to befriend chest.

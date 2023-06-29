@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Thorny Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Thorny Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These roots are covered in dense electro-crystallic thorns.  
 
 Race descriptions:
 
-- [[ Alta ]]: Yaara is a ceternia plant, but an overflow of alternia energy makes it grow crystals like this.
+- [[ Alta|Alta ]]: Yaara is a ceternia plant, but an overflow of alternia energy makes it grow crystals like this.
 - [Apex](https://starbounder.org/Apex): So many sharp crystals. The electric buzzing is most frightening.
 - [Avian](https://starbounder.org/Avian): These thorns look extra biting!
 - [Floran](https://starbounder.org/Floran): Yaara ill, root grew many crysstalss to bite Floran.

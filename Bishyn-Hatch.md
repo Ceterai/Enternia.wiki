@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) **Bishyn Hatch** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) **Bishyn Hatch** is a common [[ door|objects#doors ]].  
 Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A smooth [[ bishyn ]] hatch.  
+A smooth [[ bishyn|bishyn ]] hatch.  
 
 Race descriptions:
 
-- [[ Alta ]]: Unlike a gateway, this hatch uses lots of small bishyn crystals to act as way blockers.
+- [[ Alta|Alta ]]: Unlike a gateway, this hatch uses lots of small bishyn crystals to act as way blockers.
 - [Apex](https://starbounder.org/Apex): Don't get distracted while coming through.
 - [Avian](https://starbounder.org/Avian): A green crystal hatch.
 - [Floran](https://starbounder.org/Floran): Floran will ambush sssomeone here.

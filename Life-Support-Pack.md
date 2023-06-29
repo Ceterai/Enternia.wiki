@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_pack/icon.png) **Life Support Pack** is an uncommon lvl.4 [[ backwear|Items#backwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_pack/icon.png) **Life Support Pack** is an uncommon lvl.4 [[ backwear|clothing#backwears ]].  
 Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A standard protocol life support system for [[ alta ]] units. Adds slow health regen, unaffected by regen blockers.  
+A standard protocol life support system for [[ alta|Alta ]] units. Adds slow health regen, unaffected by regen blockers.  
 
 ### Crafting
 

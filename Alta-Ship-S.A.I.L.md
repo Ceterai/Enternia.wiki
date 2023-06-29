@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) **Alta Ship S.A.I.L** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) **Alta Ship S.A.I.L** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Ship-based Artificial Intelligence Lattice, or S.A.I.L for short.  
 
 Race descriptions:
 
-- [[ Alta ]]: A broken piece of acquired tech. Lets you talk to an AI assistant.
+- [[ Alta|Alta ]]: A broken piece of acquired tech. Lets you talk to an AI assistant.
 - [Apex](https://starbounder.org/Apex): When it's working, I can talk to SAIL through this console.
 - [Avian](https://starbounder.org/Avian): Rebooting this station should enable me to talk to SAIL.
 - [Floran](https://starbounder.org/Floran): Floran fix thisss panel to wake ship up!

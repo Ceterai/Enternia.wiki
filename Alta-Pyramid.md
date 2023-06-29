@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pyramid-like alterash structure.  
 
 Race descriptions:
 
-- [[ Alta ]]: A generator. It's usual to see these in parks, powering nearby lights and stuff.
+- [[ Alta|Alta ]]: A generator. It's usual to see these in parks, powering nearby lights and stuff.
 - [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
 - [Avian](https://starbounder.org/Avian): What is this for?
 - [Floran](https://starbounder.org/Floran): A big metal triangle. Floran wondersss what's inssside.

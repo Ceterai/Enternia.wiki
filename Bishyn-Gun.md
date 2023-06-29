@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) **Bishyn Gun** is a rare lvl.5 2-handed [Physical](https://starbounder.org/Damage) [[ shotgun|Items#shotguns ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) **Bishyn Gun** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ shotgun|active-items#shotguns ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A multishot crystal blaster filled with poisonous shards.  
 
 ### Primary Ability
 
-**Bishyn Barrage**: [[ Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
+**Bishyn Barrage**: [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
 
 ### Alt Ability
 
@@ -12,13 +12,13 @@ A multishot crystal blaster filled with poisonous shards.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) **Bishyn Cannon ★** is a legendary lvl.6 2-handed [Physical](https://starbounder.org/Damage) [[ shotgun|Items#shotguns ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) **Bishyn Cannon ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ shotgun|active-items#shotguns ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This massive blaster now shoots [[ bishyn ]] crystals encrusted with [[ stardust ]].  
+This massive blaster now shoots [[ bishyn|bishyn ]] crystals encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
 
 #### Upgraded Primary Ability
 
-**Bishyn Barrage**: [[ Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
+**Bishyn Barrage**: [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
 
 #### Upgraded Alt Ability
 
@@ -38,7 +38,7 @@ Can be crafted:
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 

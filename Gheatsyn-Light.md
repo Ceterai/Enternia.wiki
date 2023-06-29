@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_light/icon.png) **Gheatsyn Light** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_light/icon.png) **Gheatsyn Light** is a common [[ light|objects#lights ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A glowing [[ gheatsyn ]] light.  
+A glowing [[ gheatsyn|gheatsyn ]] light.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic ceiling light. The only difference is that it's fully incased because of liquid gheatsyn crystals.
+- [[ Alta|Alta ]]: A basic ceiling light. The only difference is that it's fully incased because of liquid gheatsyn crystals.
 - [Apex](https://starbounder.org/Apex): A very practical light source.
 - [Avian](https://starbounder.org/Avian): A comfy radiant green light.
 - [Floran](https://starbounder.org/Floran): Floran presss switch. A green light shinesss.

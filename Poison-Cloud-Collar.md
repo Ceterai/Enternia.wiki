@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) **Poison Cloud Collar** is a rare lvl.5 [[ pet collar|Items#pet-collars ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) **Poison Cloud Collar** is a rare lvl.5 [[ pet collar|enhancement-items#pet-collars ]].  
 Can be sold for *960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A collar that causes your pet to periodically spray poison clouds around it.  
 

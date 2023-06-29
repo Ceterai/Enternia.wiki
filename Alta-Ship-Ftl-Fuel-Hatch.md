@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary [[ other|Objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary [[ other|objects#others ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Accepts Liquid Erchius as fuel for the [[ alta ]] ship's FTL drive.  
+Accepts Liquid Erchius as fuel for the [[ alta|Alta ]] ship's FTL drive.  
 
 Race descriptions:
 
-- [[ Alta ]]: A piece of acquired tech. Lets you power up the ship using erchius fuel.
+- [[ Alta|Alta ]]: A piece of acquired tech. Lets you power up the ship using erchius fuel.
 - [Apex](https://starbounder.org/Apex): The FTL drive fuel hatch. Converts fuel into freedom.
 - [Avian](https://starbounder.org/Avian): The FTL fuel hatch. Let's load it up and take to the stars!
 - [Floran](https://starbounder.org/Floran): Fuel hatch for FTL drive. Let'ss fill it up!
@@ -18,7 +18,7 @@ Race descriptions:
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) Alta Ship FTL Fuel Hatch x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*

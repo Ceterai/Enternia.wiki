@@ -2,7 +2,7 @@
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn** are poisonous crystals found in esetera depths of [[ alterash prime ]] planets.
 
-##### Visual Style
+#### Visual Style
 
 Despite the poisonous nature of bishyn crystals, they are often used for decoration. As an example, [[ altas ]] tend to use them to decorate offices and penthouses.
 
@@ -10,7 +10,7 @@ Despite the poisonous nature of bishyn crystals, they are often used for decorat
 
 ### [[ Biomes ]]
 
-##### Main Biomes
+#### Main Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls ]]
 
@@ -21,14 +21,14 @@ Despite the poisonous nature of bishyn crystals, they are often used for decorat
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Shiny Bishyn Crystal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal2/icon.png) [[ Shaky Bishyn Crystal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/icon.png) [[ Sharp Bishyn Crystal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) [[ Shady Bishyn Crystal ]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) [[ Bishyn Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) [[ Bishyn Chair ]]
@@ -36,7 +36,7 @@ Despite the poisonous nature of bishyn crystals, they are often used for decorat
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) [[ Bishyn Door ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) [[ Bishyn Hatch ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) [[ Bishyn Lamp ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) [[ Bishyn Light ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) [[ Bishyn Wall Light ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) [[ Bishyn Locker ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) [[ Bishyn Monitor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Sample ]]
@@ -45,24 +45,24 @@ Despite the poisonous nature of bishyn crystals, they are often used for decorat
 
 ### [[ Items ]]
 
-##### Weapons
+#### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★|Bishyn Gun ]]
 
-##### Throwable
+#### Throwable
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Bishyn Nade ]]
 
-##### Materials
+#### Materials
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison)
 
-##### Loot
+#### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate ]]
 
-### [[ Effects|Status_Effects ]]
+### [[ Effects|Status-Effects ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_crystal_poison.png) [[ Crystal-Poisoned|Status Effects#Crystal-Poisoned ]]

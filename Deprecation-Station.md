@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) **Deprecation Station** is a legendary [[ crafting object|Objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) **Deprecation Station** is a legendary [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Get rewards for deprecated or lost items from Enternia mod.  
 

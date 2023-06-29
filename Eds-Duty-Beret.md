@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) **EDS Duty Beret** is a rare [[ headwear|Items#headwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) **EDS Duty Beret** is a rare [[ headwear|clothing#headwears ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Decorative on-duty [[ alta ]] [[ EDS ]] headwear.  
+Decorative on-duty [[ alta|Alta ]] [[ EDS|EDS ]] headwear.  
 
 ### Crafting
 
@@ -16,7 +16,7 @@ Can be found as loot in:
 
   - `ct_alta_eds_officer_set`
   - `ct_alta_eds_op_set`
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|Eds-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information
 

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_legwear/icon.png) **Dreamer's Footwear** is a legendary lvl.6 [[ leg armor|Items#leg-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_legwear/icon.png) **Dreamer's Footwear** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This energy legwear refills your energy when you loose your health.  
 
@@ -8,7 +8,7 @@ Can be crafted:
 
   - Other Crafting Tables (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_legwear/icon.png) Dreamer's Footwear x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
     - `refinedviolium` x*4*
 
 ### Loot

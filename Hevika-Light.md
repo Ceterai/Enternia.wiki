@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is a common [[ light|objects#lights ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative wall light made out of a crystal. Small sparks shine around it from time to time.  
 
 Race descriptions:
 
-- [[ Alta ]]: Actually a very neat peace of technology - autonomous and safe, while comfortably bright!
+- [[ Alta|Alta ]]: Actually a very neat peace of technology - autonomous and safe, while comfortably bright!
 - [Apex](https://starbounder.org/Apex): This light fills the room with atmosphere of peace.
 - [Avian](https://starbounder.org/Avian): A small comfy light source.
 - [Floran](https://starbounder.org/Floran): A little wall light.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/light/icon.png) **Alta Light** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/light/icon.png) **Alta Light** is a common [[ light|objects#lights ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium light fixture on simplistic holders. Has crystals instead of lightbulbs.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic ceiling light, you can find these in most alta buildings.
+- [[ Alta|Alta ]]: A basic ceiling light, you can find these in most alta buildings.
 - [Apex](https://starbounder.org/Apex): A light fixture made from metal.
 - [Avian](https://starbounder.org/Avian): It's a light, but not an attractive one.
 - [Floran](https://starbounder.org/Floran): Shiny lightsss.

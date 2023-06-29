@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) **Ghearun M1 Greaves** is a legendary lvl.6 [[ leg armor|Items#leg-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) **Ghearun M1 Greaves** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Exoskeleton pipes on these greaves increase overall mobility of the suit. Run on [[ gheatsyn ]].  
+Exoskeleton pipes on these greaves increase overall mobility of the suit. Run on [[ gheatsyn|gheatsyn ]].  
 
 ### Crafting
 

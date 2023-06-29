@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) **Shieldrone ★★★** is an uncommon lvl.3 1-handed [[ monster spawner|Items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) **Shieldrone ★★★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *160* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tier 1 MegaDrone
 This drone model may not put up a fight, but it will definitely put up a shield.  

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) **Calin Terminal** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) **Calin Terminal** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pretty blue terminal. The calin is used both as a stand and autonomous energy source.  
 
 Race descriptions:
 
-- [[ Alta ]]: A neat and stylish terminal, the best way to provide user interface in public places.
+- [[ Alta|Alta ]]: A neat and stylish terminal, the best way to provide user interface in public places.
 - [Apex](https://starbounder.org/Apex): This control panel looks really great.
 - [Avian](https://starbounder.org/Avian): A handy terminal with a pleasant blue screen.
 - [Floran](https://starbounder.org/Floran): Floran will push them all!

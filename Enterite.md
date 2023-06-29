@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) **Enterite** is a rare lvl.5 [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) **Enterite** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A piece of contained [[ enternia ]] energy. You can almost... hear it? ...Somehow it feels important.  
+A piece of contained [[ enternia|enternia ]] energy. You can almost... hear it? ...Somehow it feels important.  
 
 ### Crafting
 
@@ -14,13 +14,13 @@ Can be crafted:
 Can be used to craft:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|Eds-Defense-Pod ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Life Chamber|Eds-Life-Chamber ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|EDS-Defense-Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) [[ Enterite Sample|Enterite-Sample ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_ion_nade.png) [[ Ion Nade|Ion-Nade ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera'S-Tear ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster|Meteoblaster ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starmatter.png) [[ Starmatter Tissue|Starmatter-Tissue ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enteraugment.png) [[ Enter-Augment|Enter-Augment ]]

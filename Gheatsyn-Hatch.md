@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) **Gheatsyn Hatch** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) **Gheatsyn Hatch** is a common [[ door|objects#doors ]].  
 Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A plain [[ gheatsyn ]] vertical doorway.  
+A plain [[ gheatsyn|gheatsyn ]] vertical doorway.  
 
 Race descriptions:
 
-- [[ Alta ]]: A very useful hatch that uses unique gheatsyn abilities as a locking mechanism.
+- [[ Alta|Alta ]]: A very useful hatch that uses unique gheatsyn abilities as a locking mechanism.
 - [Apex](https://starbounder.org/Apex): A green hatch.
 - [Avian](https://starbounder.org/Avian): An ably crafted hatch.
 - [Floran](https://starbounder.org/Floran): Floran jump in. Floran ssstab!

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) **Hevika Sample** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) **Hevika Sample** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hevika sample. The stand is powered by the crystal itself. An exhibit of knowledge.  
 
 Race descriptions:
 
-- [[ Alta ]]: Charged crystals filled with pure alternia energy are divided into hevikal and altecal, this one is the former.
+- [[ Alta|Alta ]]: Charged crystals filled with pure alternia energy are divided into hevikal and altecal, this one is the former.
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
 - [Avian](https://starbounder.org/Avian): A pretty blue crystal.
 - [Floran](https://starbounder.org/Floran): Floran can try to sssmash thingss.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) **Bulbonid** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) **Bulbonid** is a common [[ light|objects#lights ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A tall biocrystallic growth with brightly-lit [[ bionid ]] bulbs on top.  
+A tall biocrystallic growth with brightly-lit [[ bionid|bionid ]] bulbs on top.  
 
 Race descriptions:
 
-- [[ Alta ]]: This plant is growing bionid formations that glow with the energy it provides.
+- [[ Alta|Alta ]]: This plant is growing bionid formations that glow with the energy it provides.
 - [Apex](https://starbounder.org/Apex): It's some kind of a natural light.
 - [Avian](https://starbounder.org/Avian): Those bulbs on it are way too big!
 - [Floran](https://starbounder.org/Floran): Floran want to ssslash white glowing ball!

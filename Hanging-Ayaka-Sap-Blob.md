@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling3/icon.png) **Hanging Ayaka Sap Blob** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling3/icon.png) **Hanging Ayaka Sap Blob** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small sap bulb hanging from the ceiling.  
 
 Race descriptions:
 
-- [[ Alta ]]: A bulb of ionic sap. I can gather it for cooking.
+- [[ Alta|Alta ]]: A bulb of ionic sap. I can gather it for cooking.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
 - [Avian](https://starbounder.org/Avian): A disgusting resin ball.
 - [Floran](https://starbounder.org/Floran): Electric sssap is everywhere. It'ss very sssweet and ssssour.

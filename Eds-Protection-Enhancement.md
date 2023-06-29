@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection.png) **EDS Protection Enhancement** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection.png) **EDS Protection Enhancement** is a [[ status effect|status-effects ]].  
 Adds 20% electric resistance and 3 defense.  
 
 Default duration: `5`

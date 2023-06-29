@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) **Gil** is a common lvl.1 [[ food item|Items#food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) **Gil** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Salty! At least on the outside.  
 If you peel off it's tasty coat you'll reveal sweet insides filled with small nutty seeds that are thankfully fully okay to swallow.  
@@ -18,6 +18,10 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
   - <img src="https://starbounder.org/mediawiki/images/c/c1/Red_Dye.png" width="8" height="12"/> [Red Dye](https://starbounder.org/Red_Dye)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]]
+
+Unlocks following blueprints/recipes on pickup:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) [[ Gillikada|Gillikada ]]
 
 ### Loot
 

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) **Researcher Skirt** is a rare [[ legwear|Items#legwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) **Researcher Skirt** is a rare [[ legwear|clothing#legwears ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An official A.R.C.O. researcher's legwear. Compiled by designers from Pelizhar.  
 

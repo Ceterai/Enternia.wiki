@@ -52,8 +52,5 @@ def get_objects_flat(paths: list[str]) -> list[dict]:
 def open_page(path: str, filename: str):
     return open(os.path.join(config.ROOT_TARGET, path, filename), 'w', encoding="utf-8")
 
-def convert_str(s: str, l: str = '', r: str = '') -> str:
-    return re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', l + r'\2' + r, s).replace('', '★').replace('оЂ¤', '★')
-
 def convert_camel_case_str(s: str) -> str:
     return re.sub(r'([A-Z])', r' \1', s).title()

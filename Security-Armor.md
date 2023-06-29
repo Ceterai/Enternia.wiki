@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_chest/icon.png) **Security Armor** is an uncommon lvl.4 [[ chest armor|Items#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_chest/icon.png) **Security Armor** is an uncommon lvl.4 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *800* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A standard protocol armor piece for [[ alta ]] security units.  
+A standard protocol armor piece for [[ alta|Alta ]] security units.  
 
 ### Crafting
 

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/icon.png) **Gheatsyn Console** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/icon.png) **Gheatsyn Console** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A console floating on a [[ gheatsyn ]] crystal.  
+A console floating on a [[ gheatsyn|gheatsyn ]] crystal.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular console that uses gheatsyn crystals as support. To be honest, I'm more of a terminal fan.
+- [[ Alta|Alta ]]: A regular console that uses gheatsyn crystals as support. To be honest, I'm more of a terminal fan.
 - [Apex](https://starbounder.org/Apex): Some useful floating console.
 - [Avian](https://starbounder.org/Avian): A control panel.
 - [Floran](https://starbounder.org/Floran): Floran likesss to push buttonsss.

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) **Sona Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|Items#loot-crate-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) **Sona Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from alterash snowy chests.  
 
@@ -11,7 +11,7 @@ Contains following **treasure** loot:
 - <img src="https://starbounder.org/mediawiki/images/e/e4/Standing_Desk.png" width="6" height="6"/> [Standing Desk](https://starbounder.org/Standing_Desk) x*1* (weight: 0.02)
 - <img src="https://starbounder.org/mediawiki/images/9/9e/Basic_Metal_Table.png" width="17.25" height="6"/> [Basic Metal Table](https://starbounder.org/Basic_Metal_Table) x*1* (weight: 0.02)
 - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light) x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-Sg5 ]] x*1* (weight: 0.01)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_brontor.png) [[ Brontor|Brontor ]] x*1* (weight: 0.005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]] x*1* (weight: 0.025)
 

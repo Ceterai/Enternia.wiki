@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calin** are general crystal caves and crystals found on [[ alterash prime ]] planets. These are generic types of crystals that can also be found in crystalline areas.
 
-##### Crystals
+#### Crystals
 
 <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Calin crystals](https://starbounder.org/Crystal) (or cals for short) have a wast variety of uses among [[ altas|alta ]], from being energy accumulators to basic decorations, as well as a whole alta [[ cuisine|Alta#Calin ]] dedicated to calin-based food.
 
@@ -22,16 +22,16 @@ Starbound crystals (unused by the mod):
 - <img src="https://starbounder.org/mediawiki/images/e/e8/Purple_Crystal_Block.png" width="12" height="12"/> [Purple Crystal](https://starbounder.org/Purple_Crystal_Block)
 - <img src="https://starbounder.org/mediawiki/images/b/bb/Geode_Crystals.png" width="14" height="13"/> [Geode Crystal](https://starbounder.org/Geode)
 
-##### Visual Style
+#### Visual Style
 
 Calin decor is often made from dark metals, incrusted with cals that often act as baterries for the object, or even lightsources.
 This style is often used in alta clubs, gaming centers and other entertainment-related facilities found in alta cities.
 
-##### [Glass](https://starbounder.org/Glass)
+#### [Glass](https://starbounder.org/Glass)
 
 Since alterash planets don't usually have sand (aside from moondust), altas use crystal glass instead, made from refined re-crystallized cals.
 
-##### [[ Energy ]]
+#### [[ Energy ]]
 
 Altas use crystals as energy containers in production of different technology, most commonly energy cells: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Alta Energy Cell ]]
 
@@ -39,11 +39,11 @@ Altas use crystals as energy containers in production of different technology, m
 
 ### [[ Biomes ]]
 
-##### Main Biomes
+#### Main Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Caves ]]
 
-##### Additional Biomes
+#### Additional Biomes
 
 Crystals can be found here as side-loot, but are not the main focus of the biome.
 
@@ -52,7 +52,7 @@ Crystals can be found here as side-loot, but are not the main focus of the biome
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika ]]
 
-##### Original Starbound Biomes
+#### Original Starbound Biomes
 
 These aren't added by the mod and cannot be found on alterash planets, but can be found elsewhere in the Universe.
 
@@ -67,36 +67,36 @@ These aren't added by the mod and cannot be found on alterash planets, but can b
 
 ### [[ Plants ]]
 
-##### Trees & Roots
+#### Trees & Roots
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/base7.png" width="16" height="16"/> [[ Crystal Ayaka ]]
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Roots ]]
 
-##### Bushes & Grass
+#### Bushes & Grass
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/4.png" width="10" height="16"/>  [[ Small Alternia Crystal ]]
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png" width="16" height="16"/> [[ Yaara Bush ]]
 
-### [[ Blocks ]]
+### Blocks
 
 - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block)
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 1 ]]
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 2 ]]
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 3 ]]
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 4 ]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/icon.png) [[ Calin Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) [[ Calin Chair ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) [[ Calin Clubdecks ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) [[ Calin Club Decks ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) [[ Calin Console ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) [[ Calin Gateway ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) [[ Calin Hatch ]]
@@ -108,20 +108,20 @@ These aren't added by the mod and cannot be found on alterash planets, but can b
 
 ### [[ Items ]]
 
-##### Cosmetics
+#### Cosmetics
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png) [[ Crystal Pillar Hat ]]
 - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" width="16" height="16"/> [Crystal Backpack](https://starbounder.org/Crystal_Backpack)
 
-##### Materials
+#### Materials
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-##### Other
+#### Other
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Crystal Heart ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Crystal Heart ★|Calin Shield ]]
 
-##### Loot
+#### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate ]]

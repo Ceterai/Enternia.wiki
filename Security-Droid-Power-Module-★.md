@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) **Security Droid Power Module ★** is an uncommon lvl.4 [[ backwear|Items#backwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) **Security Droid Power Module ★** is an uncommon lvl.4 [[ backwear|clothing#backwears ]].  
 Can be sold for *350* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A standard protocol power module of an [[ alta ]] security droid.  
+A standard protocol power module of an [[ alta|Alta ]] security droid.  
 
 ### Crafting
 
@@ -17,7 +17,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|Eds-Droid-Defense-System-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]]
 
 ### Loot
 

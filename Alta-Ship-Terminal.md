@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary [[ wired object|objects#wired-objects ]].  
 Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced terminal. Seems like it'll keep working under any conditions.  
 
 Race descriptions:
 
-- [[ Alta ]]: This terminal was made to work even in worst environments. It even has its own backup energy source.
+- [[ Alta|Alta ]]: This terminal was made to work even in worst environments. It even has its own backup energy source.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
 - [Avian](https://starbounder.org/Avian): A useful console with a large holographic interface.
 - [Floran](https://starbounder.org/Floran): Floran push buttons. Make thingsss happen!

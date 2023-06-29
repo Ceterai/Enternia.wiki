@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) **Bishyn Lamp** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) **Bishyn Lamp** is a common [[ light|objects#lights ]].  
 Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A weirdly shaped crystal lamp.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular stacked indoors lamppost. This furniture style is often used for offices by some factions.
+- [[ Alta|Alta ]]: A regular stacked indoors lamppost. This furniture style is often used for offices by some factions.
 - [Apex](https://starbounder.org/Apex): I wonder what source this crystal lamp uses.
 - [Avian](https://starbounder.org/Avian): This crystal lamp is hollow inside!
 - [Floran](https://starbounder.org/Floran): Thesse lamps are poisonousss. Floran puzzled.

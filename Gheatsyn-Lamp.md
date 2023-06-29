@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_lamp/icon.png) **Gheatsyn Lamp** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_lamp/icon.png) **Gheatsyn Lamp** is a common [[ light|objects#lights ]].  
 Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A green glowing [[ gheatsyn ]] lamp.  
+A green glowing [[ gheatsyn|gheatsyn ]] lamp.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular crystal-based lightsource. Gheatsyn here is fully incased, since it liqufies when discharged.
+- [[ Alta|Alta ]]: A regular crystal-based lightsource. Gheatsyn here is fully incased, since it liqufies when discharged.
 - [Apex](https://starbounder.org/Apex): A gheatsyn lamp.
 - [Avian](https://starbounder.org/Avian): This lamp emits a green mysterious light.
 - [Floran](https://starbounder.org/Floran): Floran likesss green bright lamp.

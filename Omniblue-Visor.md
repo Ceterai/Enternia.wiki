@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) **Omniblue Visor** is an uncommon [[ headwear|Items#headwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) **Omniblue Visor** is an uncommon [[ headwear|clothing#headwears ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A visor with an omniblue lightsource. Helps you see in the dark.  
 

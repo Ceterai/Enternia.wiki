@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) **Hevika Javelin** is a rare [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) **Hevika Javelin** is a rare [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A throwing spear made out of hevika crystals. Can be used for hunting or upgraded at an [[ alta ]] crafting station.  
+A throwing spear made out of hevika crystals. Can be used for hunting or upgraded at an [[ alta|Alta ]] crafting station.  
 
 ### Crafting
 

@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_combat_set.png) **Combat Set** is a rare lvl.5 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_combat_set.png) **Combat Set** is a rare lvl.5 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta ]] army soldier, including a lore codex of this set.
+Contains full equipment set of an [[ alta|Alta ]] army soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting
@@ -20,7 +20,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_helmet/icon.png) [[ Combat Mask|Combat-Mask ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_chest/icon.png) [[ Combat Uniform|Combat-Uniform ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: always present)
 
 ### Technical Information
 

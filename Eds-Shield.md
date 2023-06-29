@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Shield** is a rare lvl.5 1-handed [[ shield|Items#shields ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Shield** is a rare lvl.5 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hand-held bastion that will protect you against all unknown threats awaiting in the dark.  
 
@@ -15,13 +15,13 @@ Shield parameters:
 
 ### Passive Ability
 
-**Protection Module**: Provides an [[ EDS Protection Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Protector ★** is a legendary lvl.6 1-handed [[ shield|Items#shields ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Protector ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Armor of this shield has beed encrusted with [[ stardust ]]. With more power come more powerful effects!  
+Armor of this shield has beed encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. With more power come more powerful effects!  
 
 #### Upgraded Primary Ability
 
@@ -29,7 +29,7 @@ Armor of this shield has beed encrusted with [[ stardust ]]. With more power com
 
 #### Upgraded Passive Ability
 
-**Protection Module**: Provides an [[ EDS Protection Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
 
 ### Crafting
 
@@ -37,15 +37,15 @@ Can be crafted:
 
   - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) EDS Shield x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
 
 ### Loot
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|Eds-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 

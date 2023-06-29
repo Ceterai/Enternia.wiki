@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon [[ other|Objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon [[ other|objects#others ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An emergency aid station that dispences various madicine. Needs time to recharge.  
 
 Race descriptions:
 
-- [[ Alta ]]: A first aid stand! I can get some medicine here, if it's recharged.
+- [[ Alta|Alta ]]: A first aid stand! I can get some medicine here, if it's recharged.
 - [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
 - [Avian](https://starbounder.org/Avian): The hardest seeds I've seen.
 - [Floran](https://starbounder.org/Floran): ... Sssssssssssssssssssalt.

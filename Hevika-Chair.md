@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) **Hevika Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) **Hevika Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A mostly titanium chair with reinforced stand and a soft segmented back for comfort.  
 
 Race descriptions:
 
-- [[ Alta ]]: Hevika chairs are designed for maximum mobility, allowing the seated to take any pose without falling over.
+- [[ Alta|Alta ]]: Hevika chairs are designed for maximum mobility, allowing the seated to take any pose without falling over.
 - [Apex](https://starbounder.org/Apex): A fine chair with a high, smooth back which you can lower to the horizontal position.
 - [Avian](https://starbounder.org/Avian): I can get a rest for my wings on this chair, and I can even sleep here! What a glorious chair!
 - [Floran](https://starbounder.org/Floran): Floran sssit on very big chair. Floran delighted.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) **Alta Security Terminal** is an uncommon [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) **Alta Security Terminal** is an uncommon [[ wired object|objects#wired-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic console-like device on a sturdy titanium base. Can be used to operate nearby security measures.  
 
 Race descriptions:
 
-- [[ Alta ]]: A protected interface that most likely controls some nearby security devices.
+- [[ Alta|Alta ]]: A protected interface that most likely controls some nearby security devices.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
 - [Avian](https://starbounder.org/Avian): A useful console with a large holographic interface.
 - [Floran](https://starbounder.org/Floran): Floran push buttons. Make thingsss happen!

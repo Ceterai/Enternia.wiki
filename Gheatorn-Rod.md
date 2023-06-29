@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/icon.png) **Gheatorn Rod** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/icon.png) **Gheatorn Rod** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-These [[ gheatsyn ]] formations rise right from the ground in a slow bursting manner. [[ Alta ]]-scan for more.  
+These [[ gheatsyn|gheatsyn ]] formations rise right from the ground in a slow bursting manner. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: What's left from a gheatsyn crystal growing inside of moonrock. I can break it to harvest some gheatsyn.
+- [[ Alta|Alta ]]: What's left from a gheatsyn crystal growing inside of moonrock. I can break it to harvest some gheatsyn.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
 - [Avian](https://starbounder.org/Avian): A glowing stone. It chimes
 - [Floran](https://starbounder.org/Floran): Stone glow, make chime noissse. Floran listen.

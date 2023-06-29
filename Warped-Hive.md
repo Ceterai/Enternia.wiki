@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hive of warped flies. These tiny poisonous creatures can become quite a threat when a hive is disturbed.  
 

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) **Yaara Crystal Flower** is a rare [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) **Yaara Crystal Flower** is a rare [[ light|objects#lights ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A not-sunflower lamp covered in crystals. Looks like they grow right from the plant.  
 
 Race descriptions:
 
-- [[ Alta ]]: This lamp flower is covered in calin crystals. Altas may have influenced the growth here to some extent.
+- [[ Alta|Alta ]]: This lamp flower is covered in calin crystals. Altas may have influenced the growth here to some extent.
 - [Apex](https://starbounder.org/Apex): This is a delightful idea for a lamp.
 - [Avian](https://starbounder.org/Avian): When switched on, this flower emits an ethereal glow.
 - [Floran](https://starbounder.org/Floran): Glow plant ssick with cryssstal. Nassty electrogirlsss, ruin yaara.

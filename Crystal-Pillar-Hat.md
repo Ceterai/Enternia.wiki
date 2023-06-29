@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png) **Crystal Pillar Hat** is a rare [[ headwear|Items#headwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png) **Crystal Pillar Hat** is a rare [[ headwear|clothing#headwears ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bright blue crystal that you can put on your head.  
 

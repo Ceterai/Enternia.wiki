@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/icon.png) **Gheatsyn Gateway** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/icon.png) **Gheatsyn Gateway** is a common [[ door|objects#doors ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An exceedingly firm [[ gheatsyn ]] gateway.  
+An exceedingly firm [[ gheatsyn|gheatsyn ]] gateway.  
 
 Race descriptions:
 
-- [[ Alta ]]: This gateway has an emergency airtight mode, like most alta gateways do, except here it works by liquifying inner geatchyn panels
+- [[ Alta|Alta ]]: This gateway has an emergency airtight mode, like most alta gateways do, except here it works by liquifying inner geatchyn panels
 - [Apex](https://starbounder.org/Apex): This gateway is way too secure.
 - [Avian](https://starbounder.org/Avian): A very solid gateway.
 - [Floran](https://starbounder.org/Floran): Floran likesss green cryssstal gateway.

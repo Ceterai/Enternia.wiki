@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) **Fallen Aya** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) **Fallen Aya** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *9* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A fallen fruit, partly smashed from the impact. Could still be edible.  
 
 Race descriptions:
 
-- [[ Alta ]]: Ayakas usually grow pretty tall, especially the fruitful ones, but usually ayas survive a fall that high.
+- [[ Alta|Alta ]]: Ayakas usually grow pretty tall, especially the fruitful ones, but usually ayas survive a fall that high.
 - [Apex](https://starbounder.org/Apex): A fruit. Not sure if I can eat it.
 - [Avian](https://starbounder.org/Avian): Some smashed fruit! Lets see if it's intact!
 - [Floran](https://starbounder.org/Floran): A fallen brethren. Floran givesss condolencess.

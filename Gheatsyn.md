@@ -2,40 +2,34 @@
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn** is a crystal family that is able to go through a unique process when electrified, where it becomes liquid. Can usually be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheaprism ]] scapes.
 
-##### Crystals
+#### Crystals
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) **Gheatsyn Crystals** are energy crystals able to liquify when electrified. These are the main building material for [[ gheatsyn decorations|Gheatsyn#Decorative ]]. When broken, turn into **gheatsyn shards**.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystals|Gheatsyn Crystal ]] are energy crystals able to liquify when electrified. These are the main building material for [[ gheatsyn decorations|Gheatsyn#Decorative ]]. When broken, turn into **gheatsyn shards**.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) **Gheatsyn Shards** can be used as **Gheatsyn Charges** - projectiles of liquid crystal plasma. They are also one of the main ingredients for the [[ calin alta cuisine|Alta#Calin ]] dishes.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shards|Gheatsyn Shard ]] can be used as **Gheatsyn Charges** - projectiles of liquid crystal plasma. They are also one of the main ingredients for the [[ calin alta cuisine|Alta#Calin ]] dishes.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) **Gheatsyn Samples** are big refined gheatsyn formations protected by special materials to prevent any **tsyntex** - the chemical reaction that turns gheatsyn crystals into liquid state. These samples are often used as components of large technological constructions.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) [[ Gheatsyn Samples|Gheatsyn Sample ]] are big refined gheatsyn formations protected by special materials to prevent any **tsyntex** - the chemical reaction that turns gheatsyn crystals into liquid state. These samples are often used as components of large technological constructions.
 
-##### Visual Style
+#### Visual Style
 
 Gheatsyn decor is often made from dark metals, incrusted with gheatsyn that often act as baterries for the object, or even lightsources.
 This style is often used in certain alta labs.
 
-##### [[ Energy ]]
+#### [[ Energy ]]
 
 Altas use gheatsyn as liquid energy accumulators for various small devices
 
-#### Ghearun
+### Ghearun
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun** is a special lab network that developed geology-related tech and equipment to help advance all geological research of alterash planets.
 
-##### Equipment
+#### Equipment
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun M1** is an equipment set often worn by [[ Ghearun Researchers|Sets#Ghearun-Researcher ]].
 
-##### Guardians
+#### Guardians
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) **Gheatsyn Droids ★★★** are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
-
-In-game description:
-```
-Tier 4 Droid.
-A robotic giant that could take on an army. Runs on liquid crystal energy.
-```
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
 
 ## Related Resources
 
@@ -50,7 +44,7 @@ A robotic giant that could take on an army. Runs on liquid crystal energy.
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) [[ Gheatorn Arc ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_eye/icon.png) [[ Gheatorn Eye ]]
@@ -61,7 +55,7 @@ A robotic giant that could take on an army. Runs on liquid crystal energy.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop3/icon.png) [[ Gheatsyn Dripping Crystal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal ]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_bed/icon.png) [[ Gheatsyn Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/icon.png) [[ Gheatsyn Chair ]]
@@ -82,10 +76,10 @@ A robotic giant that could take on an army. Runs on liquid crystal energy.
 
 ### [[ Items ]]
 
-##### Weapons
+#### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★|Tsyntex ]]
 
 ##### Armor
 
@@ -101,4 +95,4 @@ A robotic giant that could take on an army. Runs on liquid crystal energy.
 
 ##### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate ]]

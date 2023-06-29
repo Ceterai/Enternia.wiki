@@ -20,7 +20,7 @@ class WikiObject:
 
         self.name = get_name((self.obj, self.obj_extra,))
         self.desc = get_desc((self.obj, self.obj_extra,))
-        self.name_wiki = md.link(self.name)
+        self.name_wiki = md.urlf(self.name)
 
         self.file_path = file_path
         self.file_path_relative = '/'.join(file_path.replace((config.ROOT_SOURCE + '/'), '').replace('\\', '/').split('/')[:-1])
@@ -47,12 +47,12 @@ class WikiObject:
 
 
 
-    def get_body(self, loot_lib: resources.LootLib, obj_lib: list, recipe_lib: resources.RecipeLib, main_cat: str) -> str:
-        self.body = self.get_headline(main_cat)
+    def get_body(self, loot_lib: resources.LootLib, obj_lib: list, recipe_lib: resources.RecipeLib, cat: str) -> str:
+        self.body = self.get_headline(cat, obj_lib)
         # Racial descriptions
-        self.races = [(k1, k2) for k1, k2 in [(key.replace('Description', ''), self.obj[key]) for key in self.obj if 'Description' in key] if k1 in config.RACE_LINKS]
+        self.races = [(k1, k2) for k1, k2 in [(key.replace('Description', ''), self.obj[key]) for key in self.obj if 'Description' in key] if k1 in config.RACES]
         if self.races:
-            self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {config.RACE_LINKS[k1]}: {k2}' for k1, k2 in self.races) + '\n'
+            self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), config.RACES[k1])}: {k2}' for k1, k2 in self.races) + '\n'
         # Shield params
         shield = [self.obj.get('baseShieldHealth', 0), self.obj.get('minActiveTime', 0.0), self.obj.get('cooldownTime', 0.0), self.obj.get('knockback', 0)]
         if shield[0]:
@@ -67,21 +67,21 @@ class WikiObject:
         for abil in self.abils:
             if self.abils[abil]:
                 self.body = self.body + f'\n### {abil.capitalize()} Ability\n'
-                self.body = self.body + f'\n**{self.abils[abil].get("name")}**: {get_desc([self.abils[abil]]) or "This ability has no description."}\n'
+                self.body = self.body + f'\n**{self.abils[abil].get("name")}**: {md.enrich(get_desc([self.abils[abil]]), obj_lib) or "This ability has no description."}\n'
         # Codex
         self.codex = self.obj.get('contentPages', [])
         if self.codex:
-            codex = load.convert_str('\n\n'.join(['\n'.join(page.split('  ')) for page in self.codex]))
+            codex = md.clean('\n\n'.join(['\n'.join(page.split('  ')) for page in self.codex]))
             self.body = self.body + f'\nContains following information:  \n```\n{codex}\n```\n'
         # Upgrades
         if self.obj_upgrades:
             self.body = self.body + f'\n### Item Upgrades\n'
             for obj in self.obj_upgrades:
-                self.body = self.body + f'\n{obj.get_headline(main_cat)}'
+                self.body = self.body + f'\n{obj.get_headline(cat, obj_lib)}'
                 for abil in obj.abils:
                     if obj.abils[abil]:
                         self.body = self.body + f'\n#### Upgraded {abil.capitalize()} Ability\n'
-                        self.body = self.body + f'\n**{obj.abils[abil].get("name")}**: {get_desc([obj.abils[abil]]) or "This ability has no description."}\n'
+                        self.body = self.body + f'\n**{obj.abils[abil].get("name")}**: {md.enrich(get_desc([obj.abils[abil]]), obj_lib) or "This ability has no description."}\n'
         if self.file_path[-12:] != '.monstertype':
             # Crafting
             self.bps = recipe_lib.find_recipes_of_obj(self.uid)
@@ -102,6 +102,10 @@ class WikiObject:
                 for use in self.uses:
                     item_uid = recipe_lib.get_output_uid(use)
                     self.body = self.body + get_body_list_item(item_uid, resources.find_obj(item_uid, obj_lib))
+            if learned := self.obj.get('learnBlueprintsOnPickup', []):
+                self.body = self.body + f'\nUnlocks following blueprints/recipes on pickup:\n\n'
+                for bp in learned:
+                    self.body = self.body + get_body_list_item(bp, resources.find_obj(bp, obj_lib))
             # Loot
             self.loot_tables = {**loot_lib.find_loot_of_obj(self.loot_uids), **loot_lib.find_obj_loot_of_obj(self.obj)}
             self.loot_sources = loot_lib.find_loot_that_drops_obj(self.uid)
@@ -138,20 +142,17 @@ class WikiObject:
         self.body = self.body + f'In-game ID: `{self.uid}`  \n'
         return self.body
 
-    def get_headline(self, main_cat: str) -> str:
+    def get_headline(self, cat: str, obj_lib: list) -> str:
         pixels = '<img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel)'
-        body_cat = config.flat_cats[self.cat]
-        body_cat_anchor = body_cat.replace(' ', '-') + 's'
-        body_cat_link = f'[[ {body_cat}|{main_cat.title()}#{body_cat_anchor} ]]'
         element = self.obj.get('elementalType')
         element = config.ELEMENTS[element] + ' ' if element else ''
         hand = self.obj.get('twoHanded')
         hand = '' if hand is None else ('2-handed ' if hand else '1-handed ')
         rarity = config.RARITIES[self.rarity] if self.rarity else 'a'
         level = f' lvl.{self.level}' if self.level else ''
-        headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{body_cat_link}.'
-        long_desc = (self.obj.get('longdescription') + '  \n') if self.obj.get('longdescription') else ''
-        return headline + (f'  \nCan be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else '  \n') + f'{self.desc}  \n' + long_desc
+        headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{cat}.'
+        long_desc = (md.enrich(self.obj.get('longdescription'), obj_lib) + '  \n') if self.obj.get('longdescription') else ''
+        return headline + (f'  \nCan be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else '  \n') + f'{md.enrich(self.desc, obj_lib)}  \n' + long_desc
 
 # CREATE OBJ
 
@@ -163,10 +164,10 @@ def get_attr(objs: list[dict], attr_names: list[str], default = None):
     return default
 
 def get_name(objs: list[dict]) -> str:
-    return load.convert_str(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
+    return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
 
 def get_desc(objs: list[dict]) -> str:
-    return load.convert_str(get_attr(objs, ('description',), ''), '[[ ', ' ]]')
+    return get_attr(objs, ('description',), '')
 
 def get_cat(file_path: str, cat: str, obj: dict) -> str:
     if cat == 'throwableItem' and 'spawner' in (obj.get('itemTags', [])): return 'monsterspawner'

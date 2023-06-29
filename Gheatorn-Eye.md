@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_eye/icon.png) **Gheatorn Eye** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_eye/icon.png) **Gheatorn Eye** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A natural circle-like rock formation with [[ gheatsyn ]] crystals growing on the inside. [[ Alta ]]-scan for more.  
+A natural circle-like rock formation with [[ gheatsyn|gheatsyn ]] crystals growing on the inside. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: Seems like this gheatorn growth is yet to fully burst. For now it almost looks like an eye.
+- [[ Alta|Alta ]]: Seems like this gheatorn growth is yet to fully burst. For now it almost looks like an eye.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
 - [Avian](https://starbounder.org/Avian): A glowing stone. It chimes
 - [Floran](https://starbounder.org/Floran): Stone glow, make chime noissse. Floran listen.

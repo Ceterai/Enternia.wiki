@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) **Broken EDS Haulter** is an uncommon [Physical](https://starbounder.org/Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) **Broken EDS Haulter** is an uncommon [physical](https://starbounder.org/Damage) [[ trap|objects#traps ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A defensive [[ EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one is broken.  
+A defensive [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one is broken.  
 
 Race descriptions:
 
-- [[ Alta ]]: This haulter seems to be out of order. It's still sharp, so I better be cautious.
+- [[ Alta|Alta ]]: This haulter seems to be out of order. It's still sharp, so I better be cautious.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
 - [Avian](https://starbounder.org/Avian): These nails can stop a tank!
 - [Floran](https://starbounder.org/Floran): Tank trapsss!
@@ -18,7 +18,7 @@ Race descriptions:
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) Broken EDS Haulter x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 
 ### Technical Information

@@ -13,13 +13,13 @@
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Crystal Poptop ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Rare Crystal Poptop ]]
 
-### [[ Blocks ]]
+### Blocks
 
 - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block)
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 1 ]]
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 2 ]]
@@ -27,7 +27,7 @@
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 4 ]]
 - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed)
 
-##### Decorative
+#### Decorative
 
 - <img src="https://starbounder.org/mediawiki/images/a/a6/Crystal_Bed.png" width="16" height="10"/> [Crystal Bed](https://starbounder.org/Crystal_Bed)
 - <img src="https://starbounder.org/mediawiki/images/1/10/Crystal_Chair.png" width="10" height="14"/> [Crystal Chair](https://starbounder.org/Crystal_Chair)
@@ -37,19 +37,19 @@
 
 ### [[ Items ]]
 
-##### Produce
+#### Produce
 
 - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant)
 
-##### Materials
+#### Materials
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-##### Other
+#### Other
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Cave Keeper ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Cave Keeper ★|Crystalline Shield ]]
 
-##### Loot
+#### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate ]]

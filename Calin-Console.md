@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) **Calin Console** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) **Calin Console** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console on a crystal rack.  
 
 Race descriptions:
 
-- [[ Alta ]]: A console with an uncharged crystal as a stand. I'd prefer a terminal instead, much easier to interact with.
+- [[ Alta|Alta ]]: A console with an uncharged crystal as a stand. I'd prefer a terminal instead, much easier to interact with.
 - [Apex](https://starbounder.org/Apex): This sure comes handy.
 - [Avian](https://starbounder.org/Avian): A minimalistic console mounted on a crystal pillar.
 - [Floran](https://starbounder.org/Floran): Floran can ssmash it!

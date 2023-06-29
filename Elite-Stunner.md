@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.png) **Elite Stunner** is a legendary lvl.6 2-handed [Physical](https://starbounder.org/Damage) [[ spear|Items#spears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.png) **Elite Stunner** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An impulse spear used by elite [[ alta ]] forces to deal with threats.  
+An impulse spear used by elite [[ alta|Alta ]] forces to deal with threats.  
 
 ### Primary Ability
 

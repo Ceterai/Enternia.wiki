@@ -1,9 +1,9 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) **Ayaka Sap Blob** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) **Ayaka Sap Blob** is a common [[ breakable|objects#breakables ]].  
 A big sap bubble. Sap sticks together, forming round blobs like this one.  
 
 Race descriptions:
 
-- [[ Alta ]]: A bunch of ionic ferment, also known as ayaka sap. Quite a lot of it.
+- [[ Alta|Alta ]]: A bunch of ionic ferment, also known as ayaka sap. Quite a lot of it.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
 - [Avian](https://starbounder.org/Avian): A disgusting resin ball.
 - [Floran](https://starbounder.org/Floran): Like sssap. Comesss from alterash plantsss. Lotss of it.

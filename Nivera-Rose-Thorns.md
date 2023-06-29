@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) **Nivera Rose Thorns** is a rare <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) **Nivera Rose Thorns** is a rare <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Rose-colored vines with sharp poisonous thorns. This bush looks pretty stylish while being quite venomous.  
 
 Race descriptions:
 
-- [[ Alta ]]: A premature nivera bush. You can tell that by the color of the vines. Still very dangerous.
+- [[ Alta|Alta ]]: A premature nivera bush. You can tell that by the color of the vines. Still very dangerous.
 - [Apex](https://starbounder.org/Apex): Sharp. I'd better avoid them.
 - [Avian](https://starbounder.org/Avian): If only I could fly.
 - [Floran](https://starbounder.org/Floran): Better desstroy it while ssmall. Evil plant hurtss even Floran.

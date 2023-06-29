@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) **Security Captain's Helmet ★** is an uncommon lvl.4 [[ head armor|Items#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) **Security Captain's Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
 Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A standard protocol helmet worn by [[ alta ]] security captains.  
+A standard protocol helmet worn by [[ alta|Alta ]] security captains.  
 
 ### Crafting
 

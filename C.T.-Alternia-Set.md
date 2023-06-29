@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_alternia_set.png) **C.T. Alternia Set** is a legendary lvl.6 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_alternia_set.png) **C.T. Alternia Set** is a legendary lvl.6 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta ]] project Ceterai researcher, including a lore codex of this set.
+Contains full equipment set of an [[ alta|Alta ]] project Ceterai researcher, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting
@@ -20,7 +20,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) [[ C.T. Alternia Visor|C.T.-Alternia-Visor ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_chest/icon.png) [[ C.T. Alternia Suit|C.T.-Alternia-Suit ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_legwear/icon.png) [[ C.T. Alternia Walkers|C.T.-Alternia-Walkers ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Alternia Set|Tech-Docs-Alternia-Set ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Alternia Set|Tech-Docs-Alternia-Set ]] x*1* (weight: always present)
 
 ### Technical Information
 

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Snaky Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Snaky Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Entangled pile of roots that look like some twisted snake. Except with spikes and electricity.  
 
 Race descriptions:
 
-- [[ Alta ]]: These protective measures are arguably good for yaara, especially with nearby warped forests.
+- [[ Alta|Alta ]]: These protective measures are arguably good for yaara, especially with nearby warped forests.
 - [Apex](https://starbounder.org/Apex): Snaky sharp vines. They look deadly.
 - [Avian](https://starbounder.org/Avian): This bunch of vines looks like a snake!.
 - [Floran](https://starbounder.org/Floran): Poor plant. Bad electrogirlss and their cryssstalss.

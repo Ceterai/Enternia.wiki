@@ -8,7 +8,7 @@ Isoslime is a subtype of regular <img src="https://starbounder.org/mediawiki/ima
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts ]]
 
 ### [[ Monsters ]]
 
@@ -18,7 +18,7 @@ Isoslime is a subtype of regular <img src="https://starbounder.org/mediawiki/ima
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) [[ Isoslime Puddle ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime2/icon.png) [[ Isoslime Pile ]]
@@ -28,7 +28,7 @@ Isoslime is a subtype of regular <img src="https://starbounder.org/mediawiki/ima
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_spawner/icon.png) [[ Isospawner ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_blob/icon.png) [[ Isoblob ]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) [[ Isoslime Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) [[ Isoslime Chair ]]
@@ -41,16 +41,16 @@ Isoslime is a subtype of regular <img src="https://starbounder.org/mediawiki/ima
 
 ### [[ Items ]]
 
-##### Weapons
+#### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster_2.png) [[ Isoblaster Prime ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster_2.png) [[ Isoblaster Prime ★|Isoblaster ]]
 
-##### Throwable
+#### Throwable
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[Isoslime Ball]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png" width="16" height="16"/> [[ Izoball ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball Of Isoslime ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png" width="16" height="16"/> [[ Izo Ball ]]
 
 ##### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate ]]

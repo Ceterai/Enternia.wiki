@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) **Alta Cabinet** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) **Alta Cabinet** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium locker. Has mechanical connectors to stack these on top of each other.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular cabinet, not much space inside. Doesn't mean there's nothing special in there.
+- [[ Alta|Alta ]]: A regular cabinet, not much space inside. Doesn't mean there's nothing special in there.
 - [Apex](https://starbounder.org/Apex): I wonder if there are any secrets inside...
 - [Avian](https://starbounder.org/Avian): Could there be anything of value within?
 - [Floran](https://starbounder.org/Floran): SSsssearch.

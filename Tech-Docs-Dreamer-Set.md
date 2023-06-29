@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs: Dreamer Set** is a common [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs Dreamer Set** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A brief description of tier 6 alta equipment worn by [[ alta ]] 'dreamers'.  
+A brief description of tier 6 alta equipment worn by [[ alta|Alta ]] 'dreamers'.  
 
 Contains following information:  
 ```
@@ -11,7 +11,7 @@ Dreamers are energy-enhanced alta travelers, drowned in enternia, not really con
 ^#8020f0;Dreamer's Footwear - This energy legwear refills your energy when you loose your health. WIP - has Longfall (-75% fall damage).
 Enter-EPP - Provides full immunity to ionic and electric statuses, gives +20% electric resist (WIP). Allows walking safely on enternia planets.
 
-> Note: be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.
+> Note be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.
 ```
 
 ### Loot
@@ -23,7 +23,7 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enternia_set.png) [[ Dreamer Set|Dreamer-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

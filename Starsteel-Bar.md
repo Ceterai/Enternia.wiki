@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starsteel.png) **Starsteel Bar** is a legendary [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starsteel.png) **Starsteel Bar** is a legendary [[ crafting material|generic-items#crafting-materials ]].  
 Steel forged from memories.  
 
 ### Crafting

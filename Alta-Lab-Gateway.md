@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) **Alta Lab Gateway** is an uncommon [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) **Alta Lab Gateway** is an uncommon [[ door|objects#doors ]].  
 Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protective bionid blast door.  
 
 Race descriptions:
 
-- [[ Alta ]]: Airtight blast door, used mainly in alta labs.
+- [[ Alta|Alta ]]: Airtight blast door, used mainly in alta labs.
 - [Apex](https://starbounder.org/Apex): This door is entirely secure.
 - [Avian](https://starbounder.org/Avian): A totally sturdy door.
 - [Floran](https://starbounder.org/Floran): Floran hide behind door. Jump out. Ssstab!

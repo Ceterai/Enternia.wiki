@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Broken Alta Ship Locker** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Broken Alta Ship Locker** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker. Store some stuff, why don't you?  
 
 Race descriptions:
 
-- [[ Alta ]]: A broken storage system designed for a ship.
+- [[ Alta|Alta ]]: A broken storage system designed for a ship.
 - [Apex](https://starbounder.org/Apex): A broken storage system.
 - [Avian](https://starbounder.org/Avian): Broken storage locker.
 - [Floran](https://starbounder.org/Floran): Floran sstore many usseful thingss in here for exploring universse, when it isss fixed.

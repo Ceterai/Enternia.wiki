@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) **Warped Smoke Source** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) **Warped Smoke Source** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Red smoke billows from this point.  
 
 Race descriptions:
 
-- [[ Alta ]]: This is a natural source of red smoke. Unlike warped fumes, this kind is pretty harmless.
+- [[ Alta|Alta ]]: This is a natural source of red smoke. Unlike warped fumes, this kind is pretty harmless.
 - [Apex](https://starbounder.org/Apex): Smoke seems to be coming from somewhere nearby.
 - [Avian](https://starbounder.org/Avian): This smoke is getting in my feathers!
 - [Floran](https://starbounder.org/Floran): Floran doessn't like red sssmoke, it lookss like those warpy fumesss. They hurt Floran!

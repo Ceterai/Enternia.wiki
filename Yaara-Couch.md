@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A couch made of plant fibre hide and large vines. Would a floran hurt a plant?  
 
 Race descriptions:
 
-- [[ Alta ]]: A couch made by some alta-like sentient plants that live in yaara growth. We call them Yaara Keepers.
+- [[ Alta|Alta ]]: A couch made by some alta-like sentient plants that live in yaara growth. We call them Yaara Keepers.
 - [Apex](https://starbounder.org/Apex): A sofa decorated with plants on its sides.
 - [Avian](https://starbounder.org/Avian): This couch looks so soft to touch!
 - [Floran](https://starbounder.org/Floran): Yaara Floran kill cryssstalss and other plantss, but big and evil. Make plant couch out of them.

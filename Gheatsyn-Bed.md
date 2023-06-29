@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_bed/icon.png) **Gheatsyn Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_bed/icon.png) **Gheatsyn Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A sturdy bed with a shiny [[ gheatsyn ]] crystal below it.  
+A sturdy bed with a shiny [[ gheatsyn|gheatsyn ]] crystal below it.  
 
 Race descriptions:
 
-- [[ Alta ]]: A metal bed with a giant gheatsyn crystal as a base. It's quite high up, so the ladder helps a lot.
+- [[ Alta|Alta ]]: A metal bed with a giant gheatsyn crystal as a base. It's quite high up, so the ladder helps a lot.
 - [Apex](https://starbounder.org/Apex): A gheatsyn bed with a simple little ladder.
 - [Avian](https://starbounder.org/Avian): A shining bed.
 - [Floran](https://starbounder.org/Floran): A green bed. Floran likesss green.

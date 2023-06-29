@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) **Hevika Chest** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) **Hevika Chest** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A seemingly upside-down container powered by the [[ alternia crystal ]]s attached to it.  
+A seemingly upside-down container powered by the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystal|Alternia-Crystal ]]s attached to it.  
 
 Race descriptions:
 
-- [[ Alta ]]: A reverse-pod powered by alternia crystals. Useful for loading hazardous objects.
+- [[ Alta|Alta ]]: A reverse-pod powered by alternia crystals. Useful for loading hazardous objects.
 - [Apex](https://starbounder.org/Apex): They really made a mistake when constructed this chest upside down...
 - [Avian](https://starbounder.org/Avian): It's a chest!! Gonna grab all treasures for myself!
 - [Floran](https://starbounder.org/Floran): Thiss chesst want to eat Floran. Floran ssscared.

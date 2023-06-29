@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/icon.png) **Alta Statue** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/icon.png) **Alta Statue** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A statue on a titanium platform. The label says the statue was build in the name of all [[ alta ]]s.  
+A statue on a titanium platform. The label says the statue was build in the name of all [[ alta|Alta ]]s.  
 
 Race descriptions:
 
-- [[ Alta ]]: Looking at the monument to all of us and the progress we've made fills me with determination.
+- [[ Alta|Alta ]]: Looking at the monument to all of us and the progress we've made fills me with determination.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
 - [Avian](https://starbounder.org/Avian): This monitor sure is broken.
 - [Floran](https://starbounder.org/Floran): Iss thisss thing broken? Can Floran sssmash it?

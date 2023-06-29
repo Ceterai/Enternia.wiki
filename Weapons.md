@@ -1,4 +1,4 @@
-> Main pages: [[ Active-Items ]]
+> Main page: [[ Active Items|Active-Items ]]
 
 All weapons added by this mod have extended mechanics and additional functionality.
 
@@ -37,7 +37,7 @@ Some weapons, mostly [[ rifles|Weapons#Rifles ]], are able to **switch** between
 
 ### Upgrades
 
-All weapons under level 6 can be upgraded at a <img src="https://starbounder.org/mediawiki/images/3/38/Weapon-Upgrade-Anvil.png" width="12" height="9"/> [Weapon Upgrade Anvil](https://starbounder.org/Weapon-Upgrade-Anvil).
+All weapons under level 6 can be upgraded at a <img src="https://starbounder.org/mediawiki/images/3/38/Weapon_Upgrade_Anvil.png" width="12" height="9"/> [Weapon Upgrade Anvil](https://starbounder.org/Weapon_Upgrade_Anvil).
 
 This works for [[ shields|Weapons#Shields ]] as well, and even for some [[ armor pieces|Weapons#Armor ]].
 

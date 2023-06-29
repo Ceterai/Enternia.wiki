@@ -1,13 +1,13 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) **Velocity Eaters** is an uncommon lvl.3 [[ leg armor|Items#leg-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) **Velocity Eaters** is an uncommon lvl.3 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These trousers boost your jump and disperse your velocity when landing, reducing fall damage. Perfect for scouting missions.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) **Protea's Vectors ★** is a legendary lvl.6 [[ leg armor|Items#leg-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) **Protea's Vectors ★** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *525* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 
-These protective leggings with [[ stardust ]] crystals once belonged to Protea. They're yours now. Enjoy!  
+These protective leggings with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals once belonged to Protea. They're yours now. Enjoy!  
 
 ### Crafting
 

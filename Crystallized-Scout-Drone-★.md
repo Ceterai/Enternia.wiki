@@ -1,7 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) **Crystallized Scout Drone ★** is an uncommon lvl.3 1-handed [[ monster spawner|Items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) **Crystallized Scout Drone ★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tier 1.5 Drone.
-A damaged [[ alta ]] drone, overgrown with electric crystals.  
+A damaged [[ alta|Alta ]] drone, overgrown with electric crystals.  
 
 ### Crafting
 

@@ -1,9 +1,9 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Aya Pile** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Aya Pile** is a common [[ breakable|objects#breakables ]].  
 A pile of blue ayaka fruits. Probably not in the best condition.  
 
 Race descriptions:
 
-- [[ Alta ]]: Freshly fallen ripe ayas from nearby ayakas. Even a smashed aya is a nice source of aya powder.
+- [[ Alta|Alta ]]: Freshly fallen ripe ayas from nearby ayakas. Even a smashed aya is a nice source of aya powder.
 - [Apex](https://starbounder.org/Apex): A small mound of fruits. How am I meant to store this?
 - [Avian](https://starbounder.org/Avian): A tiny blob of... fruit?
 - [Floran](https://starbounder.org/Floran): Like sssap, but ssweet.

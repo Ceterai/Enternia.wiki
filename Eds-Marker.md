@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) **EDS Marker** is an uncommon [[ other|Objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) **EDS Marker** is an uncommon [[ other|objects#others ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A defensive [[ EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one was repurposed to mark a nearby threat.  
+A defensive [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one was repurposed to mark a nearby threat.  
 
 Race descriptions:
 
-- [[ Alta ]]: This haulter was turned into a harmless danger marker. Thanks for caring, EDS.
+- [[ Alta|Alta ]]: This haulter was turned into a harmless danger marker. Thanks for caring, EDS.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
 - [Avian](https://starbounder.org/Avian): These nails can stop a tank!
 - [Floran](https://starbounder.org/Floran): Tank trapsss!
@@ -18,14 +18,14 @@ Race descriptions:
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) EDS Marker x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 
 ### Loot
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|Eds-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information
 

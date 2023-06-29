@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) **Alta Terminal** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) **Alta Terminal** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic console-like device, used to operate nearby devices.  
 
 Race descriptions:
 
-- [[ Alta ]]: A general interface for some nearby device. These are a staple when it comes to security and stability.
+- [[ Alta|Alta ]]: A general interface for some nearby device. These are a staple when it comes to security and stability.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
 - [Avian](https://starbounder.org/Avian): A useful console with a large holographic interface.
 - [Floran](https://starbounder.org/Floran): Floran push buttons. Make thingsss happen!

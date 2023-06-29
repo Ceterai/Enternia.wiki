@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) **Plasma Nade** is a rare [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) **Plasma Nade** is a rare [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A blast device that bursts with plasma on impact. Provides lasting damage from blobs of plasma.  
 

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_autoanalyzer.png) **Autoanalyzer** is a [[ status effect|Status-Effects#status-effects ]].  
-Analyzes enemies around you, applying [[ Analyzed ]] to them.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_autoanalyzer.png) **Autoanalyzer** is a [[ status effect|status-effects ]].  
+Analyzes enemies around you, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_analyzed.png) [[ Analyzed|Analyzed ]] to them.  
 
 Effect parameters:
 

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A stunningly clean bed on a crystal base.  
 
 Race descriptions:
 
-- [[ Alta ]]: In actuality refined bishyn is harmless, so sleeping on a bed like this one shouldn't cause any issues.
+- [[ Alta|Alta ]]: In actuality refined bishyn is harmless, so sleeping on a bed like this one shouldn't cause any issues.
 - [Apex](https://starbounder.org/Apex): I refuse to sleep here. These crystals are poisonous.
 - [Avian](https://starbounder.org/Avian): A nice crystal bed.
 - [Floran](https://starbounder.org/Floran): Floran don't sssleep on the toxic crystalsss.

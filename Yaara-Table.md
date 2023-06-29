@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_table/icon.png) **Yaara Table** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_table/icon.png) **Yaara Table** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vine table with some glowing stuff inside. Unexpectedly smooth at the top.  
 
 Race descriptions:
 
-- [[ Alta ]]: A table from yaara vines and some calin crystals. Probably made by Yaara Keepers.
+- [[ Alta|Alta ]]: A table from yaara vines and some calin crystals. Probably made by Yaara Keepers.
 - [Apex](https://starbounder.org/Apex): Something shines inside of those vines. Be careful.
 - [Avian](https://starbounder.org/Avian): This table looks strange, but somehow charming.
 - [Floran](https://starbounder.org/Floran): Thiss table looksss perfect for Floran. Warm glow and shiny crysstals. Floran made thisss.

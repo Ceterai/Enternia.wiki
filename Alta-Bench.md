@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) **Alta Bench** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) **Alta Bench** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A bench found in [[ alta ]] cities, parks and labs.  
+A bench found in [[ alta|Alta ]] cities, parks and labs.  
 
 Race descriptions:
 
-- [[ Alta ]]: I love these benches. They're always so clean and comfortable! And convenient, too.
+- [[ Alta|Alta ]]: I love these benches. They're always so clean and comfortable! And convenient, too.
 - [Apex](https://starbounder.org/Apex): A nice, practical bench.
 - [Avian](https://starbounder.org/Avian): It's a bench for sitting on. Unfortunately, I don't have time for that now.
 - [Floran](https://starbounder.org/Floran): Bench looks comfortable to sssit on. If only Floran had time to do sso.

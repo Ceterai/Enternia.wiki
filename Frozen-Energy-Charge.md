@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) **Frozen Energy Charge** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) **Frozen Energy Charge** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ball of lightning got frozen. How is that even possible?  
 
 Race descriptions:
 
-- [[ Alta ]]: A frozen plasma charge. A lot of these can form in cold ionic environments.
+- [[ Alta|Alta ]]: A frozen plasma charge. A lot of these can form in cold ionic environments.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
 - [Avian](https://starbounder.org/Avian): A bunch of shiny crystals.
 - [Floran](https://starbounder.org/Floran): Shiny, pointy rocksss.

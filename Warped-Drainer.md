@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) **Warped Drainer** is an uncommon [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) **Warped Drainer** is an uncommon [[ wired object|objects#wired-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This mechanism made out of weird plants sucks in liquids around it. Looks like a hungry plant monster.  
 
 Race descriptions:
 
-- [[ Alta ]]: This warped drainer utilizes some plants' sensory abilities and predatory nature to absorb certain liquids.
+- [[ Alta|Alta ]]: This warped drainer utilizes some plants' sensory abilities and predatory nature to absorb certain liquids.
 - [Apex](https://starbounder.org/Apex): An unpleasant sight.
 - [Avian](https://starbounder.org/Avian): What an ugly creature.
 - [Floran](https://starbounder.org/Floran): Warpy hole plant sssuck water! But also poissson. Floran could use thisss.

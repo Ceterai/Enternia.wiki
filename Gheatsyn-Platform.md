@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) **Gheatsyn Platform** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) **Gheatsyn Platform** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A floating [[ gheatsyn ]] platform.  
+A floating [[ gheatsyn|gheatsyn ]] platform.  
 
 Race descriptions:
 
-- [[ Alta ]]: I'll be honest with you, I have no idea how they made it float. Perhaps there's some special component inside.
+- [[ Alta|Alta ]]: I'll be honest with you, I have no idea how they made it float. Perhaps there's some special component inside.
 - [Apex](https://starbounder.org/Apex): A platform on the gheatsyn pillar.
 - [Avian](https://starbounder.org/Avian): A dark floating platform.
 - [Floran](https://starbounder.org/Floran): A sssturdy flying platform.

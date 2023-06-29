@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) **Alta Crystal Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) **Alta Crystal Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A beautiful crystal bed. Like a flower bed, but spiky.  
 
 Race descriptions:
 
-- [[ Alta ]]: A well-maintained crystal garden with titanium bedding.
+- [[ Alta|Alta ]]: A well-maintained crystal garden with titanium bedding.
 - [Apex](https://starbounder.org/Apex): A well-tended flowerbed. One of the few Apex pleasures.
 - [Avian](https://starbounder.org/Avian): A sickly-sweet smell wafts in the air.
 - [Floran](https://starbounder.org/Floran): Floran once hid in flowers, then jumped out to sssurprise poptop! Poptop not happy.

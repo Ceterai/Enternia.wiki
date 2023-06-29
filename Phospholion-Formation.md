@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) **Phospholion Formation** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) **Phospholion Formation** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This natural metallic formation can be used in crafting to get the [[ phospholion ]] it's made of!  
+This natural metallic formation can be used in crafting to get the [[ phospholion|phospholion ]] it's made of!  
 
 Race descriptions:
 
-- [[ Alta ]]: I can use this phospholion formation at a crafting station to extract all of its phospholion.
+- [[ Alta|Alta ]]: I can use this phospholion formation at a crafting station to extract all of its phospholion.
 - [Apex](https://starbounder.org/Apex): A deposit of some sort of metallic material.
 - [Avian](https://starbounder.org/Avian): There's some kind of metal in it!
 - [Floran](https://starbounder.org/Floran): Ssshiny stone. Floran sees metal inside.

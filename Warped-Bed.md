@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_bed/icon.png) **Warped Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_bed/icon.png) **Warped Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bed with tentacle-like vines and different colorful glowing bulbs of random sizes.  
 
 Race descriptions:
 
-- [[ Alta ]]: A bed made from warped growth. Such growth is hard to manage and contain, which is why it looks so chaotic.
+- [[ Alta|Alta ]]: A bed made from warped growth. Such growth is hard to manage and contain, which is why it looks so chaotic.
 - [Apex](https://starbounder.org/Apex): This bed looks disgustingly.
 - [Avian](https://starbounder.org/Avian): I didn't want to sleep anyway.
 - [Floran](https://starbounder.org/Floran): Bad plant want to deceive Floran! To get to ssleep and then eat Floran up!! Floran should ssstay away.

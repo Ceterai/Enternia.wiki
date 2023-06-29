@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) **Alta Lab Amplifier** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) **Alta Lab Amplifier** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A complex device on a small stand. What is it for?  
 
 Race descriptions:
 
-- [[ Alta ]]: These amplifiers are often parts of huge constructions, like esetera labs, mothership, or even terraformers...
+- [[ Alta|Alta ]]: These amplifiers are often parts of huge constructions, like esetera labs, mothership, or even terraformers...
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
 - [Avian](https://starbounder.org/Avian): A pretty blue crystal.
 - [Floran](https://starbounder.org/Floran): Floran can try to sssmash thingss.

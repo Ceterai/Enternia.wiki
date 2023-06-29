@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/icon.png) **Gheatorn Horns** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/icon.png) **Gheatorn Horns** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Found in esetera on some alterash prime planets, [[ gheatsyn ]] crystals are growing inside rocks. [[ Alta ]]-scan for more.  
+Found in esetera on some alterash prime planets, [[ gheatsyn|gheatsyn ]] crystals are growing inside rocks. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: This rock can be destroyed to extract some gheatsyn, though the preferable way is to slowly catch the drops.
+- [[ Alta|Alta ]]: This rock can be destroyed to extract some gheatsyn, though the preferable way is to slowly catch the drops.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
 - [Avian](https://starbounder.org/Avian): A glowing stone. It chimes
 - [Floran](https://starbounder.org/Floran): Stone glow, make chime noissse. Floran listen.

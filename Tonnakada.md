@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada** is a common lvl.2 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A properly cooked [[ tonna ]] fresh from a fully grown [[ tonnova ]]!  
+Nia [[ alta|Alta ]] cuisine. A properly cooked ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] fresh from a fully grown [[ tonnova|tonnova ]]!  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada Split** is an uncommon lvl.4 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada Split** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A perfectly cooked tonna. These soft milky insides are oozing from the sides!  
+Nia [[ alta|Alta ]] cuisine. A perfectly cooked tonna. These soft milky insides are oozing from the sides!  
 
 ### Crafting
 
@@ -22,6 +22,11 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) [[ Tonna Shake|Tonna-Shake ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_risotto.png) [[ Ion Risotto|Ion-Risotto ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) [[ Tonna Meringue|Tonna-Meringue ]]
+
+Unlocks following blueprints/recipes on pickup:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ Ometonna|Ometonna ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) [[ Maito Tea|Maito-Tea ]]
 
 ### Technical Information
 

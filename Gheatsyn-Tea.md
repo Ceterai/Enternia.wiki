@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheatsyn Tea** is an uncommon lvl.4 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheatsyn Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. A good balance of sour and bitter with a hint of sweetness, no need to add sugar or lemon!  
+Calin [[ alta|Alta ]] cuisine. A good balance of sour and bitter with a hint of sweetness, no need to add sugar or lemon!  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheamont** is a rare lvl.5 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheamont** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. Some gheatsyn vermont tea. You can feel the spice just enough to get the resemblance.  
+Calin [[ alta|Alta ]] cuisine. Some gheatsyn vermont tea. You can feel the spice just enough to get the resemblance.  
 
 ### Crafting
 
@@ -20,6 +20,12 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped-Cocktail ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) [[ Minto Soup|Minto-Soup ]]
+
+Unlocks following blueprints/recipes on pickup:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) [[ Rimar Motsu Soup|Rimar-Motsu-Soup ]]
 
 ### Technical Information
 

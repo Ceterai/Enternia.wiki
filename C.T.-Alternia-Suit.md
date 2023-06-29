@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_chest/icon.png) **C.T. Alternia Suit** is a legendary lvl.6 [[ chest armor|Items#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_chest/icon.png) **C.T. Alternia Suit** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Provides enhanced energy flow in exchange for protection.  
 

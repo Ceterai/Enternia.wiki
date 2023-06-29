@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) **Ararang** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) **Ararang** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|active-items#boomerangs ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Made out of [[ aric ]] tissue, it glows dimly in the dark. Watch out for spores!  
+Made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] tissue, it glows dimly in the dark. Watch out for spores!  
 
 ### Primary Ability
 
@@ -8,9 +8,9 @@ Made out of [[ aric ]] tissue, it glows dimly in the dark. Watch out for spores!
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|Items#boomerangs ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|active-items#boomerangs ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Fueled by [[ stardust ]], this thing is now blooming with [[ aric ]] lifeforms. So pretty!
+Fueled by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], this thing is now blooming with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] lifeforms. So pretty!
 
 The shards now also inflict poison.  
 

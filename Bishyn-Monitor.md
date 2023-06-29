@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) **Bishyn Monitor** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) **Bishyn Monitor** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Broken [[ bishyn ]] display.  
+Broken [[ bishyn|bishyn ]] display.  
 
 Race descriptions:
 
-- [[ Alta ]]: In order to get a proper image, this monitor needs to be properly configured first. It's not.
+- [[ Alta|Alta ]]: In order to get a proper image, this monitor needs to be properly configured first. It's not.
 - [Apex](https://starbounder.org/Apex): This screen is broken.
 - [Avian](https://starbounder.org/Avian): A green indescribable creature is running on this screen!
 - [Floran](https://starbounder.org/Floran): Floran sssmash boring machine.

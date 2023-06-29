@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic3.png) **Twin Agaranic Shroom** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic3.png) **Twin Agaranic Shroom** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A greenish mushroom.  
 
 Race descriptions:
 
-- [[ Alta ]]: An agaranic. Probably contains a useful biosample.
+- [[ Alta|Alta ]]: An agaranic. Probably contains a useful biosample.
 - [Apex](https://starbounder.org/Apex): It's cuter than the Agarans.
 - [Avian](https://starbounder.org/Avian): I wonder what purpose this mushroom serves.
 - [Floran](https://starbounder.org/Floran): Floran know your sssecret, little shroomy. Floran keep quiet.

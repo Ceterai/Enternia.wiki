@@ -85,6 +85,7 @@ CATEGORIES = {
             'wire': 'wired object',
             'light': 'light',
             'crafting': 'crafting object',
+            'teleporter': 'teleporter',
         },
     },
     'status-effects': {
@@ -111,29 +112,13 @@ for m in CATEGORIES:
     for s in CATEGORIES[m]:
         flat_cats.update(CATEGORIES[m][s])
 
-RARITIES = {
-    'Common': 'a common',
-    'Uncommon': 'an uncommon',
-    'Rare': 'a rare',
-    'Legendary': 'a legendary',
-}
-
-ELEMENTS = {
-    'physical': '[Physical](https://starbounder.org/Damage)',
-    'electric': f'{link("Electric", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png", 16, 16)}',
-    'fire': f'{link("Fire", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png", 16, 16)}',
-    'ice': f'{link("Ice", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png", 16, 16)}',
-    'poison': f'{link("Poison", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png", 16, 16)}',
-    'water': '[Water](https://starbounder.org/Weapons#Elemental_Damage)',
-}
-
 PATHS = [
-    'monsters',
     'stats',
     'objects',
     'items',
     'codex',
     'biomes',
+    'monsters',
 ]
 
 LOOT_PATHS = [
@@ -284,24 +269,43 @@ WIKI_LINKS = {
 
 }
 
-RACE_LINKS = {
-    'alta': '[[ Alta ]]',
-    'apex': '[Apex](https://starbounder.org/Apex)',
-    'avian': '[Avian](https://starbounder.org/Avian)',
-    'floran': '[Floran](https://starbounder.org/Floran)',
-    'glitch': '[Glitch](https://starbounder.org/Glitch)',
-    'human': '[Human](https://starbounder.org/Human)',
-    'hylotl': '[Hylotl](https://starbounder.org/Hylotl)',
-    'novakid': '[Novakid](https://starbounder.org/Novakid)',
-    'generic': '[Generic](https://starbounder.org/Perfectly_Generic_Item)',
-    'ancient': '[Ancient](https://starbounder.org/Ancient)',
-    'agaran': '[Agaran](https://starbounder.org/Agaran)',
-    'alpaca': '[Alpaca](https://starbounder.org/Alpaca)',
-    'deadbeat': '[Deadbeat](https://starbounder.org/Deadbeat)',
-    'fenerox': '[Fenerox](https://starbounder.org/Fenerox)',
-    'frogg': '[Frogg](https://starbounder.org/Frogg)',
-    'penguin': '[Penguin](https://starbounder.org/Penguin)',
-    'shadow': '[Shadow](https://starbounder.org/Shadow)',
+RARITIES = {
+    'Common': 'a common',
+    'Uncommon': 'an uncommon',
+    'Rare': 'a rare',
+    'Legendary': 'a legendary',
+}
+
+ELEMENTS = {
+    'physical': '[physical](https://starbounder.org/Damage)',
+    'electric': f'{link("electric", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png", 16, 16)}',
+    'fire': f'{link("fire", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png", 16, 16)}',
+    'ice': f'{link("ice", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png", 16, 16)}',
+    'poison': f'{link("poison", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png", 16, 16)}',
+    'water': '[water](https://starbounder.org/Weapons#Elemental_Damage)',
+    'impulse': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage)',
+    'plasma': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage)',
+    'ionic': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage)',
+}
+
+RACES = {
+    'alta': 'Alta',
+    'apex': 'https://starbounder.org/Apex',
+    'avian': 'https://starbounder.org/Avian',
+    'floran': 'https://starbounder.org/Floran',
+    'glitch': 'https://starbounder.org/Glitch',
+    'human': 'https://starbounder.org/Human',
+    'hylotl': 'https://starbounder.org/Hylotl',
+    'novakid': 'https://starbounder.org/Novakid',
+    'generic': 'https://starbounder.org/Perfectly_Generic_Item',
+    'ancient': 'https://starbounder.org/Ancient',
+    'agaran': 'https://starbounder.org/Agaran',
+    'alpaca': 'https://starbounder.org/Alpaca',
+    'deadbeat': 'https://starbounder.org/Deadbeat',
+    'fenerox': 'https://starbounder.org/Fenerox',
+    'frogg': 'https://starbounder.org/Frogg',
+    'penguin': 'https://starbounder.org/Penguin',
+    'shadow': 'https://starbounder.org/Shadow',
 }
 
 

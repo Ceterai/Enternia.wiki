@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) **Ghearun M1 Forcefield** is a legendary lvl.6 [[ EPP|Items#EPPs ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) **Ghearun M1 Forcefield** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
 Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Automatically applies a rechargable shield. Provides enviro protection. Has an augment slot. Runs on [[ gheatsyn ]].  
+Automatically applies a rechargable shield. Provides enviro protection. Has an augment slot. Runs on [[ gheatsyn|gheatsyn ]].  
 
 ### Crafting
 

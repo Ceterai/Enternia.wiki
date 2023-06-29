@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) **Calin Hatch** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) **Calin Hatch** is a common [[ door|objects#doors ]].  
 Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vertical crystal doorway. Similar to calin gateways, the crystal plays the main role.  
 
 Race descriptions:
 
-- [[ Alta ]]: Not many places that use calin style have the need for hatches, yet they still prove themselves useful.
+- [[ Alta|Alta ]]: Not many places that use calin style have the need for hatches, yet they still prove themselves useful.
 - [Apex](https://starbounder.org/Apex): A hatch with a crystal in it.
 - [Avian](https://starbounder.org/Avian): Surely it's a nice hatch.
 - [Floran](https://starbounder.org/Floran): Floran see door. Floran come in.

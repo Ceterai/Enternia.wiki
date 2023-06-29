@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) **Isoslime Puddle** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) **Isoslime Puddle** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A glob of [[ isoslime ]].  
+A glob of [[ isoslime|isoslime ]].  
 
 Race descriptions:
 
-- [[ Alta ]]: This tiny blob of isoslime hasn't fermented yet. I don't think it contains anything useful.
+- [[ Alta|Alta ]]: This tiny blob of isoslime hasn't fermented yet. I don't think it contains anything useful.
 - [Apex](https://starbounder.org/Apex): A putrid mound of slime. How am I meant to store this?
 - [Avian](https://starbounder.org/Avian): A large blob of slime. Why does this exist?
 - [Floran](https://starbounder.org/Floran): Like sssap.
@@ -25,7 +25,7 @@ Can be crafted:
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-Of-Isoslime ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 

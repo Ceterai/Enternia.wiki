@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_ceternia_set.png) **Elite Set** is a legendary lvl.6 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_ceternia_set.png) **Elite Set** is a legendary lvl.6 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an elite [[ alta ]] soldier, including a lore codex of this set.
+Contains full equipment set of an elite [[ alta|Alta ]] soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting
@@ -21,7 +21,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_legwear/icon.png) [[ Elite Energy Greaves|Elite-Energy-Greaves ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_protector/icon.png) [[ Elite Ceter-Protector|Elite-Ceter-Protector ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Elite Set|Tech-Docs-Elite-Set ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Elite Set|Tech-Docs-Elite-Set ]] x*1* (weight: always present)
 
 ### Technical Information
 

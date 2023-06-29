@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) **Hevikai Antidote** is an uncommon lvl.4 [[ medicine item|Items#medicine-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) **Hevikai Antidote** is an uncommon lvl.4 [[ medicine item|consumable-items#medicine-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A stimpack full of green liquid, gives your run a boost!  
 

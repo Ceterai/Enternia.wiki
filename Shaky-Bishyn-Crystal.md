@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal2/icon.png) **Shaky Bishyn Crystal** is a common <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal2/icon.png) **Shaky Bishyn Crystal** is a common <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|objects#breakables ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A crystal deposit. Shiny. Seem like special [[ bishyn ]] crystals.  
+A crystal deposit. Shiny. Seem like special [[ bishyn|bishyn ]] crystals.  
 
 Race descriptions:
 
-- [[ Alta ]]: Bishyn crystals are poisonous. Better be careful.
+- [[ Alta|Alta ]]: Bishyn crystals are poisonous. Better be careful.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
 - [Avian](https://starbounder.org/Avian): A bunch of shiny crystals.
 - [Floran](https://starbounder.org/Floran): Shiny, pointy rocksss.

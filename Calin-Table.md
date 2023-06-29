@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) **Calin Table** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) **Calin Table** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An elegant stylish table. Raised dull edges with light strips prevent any accidents.  
 
 Race descriptions:
 
-- [[ Alta ]]: Calin style is popular in big cities with party places and video game lounges.
+- [[ Alta|Alta ]]: Calin style is popular in big cities with party places and video game lounges.
 - [Apex](https://starbounder.org/Apex): This table looks really luxuriously.
 - [Avian](https://starbounder.org/Avian): A fabulous table.
 - [Floran](https://starbounder.org/Floran): Table gonna sslice sssome meat!

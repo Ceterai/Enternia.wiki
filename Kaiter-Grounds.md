@@ -1,4 +1,4 @@
- **Kaiter Grounds** is a [[ minibiome|Biomes#minibiomes ]].  
+ **Kaiter Grounds** is a [[ minibiome|biomes ]].  
   
 
 ### Technical Information

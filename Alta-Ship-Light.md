@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare [[ light|objects#lights ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tiny wall light made with isolating airtight materials. Works perfectly even in outer space.  
 
 Race descriptions:
 
-- [[ Alta ]]: A small protected light, often found on alta ships. Despite its size, produces lots of light.
+- [[ Alta|Alta ]]: A small protected light, often found on alta ships. Despite its size, produces lots of light.
 - [Apex](https://starbounder.org/Apex): It's a wall light.
 - [Avian](https://starbounder.org/Avian): A wall light.
 - [Floran](https://starbounder.org/Floran): Light.

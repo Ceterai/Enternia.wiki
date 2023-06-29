@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) **Alta Laptop** is an uncommon [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) **Alta Laptop** is an uncommon [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small yet extremely powerful computing device, used mostly for playing videogames.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic laptop, probably with C.T.O.S. installed. I wonder if it has any games on it.
+- [[ Alta|Alta ]]: A basic laptop, probably with C.T.O.S. installed. I wonder if it has any games on it.
 - [Apex](https://starbounder.org/Apex): This is a really powerful computer. Apex civilians don't have access to computers.
 - [Avian](https://starbounder.org/Avian): This computer screen has so many colours.
 - [Floran](https://starbounder.org/Floran): Floran sssteal technology to sssurvive.

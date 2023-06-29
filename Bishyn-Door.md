@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) **Bishyn Door** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) **Bishyn Door** is a common [[ door|objects#doors ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A solid [[ bishyn ]] door.  
+A solid [[ bishyn|bishyn ]] door.  
 
 Race descriptions:
 
-- [[ Alta ]]: A good use for the biggest bishyn formations. Sturdy and efficient, and no longer poisonous.
+- [[ Alta|Alta ]]: A good use for the biggest bishyn formations. Sturdy and efficient, and no longer poisonous.
 - [Apex](https://starbounder.org/Apex): A strange looking door.
 - [Avian](https://starbounder.org/Avian): A crystal door.
 - [Floran](https://starbounder.org/Floran): Floran don't want to come through the poison door.

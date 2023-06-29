@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) **Yaara Door** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) **Yaara Door** is a common [[ door|objects#doors ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A door made from interlocking vines.  
 
 Race descriptions:
 
-- [[ Alta ]]: These doors are somehow made by Yaara Keepers, not entirely sure how they work.
+- [[ Alta|Alta ]]: These doors are somehow made by Yaara Keepers, not entirely sure how they work.
 - [Apex](https://starbounder.org/Apex): I suppose that was made by some Floran.
 - [Avian](https://starbounder.org/Avian): A cute and simple plant door.
 - [Floran](https://starbounder.org/Floran): Floran viness obey commandss. Even yaara onesss. Dumb electrogirls can't open.

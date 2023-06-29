@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) **Security Captain Set ★** is an uncommon lvl.4 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) **Security Captain Set ★** is an uncommon lvl.4 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta ]] security captain, including a lore codex of this set.
+Contains full equipment set of an [[ alta|Alta ]] security captain, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting
@@ -18,7 +18,7 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **1+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain'S-Helmet-★ ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain's-Helmet-★ ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_chest/icon.png) [[ Security Armor|Security-Armor ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_legwear/icon.png) [[ Security Greaves|Security-Greaves ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_pack/icon.png) [[ Life Support Pack|Life-Support-Pack ]] x*1* (weight: always present)

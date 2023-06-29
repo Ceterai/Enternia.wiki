@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_generator/icon.png) **Elite Imperial Generator ★** is a legendary lvl.6 [[ EPP|Items#EPPs ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_generator/icon.png) **Elite Imperial Generator ★** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Generates [[ alta ]] Imperial Aura, providing the wearer with its benefits. Provides a life support system. Has an augment slot.  
+Generates [[ alta|Alta ]] Imperial Aura, providing the wearer with its benefits. Provides a life support system. Has an augment slot.  
 
 ### Crafting
 

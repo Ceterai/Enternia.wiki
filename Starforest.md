@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) **Starforest** is a [[ minibiome|Biomes#minibiomes ]].  
-A colourful forest filled with [[ stardust ]] crystals. So much so even all the ayakas growing here are shining with different colors...  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) **Starforest** is a [[ minibiome|biomes ]].  
+A colourful forest filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals. So much so even all the ayakas growing here are shining with different colors...  
 
 ### Technical Information
 

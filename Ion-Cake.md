@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Ion Cake** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Ion Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *812* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A bright colored cake most appropriate for parties and special occasions.  
+Nia [[ alta|Alta ]] cuisine. A bright colored cake most appropriate for parties and special occasions.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Mira's Love ★** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Mira's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1092* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. This well-made ion caked is beyond all praises! Surely it deserves the Al'deron's commander name next to it.  
+Nia [[ alta|Alta ]] cuisine. This well-made ion caked is beyond all praises! Surely it deserves the Al'deron's commander name next to it.  
 
 ### Crafting
 

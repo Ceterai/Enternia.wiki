@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) **Gheatsyn Terminal** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) **Gheatsyn Terminal** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A green [[ gheatsyn ]] console.  
+A green [[ gheatsyn|gheatsyn ]] console.  
 
 Race descriptions:
 
-- [[ Alta ]]: Ah, a terminal. Hopefully it has connection to some databases. ...Or not. Oh well.
+- [[ Alta|Alta ]]: Ah, a terminal. Hopefully it has connection to some databases. ...Or not. Oh well.
 - [Apex](https://starbounder.org/Apex): A great easy-to-use terminal.
 - [Avian](https://starbounder.org/Avian): A useful terminal.
 - [Floran](https://starbounder.org/Floran): Floran likesss this floating green ssscreen!

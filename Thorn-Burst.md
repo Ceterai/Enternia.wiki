@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/nova.png) **Thorn Burst** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/nova.png) **Thorn Burst** is a [[ status effect|status-effects ]].  
   
 
 Default duration: `60`

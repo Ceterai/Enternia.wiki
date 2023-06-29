@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Crystalline Shield** is an uncommon lvl.4 1-handed [[ shield|Items#shields ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Crystalline Shield** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hardened crystal shield. Wearing it makes your energy flow faster, increasing your energy regen slightly.  
 
@@ -11,27 +11,27 @@ Shield parameters:
 
 ### Primary Ability
 
-**Power Activation**: Provides an [[ Energy Generator ]] status effect when raised.
+**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
 Activate block fast enough (parry time) to perform a perfect block.
 
 ### Passive Ability
 
-**Energy Source**: Provides an [[ Energizer ]] status effect.
+**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Cave Keeper ★** is a legendary lvl.6 1-handed [[ shield|Items#shields ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Cave Keeper ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This shield shines deemly in the dark. You can barely make out a wisper - "Stars care for you, little one..."  
 
 #### Upgraded Primary Ability
 
-**Power Activation**: Provides an [[ Energy Generator ]] status effect when raised.
+**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
 Activate block fast enough (parry time) to perform a perfect block.
 
 #### Upgraded Passive Ability
 
-**Energy Source**: Provides an [[ Energizer ]] status effect.
+**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
 
 ### Crafting
 

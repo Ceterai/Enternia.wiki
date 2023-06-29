@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) **Tsay Seed** is a common [[ farmable|Objects#farmables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) **Tsay Seed** is a common [[ farmable|objects#farmables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Grows bitter-sour tsay fruits that when cooked properly can taste like meat.  
 
 Race descriptions:
 
-- [[ Alta ]]: Tsay is probably the most vibrant tasting fruit out there.
+- [[ Alta|Alta ]]: Tsay is probably the most vibrant tasting fruit out there.
 - [Apex](https://starbounder.org/Apex): If I cook this fruit, it'll taste like chicken.
 - [Avian](https://starbounder.org/Avian): I don't really like the taste on this one.
 - [Floran](https://starbounder.org/Floran): Floran likessss cooked tsayssss, they tasssste like meat!

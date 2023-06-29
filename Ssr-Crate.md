@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) **SSR Crate** is a legendary lvl.6 2-handed [[ loot crate item|Items#loot-crate-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) **SSR Crate** is a legendary lvl.6 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from [[ alta ]] tier 5 pods.  
+Contains random loot from [[ alta|Alta ]] tier 5 pods.  
 
 ### Loot
 
@@ -29,29 +29,29 @@ Contains following **treasure** loot:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]] x*1* (weight: 0.08)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]] x*1* (weight: 0.08)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Database|Eds-Database ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Database|EDS-Database ]] x*1* (weight: 0.08)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_ceter.png) [[ Alliana Citadel Protection Order|Alliana-Citadel-Protection-Order ]] x*1* (weight: 0.08)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_alter.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_enter.png) [[ Prototype: The Dreamer|Prototype-The-Dreamer ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|Cen-Referencing-Guide ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Data & Datamasses|Tech-Docs-Data-&-Datamasses ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Drones & Droids|Tech-Docs-Drones-&-Droids ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Energy|Tech-Docs-Energy ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Scout Set|Tech-Docs-Scout-Set ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Security Set|Tech-Docs-Security-Set ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Enviro Set|Tech-Docs-Enviro-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: EDS Set|Tech-Docs-Eds-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Elite Set|Tech-Docs-Elite-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Alternia Set|Tech-Docs-Alternia-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Dreamer Set|Tech-Docs-Dreamer-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Command Communication Log|Eds-Command-Communication-Log ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Server Connector Log|Eds-Server-Connector-Log ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Status Analysis|Eds-Status-Analysis ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_alter.png) [[ CEN-7 Reapplication Request|Cen-7-Reapplication-Request ]] x*1* (weight: 0.06)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_enter.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Enviro Set|Tech-Docs-Enviro-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs EDS Set|Tech-Docs-EDS-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Elite Set|Tech-Docs-Elite-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Alternia Set|Tech-Docs-Alternia-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Dreamer Set|Tech-Docs-Dreamer-Set ]] x*1* (weight: 0.04)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Server Connector Log|EDS-Server-Connector-Log ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.08)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_alter.png) [[ CEN-7 Reapplication Request|CEN-7-Reapplication-Request ]] x*1* (weight: 0.06)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_ceter.png) [[ Evacuation Notes|Evacuation-Notes ]] x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]] x*1* (weight: 0.01)
-    - [[ | ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_pet_ball.png) [[ Little Pet Toy Ball|Little-Pet-Toy-Ball ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) [[ Vizhus Worm Plushie|Vizhus-Worm-Plushie ]] x*1* (weight: 0.01)
@@ -61,14 +61,14 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*1* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1* (weight: 0.1)
-- [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]] x*1* (weight: 0.05)
-- [[ Stalker Droid ★|Stalker-Droid-★ ]] x*1* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|Gsr-Pod-★★★ ]] x*1* (weight: 0.1)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]] x*1* (weight: 0.04)
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

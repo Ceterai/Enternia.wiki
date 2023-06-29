@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) **Bishyn Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) **Bishyn Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A short [[ bishyn ]] chair. [[ Alta ]]-scan objects like these to get additional info.  
+A short [[ bishyn|bishyn ]] chair. [[ Alta|Alta ]]-scan objects like these to get additional info.  
 
 Race descriptions:
 
-- [[ Alta ]]: These sleek wide chairs are iconic to the space-hungry bishyn architecture style.
+- [[ Alta|Alta ]]: These sleek wide chairs are iconic to the space-hungry bishyn architecture style.
 - [Apex](https://starbounder.org/Apex): A short chair inlaid with poisonous crystal. I won't sit here.
 - [Avian](https://starbounder.org/Avian): This chair looks like a cute little throne.
 - [Floran](https://starbounder.org/Floran): A sssmall chair.

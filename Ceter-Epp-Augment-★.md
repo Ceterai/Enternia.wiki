@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_epp_augment.png) **Ceter-EPP Augment ★** is a legendary lvl.6 [[ EPP augment|Items#EPP-augments ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_epp_augment.png) **Ceter-EPP Augment ★** is a legendary lvl.6 [[ EPP augment|enhancement-items#EPP-augments ]].  
 Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Ceter ]]-EPP, condenced into an augment.
+[[ Ceter|Ceter ]]-EPP, condenced into an augment.
 Provides protection against deadly planetary effects of enternia planets.  
 
 ### Crafting

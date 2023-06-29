@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) **EDS Table** is an uncommon [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) **EDS Table** is an uncommon [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A dark armored metal table with a red label on the back. It says '[[ EDS ]]'.  
+A dark armored metal table with a red label on the back. It says '[[ EDS|EDS ]]'.  
 
 Race descriptions:
 
-- [[ Alta ]]: An armored EDS table. Maximum protection - even for the simplest things, huh.
+- [[ Alta|Alta ]]: An armored EDS table. Maximum protection - even for the simplest things, huh.
 - [Apex](https://starbounder.org/Apex): An armored table. Seems to be powered.
 - [Avian](https://starbounder.org/Avian): There's red paint all over this table. Doesn't look very friendly.
 - [Floran](https://starbounder.org/Floran): Dark and red. And metal. Floran can't even push it.
@@ -18,13 +18,13 @@ Race descriptions:
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) EDS Table x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
 
 ### Loot
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|Eds-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information
 

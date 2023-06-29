@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_bottom/icon.png) **Social Worker Bottom** is a common lvl.1 [[ legwear|Items#legwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_bottom/icon.png) **Social Worker Bottom** is a common lvl.1 [[ legwear|clothing#legwears ]].  
 Can be sold for *7* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Shorts with an apron for safety and ease of movement!  
 

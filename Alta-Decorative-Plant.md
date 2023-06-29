@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) **Alta Decorative Plant** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) **Alta Decorative Plant** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative plant in a big titanium vase.  
 
 Race descriptions:
 
-- [[ Alta ]]: Some nice koywa leaves to bring life to any space! The vase is a complicated device that keeps it alive.
+- [[ Alta|Alta ]]: Some nice koywa leaves to bring life to any space! The vase is a complicated device that keeps it alive.
 - [Apex](https://starbounder.org/Apex): This plant isn't real!
 - [Avian](https://starbounder.org/Avian): A fake plant.
 - [Floran](https://starbounder.org/Floran): Floran ssstab imposter plant!

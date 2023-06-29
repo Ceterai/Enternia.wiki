@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) **Alta Datacenter** is a legendary [[ crafting object|Objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) **Alta Datacenter** is a legendary [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An ultimate [[ alta ]] database. Used for storing [[ alta ]] information, documents, codexes and datamasses in [[ hevika ]] crystals.  
+An ultimate [[ alta|Alta ]] database. Used for storing [[ alta|Alta ]] information, documents, codexes and datamasses in [[ hevika|hevika ]] crystals.  
 
 Race descriptions:
 
-- [[ Alta ]]: I can create equipment to use for wiring here.
+- [[ Alta|Alta ]]: I can create equipment to use for wiring here.
 - [Apex](https://starbounder.org/Apex): Some sort of an alta mainframe. Might contain useful information.
 - [Avian](https://starbounder.org/Avian): A giant electronic library!
 - [Floran](https://starbounder.org/Floran): Floran can make equipment for wiring thingsss.

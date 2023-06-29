@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_life_support/ct_life_support_system.png) **Life Support System** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_life_support/ct_life_support_system.png) **Life Support System** is a [[ status effect|status-effects ]].  
 Constantly heals you by 1% each second.  
 
 Blocking stat: `emiJam`

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_lamp/icon.png) **Hevika Lamp** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_lamp/icon.png) **Hevika Lamp** is a common [[ light|objects#lights ]].  
 Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing hevika lamp on a reinforced stand. The crystal energy is enough to produce light.  
 
 Race descriptions:
 
-- [[ Alta ]]: This powerful lamp produces light by creating a plasma sphere from pure energy. Neat.
+- [[ Alta|Alta ]]: This powerful lamp produces light by creating a plasma sphere from pure energy. Neat.
 - [Apex](https://starbounder.org/Apex): This lamp was created in a very strange shape.
 - [Avian](https://starbounder.org/Avian): This crystal shines in pleasant pink colors.
 - [Floran](https://starbounder.org/Floran): Isss it a ssspear? Floran can hurt sssomeone with it?

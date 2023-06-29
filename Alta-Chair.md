@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) **Alta Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) **Alta Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium chair with minimal details and a sturdy stand.  
 
 Race descriptions:
 
-- [[ Alta ]]: Not the most comfortable, but quite spacey and sturdy.
+- [[ Alta|Alta ]]: Not the most comfortable, but quite spacey and sturdy.
 - [Apex](https://starbounder.org/Apex): A pretty comfortable chair. I'm happy with it.
 - [Avian](https://starbounder.org/Avian): A highly decent place to sit.
 - [Floran](https://starbounder.org/Floran): Floran sssit on chair and think about hunting.

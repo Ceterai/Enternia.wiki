@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_protector/icon.png) **Enviroprotector ★** is a rare lvl.5 [[ backwear|Items#backwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_protector/icon.png) **Enviroprotector ★** is a rare lvl.5 [[ backwear|clothing#backwears ]].  
 Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Provides life support and enhanced protection.  
 

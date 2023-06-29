@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) **Bishyn Terminal** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) **Bishyn Terminal** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A small [[ bishyn ]] terminal.  
+A small [[ bishyn|bishyn ]] terminal.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular terminal in bishyn style. Anything is better then a console.
+- [[ Alta|Alta ]]: A regular terminal in bishyn style. Anything is better then a console.
 - [Apex](https://starbounder.org/Apex): An easy-to-use control panel.
 - [Avian](https://starbounder.org/Avian): A cute minimalistic terminal.
 - [Floran](https://starbounder.org/Floran): Floran touch!!

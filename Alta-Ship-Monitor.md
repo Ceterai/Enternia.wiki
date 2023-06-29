@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) **Alta Ship Monitor** is a rare [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) **Alta Ship Monitor** is a rare [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small monitor. But what does it display?  
 
 Race descriptions:
 
-- [[ Alta ]]: A small monitor that only accepts encrypted connections. Airtight so can work in any environment.
+- [[ Alta|Alta ]]: A small monitor that only accepts encrypted connections. Airtight so can work in any environment.
 - [Apex](https://starbounder.org/Apex): I can't read this.
 - [Avian](https://starbounder.org/Avian): It's impossible to make out the text on this screen.
 - [Floran](https://starbounder.org/Floran): Floran doesn't know what thisss screen says.

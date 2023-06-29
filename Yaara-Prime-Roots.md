@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Prime Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Prime Roots** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some spiked roots, but instead of spikes it's electric crystlas. This one's more blue then usual.  
 
 Race descriptions:
 
-- [[ Alta ]]: These yaara roots are overflowing with alternia, hense the blueish tint and ionized crystals.
+- [[ Alta|Alta ]]: These yaara roots are overflowing with alternia, hense the blueish tint and ionized crystals.
 - [Apex](https://starbounder.org/Apex): Are those spikes... crystals? Never thought a plant could grow ones.
 - [Avian](https://starbounder.org/Avian): Eery vines with bright thorns. What's this buzzing I hear?
 - [Floran](https://starbounder.org/Floran): Very sharp crysstalss. Plant is blue and sssick because of electrogirlss.

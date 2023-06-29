@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) **Ball of Isoslime** is a common [[ throwable item|Items#throwable-items ]].  
-A chunk of [[ isoslime ]] (a.k.a. izoslime) that you can maliciously throw at someone to cover them in cryonic goo. Or make jam out of it.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) **Ball of Isoslime** is a common [[ throwable item|throwable-items#throwable-items ]].  
+A chunk of [[ isoslime|isoslime ]] (a.k.a. izoslime) that you can maliciously throw at someone to cover them in cryonic goo. Or make jam out of it.  
 
 ### Crafting
 

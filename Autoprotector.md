@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) **Autoprotector** is a [[ status effect|Status-Effects#status-effects ]].  
-Applies [[ Autoprotection ]] to you when your health is lower than 20%.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) **Autoprotector** is a [[ status effect|status-effects ]].  
+Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]] to you when your health is lower than 20%.  
 
 Blocking stat: `emiJam`
 

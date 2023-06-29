@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A titanium bedding on a reinforced stand with [[ alternia crystal ]]s under the top.  
+A titanium bedding on a reinforced stand with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystal|Alternia-Crystal ]]s under the top.  
 
 Race descriptions:
 
-- [[ Alta ]]: Beds like this one can often be found in labs and tech clinics. It has life support tech, hence the power source.
+- [[ Alta|Alta ]]: Beds like this one can often be found in labs and tech clinics. It has life support tech, hence the power source.
 - [Apex](https://starbounder.org/Apex): A pretty crystal bed, solid and very comfy.
 - [Avian](https://starbounder.org/Avian): This bed looks astonishingly attractive.
 - [Floran](https://starbounder.org/Floran): Floran like sharp cryssstal bed.

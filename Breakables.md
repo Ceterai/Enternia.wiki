@@ -1,10 +1,10 @@
-> Main page: [[ Objects|Objects ]]
+> Main page: [[ Objects|objects ]]
 
 The mod adds a total of 51 breakables:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Alta Drone Station|Alta-Drone-Station ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_stand/icon.png) [[ Alta Security Stand|Alta-Security-Stand ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) [[ EDS Drone Spawner|Eds-Drone-Spawner ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) [[ EDS Drone Spawner|EDS-Drone-Spawner ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png) [[ Alta Lab Capsule With Alcal|Alta-Lab-Capsule-With-Alcal ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]]

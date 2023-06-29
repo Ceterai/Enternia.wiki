@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) **Calin Gateway** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) **Calin Gateway** is a common [[ door|objects#doors ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The massive calin inside is used both as a protection layer and as an energy source.  
 
 Race descriptions:
 
-- [[ Alta ]]: The main reason entertainment places use gates like these is to ensure safety and autonomy in case of emergencies.
+- [[ Alta|Alta ]]: The main reason entertainment places use gates like these is to ensure safety and autonomy in case of emergencies.
 - [Apex](https://starbounder.org/Apex): This door has a crystal mounted inside of it.
 - [Avian](https://starbounder.org/Avian): A wholesome crystal door.
 - [Floran](https://starbounder.org/Floran): Floran comesss!

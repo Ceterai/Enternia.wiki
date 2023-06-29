@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) **EDS Claymore** is a rare lvl.5 2-handed [Physical](https://starbounder.org/Damage) [[ broadsword|Items#broadswords ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) **EDS Claymore** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A massive defensive tool created by [[ EDS ]]. Perfect for close combat.  
+A massive defensive tool created by [[ EDS|EDS ]]. Perfect for close combat.  
 
 ### Primary Ability
 
@@ -8,7 +8,7 @@ A massive defensive tool created by [[ EDS ]]. Perfect for close combat.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/alternia_sword.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [Physical](https://starbounder.org/Damage) [[ broadsword|Items#broadswords ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/alternia_sword.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This weapon is now a powerful device that can hold any threat back, no matter how far away it is.  
 

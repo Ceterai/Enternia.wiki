@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) **Alternia Crystal** is a common <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) **Alternia Crystal** is a common <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|objects#breakables ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Found in esetera depths and in [[ hevika ]], this blueish crystal deposit is highly ionized. [[ Alta ]]-scan for more.  
+Found in esetera depths and in [[ hevika|hevika ]], this blueish crystal deposit is highly ionized. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: A crystal full of alternia energy. So powerful! I can break it to get some fully-charged alternia shards.
+- [[ Alta|Alta ]]: A crystal full of alternia energy. So powerful! I can break it to get some fully-charged alternia shards.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
 - [Avian](https://starbounder.org/Avian): A bunch of shiny crystals.
 - [Floran](https://starbounder.org/Floran): Shiny, pointy rocksss.

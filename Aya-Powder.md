@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) **Aya Powder** is a common [[ cooking ingredient|Items#cooking-ingredients ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) **Aya Powder** is a common [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some finely grinded dehydrated ayas.  
 
@@ -21,14 +21,14 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Boiled Ayas|Boiled-Ayas ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Empty Datamass|Empty-Datamass ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ Welcome to Alterash!|Welcome-To-Alterash! ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|Cen-Referencing-Guide ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Drones & Droids|Tech-Docs-Drones-&-Droids ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs: Energy|Tech-Docs-Energy ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Energy Mines|Energy-Mines ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Scout Set|Tech-Docs-Scout-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs: Security Set|Tech-Docs-Security-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]]
 
 ### Loot
 

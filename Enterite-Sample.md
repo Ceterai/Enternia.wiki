@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) **Enterite Sample** is a legendary [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) **Enterite Sample** is a legendary [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems pretty. Pretty suspicious.  
 
 Race descriptions:
 
-- [[ Alta ]]: A big enterite sample! This stuff can be dangerous in this quantity.
+- [[ Alta|Alta ]]: A big enterite sample! This stuff can be dangerous in this quantity.
 - [Apex](https://starbounder.org/Apex): A fascinating rock formation! Seems like a great place to rest nearby...
 - [Avian](https://starbounder.org/Avian): Pretty!.. Yaaaaawn... Huh?
 - [Floran](https://starbounder.org/Floran): Sssparkly stone. Floran wants to sssleep.

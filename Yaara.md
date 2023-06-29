@@ -8,12 +8,12 @@ Yaara plants, like many other plants, are most afraid of [[ warped ]] growth.
 
 Most yaara growth drops ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root ]] when destroyed.
 
-##### Yaara Heart
+#### Yaara Heart
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart ]] is a giant flower that can be found near the center of yaara. These are the places of concentration of its energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]].  
-When broken, yaara hearts drop ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[Ceternia Core]].
+When broken, yaara hearts drop ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core ]].
 
-##### Yaara Keepers
+#### Yaara Keepers
 
 Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara Keepers|Factions#Other ]] - [plant-like humanoid creatures](https://starbounder.org/Floran) that guard yaara plants from hostile forms of life.
 
@@ -25,19 +25,19 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 ### [[ Plants ]]
 
-##### Trees & Roots
+#### Trees & Roots
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/icon.png" width="16" height="16"/> [[ Yaara Node ]]
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Vines ]]
 
-##### Bushes & Grass
+#### Bushes & Grass
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png" width="16" height="16"/> [[ Yaara Bush ]]
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_yaara/2.png" width="16" height="16"/> [[ Yaara Dangling Thorns ]]
 
 ### [[ Objects ]]
 
-##### Natural
+#### Natural
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[Yaara Bulb]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Prime Roots]]
@@ -46,7 +46,7 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Snaky Roots]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[Yaara Heart]]
 
-##### Decorative
+#### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) [[Yaara Bed]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) [[Yaara Cabinet]]
@@ -60,19 +60,19 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 ### [[ Items ]]
 
-##### Materials
+#### Materials
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[Yaara Root]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[Ceternia Core]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core ]]
 
-##### Food
+#### [[ Food ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[Yaara Eye]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye ]]
 
-##### Augments & Collars
+#### Augments & Collars
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[Yaara Collar]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar ]]
 
-##### Loot
+#### Loot
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[Yaara Loot]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate ]]

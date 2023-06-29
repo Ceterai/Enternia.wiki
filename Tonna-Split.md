@@ -1,20 +1,20 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) **Tonna Split** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) **Tonna Split** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. An exquisite arrangement that tickles your visual, smelling and tasting receptors!  
+Nia [[ alta|Alta ]] cuisine. An exquisite arrangement that tickles your visual, smelling and tasting receptors!  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_tonna_split_extra.png) **Tonna Split Extra** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_tonna_split_extra.png) **Tonna Split Extra** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. A tonna split with extra toppings! Doudble the sweetness, double the effect.  
+Nia [[ alta|Alta ]] cuisine. A tonna split with extra toppings! Doudble the sweetness, double the effect.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_tonna_split_mega.png) **Tonna Split Mega** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_tonna_split_mega.png) **Tonna Split Mega** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. Perhaps this is the most topping one can fit on a single dish. This tonna split will taste like no other.  
+Nia [[ alta|Alta ]] cuisine. Perhaps this is the most topping one can fit on a single dish. This tonna split will taste like no other.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) **Split Surprize ★** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) **Split Surprize ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *910* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta ]] cuisine. You can't quite catch the taste, but it's certainly amazing. Seems as you can't get enough of this!  
+Nia [[ alta|Alta ]] cuisine. You can't quite catch the taste, but it's certainly amazing. Seems as you can't get enough of this!  
 
 ### Crafting
 

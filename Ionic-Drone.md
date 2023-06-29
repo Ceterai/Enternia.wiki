@@ -1,4 +1,4 @@
- **Ionic Drone** is a [[ robotic monster|Monsters#robotic-monsters ]].  
+ **Ionic Drone** is a [[ robotic monster|monsters ]].  
 Tier 3.5 Drone.
 An advanced armored drone filled with enternia energy. Has ranged attacks and spreads ionized clouds.  
 

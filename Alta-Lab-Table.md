@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png) **Alta Lab Table** is an uncommon [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png) **Alta Lab Table** is an uncommon [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An easy-to-clean bion table with plenty of space both on and under it. Perfect for experiments!  
 
 Race descriptions:
 
-- [[ Alta ]]: A spacey bion table, can often be found in alta labs. It's pretty strong.
+- [[ Alta|Alta ]]: A spacey bion table, can often be found in alta labs. It's pretty strong.
 - [Apex](https://starbounder.org/Apex): A one-legged table with hanging down crystals.
 - [Avian](https://starbounder.org/Avian): How is this table even standing?
 - [Floran](https://starbounder.org/Floran): Thisss table hass only one leg at its ssside. Floran confused.

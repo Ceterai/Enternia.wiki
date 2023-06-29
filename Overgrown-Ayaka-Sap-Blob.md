@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) **Overgrown Ayaka Sap Blob** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) **Overgrown Ayaka Sap Blob** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A big glob of dripping sap, trapped in some growing roots.  
 
 Race descriptions:
 
-- [[ Alta ]]: All this ionic sap has collected from those ayaka roots around it.
+- [[ Alta|Alta ]]: All this ionic sap has collected from those ayaka roots around it.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
 - [Avian](https://starbounder.org/Avian): A disgusting resin ball.
 - [Floran](https://starbounder.org/Floran): Floran wants to eat thisss tassty smelling ssssap.

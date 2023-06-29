@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) **Calin Lamp** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) **Calin Lamp** is a common [[ light|objects#lights ]].  
 Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing calin lamp. The mix of lights and shadows reminds of water light reflection.  
 
 Race descriptions:
 
-- [[ Alta ]]: A supercharged calin used as a lamp. These do crystals have a broad use after all.
+- [[ Alta|Alta ]]: A supercharged calin used as a lamp. These do crystals have a broad use after all.
 - [Apex](https://starbounder.org/Apex): A lamp made from a blue crystal.
 - [Avian](https://starbounder.org/Avian): A cute small crystal light.
 - [Floran](https://starbounder.org/Floran): It's a blue torch!

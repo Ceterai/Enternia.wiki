@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) **Alta Constructor** is an uncommon [[ crafting object|Objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) **Alta Constructor** is an uncommon [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-For [[ alta ]] decorations, furniture, traps and natural objects. [[ alta ]]-scan objects crafted here to know more about them!  
+For [[ alta|Alta ]] decorations, furniture, traps and natural objects. [[ alta|Alta ]]-scan objects crafted here to know more about them!  
 
 Race descriptions:
 

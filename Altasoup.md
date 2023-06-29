@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) **Altasoup** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) **Altasoup** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta ]] cuisine. The best combination of boiled ayas, fresh gils and cooked tsays. It's filling and will keep for a long time.  
+Runeva [[ alta|Alta ]] cuisine. The best combination of boiled ayas, fresh gils and cooked tsays. It's filling and will keep for a long time.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) **Perfect Altasoup ★** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) **Perfect Altasoup ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *882* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta ]] cuisine. This soup is exceptionally nourishing! Only the best [[ alta ]] restaurants are able to make them taste this good.  
+Runeva [[ alta|Alta ]] cuisine. This soup is exceptionally nourishing! Only the best [[ alta|Alta ]] restaurants are able to make them taste this good.  
 
 ### Crafting
 

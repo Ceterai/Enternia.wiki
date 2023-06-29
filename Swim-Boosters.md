@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/swimboost.png) **Swim Boosters** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/statuses/swimboost.png) **Swim Boosters** is a [[ status effect|status-effects ]].  
 Increases mobility when submerged in a liquid.  
 
 Default duration: `5`

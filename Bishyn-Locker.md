@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) **Bishyn Locker** is an uncommon [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) **Bishyn Locker** is an uncommon [[ storage object|objects#storage-objects ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker with crystal sliding doors.  
 
 Race descriptions:
 
-- [[ Alta ]]: Since the bishyn decor is popular among some alta factions, they often use the style for secure storage spaces.
+- [[ Alta|Alta ]]: Since the bishyn decor is popular among some alta factions, they often use the style for secure storage spaces.
 - [Apex](https://starbounder.org/Apex): A metal locker with crystal doors.
 - [Avian](https://starbounder.org/Avian): A well-made storage in bright colors.
 - [Floran](https://starbounder.org/Floran): Floran scared. Please don't eat Floran.

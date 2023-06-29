@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) **Alta Lab Capsule** is an uncommon [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) **Alta Lab Capsule** is an uncommon [[ breakable|objects#breakables ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly empty bionid capsule.  
 
 Race descriptions:
 
-- [[ Alta ]]: A lab storage capsule. There's always something useful inside.
+- [[ Alta|Alta ]]: A lab storage capsule. There's always something useful inside.
 - [Apex](https://starbounder.org/Apex): This object looks empty, but maybe it contains pixels.
 - [Avian](https://starbounder.org/Avian): Doesn't glow, but might be full of other stuff!
 - [Floran](https://starbounder.org/Floran): Floran wonderssss what's inssside.

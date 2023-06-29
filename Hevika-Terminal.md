@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) **Hevika Terminal** is a common [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) **Hevika Terminal** is a common [[ wired object|objects#wired-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal-powered terminal. Can be used to control stuff.  
 
 Race descriptions:
 
-- [[ Alta ]]: A neatly designed terminal with additional segments for visual elements. Powered by alternia.
+- [[ Alta|Alta ]]: A neatly designed terminal with additional segments for visual elements. Powered by alternia.
 - [Apex](https://starbounder.org/Apex): A terminal on a white reinforced stand.
 - [Avian](https://starbounder.org/Avian): A terminal with holographic interface.
 - [Floran](https://starbounder.org/Floran): Can Floran tear off sssome piecess of the cryssstal??

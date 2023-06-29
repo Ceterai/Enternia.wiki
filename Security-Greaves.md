@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_legwear/icon.png) **Security Greaves** is an uncommon lvl.4 [[ leg armor|Items#leg-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_legwear/icon.png) **Security Greaves** is an uncommon lvl.4 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *350* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A standard protocol armour-plated legwear for [[ alta ]] security units.  
+A standard protocol armour-plated legwear for [[ alta|Alta ]] security units.  
 
 ### Crafting
 

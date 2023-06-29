@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop2/icon.png) **Gheatsyn Dripping Formation** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop2/icon.png) **Gheatsyn Dripping Formation** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Gheatsyn ]] can turn liquid, making it slowly drip from this formation.  
+[[ Gheatsyn|Gheatsyn ]] can turn liquid, making it slowly drip from this formation.  
 
 Race descriptions:
 
-- [[ Alta ]]: Those driplets are gheatsyn bits. Though acidic, it's not enough to cause actual harm.
+- [[ Alta|Alta ]]: Those driplets are gheatsyn bits. Though acidic, it's not enough to cause actual harm.
 
 ### Crafting
 

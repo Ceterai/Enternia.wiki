@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common [[ door|objects#doors ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This door is airtight and made with incredibly strong materials.  
 
 Race descriptions:
 
-- [[ Alta ]]: A regular blast door, used primarily in alta cities.
+- [[ Alta|Alta ]]: A regular blast door, used primarily in alta cities.
 - [Apex](https://starbounder.org/Apex): This door is solid and airtight.
 - [Avian](https://starbounder.org/Avian): A door that opens at a curious angle.
 - [Floran](https://starbounder.org/Floran): This door looks heavy. Floran doesn't want to get sssquished.

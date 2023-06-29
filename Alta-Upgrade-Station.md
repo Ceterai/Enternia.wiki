@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare [[ crafting object|Objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for upgrading technology and resources.  
 
 Race descriptions:
 
-- [[ Alta ]]: This station allows to upgrade equipment using gheatsyn shards.
+- [[ Alta|Alta ]]: This station allows to upgrade equipment using gheatsyn shards.
 - [Apex](https://starbounder.org/Apex): A workbench, presumably for general works with titanium and crystal matters.
 - [Avian](https://starbounder.org/Avian): A crafting bench made of titanium.
 - [Floran](https://starbounder.org/Floran): Floran putsss a crystal in - getsss a shiny out.

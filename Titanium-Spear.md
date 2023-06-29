@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_protospear.png) **Titanium Spear** is an uncommon lvl.4 2-handed [Physical](https://starbounder.org/Damage) [[ spear|Items#spears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_protospear.png) **Titanium Spear** is an uncommon lvl.4 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A spear made for keeping enemies at bay.  
 

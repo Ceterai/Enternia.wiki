@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) **C.T. Alternia Droid Head ★** is a legendary lvl.6 [[ head armor|Items#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) **C.T. Alternia Droid Head ★** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A head of a heavy droid prototype for the C.T. series suit.  
 
@@ -7,7 +7,7 @@ A head of a heavy droid prototype for the C.T. series suit.
 Can be crafted:
 
   - Other Crafting Tables (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) C.T. Alternia Droid Head ★ x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_head/icon.png) [[ EDS Droid Head ★|Eds-Droid-Head-★ ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_head/icon.png) [[ EDS Droid Head ★|EDS-Droid-Head-★ ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
     - `refinedferozium` x*4*
     - <img src="https://starbounder.org/mediawiki/images/2/2e/Upgrade_Module.png" width="16" height="15"/> [Upgrade Module](https://starbounder.org/Upgrade_Module) x*1*

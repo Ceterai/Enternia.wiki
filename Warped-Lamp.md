@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) **Warped Lamp** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) **Warped Lamp** is a common [[ light|objects#lights ]].  
 Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some red vines with glowing bits entangled into a lamp-like form. Are they alive?  
 
 Race descriptions:
 
-- [[ Alta ]]: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
+- [[ Alta|Alta ]]: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
 - [Apex](https://starbounder.org/Apex): A plant with glowing elements.
 - [Avian](https://starbounder.org/Avian): A luminous yucky living bush.
 - [Floran](https://starbounder.org/Floran): Warpy plantss are evil, but plant lightss can't burn Floran. Floran win.

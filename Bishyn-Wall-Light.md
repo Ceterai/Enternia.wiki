@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) **Bishyn Wall Light** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) **Bishyn Wall Light** is a common [[ light|objects#lights ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ bishyn ]] light.  
+A [[ bishyn|bishyn ]] light.  
 
 Race descriptions:
 
-- [[ Alta ]]: An office wall light made out of bishyn crystals. Makes the light cold yet comfortably bright.
+- [[ Alta|Alta ]]: An office wall light made out of bishyn crystals. Makes the light cold yet comfortably bright.
 - [Apex](https://starbounder.org/Apex): A green crystal light for a wall.
 - [Avian](https://starbounder.org/Avian): A cute wall light.
 - [Floran](https://starbounder.org/Floran): A cryssstal torch!!

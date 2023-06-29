@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) **Bionid Ore** is an uncommon lvl.4 [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) **Bionid Ore** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-These biocrystals are a complex combination of cells and crystal molecules called [[ bionid ]]. Can be refined into different bion compounds.  
+These biocrystals are a complex combination of cells and crystal molecules called [[ bionid|bionid ]]. Can be refined into different bion compounds.  
 
 ### Crafting
 

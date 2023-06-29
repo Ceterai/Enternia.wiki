@@ -1,4 +1,4 @@
- **Oogler** is a [[ organic monster|Monsters#organic-monsters ]].  
+ **Oogler** is a [[ organic monster|monsters ]].  
 It appears mystified when encountering new life forms. You can't help but feel watched.  
 
 ### Technical Information

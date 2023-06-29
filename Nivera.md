@@ -7,12 +7,12 @@ It is a poisonous plant, that protects itself with sharp thorns filled with said
 During growth process, nivera tends to slowly change it's stem color from pink to warped red. Just like most warped growth, nivera bushes spread quickly, nesting in mostly dry parts of warped forests.
 These are often home to poisonous arachnids, like **venom arashas** and **ionic arashas**.
 
-##### Archulin
+#### Archulin
 
 In a very rare occurence, when a nivera plant starts to finally blossom, it can grow into a big, beautiful flower. The rare berry-like fruits that can be gathered from it in this state are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_archulin.png) **archulins**.
 They may not be very edible in raw form, but are non-poisonous and can easily be cooked, acquiring sweet, soury taste. Perfect for jam, pie fillings and as cake toppings.
 
-##### Nivera Sentia
+#### Nivera Sentia
 
 A mystical figure also known as the **Queen Of Thorns**. Some say she created nivera from warped yaara roots and was able to find a way to transform it's energy into a more physical, powerful form...
 Current location: *unknown*.
@@ -29,10 +29,10 @@ Current location: *unknown*.
 
 ### [[ Items ]]
 
-##### Materials
+#### Materials
 
 - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison)
 
-##### Food
+#### [[ Food ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_archulin.png) [[ Archulin ]]

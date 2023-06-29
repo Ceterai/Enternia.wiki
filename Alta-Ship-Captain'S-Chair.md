@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) **Alta Ship Captain's Chair** is a legendary [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) **Alta Ship Captain's Chair** is a legendary [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The Captain sits here to fly the ship.  
 
 Race descriptions:
 
-- [[ Alta ]]: This chair has ship navigation interface integrated. I can control the ship from here.
+- [[ Alta|Alta ]]: This chair has ship navigation interface integrated. I can control the ship from here.
 - [Apex](https://starbounder.org/Apex): Ahh... Sweet freedom. I can use the ship's navigator from this chair.
 - [Avian](https://starbounder.org/Avian): The Captain's chair. That's me! I can use the ship's navigator from this chair.
 - [Floran](https://starbounder.org/Floran): Best chair on ship. Floran can sit here to ussse navigator and fly ship!

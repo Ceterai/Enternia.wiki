@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_support_system.png) **Energy Support System** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_support_system.png) **Energy Support System** is a [[ status effect|status-effects ]].  
 Constantly heals you by 1% each second.  
 
 Blocking stat: `emiJam`

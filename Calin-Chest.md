@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) **Calin Chest** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) **Calin Chest** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A dark metal pod chest.  
 
 Race descriptions:
 
-- [[ Alta ]]: The mechanism and looks are similar to regular alta pods, except with encrusted calin crystals.
+- [[ Alta|Alta ]]: The mechanism and looks are similar to regular alta pods, except with encrusted calin crystals.
 - [Apex](https://starbounder.org/Apex): A chest. What's inside? Food? Any valuables?
 - [Avian](https://starbounder.org/Avian): A tough metal chest. It's not empty, is it?
 - [Floran](https://starbounder.org/Floran): Floran found sssome goodss.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Broken Alta Ship FTL Fuel Hatch** is a rare [[ other|Objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Broken Alta Ship FTL Fuel Hatch** is a rare [[ other|objects#others ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A broken FTL fuel hatch for some [[ alta ]] machinery. This won't do!  
+A broken FTL fuel hatch for some [[ alta|Alta ]] machinery. This won't do!  
 
 Race descriptions:
 
-- [[ Alta ]]: A broken piece of acquired tech. Lets you power up the ship using erchius fuel.
+- [[ Alta|Alta ]]: A broken piece of acquired tech. Lets you power up the ship using erchius fuel.
 - [Apex](https://starbounder.org/Apex): Converts fuel into freedom.
 - [Avian](https://starbounder.org/Avian): Let's load it up and take to the stars!
 - [Floran](https://starbounder.org/Floran): Let'ss get going!

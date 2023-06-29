@@ -1,9 +1,9 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) **Gloopy Kodorric Shroom** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) **Gloopy Kodorric Shroom** is a common [[ light|objects#lights ]].  
 A toxic glowing oshroom.  
 
 Race descriptions:
 
-- [[ Alta ]]: Kodorrics are shrooms full on useful biosamples. Great for making different types of medicine.
+- [[ Alta|Alta ]]: Kodorrics are shrooms full on useful biosamples. Great for making different types of medicine.
 - [Apex](https://starbounder.org/Apex): This is a gently lit oshroom.
 - [Avian](https://starbounder.org/Avian): This little oshroom doubles up as a little light.
 - [Floran](https://starbounder.org/Floran): Light looksss like a ssstrange bubble.

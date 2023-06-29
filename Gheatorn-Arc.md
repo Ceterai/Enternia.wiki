@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) **Gheatorn Arc** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) **Gheatorn Arc** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A green glowing rock formation in a shape of an arc. It's a result of a slow [[ gheatsyn ]] crystal growth process. [[ Alta ]]-scan for more.  
+A green glowing rock formation in a shape of an arc. It's a result of a slow [[ gheatsyn|gheatsyn ]] crystal growth process. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: When rocks form gheatsyn on the inside, it continues growing slowly forcing the rock to burst or expand, resulting in gheatorn.
+- [[ Alta|Alta ]]: When rocks form gheatsyn on the inside, it continues growing slowly forcing the rock to burst or expand, resulting in gheatorn.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
 - [Avian](https://starbounder.org/Avian): A glowing stone. It chimes
 - [Floran](https://starbounder.org/Floran): Stone glow, make chime noissse. Floran listen.

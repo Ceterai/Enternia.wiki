@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) **Alta Table** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) **Alta Table** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic table made out of titanium.  
 
 Race descriptions:
 
-- [[ Alta ]]: A simple, yet sturdy table with minimal details. It's easy to clean and will last for a very long time.
+- [[ Alta|Alta ]]: A simple, yet sturdy table with minimal details. It's easy to clean and will last for a very long time.
 - [Apex](https://starbounder.org/Apex): A decent table.
 - [Avian](https://starbounder.org/Avian): A nice table.
 - [Floran](https://starbounder.org/Floran): Floran likess table.

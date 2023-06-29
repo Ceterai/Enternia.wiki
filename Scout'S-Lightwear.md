@@ -1,13 +1,13 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Scout's Lightwear** is an uncommon lvl.3 [[ chest armor|Items#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Scout's Lightwear** is an uncommon lvl.3 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *640* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Regular protective wear of [[ alta ]] scouts on Alterash.  
+Regular protective wear of [[ alta|Alta ]] scouts on Alterash.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Protea's Jacket ★** is a legendary lvl.6 [[ chest armor|Items#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Protea's Jacket ★** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *1190* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 
-This protective jacket is encrusted with [[ stardust ]]. Label on the inner side reads "From Protea <3".  
+This protective jacket is encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Label on the inner side reads "From Protea <3".  
 
 ### Crafting
 

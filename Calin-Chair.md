@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A sleek chair that almost looks like it's levitating. The back and top part are flexible for comfort.  
 
 Race descriptions:
 
-- [[ Alta ]]: You will find chairs like these in clubs and other places dedicated to entertainment and relaxation.
+- [[ Alta|Alta ]]: You will find chairs like these in clubs and other places dedicated to entertainment and relaxation.
 - [Apex](https://starbounder.org/Apex): An enormously stylish chair.
 - [Avian](https://starbounder.org/Avian): A fabulous chair.
 - [Floran](https://starbounder.org/Floran): Floran sssit on a masssive flying chair.

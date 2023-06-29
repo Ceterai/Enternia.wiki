@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) **Alta Energy Source** is an uncommon [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) **Alta Energy Source** is an uncommon [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Some sort of crystal energy extractor. Perhaps an [[ alta ]] could provide more insight.  
+Some sort of crystal energy extractor. Perhaps an [[ alta|Alta ]] could provide more insight.  
 
 Race descriptions:
 
-- [[ Alta ]]: This device generates alternia energy from a crystal. Very useful.
+- [[ Alta|Alta ]]: This device generates alternia energy from a crystal. Very useful.
 - [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
 - [Avian](https://starbounder.org/Avian): What is this for?
 - [Floran](https://starbounder.org/Floran): A big metal triangle. Floran wondersss what's inssside.

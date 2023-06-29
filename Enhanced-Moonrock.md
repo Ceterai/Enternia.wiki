@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) **Enhanced Moonrock** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) **Enhanced Moonrock** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems suspicious.  
 
 Race descriptions:
 
-- [[ Alta ]]: A bunch of moonrock filled with enternia dream gas.
+- [[ Alta|Alta ]]: A bunch of moonrock filled with enternia dream gas.
 - [Apex](https://starbounder.org/Apex): A fascinating rock formation! Seems like a great place to rest nearby...
 - [Avian](https://starbounder.org/Avian): Pretty!.. Yaaaaawn... Huh?
 - [Floran](https://starbounder.org/Floran): Sssparkly stone. Floran wants to sssleep.

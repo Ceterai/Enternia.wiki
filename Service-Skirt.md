@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_skirt/icon.png) **Service Skirt** is a common lvl.1 [[ legwear|Items#legwears ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_skirt/icon.png) **Service Skirt** is a common lvl.1 [[ legwear|clothing#legwears ]].  
 Can be sold for *7* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A bottom issue for [[ alta ]] services who prefer skirts over trousers.  
+A bottom issue for [[ alta|Alta ]] services who prefer skirts over trousers.  
 
 ### Crafting
 

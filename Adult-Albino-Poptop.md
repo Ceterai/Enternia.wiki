@@ -1,4 +1,4 @@
- **Adult Albino Poptop** is a [[ organic monster|Monsters#organic-monsters ]].  
+ **Adult Albino Poptop** is a [[ organic monster|monsters ]].  
 It regenerates its health at rapid rates, and its attacks send its prey to their doom.  
 
 ### Technical Information

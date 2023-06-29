@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceteraugment.png) **Pure Energy Augment** is a rare lvl.6 [[ EPP augment|Items#EPP-augments ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceteraugment.png) **Pure Energy Augment** is a rare lvl.6 [[ EPP augment|enhancement-items#EPP-augments ]].  
 Can be sold for *1960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Boosts direct electric damage by 1.5x.  
 

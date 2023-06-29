@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) **Alta Lab Pod** is a rare [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) **Alta Lab Pod** is a rare [[ storage object|objects#storage-objects ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protected bionid pod with isolated airtight space that can be used for storage.  
 
 Race descriptions:
 
-- [[ Alta ]]: A high-tech containment pod with isolated environment. Used in alta labs for special equipment.
+- [[ Alta|Alta ]]: A high-tech containment pod with isolated environment. Used in alta labs for special equipment.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
 - [Avian](https://starbounder.org/Avian): These chests are built strong, to protect the contents.
 - [Floran](https://starbounder.org/Floran): Let'ss get chesst open! Maybe food insside.

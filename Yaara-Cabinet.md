@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common [[ storage object|Objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common [[ storage object|objects#storage-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The cabinet made of plant fibre stretched between four large vines.  
 
 Race descriptions:
 
-- [[ Alta ]]: This furniture is mainly made by a sentient plant-based species that often live in yaara caves and valleys.
+- [[ Alta|Alta ]]: This furniture is mainly made by a sentient plant-based species that often live in yaara caves and valleys.
 - [Apex](https://starbounder.org/Apex): A big cabinet. Looks like it was made from some plants.
 - [Avian](https://starbounder.org/Avian): This cabinet is supported by four really large vines.
 - [Floran](https://starbounder.org/Floran): Floran knowsss this sstyle. Made by other Floran.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) **Alta Lab Capsule With Yonnur** is a rare [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) **Alta Lab Capsule With Yonnur** is a rare [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bionid capsule containing some luminescent material.  
 
 Race descriptions:
 
-- [[ Alta ]]: A lab capsule filled with glowing juice from bulbs of warped plants. It's called 'Yonnur'.
+- [[ Alta|Alta ]]: A lab capsule filled with glowing juice from bulbs of warped plants. It's called 'Yonnur'.
 - [Apex](https://starbounder.org/Apex): Perhaps this object contains a glowing liquid material.
 - [Avian](https://starbounder.org/Avian): It glows in the dark!
 - [Floran](https://starbounder.org/Floran): Floran wonderssss what's inssside.

@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) **Irradiated Phosphobubble** is a common <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [Fire](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) **Irradiated Phosphobubble** is a common <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A bulb of irradiated [[ phospholion ]].  
+A bulb of irradiated [[ phospholion|phospholion ]].  
 
 Race descriptions:
 
-- [[ Alta ]]: This phospholion deposit collected too much radiation. Better be careful.
+- [[ Alta|Alta ]]: This phospholion deposit collected too much radiation. Better be careful.
 - [Apex](https://starbounder.org/Apex): This seems lie it's about to burst, better be careful.
 - [Avian](https://starbounder.org/Avian): Uh oh! I do not want to step near this.
 - [Floran](https://starbounder.org/Floran): Watch your ssstep!

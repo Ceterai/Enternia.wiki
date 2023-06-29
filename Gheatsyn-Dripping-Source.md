@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop1/icon.png) **Gheatsyn Dripping Source** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop1/icon.png) **Gheatsyn Dripping Source** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Slightly acidic substance is dripping from this place. This is a liquid [[ gheatsyn ]] crystal.  
+Slightly acidic substance is dripping from this place. This is a liquid [[ gheatsyn|gheatsyn ]] crystal.  
 
 Race descriptions:
 
-- [[ Alta ]]: If properly treated, gheatsyn can be used in cooking and is most popular in the calin cuisine.
+- [[ Alta|Alta ]]: If properly treated, gheatsyn can be used in cooking and is most popular in the calin cuisine.
 
 ### Crafting
 

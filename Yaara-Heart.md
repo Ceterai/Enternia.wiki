@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A gigantic flower surrounded by ionized thorns. Looks like it's somehow important.  
 
 Race descriptions:
 
-- [[ Alta ]]: This is one of the hearts of the surrounding yaara. I can gather living yaara root from it.
+- [[ Alta|Alta ]]: This is one of the hearts of the surrounding yaara. I can gather living yaara root from it.
 - [Apex](https://starbounder.org/Apex): A big flower with sharp vines around it. Better not tuch them.
 - [Avian](https://starbounder.org/Avian): This flower is so magnificent!! Better be careful though, those spikes are sharp.
 - [Floran](https://starbounder.org/Floran): Thisss big flower isss the heart of this place. Connected to everything. Floran show ressspect.

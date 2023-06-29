@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Warped Cocktail** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Warped Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. Despite its name and looks, this drink isn't actually made out of poisonous warped roots. Duh.  
+Calin [[ alta|Alta ]] cuisine. Despite its name and looks, this drink isn't actually made out of poisonous warped roots. Duh.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Glowarp ★** is a legendary lvl.6 [[ drink|Items#drinks ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Glowarp ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta ]] cuisine. An extra-warpy drink that will warp your perception of drinks as a concept.  
+Calin [[ alta|Alta ]] cuisine. An extra-warpy drink that will warp your perception of drinks as a concept.  
 
 ### Crafting
 

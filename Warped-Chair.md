@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) **Warped Chair** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) **Warped Chair** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chair made from spiked nivera vines with a seat made from purple warped vein matter.  
 
 Race descriptions:
 
-- [[ Alta ]]: Usually nivera spikes are sharp and filled with poison, but not this time I guess.
+- [[ Alta|Alta ]]: Usually nivera spikes are sharp and filled with poison, but not this time I guess.
 - [Apex](https://starbounder.org/Apex): A chair made of vines. With spikes. Do you still want to sit?
 - [Avian](https://starbounder.org/Avian): This chair looks like it's not from this world.
 - [Floran](https://starbounder.org/Floran): Evil chair made from warpy plantsss. Floran should beware.

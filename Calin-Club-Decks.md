@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) **Calin Club Decks** is an uncommon [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) **Calin Club Decks** is an uncommon [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A clubdecks for a party.  
 
 Race descriptions:
 
-- [[ Alta ]]: Not surprizing to see a club deck made in the calin style, keeping a crystal decor theme.
+- [[ Alta|Alta ]]: Not surprizing to see a club deck made in the calin style, keeping a crystal decor theme.
 - [Apex](https://starbounder.org/Apex): Not my music style, but it's not bad.
 - [Avian](https://starbounder.org/Avian): Who ever wants to listen to these horrible sounds?
 - [Floran](https://starbounder.org/Floran): Floran hipss move on their own!

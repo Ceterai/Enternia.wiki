@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) **Gheatsyn Tank** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) **Gheatsyn Tank** is a common [[ light|objects#lights ]].  
 Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ gheatsyn ]] tank.  
+A [[ gheatsyn|gheatsyn ]] tank.  
 
 Race descriptions:
 
-- [[ Alta ]]: Gheatsyn crystals can liquify or crystallize when charged depending on the charge polarity. The one in this tank does the former.
+- [[ Alta|Alta ]]: Gheatsyn crystals can liquify or crystallize when charged depending on the charge polarity. The one in this tank does the former.
 - [Apex](https://starbounder.org/Apex): A capsule filled with gheatsyn.
 - [Avian](https://starbounder.org/Avian): This tank can provide soft green light.
 - [Floran](https://starbounder.org/Floran): Floran plug in thingsss. A green light glowsss.

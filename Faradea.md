@@ -9,7 +9,7 @@ The main enemy of faradea mercs, aside from [[ kaiters|Kaiter ]], is [[ EDS ]]. 
 
 The relationship towards any other altas is mostly neutral - it always depends on each individual group and the job.
 
-##### Legends
+#### Legends
 
 Some of the most prominent and powerful faradea mercs call themselves Legends - these profound altas are often leaders of top-rank squads, or unbeatable loners respected by all faradea mercs.
 As expected, Legends are often **well-equipped** and can pose a **significant threat**.
@@ -21,32 +21,32 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 
 ### Technology
 
-##### Weapons
+#### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus_2.png) [[ Faradeus Prime ★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ Scavenger ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus_2.png) [[ Faradeus Prime ★|Faradeus ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★ ]]
 
-##### Throwable
+#### Throwable
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ]]
 
-##### Armor
+#### Armor
 
 - Scavenger Set
 - Merc Set
 - Faradea Set
 
-##### Clothing
+#### Clothing
 
 - Faradea Bandana
 - Faradea Facewrap
 
-##### Mechs
+#### Mechs
 
 - FSH 'Marauder'
 
-##### Objects
+#### Objects
 
 - Faradea Tent
 - Faradea Canopy
@@ -57,6 +57,6 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 - Faradea Trap
 - Faradea Pod
 
-##### Other
+#### Other
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate ]]

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_potential.png) **Asirai's Potential** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_potential.png) **Asirai's Potential** is a [[ status effect|status-effects ]].  
 Damages nearby enemies with electricity and gives you 20% electric resistance.  
 
 Default duration: `12.0`

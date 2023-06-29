@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) **Ghearun M1 Helm** is a legendary lvl.6 [[ head armor|Items#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) **Ghearun M1 Helm** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A full helmet with additional visors. Ghearun suits are often worn by certain [[ alta ]] research groups. Runs on [[ gheatsyn ]].  
+A full helmet with additional visors. Ghearun suits are often worn by certain [[ alta|Alta ]] research groups. Runs on [[ gheatsyn|gheatsyn ]].  
 
 ### Crafting
 

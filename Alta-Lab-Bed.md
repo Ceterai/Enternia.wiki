@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) **Alta Lab Bed** is an uncommon [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) **Alta Lab Bed** is an uncommon [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced bed with a life support system.  
 
 Race descriptions:
 
-- [[ Alta ]]: These beds are good for ensuring one's safety. They are also very comfortable.
+- [[ Alta|Alta ]]: These beds are good for ensuring one's safety. They are also very comfortable.
 - [Apex](https://starbounder.org/Apex): The most comfortable bed in the universe.
 - [Avian](https://starbounder.org/Avian): Once you lie here, you won't want to get up.
 - [Floran](https://starbounder.org/Floran): Floran sssink into bed, forget about ssstabbing for just a moment.

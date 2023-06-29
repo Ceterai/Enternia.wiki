@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png) **EDS Retainer** is a rare [[ other|Objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png) **EDS Retainer** is a rare [[ other|objects#others ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
 
 Race descriptions:
 
-- [[ Alta ]]: ... Blocked. No cell, too.
+- [[ Alta|Alta ]]: ... Blocked. No cell, too.
 - [Apex](https://starbounder.org/Apex): Unknown technology. Better be careful with it.
 - [Avian](https://starbounder.org/Avian): What's this? Looks like a door!
 - [Floran](https://starbounder.org/Floran): Floran found treasure! Or not...

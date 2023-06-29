@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon [[ wired object|Objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly sentient plant-based contraption that detects movement in big area and can be wired.  
 
 Race descriptions:
 
-- [[ Alta ]]: This watcher is supposedly semi-sentient. Yaara Keepers often use it as a defence mechanism.
+- [[ Alta|Alta ]]: This watcher is supposedly semi-sentient. Yaara Keepers often use it as a defence mechanism.
 - [Apex](https://starbounder.org/Apex): Be on alert, this thing is watching our movements.
 - [Avian](https://starbounder.org/Avian): A scary looking eye.
 - [Floran](https://starbounder.org/Floran): Ssscanning eyes on the wall sssee the enemy coming. No electrogirl will passss!

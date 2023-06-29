@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) **Warped Door** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) **Warped Door** is a common [[ door|objects#doors ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vine door that slightly glows in the dark. The bulb in the middle seems to be its own plant.  
 
 Race descriptions:
 
-- [[ Alta ]]: A warped door with a small gloworb. All those tiny little blue dots are settled warped flies.
+- [[ Alta|Alta ]]: A warped door with a small gloworb. All those tiny little blue dots are settled warped flies.
 - [Apex](https://starbounder.org/Apex): A dreadful living door.
 - [Avian](https://starbounder.org/Avian): Ew, it's disgusting. Don't touch it.
 - [Floran](https://starbounder.org/Floran): Evil warpy door. Floran ssstab it open.

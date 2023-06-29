@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/monitor/icon.png) **Alta Monitor** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/monitor/icon.png) **Alta Monitor** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A wall mounted titanium monitor. Doesn't really show anything. May need configuring first.  
 
 Race descriptions:
 
-- [[ Alta ]]: This monitor only accepts encrypted alta signals and should be configured, but I don't have access.
+- [[ Alta|Alta ]]: This monitor only accepts encrypted alta signals and should be configured, but I don't have access.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
 - [Avian](https://starbounder.org/Avian): This monitor sure is broken.
 - [Floran](https://starbounder.org/Floran): Iss thisss thing broken? Can Floran sssmash it?

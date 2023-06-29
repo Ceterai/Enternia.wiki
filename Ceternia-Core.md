@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) **Ceternia Core** is a rare lvl.5 [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) **Ceternia Core** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A powerful essence of living matter, full of [[ ceternia ]]. ...Somehow it feels important.  
+A powerful essence of living matter, full of [[ ceternia|ceternia ]]. ...Somehow it feels important.  
 
 ### Crafting
 

@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) **Metrocop Set** is an uncommon lvl.3 1-handed [[ equipment set|Items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) **Metrocop Set** is an uncommon lvl.3 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta ]] metrocop, including a lore codex of this set.
+Contains full equipment set of an [[ alta|Alta ]] metrocop, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
 
 ### Crafting
@@ -18,7 +18,7 @@ Contains following **treasure** loot:
 
 - for level **1+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ Omniblue Visor|Omniblue-Visor ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Scout's Lightwear|Scout'S-Lightwear ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]] x*1* (weight: always present)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]] x*1* (weight: always present)
 
 Can be found as loot in:

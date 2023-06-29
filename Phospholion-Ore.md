@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) **Phospholion Ore** is an uncommon lvl.4 [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) **Phospholion Ore** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Phospholion ]] is a sturdy metallic material that turns into a sufficient energy source in reaction to radiation.  
+[[ Phospholion|Phospholion ]] is a sturdy metallic material that turns into a sufficient energy source in reaction to radiation.  
 
 ### Crafting
 

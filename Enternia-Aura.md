@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Enternia Aura** is a [[ status effect|Status-Effects#status-effects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) **Enternia Aura** is a [[ status effect|status-effects ]].  
   
 
 Blocking stat: `enterniaStatusImmunity`

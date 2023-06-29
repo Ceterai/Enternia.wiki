@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) **Accumulator Collar** is a legendary lvl.6 [[ pet collar|Items#pet-collars ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) **Accumulator Collar** is a legendary lvl.6 [[ pet collar|enhancement-items#pet-collars ]].  
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A collar that makes your pet immune to electric effects and repell enemies with energy waves when attacked. Made from [[ gheatsyn ]].  
+A collar that makes your pet immune to electric effects and repell enemies with energy waves when attacked. Made from [[ gheatsyn|gheatsyn ]].  
 
 ### Crafting
 

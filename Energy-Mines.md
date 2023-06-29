@@ -1,11 +1,11 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) **Energy Mines** is a common [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) **Energy Mines** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Mining facility description.  
 
 Contains following information:  
 ```
 The energy mine is a separate part of object 17, going 20 levels underground. It produces energy mixtures and an alien material - phospholion.
-The mine is divided into three parts: Warehouse, Energy Mine and Phospholion Mine.
+The mine is divided into three parts Warehouse, Energy Mine and Phospholion Mine.
 The phospholion mine is divided into 16 levels, the 16th level is not used and is considered abandoned.
 
 Phospholion is a gray shiny material, often found in a solid state of aggregation. Obtained by smelting phospholion ore found in form of natural deposits.

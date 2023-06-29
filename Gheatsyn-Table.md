@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_table/icon.png) **Gheatsyn Table** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_table/icon.png) **Gheatsyn Table** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ gheatsyn ]] crystal table.  
+A [[ gheatsyn|gheatsyn ]] crystal table.  
 
 Race descriptions:
 
-- [[ Alta ]]: A metal table with gheatsyn crystals as a stand.
+- [[ Alta|Alta ]]: A metal table with gheatsyn crystals as a stand.
 - [Apex](https://starbounder.org/Apex): A table made from gheatsyn crystal.
 - [Avian](https://starbounder.org/Avian): A wide plain crystal table.
 - [Floran](https://starbounder.org/Floran): Floran want to eat some snacksss.

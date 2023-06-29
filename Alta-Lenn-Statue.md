@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) **Alta Lenn Statue** is a legendary [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) **Alta Lenn Statue** is a legendary [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *1280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic statue on a titanium platform. The label simply reads 'Lenn'.  
 
 Race descriptions:
 
-- [[ Alta ]]: A statue dedicated to Lenn, one of the Time Drifters, who desided to help.
+- [[ Alta|Alta ]]: A statue dedicated to Lenn, one of the Time Drifters, who desided to help.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
 - [Avian](https://starbounder.org/Avian): This monitor sure is broken.
 - [Floran](https://starbounder.org/Floran): Iss thisss thing broken? Can Floran sssmash it?

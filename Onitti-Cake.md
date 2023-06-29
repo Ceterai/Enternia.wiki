@@ -1,12 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Onitti Cake** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Onitti Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *756* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta ]] cuisine. A delicious layered cake with yaara flower topping. There's a rare chance you'll get ceternia core out of it.  
+Yava [[ alta|Alta ]] cuisine. A delicious layered cake with yaara flower topping. There's a rare chance you'll get ceternia core out of it.  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Elin's Love ★** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Elin's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1036* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta ]] cuisine. Multiple layers of pure love and care for all [[ alta ]]s in existance. It melts your heart with essence of love.  
+Yava [[ alta|Alta ]] cuisine. Multiple layers of pure love and care for all [[ alta|Alta ]]s in existance. It melts your heart with essence of love.  
 
 ### Crafting
 

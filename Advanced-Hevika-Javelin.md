@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) **Advanced Hevika Javelin** is a legendary [[ throwable item|Items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) **Advanced Hevika Javelin** is a legendary [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An improved and reinforced hevika javelin full of freed alternia and enternia energy. Commonly used by [[ alta ]] dreamers for hunting.  
+An improved and reinforced hevika javelin full of freed alternia and enternia energy. Commonly used by [[ alta|Alta ]] dreamers for hunting.  
 
 ### Crafting
 

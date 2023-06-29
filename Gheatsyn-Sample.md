@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) **Gheatsyn Sample** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) **Gheatsyn Sample** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ gheatsyn ]] crystal.  
+A [[ gheatsyn|gheatsyn ]] crystal.  
 
 Race descriptions:
 
-- [[ Alta ]]: A fine sample, useful for experiments and as an artsy display. The sample is charged so it doesn't turn into a liquid.
+- [[ Alta|Alta ]]: A fine sample, useful for experiments and as an artsy display. The sample is charged so it doesn't turn into a liquid.
 - [Apex](https://starbounder.org/Apex): A really massive gheatsyn crystal sample.
 - [Avian](https://starbounder.org/Avian): A beautiful green crystal.
 - [Floran](https://starbounder.org/Floran): Floran can take thisss big cute thing home.

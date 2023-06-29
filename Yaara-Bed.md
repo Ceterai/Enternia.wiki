@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common [[ furniture object|Objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bedroll covered with a blanket and some growth. The small light over the head shines dimly.  
 
 Race descriptions:
 
-- [[ Alta ]]: A pretty overgrown yaara bed mat with a cute night light for bed readers. Not an elin flower, but still cozy.
+- [[ Alta|Alta ]]: A pretty overgrown yaara bed mat with a cute night light for bed readers. Not an elin flower, but still cozy.
 - [Apex](https://starbounder.org/Apex): A soft plant bed.
 - [Avian](https://starbounder.org/Avian): This bed even has cute night light right above your head.
 - [Floran](https://starbounder.org/Floran): Yaara bed made by Yaara Floran. Floran feelss at home.

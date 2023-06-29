@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) **Gheatsyn Crystal** is a common [[ breakable|Objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) **Gheatsyn Crystal** is a common [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A smashable [[ gheatsyn ]] crystal. Can be used for cooking, crafting furniture and useful items. [[ Alta ]]-scan for more.  
+A smashable [[ gheatsyn|gheatsyn ]] crystal. Can be used for cooking, crafting furniture and useful items. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
-- [[ Alta ]]: A refined gheatsyn crystal. They can be used in a variety of fields, from cooking to crafting, popular for its unique specs.
+- [[ Alta|Alta ]]: A refined gheatsyn crystal. They can be used in a variety of fields, from cooking to crafting, popular for its unique specs.
 - [Apex](https://starbounder.org/Apex): I must smash this crystal!
 - [Avian](https://starbounder.org/Avian): Smashing this crystal will be satisfying.
 - [Floran](https://starbounder.org/Floran): Sssmashy shiny!
@@ -33,7 +33,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/icon.png) [[ Gheatsyn Gateway|Gheatsyn-Gateway ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) [[ Gheatsyn Hatch|Gheatsyn-Hatch ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_light/icon.png) [[ Gheatsyn Light|Gheatsyn-Light ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) [[ Gheatsyn Fridge|Gheatsyn-Fridge ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) [[ Gheatsyn Minifridge|Gheatsyn-Minifridge ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) [[ Gheatsyn Platform|Gheatsyn-Platform ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_shelf/icon.png) [[ Gheatsyn Shelf|Gheatsyn-Shelf ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) [[ Gheatsyn Tank|Gheatsyn-Tank ]]
@@ -45,7 +45,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[ Ghearun M1 Greaves|Ghearun-M1-Greaves ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun M1 Set|Ghearun-M1-Set ]]
-  - [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]
 
 ### Loot

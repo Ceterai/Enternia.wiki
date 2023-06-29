@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) **Stardust Crystal** is a rare [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) **Stardust Crystal** is a rare [[ light|objects#lights ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Pure crystallized [[ stardust ]]. Can be used as light/energy source or destroyed to extract the stardust.  
+Pure crystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be used as light/energy source or destroyed to extract the stardust.  
 
 Race descriptions:
 
-- [[ Alta ]]: If only I could find a way to extract stardust from this...
+- [[ Alta|Alta ]]: If only I could find a way to extract stardust from this...
 - [Apex](https://starbounder.org/Apex): A well-made light source.
 - [Avian](https://starbounder.org/Avian): This crystal is not Avian, but it shines in a similar fashion to their lamps.
 - [Floran](https://starbounder.org/Floran): Crystal light sssafe for Floran.

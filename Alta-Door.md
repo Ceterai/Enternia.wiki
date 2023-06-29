@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) **Alta Door** is a common [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) **Alta Door** is a common [[ door|objects#doors ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium door with crystals instead of glass.  
 
 Race descriptions:
 
-- [[ Alta ]]: A basic see-through door to cancel out all the noises on the other side!
+- [[ Alta|Alta ]]: A basic see-through door to cancel out all the noises on the other side!
 - [Apex](https://starbounder.org/Apex): This door is rather secure.
 - [Avian](https://starbounder.org/Avian): Very sturdy for a basic door.
 - [Floran](https://starbounder.org/Floran): Floran hide behind door. Jump out. Ssstab!

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starmatter.png) **Starmatter Tissue** is a legendary [[ crafting material|Items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starmatter.png) **Starmatter Tissue** is a legendary [[ crafting material|generic-items#crafting-materials ]].  
 Fabric of dreams.  
 
 ### Crafting

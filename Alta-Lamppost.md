@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) **Alta Lamppost** is a common [[ light|Objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) **Alta Lamppost** is a common [[ light|objects#lights ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A standard alterash civilian lamppost.  
 
 Race descriptions:
 
-- [[ Alta ]]: Ah, this crystal-blue light makes me feel like home and fills with determination.
+- [[ Alta|Alta ]]: Ah, this crystal-blue light makes me feel like home and fills with determination.
 - [Apex](https://starbounder.org/Apex): Tall and thin, provides high area of visibility.
 - [Avian](https://starbounder.org/Avian): Maybe I could make a nest up there...
 - [Floran](https://starbounder.org/Floran): Thisss possst is very tall.

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) **EDS Database** is a rare [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) **EDS Database** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A list of short descriptions of unknown technology. It seems like it's missing some entries. Code on the back reads 'CEN-411'.  
 
@@ -12,7 +12,7 @@ Note, that starting with discovery of stardust energy capabilities and the Enter
 ET0, Alterash Technology Reference - ET0 id relates to all AT ids involved in the development of EDS, including regulation and infrastructure systems.
 ET1, Elerune Defensive Systems - A compound of systems an protocols establishing automated planetary protection, providing safe conditions for any developments and full lockdown in case of emergency.
 ET12, S-Based Energy Generator - Alternative energy source, which extracts energy from enterite, producing great amounts of energy with greater effectiveness than regular C-Based CT's.
-ET14, Enternia Sphere - ET12 RM-1 model, 'Enter-Sphere', providing high-voltage energy distribution. Potentional use in further development for rapid energy discharges. Refs: CT27, CT29, CT32, CT33, CT46. Related CEN: CEN-7 protocol.
+ET14, Enternia Sphere - ET12 RM-1 model, 'Enter-Sphere', providing high-voltage energy distribution. Potentional use in further development for rapid energy discharges. Refs CT27, CT29, CT32, CT33, CT46. Related CEN CEN-7 protocol.
 
 ET19, Enternia Field Emitter - AT2034 of EDS development, atmosphere ionization static field emitter, provides full air ionization in the atmospheric range. Main difference from AT2034 is the integration of ET14 as the energy source that, unlike all previous versions, provides enough power to sustain the system on a planetary level.
 ET20, Enternia Terraforming System - AT2176 RM-2 of EDS development, uses ionized air to create an atmosphere for terraforming purposes. Seems to affect solid matters, which relusts in crystallization of moonstone and stardust. Main difference from AT2176 is the integration of ET14 as the energy source that, unlike all previous versions, provides enough power to sustain the system on a planetary level.
@@ -28,12 +28,12 @@ Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) EDS Database x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Empty Datamass|Empty-Datamass ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|Eds-Armor-Unit ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[ EDS Helmet|Eds-Helmet ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|Eds-Armored-Greaves ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
 
 ### Loot
 
@@ -43,7 +43,7 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

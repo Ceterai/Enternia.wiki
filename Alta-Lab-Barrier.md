@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon [[ door|Objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon [[ door|objects#doors ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It's some sort of electrical barrier. Looks dangerous...  
 
 Race descriptions:
 
-- [[ Alta ]]: Technically you could pass through this barrier... but I wouldn't recommend.
+- [[ Alta|Alta ]]: Technically you could pass through this barrier... but I wouldn't recommend.
 - [Apex](https://starbounder.org/Apex): This current forms a shield to keep things from passing through.
 - [Avian](https://starbounder.org/Avian): A door fashioned from electricity? Remarkable.
 - [Floran](https://starbounder.org/Floran): Door sssizzless, Floran don't like electric doorss.

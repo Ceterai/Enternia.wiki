@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) **Bishyn Sample** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) **Bishyn Sample** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A [[ bishyn ]] sample. The stand is powered by the crystal itself. An exhibit of prosperity.  
+A [[ bishyn|bishyn ]] sample. The stand is powered by the crystal itself. An exhibit of prosperity.  
 
 Race descriptions:
 
-- [[ Alta ]]: Like other cal samples, this one is able to power its own stand. Also, not a natural bishyn shape.
+- [[ Alta|Alta ]]: Like other cal samples, this one is able to power its own stand. Also, not a natural bishyn shape.
 - [Apex](https://starbounder.org/Apex): Yes, it's a sample. Yes, it's poisonous. Yes, I won't touch it. No way I would.
 - [Avian](https://starbounder.org/Avian): A sample of poisonous crystal.
 - [Floran](https://starbounder.org/Floran): Floran won't touch poisonouss thing.

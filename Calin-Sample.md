@@ -1,10 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) **Calin Sample** is a common [[ decorative object|Objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) **Calin Sample** is a common [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal sample. The stand is powered by the crystal itself. An exhibit of entertainment.  
 
 Race descriptions:
 
-- [[ Alta ]]: Despite holding probably the least energy among all types of crystals, it's still enough to power the stand.
+- [[ Alta|Alta ]]: Despite holding probably the least energy among all types of crystals, it's still enough to power the stand.
 - [Apex](https://starbounder.org/Apex): A crystal sample.
 - [Avian](https://starbounder.org/Avian): A splendid crystal sample.
 - [Floran](https://starbounder.org/Floran): Floran wants to ssmash thingsss.

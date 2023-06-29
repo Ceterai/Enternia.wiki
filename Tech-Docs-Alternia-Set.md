@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs: Alternia Set** is a common [[ codex item|Items#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs Alternia Set** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A brief description of tier 6 [[ alta ]] equipment worn by project Ceterai researchers.  
+A brief description of tier 6 [[ alta|Alta ]] equipment worn by project Ceterai researchers.  
 
 Contains following information:  
 ```
@@ -10,7 +10,7 @@ C.T. Alternia Visor - A C.T. series helmet. Has a built-in Omniblue Vision devic
 C.T. Alternia Suit - A high-capacity energy suit with advanced Energy Support System integrated into its front side.
 C.T. Alternia Walkers - Mechanical legwear with additional energy capasitors providing Max Energy Boost.
 
-> Note: be cautious, since effects like Omniblue Vision and Energy Support System can be blocked by EMI attacks.
+> Note be cautious, since effects like Omniblue Vision and Energy Support System can be blocked by EMI attacks.
 ```
 
 ### Loot
@@ -22,7 +22,7 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_alternia_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|Ssr-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 
