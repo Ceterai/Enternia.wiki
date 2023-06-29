@@ -1,14 +1,6 @@
 The mod adds a total of 57 status-effects.
 
-## Navigation
-- [[ Status Effect List|Status-Effects#Status-Effect-List ]]
-  - [[ Status Effects|Status-Effects#Status-Effects ]]
-
-## Status Effect List
-
-There are 57 entries in this category.
-
-### Status Effects
+## Status Effects
 
 The mod adds a total of 57 status effects:
 

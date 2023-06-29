@@ -1,6 +1,55 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is a [[ cave minibiome|Biomes#cave-minibiomes ]].  
-  
+> Main page: [[ Calin ]]
 
-### Technical Information
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is an [[ alterash prime ]] variation of the original [crystalline biome](https://starbounder.org/Crystalline).
 
-In-game ID: `ct_crystalline_prime`  
+## Related Resources
+
+### [[ Biomes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime ]]
+
+### [[ Monsters ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Crystal Poptop ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Rare Crystal Poptop ]]
+
+### [[ Blocks ]]
+
+- <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block)
+
+### [[ Objects ]]
+
+##### Natural
+
+- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 1 ]]
+- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 2 ]]
+- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 3 ]]
+- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystalline Deposit 4 ]]
+- <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed)
+
+##### Decorative
+
+- <img src="https://starbounder.org/mediawiki/images/a/a6/Crystal_Bed.png" width="16" height="10"/> [Crystal Bed](https://starbounder.org/Crystal_Bed)
+- <img src="https://starbounder.org/mediawiki/images/1/10/Crystal_Chair.png" width="10" height="14"/> [Crystal Chair](https://starbounder.org/Crystal_Chair)
+- <img src="https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png" width="14" height="12"/> [Crystal Chest](https://starbounder.org/Crystal_Chest)
+- <img src="https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png" width="9" height="14"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+- <img src="https://starbounder.org/mediawiki/images/4/48/CrystalTable.png" width="16" height="8"/> [Crystal Table](https://starbounder.org/Crystal_Table)
+
+### [[ Items ]]
+
+##### Produce
+
+- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant)
+
+##### Materials
+
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
+
+##### Other
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Cave Keeper ★ ]]
+
+##### Loot
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot ]]

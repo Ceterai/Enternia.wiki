@@ -1,23 +1,13 @@
 The mod adds a total of 44 biomes.
 
-## Navigation
-- [[ Biome List|Biomes#Biome-List ]]
-  - [[ Planetary Biomes|Biomes#Planetary-Biomes ]]
-  - [[ Minibiomes|Biomes#Minibiomes ]]
-  - [[ Cave Minibiomes|Biomes#Cave-Minibiomes ]]
-
-## Biome List
-
-There are 44 entries in this category.
-
-### Planetary Biomes
+## Planetary Biomes
 
 The mod adds a total of 2 planetary biomes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
 
-### Minibiomes
+## Minibiomes
 
 The mod adds a total of 24 minibiomes:
 
@@ -46,7 +36,7 @@ The mod adds a total of 24 minibiomes:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_asteroid_loot.png) [[ Astera|Astera ]]
 
-### Cave Minibiomes
+## Cave Minibiomes
 
 The mod adds a total of 18 cave minibiomes:
 

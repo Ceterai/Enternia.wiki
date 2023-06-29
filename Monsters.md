@@ -1,15 +1,6 @@
 The mod adds a total of 37 monsters.
 
-## Navigation
-- [[ Monster List|Monsters#Monster-List ]]
-  - [[ Organic Monsters|Monsters#Organic-Monsters ]]
-  - [[ Robotic Monsters|Monsters#Robotic-Monsters ]]
-
-## Monster List
-
-There are 37 entries in this category.
-
-### Organic Monsters
+## Organic Monsters
 
 The mod adds a total of 5 organic monsters:
 
@@ -19,7 +10,7 @@ The mod adds a total of 5 organic monsters:
 - [[ Adult Albino Poptop|Adult-Albino-Poptop ]]
 - [[ Oogler|Oogler ]]
 
-### Robotic Monsters
+## Robotic Monsters
 
 The mod adds a total of 32 robotic monsters:
 
