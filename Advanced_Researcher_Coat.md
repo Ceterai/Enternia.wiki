@@ -1,0 +1,20 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_researcher_coat/icon.png) **Advanced Researcher Coat** is a rare [[ chestwear|Items#chestwears ]].
+Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An official A.R.C.O. researcher's coat. Designed by Pelizhar.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_researcher_coat/icon.png) Advanced Researcher Coat x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*24*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta_Tier_1_Loot_Crate ]]
+
+#### Technical Information
+
+In-game ID: `ct_alta_researcher_coat`

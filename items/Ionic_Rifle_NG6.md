@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) **Ionic Rifle NG6** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|Items#assault-rifles ]].
+Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A rifled enternia impulse blaster, mostly used by [[ alta ]] dreamers and heavy units.
+
+#### Primary Ability
+
+**Ionic Blast**: Fires multiple ionic charges on activation.
+Firemodes: burst, semiauto.
+
+#### Alt Ability
+
+**Tactical Ambush**: Full set of tools to be ready.
+Press - change attachments: none, laser, flashlight, stabilizer (x1.25 dmg);
+Hold - launch an Electro-Cloud Nade.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) Ionic Rifle NG6 x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS_Armor_Unit ]] x*2*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR_Pod ]]
+
+#### Technical Information
+
+Tags: `weapon` `ranged` `assaultrifle` `alta` `ionic`
+Level: 6
+In-game ID: `ct_alta_ionic_rifle`

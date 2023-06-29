@@ -1,0 +1,23 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) **Rimar Motsu Soup** is a rare [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An alta cuisine. A tasty mix of various ingredients turned into a favorite alta motsu!
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) **Perfect Rimar Motsu** is a legendary [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An alta cuisine. A perfect mix of various ingredients turned into an exquisite alta motsu!
+
+#### Crafting
+
+Can be crafted:
+
+  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) Rimar Motsu Soup x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn_Shard ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa_Alto_Flower ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto_Spice ]] x*1*
+
+#### Technical Information
+
+In-game ID: `ct_rimar_motsu`

@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) **EDS Containers** is a rare [[ storage object|Objects#storage-objects ]].
+Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An [[ EDS ]] crate containing cargo. What cargo? Who knows.
+
+Race descriptions:
+
+- [[ Alta ]]: Some EDS shipping containers. Probably armor and security tech.
+- [Apex](https://starbounder.org/Apex): A mysterious cargo crate.
+- [Avian](https://starbounder.org/Avian): I wonder what's in here.
+- [Floran](https://starbounder.org/Floran): Floran ship Floran in cargo crate. Leap out. Sssurprise!
+- [Glitch](https://starbounder.org/Glitch): Intrigued. A cargo container - anything could be inside.
+- [Human](https://starbounder.org/Human): Ooh, cargo!
+- [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
+- [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) EDS Containers x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS_Armor_Unit ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*4*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `alta` `eds` `storage` `commerce`
+In-game ID: `ct_eds_containers`

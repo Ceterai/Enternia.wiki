@@ -1,60 +1,35 @@
-Aya (![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png)) is a type of [[food|Food]]; it's also an ingredient in [cooking recipes](https://starbounder.org/Cooking).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) **Aya** is a common lvl.1 [[ food item|Items#food-items ]].
+Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A very juicy, sweet fruit.
 
-A very juicy, sweet fruit, that can be boiled, baked, squished, powdered and even canned. Widely used by altas for all sorts of recipes.
-When turned into powder, can be used to filter energy from certain crystals.
+#### Crafting
 
-Ayas grow on trees and thus don't have seeds as a separate item.
+Can be used to craft:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya_Powder ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) [[ Assorti|Assorti ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya_Ice_Cream ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ Aya Fresh|Aya_Fresh ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked_Aya ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) [[ Fallen Aya|Fallen_Aya ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya_Pile ]]
+  - <img src="https://starbounder.org/mediawiki/images/c/c9/Blue_Dye.png" width="8" height="12"/> [Blue Dye](https://starbounder.org/Blue_Dye)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva_Ball ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.png) [[ Aya Virma|Aya_Virma ]]
 
-## Sources
+#### Loot
 
-### [[Objects]]
+Can be found as loot in:
 
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) [[Fallen Aya]] - has a 20% chance to drop;
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[Aya Pile]] - has a 25% chance to drop x1-2.
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya_Pile ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka_Loot_Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin_Loot_Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) [[ Fallen Aya|Fallen_Aya ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea_Loot_Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa_Loot_Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona_Loot_Crate ]]
 
-### [[Plants]]
+#### Technical Information
 
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/sapling/saplingicon.png) [[Fruitful Ayaka]] - can be gathered with a 60% chance when chopping down a fruitful ayaka.
-
-### [[Loot Tables]]
-
-- <img src="https://starbounder.org/mediawiki/images/0/00/Pod_Chest.png" width="16" height="16"/> [[Alta Tier 1 Pod]] - can be found in chests on alterash planets with a very small chance.
-
-
-## Usage
-
-### [Eating](https://starbounder.org/Hunger)
-
-Can be eaten to replenish health.
-
-### [Rotting](https://starbounder.org/Rotten_Food)
-
-Can be left to ferment to turn into ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[Ionic Ferment]].
-
-### [Crafting](https://starbounder.org/Crafting)
-
-**![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ct_eds_table/icon1.png) [[Alta Crafting Station]]**:
-
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayapowder.png) [[Aya Powder]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[Energy Cell]]
-
-**[Cooking](https://starbounder.org/Cooking)**:
-
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayapowder.png) [[Aya Powder]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayaboiled.png) [[Boiled Ayas]]
-    - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctcannedfood.png) [[Altasoup]]
-    - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctpie.png) [[Aya-Gil Pie]]
-    - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayajam.png) [[Aya Jam]]
-      - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayacandy.png) [[Aya Candy]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/cttsayicecream.png) [[Tsay Ice Cream]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctvelcrojello.png) [[Velcro Jello]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctassorti.png) [[Assorti]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayabaked.png) [[Baked Aya]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayafresh.png) [[Aya Fresh]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctayaicecream.png) [[Aya Ice Cream]]
-
-
-## Technical Information
-
-Item ID: `ctaya`
+Level: 1
+In-game ID: `ctaya`

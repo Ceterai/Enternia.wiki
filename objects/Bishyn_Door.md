@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) **Bishyn Door** is a common [[ door|Objects#doors ]].
+Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A solid [[ bishyn ]] door.
+
+Race descriptions:
+
+- [[ Alta ]]: A good use for the biggest bishyn formations. Sturdy and efficient, and no longer poisonous.
+- [Apex](https://starbounder.org/Apex): A strange looking door.
+- [Avian](https://starbounder.org/Avian): A crystal door.
+- [Floran](https://starbounder.org/Floran): Floran don't want to come through the poison door.
+- [Glitch](https://starbounder.org/Glitch): Puzzled. Was this door created from poisonous materials?
+- [Human](https://starbounder.org/Human): A reliable door.
+- [Hylotl](https://starbounder.org/Hylotl): A trustworthy durable door.
+- [Novakid](https://starbounder.org/Novakid): This door is lookin' really safe.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) Bishyn Door x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `bishyn` `door`
+In-game ID: `ct_bishyn_door`

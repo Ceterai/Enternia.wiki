@@ -1,0 +1,23 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctgiltsaystew.png) **Gil-Tsay Stew** is a rare lvl.5 [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Runeva [[ alta ]] cuisine. Your usual meal from unusual ingredients.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctgiltsaystew.png) **Gharus Stew** is a legendary lvl.6 [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Runeva [[ alta ]] cuisine. This spice-rich stew is exceptionally fulfilling!
+
+#### Crafting
+
+Can be crafted:
+
+  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctgiltsaystew.png) Gil-Tsay Stew x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked_Tsay ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) [[ Gillikada|Gillikada ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus_Spice ]] x*1*
+
+#### Technical Information
+
+Level: 5
+In-game ID: `ctgiltsaystew`

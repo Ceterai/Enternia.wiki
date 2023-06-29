@@ -1,0 +1,43 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is a common [[ light|Objects#lights ]].
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A decorative wall light made out of a crystal. Small sparks shine around it from time to time.
+
+Race descriptions:
+
+- [[ Alta ]]: Actually a very neat peace of technology - autonomous and safe, while comfortably bright!
+
+- [Apex](https://starbounder.org/Apex): This light fills the room with atmosphere of peace.
+
+- [Avian](https://starbounder.org/Avian): A small comfy light source.
+
+- [Floran](https://starbounder.org/Floran): A little wall light.
+
+- [Glitch](https://starbounder.org/Glitch): Impressed. A small light source produces that much of gentle light.
+
+- [Human](https://starbounder.org/Human): A small crystal light.
+
+- [Hylotl](https://starbounder.org/Hylotl): The brightness of this wall light is incredible, considering its size.
+
+- [Novakid](https://starbounder.org/Novakid): This little buddy sure produces a lot of light. Neat!
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) Hevika Light x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia_Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - `wire` x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `hevika` `light`
+In-game ID: `ct_hevika_light`

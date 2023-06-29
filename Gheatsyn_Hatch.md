@@ -1,0 +1,32 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) **Gheatsyn Hatch** is a common [[ door|Objects#doors ]].
+Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A plain [[ gheatsyn ]] vertical doorway.
+
+Race descriptions:
+
+- [[ Alta ]]: A very useful hatch that uses unique gheatsyn abilities as a locking mechanism.
+- [Apex](https://starbounder.org/Apex): A green hatch.
+- [Avian](https://starbounder.org/Avian): An ably crafted hatch.
+- [Floran](https://starbounder.org/Floran): Floran jump in. Floran ssstab!
+- [Glitch](https://starbounder.org/Glitch): Tranquil. An inelaborate hatch.
+- [Human](https://starbounder.org/Human): A simple hatch.
+- [Hylotl](https://starbounder.org/Hylotl): An elegant uncomplicated hatch.
+- [Novakid](https://starbounder.org/Novakid): A smooth lookin' plain hatch.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_hatch/icon.png) Gheatsyn Hatch x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn_Crystal ]] x*4*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `gheatsyn` `door`
+In-game ID: `ct_gheatsyn_hatch`

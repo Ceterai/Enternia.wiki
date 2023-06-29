@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) **Alta Energy Source** is an uncommon [[ wired object|Objects#wired-objects ]].
+Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Some sort of crystal energy extractor. Perhaps an [[ alta ]] could provide more insight.
+
+Race descriptions:
+
+- [[ Alta ]]: This device generates alternia energy from a crystal. Very useful.
+- [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
+- [Avian](https://starbounder.org/Avian): What is this for?
+- [Floran](https://starbounder.org/Floran): A big metal triangle. Floran wondersss what's inssside.
+- [Glitch](https://starbounder.org/Glitch): Cautious. This look misterious.
+- [Human](https://starbounder.org/Human): A metal pyramid.
+- [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
+- [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) Alta Energy Source x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*12*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*2*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta Pyramid|Alta_Pyramid ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/icon.png) [[ Alta Statue|Alta_Statue ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta_Datacenter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta_Upgrade_Station ]]
+
+#### Technical Information
+
+Tags: `alta`
+In-game ID: `ct_alta_energy_source`

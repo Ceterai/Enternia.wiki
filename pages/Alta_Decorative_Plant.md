@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) **Alta Decorative Plant** is a common [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A decorative plant in a big titanium vase.
+
+Race descriptions:
+
+- [[ Alta ]]: Some nice koywa leaves to bring life to any space! The vase is a complicated device that keeps it alive.
+
+- [Apex](https://starbounder.org/Apex): This plant isn't real!
+
+- [Avian](https://starbounder.org/Avian): A fake plant.
+
+- [Floran](https://starbounder.org/Floran): Floran ssstab imposter plant!
+
+- [Glitch](https://starbounder.org/Glitch): Unsure. Is a fake plant better or worse than a real one?
+
+- [Human](https://starbounder.org/Human): Reminds me of waiting rooms.
+
+- [Hylotl](https://starbounder.org/Hylotl): A disgusting fake plastic plant.
+
+- [Novakid](https://starbounder.org/Novakid): A fake plant - nature, without the work.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) Alta Decorative Plant x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*2*
+
+#### Technical Information
+
+Tags: `alta` `alta_city` `alta_garden` `pretty`
+In-game ID: `ct_alta_plant`

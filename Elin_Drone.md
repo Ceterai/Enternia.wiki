@@ -1,0 +1,49 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elin_drone.png) **Elin Drone ★** is an uncommon lvl.4 1-handed [[ throwable item|Items#throwable-items ]].
+Can be sold for *130* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An armored drone with an alarm system that attracts protective units.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elin_drone.png) Elin Drone ★ x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*12*
+
+#### Loot
+
+Contains following **default** loot:
+
+- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- loot pool `ct_alta_tier1` x*1* (weight: always present):
+    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1* (weight: 0.65)
+- loot pool `ct_alta_tier1` x*1* (weight: 0.95):
+    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1* (weight: 0.65)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_security_droid_head/icon.png) [[ Security Droid Head ★|Security_Droid_Head ]] x*1* (weight: 0.05)
+
+Contains following **bow** loot:
+
+- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- loot pool `ct_alta_tier1` x*1* (weight: always present):
+    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1* (weight: 0.65)
+- loot pool `ct_alta_tier1` x*1* (weight: always present):
+    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1* (weight: 0.65)
+- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.95)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_security_droid_back/icon.png) [[ Security Droid Power Module ★|Security_Droid_Power_Module ]] x*1* (weight: 0.05)
+
+#### Technical Information
+
+Tags: `weapon` `ranged` `spawner`
+Level: 4
+Loot table ID(s): `ct_alta_tier2_class1` `ct_alta_tier2_class2`
+In-game ID: `ct_alta_elin_drone`

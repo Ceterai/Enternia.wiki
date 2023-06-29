@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) **EDS Turret** is a rare [[ wired object|Objects#wired-objects ]].
+Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An armored automated security turret. Seems like anyone could become its target.
+
+Race descriptions:
+
+- [[ Alta ]]: An EDS turret. Has some blind spots, but pretty effective in general.
+
+- [Apex](https://starbounder.org/Apex): Always ready to fire.
+
+- [Avian](https://starbounder.org/Avian): I must move like the wind to remain unseen by this turret.
+
+- [Floran](https://starbounder.org/Floran): Such bright lasersss. Don't want to be in their sssights.
+
+- [Glitch](https://starbounder.org/Glitch): Determined. I must not become the target.
+
+- [Human](https://starbounder.org/Human): An automated security gun. Nasty piece of work.
+
+- [Hylotl](https://starbounder.org/Hylotl): A reminder of the extreme lengths the some will go to.
+
+- [Novakid](https://starbounder.org/Novakid): An automated gun has no soul to keep in it check.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) EDS Turret x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS_Armor_Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+
+#### Technical Information
+
+Tags: `alta` `eds` `combat` `electronic`
+In-game ID: `ct_eds_turret`

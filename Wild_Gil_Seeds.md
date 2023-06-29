@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) **Wild Gil Seeds** is a common [[ farmable|Objects#farmables ]].
+Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A natural source of salt, wow.
+
+Race descriptions:
+
+- [[ Alta ]]: A wild gil plant! I should harvest it to get some gils.
+- [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
+- [Avian](https://starbounder.org/Avian): The hardest seeds I've seen.
+- [Floran](https://starbounder.org/Floran): ... Sssssssssssssssssssalt.
+- [Glitch](https://starbounder.org/Glitch): Disappointed. A fruit with salt, what an innovation.
+- [Human](https://starbounder.org/Human): A salty tomato!
+- [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
+- [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
+
+#### Loot
+
+Contains following **harvest** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]] x*1* (weight: 0.89)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil_Seeds ]] x*1* (weight: 0.01)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic_Ferment ]] x*1* (weight: 0.1)
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil_Seeds ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]] x*1* (weight: 1.0)
+
+#### Technical Information
+
+Tags: `alterash` `nature`
+Loot table ID(s): `ctgilHarvest`
+In-game ID: `ct_wild_gil_seed`

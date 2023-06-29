@@ -1,0 +1,55 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) **Phospholiator** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [Fire](https://starbounder.org/Weapons#Elemental_Damage) [[ grenade launcher|Items#grenade-launchers ]].
+Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A [[ phospholion ]] cannon that forms small radioactive projectiles that deal severe fire damage upon contact.
+
+#### Primary Ability
+
+**Phosiblast**: Creates bursts of Phosic Blasts.
+Press - burst with irradiated fireballs;
+Hold - burst with Phosic Blasts.
+
+#### Alt Ability
+
+**Phosic Patronage**: This weapon is packed with nades.
+Press - launch a Sticky Firenade;
+Hold - burst with Fire Mines.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator_2.png) **Phosic Cannon ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [Fire](https://starbounder.org/Weapons#Elemental_Damage) [[ grenade launcher|Items#grenade-launchers ]].
+Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+The [[ phosicore ]]s in this cannon have been enhanced with [[ stardust ]]. Its fire now bursts with energy!
+
+##### Upgraded Primary Ability
+
+**Phosiblast**: Creates bursts of Phosic Blasts.
+Press - burst with irradiated fireballs;
+Hold - burst with Phosic Blasts.
+
+##### Upgraded Alt Ability
+
+**Phosic Patronage**: This weapon is packed with nades.
+Press - launch a Sticky Firenade;
+Hold - burst with Fire Mines.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) Phospholiator x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*2*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR_Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `weapon` `ranged` `grenadelauncher` `cannon` `minelauncher` `phospholion` `radiation` `upgradeableWeapon`
+Level: 5
+In-game ID: `ct_phospholiator`

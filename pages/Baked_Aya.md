@@ -1,0 +1,27 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) **Baked Aya** is a common [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Runeva alta cuisine. Crispy on the outside, filled with hot sweet, slightly sour jam.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) **Aya Mash** is an uncommon [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Runeva alta cuisine. This baked aya was mashed and mixed after cooking, making it into a proper garnish.
+
+#### Crafting
+
+Can be crafted:
+
+  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) Baked Aya x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped_Cocktail ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_yuri_cocktail.png) [[ Yuri Cocktail|Yuri_Cocktail ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) [[ Haruplavu Venetto|Haruplavu_Venetto ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) [[ Special Mimosa|Special_Mimosa ]]
+
+#### Technical Information
+
+In-game ID: `ctayabaked`

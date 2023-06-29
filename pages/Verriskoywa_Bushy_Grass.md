@@ -1,0 +1,52 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) **Verriskoywa Bushy Grass** is a common [[ breakable|Objects#breakables ]].
+Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A patch of tall grass. Be sure to check for critters!
+
+Race descriptions:
+
+- [Apex](https://starbounder.org/Apex): Tall grass. It rustles gently in the breeze.
+
+- [Avian](https://starbounder.org/Avian): Tall, feathery grass.
+
+- [Floran](https://starbounder.org/Floran): Floran hides in grasss, then jumps out to surprise prey! Never failsss.
+
+- [Glitch](https://starbounder.org/Glitch): Stealthy. Floran often disguise themselves in tall grass to hunt their prey.
+
+- [Human](https://starbounder.org/Human): I just want to run barefoot through this grass.
+
+- [Hylotl](https://starbounder.org/Hylotl): Grass swaying in the wind, is there anything more peaceful?
+
+- [Novakid](https://starbounder.org/Novakid): This grass is awful tall, no time for gardenin'.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) Verriskoywa Bushy Grass x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa_Prime_Grass ]] x*1*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa_Prime_Grass ]]
+
+#### Loot
+
+Contains following **drop option 1** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa_Prime_Grass ]] x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 2** loot:
+
+- for level **0+**:
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+#### Technical Information
+
+Tags: `alterash` `nature` `verriskoywa`
+In-game ID: `ct_verriskoywa_grass3`

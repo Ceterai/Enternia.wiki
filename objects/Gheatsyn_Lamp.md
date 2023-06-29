@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_lamp/icon.png) **Gheatsyn Lamp** is a common [[ light|Objects#lights ]].
+Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A green glowing [[ gheatsyn ]] lamp.
+
+Race descriptions:
+
+- [[ Alta ]]: A regular crystal-based lightsource. Gheatsyn here is fully incased, since it liqufies when discharged.
+- [Apex](https://starbounder.org/Apex): A gheatsyn lamp.
+- [Avian](https://starbounder.org/Avian): This lamp emits a green mysterious light.
+- [Floran](https://starbounder.org/Floran): Floran likesss green bright lamp.
+- [Glitch](https://starbounder.org/Glitch): Indifferent. A green crystal lamp.
+- [Human](https://starbounder.org/Human): A green crystal lamp. Time to do some witchcraft!
+- [Hylotl](https://starbounder.org/Hylotl): This green light is so enigmatic and bewitching.
+- [Novakid](https://starbounder.org/Novakid): A brightly shining crystal lamp.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_lamp/icon.png) Gheatsyn Lamp x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn_Crystal ]] x*2*
+    - `wire` x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `gheatsyn` `light`
+In-game ID: `ct_gheatsyn_lamp`

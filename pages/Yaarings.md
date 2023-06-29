@@ -1,0 +1,25 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Yaarings** is a common [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *44* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Yava alta cuisine. Neat crunchy snacks made from throroughly baked yaara eyes.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Hot Yaarings** is an uncommon [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *44* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Yava alta cuisine. These yaarings are fresh from the oven! Quick, eat them while they're still soft on the inside!
+
+#### Crafting
+
+Can be crafted:
+
+  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) Yaarings x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye|Yaara_Eye ]] x*1*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_palopias.png) [[ Palopias|Palopias ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) [[ Yaarizza Slice|Yaarizza_Slice ]]
+
+#### Technical Information
+
+In-game ID: `ct_yaarings`

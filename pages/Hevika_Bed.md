@@ -1,0 +1,41 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is a common [[ furniture object|Objects#furniture-objects ]].
+Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A titanium bedding on a reinforced stand with alternia crystals under the top.
+
+Race descriptions:
+
+- [[ Alta ]]: Beds like this one can often be found in labs and tech clinics. It has life support tech, hence the power source.
+
+- [Apex](https://starbounder.org/Apex): A pretty crystal bed, solid and very comfy.
+
+- [Avian](https://starbounder.org/Avian): This bed looks astonishingly attractive.
+
+- [Floran](https://starbounder.org/Floran): Floran like sharp cryssstal bed.
+
+- [Glitch](https://starbounder.org/Glitch): Calm. This bed is filled with feeling of peace.
+
+- [Human](https://starbounder.org/Human): I think I saw a similar beds when I went to the infirmary.
+
+- [Hylotl](https://starbounder.org/Hylotl): A sturdy, but attractive crystal bed made in soft colors. This harmonic combination gives a feeling of comfort.
+
+- [Novakid](https://starbounder.org/Novakid): Ain't this bed lookin' like it ran away from the hospital?
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) Hevika Bed x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia_Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*10*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `hevika`
+In-game ID: `ct_hevika_bed`

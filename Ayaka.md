@@ -1,9 +1,9 @@
-Ayaka is a family of growth, commonly found in form of [[trees|Plants#Trees]].
-
+**Ayaka** is a family of growth, commonly found in form of [[ trees|Plants#Trees ]].
 
 ## Related Resources
 
-### [[Plants]]
+### [[ Plants ]]
+
 - [[Garden Ayaka]]
 - [[Ayaka Prime]]
 - [[Ayaka Blossom]]
@@ -12,9 +12,11 @@ Ayaka is a family of growth, commonly found in form of [[trees|Plants#Trees]].
 - [[Ayaka Prime Bush]]
 - [[Valley Bush]]
 - [[Ayaka Roots]]
+- [[Great Ayaka Prime]]
 
-### [[Objects]]
+### [[ Objects ]]
 
-### [[Items]]
-- [[Aya]]
-- [[Ayaka Wood]]
+### [[ Items ]]
+
+- [[ Aya ]]
+- [[ Ayaka Wood ]]

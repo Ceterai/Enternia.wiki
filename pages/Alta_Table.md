@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) **Alta Table** is a common [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A simplistic table made out of titanium.
+
+Race descriptions:
+
+- [[ Alta ]]: A simple, yet sturdy table with minimal details. It's easy to clean and will last for a very long time.
+
+- [Apex](https://starbounder.org/Apex): A decent table.
+
+- [Avian](https://starbounder.org/Avian): A nice table.
+
+- [Floran](https://starbounder.org/Floran): Floran likess table.
+
+- [Glitch](https://starbounder.org/Glitch): Indifferent. A table.
+
+- [Human](https://starbounder.org/Human): A table.
+
+- [Hylotl](https://starbounder.org/Hylotl): An unattractive table.
+
+- [Novakid](https://starbounder.org/Novakid): Just a table.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) Alta Table x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*6*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
+
+#### Technical Information
+
+Tags: `alta` `commerce`
+In-game ID: `ct_alta_table`

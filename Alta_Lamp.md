@@ -1,0 +1,34 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) **Alta Lamp** is a common [[ light|Objects#lights ]].
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A small titanium lamp. Could be put on a matching [[ alta ]] table!
+
+Race descriptions:
+
+- [[ Alta ]]: Very useful and lightweight lamp. I can put it on the floor, on a table or a shelf.
+- [Apex](https://starbounder.org/Apex): A lamp made from a blue crystal.
+- [Avian](https://starbounder.org/Avian): A cute small crystal light.
+- [Floran](https://starbounder.org/Floran): It's a blue torch!
+- [Glitch](https://starbounder.org/Glitch): Carefree. I feel secure beneath this lamp.
+- [Human](https://starbounder.org/Human): A little lamp made of blue crystal.
+- [Hylotl](https://starbounder.org/Hylotl): This light gives me a feeling of peace.
+- [Novakid](https://starbounder.org/Novakid): I'm gonna add this to my collection. Always wanted a crystal lamp.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) Alta Lamp x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta_Tier_1_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `alta` `light`
+In-game ID: `ct_alta_lamp`

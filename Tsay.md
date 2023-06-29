@@ -1,43 +1,28 @@
-Tsay (![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png)) is a type of [[food|Food]]; it's also an ingredient in [cooking recipes](https://starbounder.org/Cooking).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) **Tsay** is a common lvl.1 [[ food item|Items#food-items ]].
+Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A very sour, slightly bitter, sometimes sweet fruit. What a mix.
 
-A very sour, slightly bitter, sometimes sweet fruit. What a mix. A well-balanced flavor great for soury products. For example, altas often substitute lemons with tsays in their lemonades and sodas as a more common and thus more affordable alterative.  
-As a unique sideffect, when properly cooked, tsay can acquire a savory, almost meaty taste, making it a great multipurpose ingredient in cooking.
+#### Crafting
 
+Can be used to craft:
 
-## Sources
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) [[ Assorti|Assorti ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay_Ice_Cream ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont_Tea ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked_Tsay ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay_Seed ]]
+  - <img src="https://starbounder.org/mediawiki/images/b/be/Green_Dye.png" width="8" height="12"/> [Green Dye](https://starbounder.org/Green_Dye)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva_Ball ]]
 
-### [[Objects]]
+#### Loot
 
+Can be found as loot in:
 
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/cttsayseedicon.png) [[Tsay Seeds]] - has a 89% chance to drop;
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/cttsayseedicon.png) [[Wild Tsay Seeds]] - has a 89% chance to drop.
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay_Seed ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Wild Tsay Seed|Wild_Tsay_Seed ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara_Loot_Crate ]]
 
-### [[Loot Tables]]
+#### Technical Information
 
-- <img src="https://starbounder.org/mediawiki/images/0/00/Pod_Chest.png" width="16" height="16"/> [[Alta Tier 1 Pod]] - can be found in chests on alterash planets with a very small chance.
-
-
-## Usage
-
-### [Eating](https://starbounder.org/Hunger)
-
-Can be eaten to replenish health.
-
-### [Rotting](https://starbounder.org/Rotten_Food)
-
-Can be left to ferment to turn into ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[Ionic Ferment]].
-
-### [Crafting](https://starbounder.org/Crafting)
-
-**[Cooking](https://starbounder.org/Cooking)**:
-
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctassorti.png) [[Assorti]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/cttsaycooked.png) [[Cooked Tsay]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctcannedfood.png) [[Altasoup]]
-  - ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/ctgiltsaystew.png) [[Gil-Tsay Stew]]
-- ![icon](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/cttsayicecream.png) [[Tsay Ice Cream]]
-
-
-## Technical Information
-
-Item ID: `cttsay`
+Level: 1
+In-game ID: `cttsay`

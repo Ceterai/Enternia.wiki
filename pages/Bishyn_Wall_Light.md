@@ -1,0 +1,43 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) **Bishyn Wall Light** is a common [[ light|Objects#lights ]].
+Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A bishyn light.
+
+Race descriptions:
+
+- [[ Alta ]]: An office wall light made out of bishyn crystals. Makes the light cold yet comfortably bright.
+
+- [Apex](https://starbounder.org/Apex): A green crystal light for a wall.
+
+- [Avian](https://starbounder.org/Avian): A cute wall light.
+
+- [Floran](https://starbounder.org/Floran): A cryssstal torch!!
+
+- [Glitch](https://starbounder.org/Glitch): Cheered up. It's a torch, but you don't need a fire to lit it up.
+
+- [Human](https://starbounder.org/Human): This light will come in handy.
+
+- [Hylotl](https://starbounder.org/Hylotl): It looks like a torch, but more convinient.
+
+- [Novakid](https://starbounder.org/Novakid): Lights up! Lights out!
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) Bishyn Wall Light x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia_Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - `wire` x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `bishyn` `light`
+In-game ID: `ct_bishyn_light`

@@ -35,7 +35,7 @@ This mod adds a total of **10** tree types.
 - [[Unona]]
 - [[Dreaming Sefora]]
 - [[Crystal Sefora]]
-- [[Great Alternia Prime]]
+- [[Great Ayaka Prime]]
 
 ### Roots
 Roots are breakable randomly generated objects that drop items on destruction.  

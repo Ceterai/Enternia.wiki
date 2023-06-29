@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) **Alta Flower Bed** is a common [[ furniture object|Objects#furniture-objects ]].
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A beautiful flower bed. Watch out for bees!
+
+Race descriptions:
+
+- [[ Alta ]]: A well-maintained flower garden with titanium bedding.
+
+- [Apex](https://starbounder.org/Apex): A well-tended flowerbed. One of the few Apex pleasures.
+
+- [Avian](https://starbounder.org/Avian): A sickly-sweet smell wafts in the air.
+
+- [Floran](https://starbounder.org/Floran): Floran once hid in flowers, then jumped out to sssurprise poptop! Poptop not happy.
+
+- [Glitch](https://starbounder.org/Glitch): Admiration. A remarkably well-cultivated flowerbed.
+
+- [Human](https://starbounder.org/Human): A flower bed. Best left to those with green fingers.
+
+- [Hylotl](https://starbounder.org/Hylotl): A rather childish attempt at a floral display.
+
+- [Novakid](https://starbounder.org/Novakid): A flower bed. Maximum quaintness.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) Alta Flower Bed x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa_Alto_Flower ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa_Miko_Flower ]] x*1*
+
+#### Technical Information
+
+Tags: `alta` `alta_city` `alta_garden` `pretty`
+In-game ID: `ct_alta_flower_bed`

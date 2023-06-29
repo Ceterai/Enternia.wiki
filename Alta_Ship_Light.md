@@ -1,0 +1,34 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare [[ light|Objects#lights ]].
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A tiny wall light made with isolating airtight materials. Works perfectly even in outer space.
+
+Race descriptions:
+
+- [[ Alta ]]: A small protected light, often found on alta ships. Despite its size, produces lots of light.
+- [Apex](https://starbounder.org/Apex): It's a wall light.
+- [Avian](https://starbounder.org/Avian): A wall light.
+- [Floran](https://starbounder.org/Floran): Light.
+- [Glitch](https://starbounder.org/Glitch): Indifferent. A light.
+- [Human](https://starbounder.org/Human): It's a light.
+- [Hylotl](https://starbounder.org/Hylotl): A light fixture.
+- [Novakid](https://starbounder.org/Novakid): A tiny light.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) Alta Ship Light x*4*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta_Tier_4_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `alta` `alta_ship` `light`
+In-game ID: `ct_alta_ship_light`

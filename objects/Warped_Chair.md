@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) **Warped Chair** is a common [[ furniture object|Objects#furniture-objects ]].
+Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A chair made from spiked nivera vines with a seat made from purple warped vein matter.
+
+Race descriptions:
+
+- [[ Alta ]]: Usually nivera spikes are sharp and filled with poison, but not this time I guess.
+- [Apex](https://starbounder.org/Apex): A chair made of vines. With spikes. Do you still want to sit?
+- [Avian](https://starbounder.org/Avian): This chair looks like it's not from this world.
+- [Floran](https://starbounder.org/Floran): Evil chair made from warpy plantsss. Floran should beware.
+- [Glitch](https://starbounder.org/Glitch): Indignant. How masochistical do you need to be to even think about sitting here?
+- [Human](https://starbounder.org/Human): Everything about this chair is wrong! Just everything!
+- [Hylotl](https://starbounder.org/Hylotl): This chair has a really interesting swirl around its back. Although everything else about it is terrifying.
+- [Novakid](https://starbounder.org/Novakid): A frightfully lookin' chair with sharp spikes.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) Warped Chair x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped_Hive ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `warped`
+In-game ID: `ct_warped_chair`

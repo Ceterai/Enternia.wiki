@@ -1,0 +1,72 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) **Shiny Phospholion Deposit** is a common [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+This moonrock formation contains some sort of material.
+
+Race descriptions:
+
+- [[ Alta ]]: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
+
+- [Apex](https://starbounder.org/Apex): A deposit of some sort of metallic material.
+
+- [Avian](https://starbounder.org/Avian): There's some kind of metal in it!
+
+- [Floran](https://starbounder.org/Floran): Ssshiny stone. Floran sees metal inside.
+
+- [Glitch](https://starbounder.org/Glitch): Pleased. Ah, a shiny sight!
+
+- [Human](https://starbounder.org/Human): Oh, a rock!
+
+- [Hylotl](https://starbounder.org/Hylotl): Something is inside that rock. Perhaps this is a deposit of some sort.
+
+- [Novakid](https://starbounder.org/Novakid): I can see metal 'n there!
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) Shiny Phospholion Deposit x*1*):
+    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*2*
+
+#### Loot
+
+Contains following **drop option 1** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*2* (weight: 1.0)
+    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 2** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*1* (weight: 1.0)
+    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 3** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*1* (weight: 1.0)
+    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 4** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion_Ore ]] x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+#### Technical Information
+
+Tags: `alterash_prime` `nature` `phospholion`
+In-game ID: `ct_phospholion_deposit2`

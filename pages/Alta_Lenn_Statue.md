@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) **Alta Lenn Statue** is a legendary [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *1280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A holographic statue on a titanium platform. The label simply reads 'Lenn'.
+
+Race descriptions:
+
+- [[ Alta ]]: A statue dedicated to Lenn, one of the Time Drifters, who desided to help.
+
+- [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
+
+- [Avian](https://starbounder.org/Avian): This monitor sure is broken.
+
+- [Floran](https://starbounder.org/Floran): Iss thisss thing broken? Can Floran sssmash it?
+
+- [Glitch](https://starbounder.org/Glitch): Annoyed. This monitor seems to be defective.
+
+- [Human](https://starbounder.org/Human): Seems like its broken.
+
+- [Hylotl](https://starbounder.org/Hylotl): You can't see anything here. This monitor needs to be configured first.
+
+- [Novakid](https://starbounder.org/Novakid): I can't make out anythin' on it. Is it broken?
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) Alta Lenn Statue x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*8*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia_Shard ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*2*
+
+#### Technical Information
+
+Tags: `alta` `alta_city` `alta_capital` `alta_special` `electronic` `pretty` `lenn` `time_drifter`
+In-game ID: `ct_alta_statue_lenn`

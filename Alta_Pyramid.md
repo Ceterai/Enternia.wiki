@@ -1,0 +1,31 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare [[ furniture object|Objects#furniture-objects ]].
+Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A pyramid-like alterash structure.
+
+Race descriptions:
+
+- [[ Alta ]]: A generator. It's usual to see these in parks, powering nearby lights and stuff.
+- [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
+- [Avian](https://starbounder.org/Avian): What is this for?
+- [Floran](https://starbounder.org/Floran): A big metal triangle. Floran wondersss what's inssside.
+- [Glitch](https://starbounder.org/Glitch): Cautious. This look misterious.
+- [Human](https://starbounder.org/Human): A metal pyramid.
+- [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
+- [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) Alta Pyramid x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source|Alta_Energy_Source ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*24*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*24*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation_Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) Alta Pyramid x*1*):
+    - `ct_alterash_pyramid` x*1*
+
+#### Technical Information
+
+Tags: `alta` `alta_city` `electronic`
+In-game ID: `ct_alta_pyramid`

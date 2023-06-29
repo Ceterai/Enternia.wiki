@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) **Alta Lab Amplifier** is a rare [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A complex device on a small stand. What is it for?
+
+Race descriptions:
+
+- [[ Alta ]]: These amplifiers are often parts of huge constructions, like esetera labs, mothership, or even terraformers...
+
+- [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
+
+- [Avian](https://starbounder.org/Avian): A pretty blue crystal.
+
+- [Floran](https://starbounder.org/Floran): Floran can try to sssmash thingss.
+
+- [Glitch](https://starbounder.org/Glitch): Calm. A blue crystal sample.
+
+- [Human](https://starbounder.org/Human): Can I take it? For educational purposes only. I won't sell it. Absolutely.
+
+- [Hylotl](https://starbounder.org/Hylotl): An interesting sample that, seemingly, can power its stand by itself.
+
+- [Novakid](https://starbounder.org/Novakid): Two-in-one, a fine exhibit and a mirror.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) Alta Lab Amplifier x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*4*
+
+#### Technical Information
+
+Tags: `alta` `alta_lab` `light`
+In-game ID: `ct_alta_lab_amplifier`

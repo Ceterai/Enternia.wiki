@@ -1,0 +1,46 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric5.png) **Bushy Kodorric Shroom** is a common [[ light|Objects#lights ]].
+Can be sold for *0* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A toxic glowing oshroom.
+
+Race descriptions:
+
+- [[ Alta ]]: A bundle of small kodorrics.
+
+- [Apex](https://starbounder.org/Apex): This is a gently lit oshroom.
+
+- [Avian](https://starbounder.org/Avian): This little oshroom doubles up as a little light.
+
+- [Floran](https://starbounder.org/Floran): Light looksss like a ssstrange bubble.
+
+- [Glitch](https://starbounder.org/Glitch): Curious. A type of glowing fungus.
+
+- [Human](https://starbounder.org/Human): This glowing plant is strangely pretty.
+
+- [Hylotl](https://starbounder.org/Hylotl): This oshroom casts a beautiful light like a gentle blanket around it.
+
+- [Novakid](https://starbounder.org/Novakid): An glowin' plant. Its light is welcome.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric5.png) Bushy Kodorric Shroom x*4*):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*3*
+    - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
+
+#### Loot
+
+Contains following **drop option 1** loot:
+
+- for level **0+**:
+  - possible contents:
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+#### Technical Information
+
+Tags: `alterash_prime` `nature` `kodorric` `shroom`
+In-game ID: `ct_kodorric5`

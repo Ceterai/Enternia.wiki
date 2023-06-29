@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) **Alta Ship Shelf** is a rare [[ decorative object|Objects#decorative-objects ]].
+Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A small reinforsed shelf piece that can be used as storade of walking bridge.
+
+Race descriptions:
+
+- [[ Alta ]]: A piece of walkway. Or a shelf. There are many uses for this contraption.
+
+- [Apex](https://starbounder.org/Apex): It's a wall shelf.
+
+- [Avian](https://starbounder.org/Avian): A simple wall shelf.
+
+- [Floran](https://starbounder.org/Floran): Boring shelf.
+
+- [Glitch](https://starbounder.org/Glitch): Bored. A wall shelf.
+
+- [Human](https://starbounder.org/Human): It's a wall shelf.
+
+- [Hylotl](https://starbounder.org/Hylotl): A blue wall shelf for displaying curios.
+
+- [Novakid](https://starbounder.org/Novakid): A blue wall shelf.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) Alta Ship Shelf x*4*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS_Armor_Unit ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
+
+#### Technical Information
+
+Tags: `alta` `alta_ship`
+In-game ID: `ct_alta_ship_shelf`

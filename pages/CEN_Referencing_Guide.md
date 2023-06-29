@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) **CEN Referencing Guide** is a common [[ codex item|Items#codex-items ]].
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An old document with lots of complicated words.
+
+Contains following information:
+```
+Any descriptive document classified as CEN should fall under and is required to only be used as an instance of one of the following categories:
+- instructions;
+- protocols;
+- blueprints;
+- documentation.
+
+...unsafe compounds.
+CEN-6 - Low Safety Protocol. Provides security standards to ensure safe working conditions and is meant for use in regular environments.
+CEN-7 - High Safety Protocol. Provides maximum security measures and rules to ensure safe conditions during dangerous experiments, emergencies and lockdowns.
+CEN-8 - Voltage Handling Protocol...
+```
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta_Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) CEN Referencing Guide x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwood.png) [[ Ayaka Wood|Ayaka_Wood ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya_Powder ]] x*1*
+
+#### Loot
+
+Can be found as loot in:
+
+  - `ct_alta_codexes`
+
+#### Technical Information
+
+In-game ID: `ct_docs_cen-codex`

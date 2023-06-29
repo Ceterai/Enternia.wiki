@@ -1,0 +1,52 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) **Haven Storm** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|Items#rocket-launchers ]].
+Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A powerful launcher that forms haven toxins into a poisonous energy ball.
+
+#### Primary Ability
+
+**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.
+
+#### Alt Ability
+
+**Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
+Press to release toxins around you;
+Hold to charge a slow powerful cloud.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm_2.png) **Haven Chaos ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [Poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|Items#rocket-launchers ]].
+Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A powerful generator of haven toxins, now enhanced with [[ stardust ]] energy.
+
+##### Upgraded Primary Ability
+
+**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.
+
+##### Upgraded Alt Ability
+
+**Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
+Press to release toxins around you;
+Hold to charge a slow powerful cloud.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) Haven Storm x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa_Prime_Grass ]] x*8*
+    - <img src="https://starbounder.org/mediawiki/images/c/c8/Living_Root.png" width="14" height="13"/> [Living Root](https://starbounder.org/Living_Root) x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*2*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR_Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `weapon` `ranged` `rocketlauncher` `cannon` `gasthrower` `haven` `upgradeableWeapon`
+Level: 5
+In-game ID: `ct_haven_storm`

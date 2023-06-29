@@ -1,0 +1,63 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Snaky Roots** is a rare [[ trap|Objects#traps ]].
+Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Entangled pile of roots that look like some twisted snake. Except with spikes and electricity.
+
+Race descriptions:
+
+- [[ Alta ]]: These protective measures are arguably good for yaara, especially with nearby warped forests.
+
+- [Apex](https://starbounder.org/Apex): Snaky sharp vines. They look deadly.
+
+- [Avian](https://starbounder.org/Avian): This bunch of vines looks like a snake!.
+
+- [Floran](https://starbounder.org/Floran): Poor plant. Bad electrogirlss and their cryssstalss.
+
+- [Glitch](https://starbounder.org/Glitch): Cautious. The shape of these vines looks symbolic of the danger.
+
+- [Human](https://starbounder.org/Human): Snaky sharpiness with a punch of electricity.
+
+- [Hylotl](https://starbounder.org/Hylotl): A really symbolic shape for some deadly thorns.
+
+- [Novakid](https://starbounder.org/Novakid): That vine snake bites for real.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) Yaara Snaky Roots x*4*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+
+#### Loot
+
+Contains following **drop option 1** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*2* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 2** loot:
+
+- for level **0+**:
+  - possible contents:
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara_Root ]] x*1* (weight: 1.0)
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Contains following **drop option 3** loot:
+
+- for level **0+**:
+  - possible pool rounds:
+    - 1 (weight: 1.0)
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `alterash` `nature` `yaara`
+In-game ID: `ct_yaara_thorns4`

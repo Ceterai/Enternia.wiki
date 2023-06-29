@@ -1,0 +1,26 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) **Tech Docs - Dreamer Set** is a common [[ codex item|Items#codex-items ]].
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A brief description of tier 6 alta equipment worn by alta 'dreamers'.
+
+Contains following information:
+```
+Dreamers are energy-enhanced alta travelers, drowned in enternia, not really consious but not unconsious either, stuck in their on dreams.
+
+Dreamer's Mask - Mask worn by the one who's able to withstand the consuming power of enternia. WIP - has Omniblue Vision.
+Dreamer's Plating - Will protect you with ionic bursts whenever you receive damage. WIP - includes Life Support Module.
+Dreamer's Footwear - This energy legwear refills your energy when you loose your health. WIP - has Longfall (-75% fall damage).
+Enter-EPP - Provides full immunity to ionic and electric statuses, gives +20% electric resist (WIP). Allows walking safely on enternia planets.
+
+> Note: be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.
+```
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enternia_set.png) [[ Dreamer Set|Dreamer_Set ]]
+  - `ct_alta_codexes`
+
+#### Technical Information
+
+In-game ID: `ct_docs_units_enternia-codex`

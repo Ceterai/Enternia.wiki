@@ -1,0 +1,22 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Ometonna** is an uncommon [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Nia alta cuisine. A delicious tonna omelette! Avoid the bionid parts when cooking.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Caretaker's Ometonna** is a rare [[ prepared food item|Items#prepared-food-items ]].
+Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+Nia alta cuisine. Usually only the most proficient caretakers at elin gardens and alta corfals can cook it this good.
+
+#### Crafting
+
+Can be crafted:
+
+  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) Ometonna x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]] x*2*
+    - `egg` x*1*
+    - `cheese` x*1*
+
+#### Technical Information
+
+In-game ID: `ct_ometonna`

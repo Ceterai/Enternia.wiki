@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) **Hevika Console** is a common [[ wired object|Objects#wired-objects ]].
+Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A titanium control console with a reinforced stand. The crystals at the bottom shine with electricity.
+
+Race descriptions:
+
+- [[ Alta ]]: A console with alternia crystals. Although consoles are considered outdated technology, this one seems to function well enough.
+- [Apex](https://starbounder.org/Apex): I'm curious, is this console powered via those crystals?
+- [Avian](https://starbounder.org/Avian): The crystals below this console look really cool!
+- [Floran](https://starbounder.org/Floran): Floran will touch it.
+- [Glitch](https://starbounder.org/Glitch): Pensive. Indeed this console is helpful.
+- [Human](https://starbounder.org/Human): Rule №1 — I'm always right. Rule №2 — If I see a console, I touch it. Rule №3 — If I'm wrong look at Rule №1.
+- [Hylotl](https://starbounder.org/Hylotl): This control panel was performed in contrasting colors.
+- [Novakid](https://starbounder.org/Novakid): I'm gonna push some buttons.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) Hevika Console x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `hevika` `wired`
+In-game ID: `ct_hevika_console`

@@ -1,0 +1,41 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) **Calin Hatch** is a common [[ door|Objects#doors ]].
+Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A vertical crystal doorway. Similar to calin gateways, the crystal plays the main role.
+
+Race descriptions:
+
+- [[ Alta ]]: Not many places that use calin style have the need for hatches, yet they still prove themselves useful.
+
+- [Apex](https://starbounder.org/Apex): A hatch with a crystal in it.
+
+- [Avian](https://starbounder.org/Avian): Surely it's a nice hatch.
+
+- [Floran](https://starbounder.org/Floran): Floran see door. Floran come in.
+
+- [Glitch](https://starbounder.org/Glitch): Calm. A firm vertical door.
+
+- [Human](https://starbounder.org/Human): A crystal hatch.
+
+- [Hylotl](https://starbounder.org/Hylotl): That a wonderful door!
+
+- [Novakid](https://starbounder.org/Novakid): A vertical doorway. Watch your steps!
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) Calin Hatch x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `calin` `door`
+In-game ID: `ct_calin_hatch`

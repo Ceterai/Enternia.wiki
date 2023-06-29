@@ -1,1 +1,1 @@
-[This mod Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=2006558650)
+Get this mod: [<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Steam_icon_logo.svg" width="16" height="16"/>](https://steamcommunity.com/sharedfiles/filedetails/?id=2006558650) | [<img src="https://community.playstarbound.com/favicon.ico" width="16" height="16"/>](https://steamcommunity.com/sharedfiles/filedetails/?id=2006558650) | [<img src="https://github.githubassets.com/favicons/favicon-dark.svg" width="16" height="16"/>](https://github.com/Ceterai/Enternia)

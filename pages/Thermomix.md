@@ -1,0 +1,17 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_thermomix_nade.png) **Thermomix** is an uncommon [[ throwable item|Items#throwable-items ]].
+Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A highly flammable substance made with volatile powder contained in a blast device.
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta_Crafting_Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_thermomix_nade.png) Thermomix x*4*):
+    - <img src="https://starbounder.org/mediawiki/images/b/b4/Volatile_Powder.png" width="15" height="12"/> [Volatile Powder](https://starbounder.org/Volatile_Powder) x*16*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - `wire` x*1*
+
+#### Technical Information
+
+In-game ID: `ct_alta_thermomix_nade`

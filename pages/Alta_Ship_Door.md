@@ -1,0 +1,38 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) **Alta Ship Door** is a rare [[ door|Objects#doors ]].
+Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A door suitable for a spaceship.
+
+Race descriptions:
+
+- [[ Alta ]]: A reinforced ship airtight gateway. Very sturdy.
+
+- [Apex](https://starbounder.org/Apex): Doors like this are common on ships.
+
+- [Avian](https://starbounder.org/Avian): A spaceship door.
+
+- [Floran](https://starbounder.org/Floran): Ssspaceship door.
+
+- [Glitch](https://starbounder.org/Glitch): Informed. A standard ship door.
+
+- [Human](https://starbounder.org/Human): A spaceship door.
+
+- [Hylotl](https://starbounder.org/Hylotl): A basic ship door.
+
+- [Novakid](https://starbounder.org/Novakid): A door, the type you'd find on a ship.
+
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) Alta Ship Door x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS_Armor_Unit ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy_Cell ]] x*1*
+
+#### Technical Information
+
+Tags: `alta` `alta_ship` `door`
+In-game ID: `ct_alta_ship_gateway`

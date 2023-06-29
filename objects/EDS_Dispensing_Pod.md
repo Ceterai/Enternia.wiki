@@ -1,0 +1,17 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/energy_condenser/icon.png) **EDS Dispensing Pod** is a legendary [[ other|Objects#others ]].
+Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A material dispensing pod.
+
+Race descriptions:
+
+- [Apex](https://starbounder.org/Apex): This pod dispenses materials for crafting.
+- [Avian](https://starbounder.org/Avian): Free crafting materials. Nice.
+- [Floran](https://starbounder.org/Floran): Machine ssspit crafting items at Floran.
+- [Glitch](https://starbounder.org/Glitch): Wonder. A machine that gives materials for free!
+- [Human](https://starbounder.org/Human): This is like a gashapon machine, but useful!
+- [Hylotl](https://starbounder.org/Hylotl): A pod that supplies basic materials.
+
+#### Technical Information
+
+Tags: `alta` `eds` `misc` `electronic`
+In-game ID: `ct_eds_energy_condenser`

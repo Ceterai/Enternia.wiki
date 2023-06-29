@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) **Bishyn Table** is a common [[ furniture object|Objects#furniture-objects ]].
+Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+A [[ bishyn ]] table.
+
+Race descriptions:
+
+- [[ Alta ]]: The crystals at the bottom are functionally useless, except maybe as a mini shelf.
+- [Apex](https://starbounder.org/Apex): An elegant crystal table.
+- [Avian](https://starbounder.org/Avian): A smooth ordinary table.
+- [Floran](https://starbounder.org/Floran): Floran wants to eat.
+- [Glitch](https://starbounder.org/Glitch): Observant. This table has some very oddly designed legs.
+- [Human](https://starbounder.org/Human): I want to take a lunch break.
+- [Hylotl](https://starbounder.org/Hylotl): This table looks really astonishing.
+- [Novakid](https://starbounder.org/Novakid): Do you wanna take a break?
+
+#### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta_Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) Bishyn Table x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia_Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn_Loot_Crate ]]
+
+#### Technical Information
+
+Tags: `crystal` `bishyn`
+In-game ID: `ct_bishyn_table`

@@ -1,0 +1,52 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_mk2.png) **Impulse Rifle NG4-2** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|Items#assault-rifles ]].
+Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An upgraded model of the NG4 rifle, with a new set of fire modes and a stabilizer as a mod option.
+
+#### Primary Ability
+
+**Impulse Blast**: An improved core allows for optimized energy manipulation.
+Firemodes: charge, semiauto, single.
+
+#### Alt Ability
+
+**Security Switch Mk2**: Adapted tool body offers more options.
+Press - change attachments: none, laser, stabilizer (x1.25 dmg);
+Hold - change firemodes.
+
+#### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_mk2_2.png) **Pulse Railgun ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|Items#assault-rifles ]].
+Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).
+An already improved impulse rifle with additional [[ stardust ]] enhancements.
+
+##### Upgraded Primary Ability
+
+**Impulse Blast**: An improved core allows for optimized energy manipulation.
+Firemodes: charge, semiauto, single.
+
+##### Upgraded Alt Ability
+
+**Security Switch Mk2**: Adapted tool body offers more options.
+Press - change attachments: none, laser, stabilizer (x1.25 dmg);
+Hold - change firemodes.
+
+#### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_mk2.png) Impulse Rifle NG4-2 x*1*):
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion_Compound ]] x*2*
+
+#### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR_Pod ]]
+
+#### Technical Information
+
+Tags: `weapon` `ranged` `assaultrifle` `alta` `impulse` `upgradeableWeapon`
+Level: 5
+In-game ID: `ct_alta_impulse_rifle_mk2`
