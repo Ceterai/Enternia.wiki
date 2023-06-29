@@ -1,4 +1,4 @@
-> Main page: Effects.
+> Main page: [[ Effects|Effects ]]
 
 The mod adds a total of 57 status effects.
 
@@ -40,7 +40,7 @@ The mod adds a total of 57 status effects:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_energy_shield.png) [[ Energy Shield|Energy-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_force_shield.png) [[ Force Shield|Force-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Shield|Eds-Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Energy Shield|Eds-Energy-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_tech_shield.png) [[ Tech Shield|Tech-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) [[ Enternia|Enternia ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_entersleepy/ct_entersleepy.png) [[ Sleepy|Sleepy ]]

@@ -1,6 +1,6 @@
-> Main page: Items.
+> Main page: [[ Items|Items ]]
 
-The mod adds a total of 77 clothing items.
+The mod adds a total of 77 clothing.
 
 ### Chest Armors
 

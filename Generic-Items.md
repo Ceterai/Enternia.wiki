@@ -1,4 +1,4 @@
-> Main page: Items.
+> Main page: [[ Items|Items ]]
 
 The mod adds a total of 24 generic items.
 

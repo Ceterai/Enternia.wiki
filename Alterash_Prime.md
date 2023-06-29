@@ -1,4 +1,4 @@
-![banner](/images/alterash_prime.png)
+![banner](images/alterash_prime.png)
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) **Alterash Prime** is a subtype of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Alterash ]]. It can be found as a satellite near [[ frozen stars|Alterash Prime#Difficulty ]]. Just like alterash, these planets have a highly ionized atmosphere, which majorly affects the nature of the planet and attracts nearby stardust.
 

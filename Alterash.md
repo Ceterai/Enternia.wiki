@@ -1,4 +1,4 @@
-![banner](/images/alterash.png)
+![banner](images/alterash.png)
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) A moonlike [[ planet|Planets ]] with temperate climate and slightly [[ ionized atmosphere|Status Effects#Ionized Air ]], and a surface affected by constant [[ stardust fallouts|Stardust ]].
 The high level of ions in the air is what makes this planet's atmosphere a magnet for all that stardust. However, it also causes it to crystallize, resulting in beautiful stardust [prisms](https://starbounder.org/Prism_Shard).

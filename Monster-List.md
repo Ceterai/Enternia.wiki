@@ -1,6 +1,6 @@
-> Main page: Monsters.
+> Main page: [[ Monsters|Monsters ]]
 
-The mod adds a total of 37 monster list monsters.
+The mod adds a total of 37 monster list.
 
 ### Organic Monsters
 

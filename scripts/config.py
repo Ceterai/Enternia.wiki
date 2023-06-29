@@ -13,15 +13,15 @@ def lnk(name: str, img: str, w: int = 16, h: int = 16):
 
 CATEGORIES = {
     'items': {
-        'generic': {
+        'generic items': {
             'craftingMaterial': 'crafting material',
             'cookingIngredient': 'cooking ingredient',
         },
-        'enhancement': {
+        'enhancement items': {
             'eppAugment': 'EPP augment',
             'petCollar': 'pet collar',
         },
-        'consumable': {
+        'consumable items': {
             'food': 'food item',
             'medicine': 'medicine item',
             'preparedFood': 'prepared food item',
@@ -31,7 +31,7 @@ CATEGORIES = {
 
             'mysteriousReward': 'spawn item',
         },
-        'active': {
+        'active items': {
             'shield': 'shield',
 
             'uniqueWeapon': 'unique weapon',
@@ -62,18 +62,16 @@ CATEGORIES = {
             'backwear': 'backwear',
             'enviroProtectionPack': 'EPP',
         },
-        'codex': {
+        'codexes': {
             'codex': 'codex item',
         },
     },
     'objects': {
-        'misc': {
+        'objects': {
             'breakable': 'breakable',
             'trap': 'trap',
             'seed': 'farmable',
             'other': 'other',
-        },
-        'prominent': {
             'storage': 'storage object',
             'decorative': 'decorative object',
             'furniture': 'furniture object',
@@ -84,7 +82,7 @@ CATEGORIES = {
         },
     },
     'effects': {
-        'status': {
+        'status effects': {
             'statuseffect': 'status effect',
         },
     },
