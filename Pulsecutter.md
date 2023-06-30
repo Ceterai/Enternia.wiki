@@ -36,4 +36,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `wrist` `pistol` `alta` `impulse` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_pulsecutter`  

@@ -49,4 +49,5 @@ Can be found as loot in:
 
 Tags: `reagent` `energy_source` `alta` `ceternia`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_cetersphere`  

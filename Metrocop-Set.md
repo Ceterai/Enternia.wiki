@@ -29,5 +29,6 @@ Can be found as loot in:
 
 Tags: `set`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_metrocop_set`  
 In-game ID: `ct_alta_metrocop_set`  

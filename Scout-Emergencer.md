@@ -37,4 +37,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `pistol` `blaster` `signalrocket` `tazer` `alta` `emergency` `shock` `upgradeableWeapon`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_blaster`  

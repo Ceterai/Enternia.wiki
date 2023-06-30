@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `commerce`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_table`  

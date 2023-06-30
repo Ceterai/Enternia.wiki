@@ -27,4 +27,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `crafting` `hevika`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_datacenter`  

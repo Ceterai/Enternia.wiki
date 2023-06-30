@@ -17,4 +17,5 @@ Can be crafted:
 ### Technical Information
 
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ceternia_generator`  

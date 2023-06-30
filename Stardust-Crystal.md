@@ -28,4 +28,5 @@ Can be used to craft:
 ### Technical Information
 
 Tags: `stardust` `light`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_stardust_crystal`  

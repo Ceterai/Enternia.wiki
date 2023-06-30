@@ -96,7 +96,6 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceteraugment.png) [[ Pure Energy Augment|Pure-Energy-Augment ]]
-  - `ctsword`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★|Defensive-Droid-★★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]]
@@ -104,6 +103,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) [[ EDS Claymore|EDS-Claymore ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]]
@@ -129,4 +129,5 @@ Can be found as loot in:
 
 Tags: `reagent` `energy_source` `phospholion` `alta` `core`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_phosicore`  

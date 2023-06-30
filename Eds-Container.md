@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `eds` `storage` `commerce`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_eds_container`  

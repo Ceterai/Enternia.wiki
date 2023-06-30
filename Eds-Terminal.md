@@ -31,4 +31,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `eds` `wired`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_terminal`  

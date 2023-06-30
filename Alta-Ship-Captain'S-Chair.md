@@ -25,4 +25,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `captainschair`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_captains_chair`  

@@ -46,4 +46,5 @@ Contains following **drop option 3** loot:
 ### Technical Information
 
 Tags: `alterash_prime` `crystal` `alternia`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_alternia_crystal`  

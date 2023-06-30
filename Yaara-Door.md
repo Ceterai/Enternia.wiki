@@ -29,4 +29,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara` `door`  
+Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_door`  

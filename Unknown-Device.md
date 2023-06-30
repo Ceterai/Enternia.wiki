@@ -28,4 +28,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `teleporter` `light`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_backdoor`  

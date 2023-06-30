@@ -14,4 +14,5 @@ Can be crafted:
 ### Technical Information
 
 Level: 1  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_artist_croptop`  

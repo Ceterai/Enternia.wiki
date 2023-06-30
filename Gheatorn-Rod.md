@@ -45,4 +45,5 @@ Contains following **drop option 3** loot:
 ### Technical Information
 
 Tags: `gheatorn` `crystal` `gheatsyn` `misc`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_gheatorn_rod`  

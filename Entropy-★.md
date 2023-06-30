@@ -31,4 +31,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `shotgun` `alta` `impulse`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_entropy`  

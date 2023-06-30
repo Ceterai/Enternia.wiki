@@ -20,4 +20,5 @@ Can be crafted:
 
 Tags: `weapon` `ranged` `electric`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_naghurta`  

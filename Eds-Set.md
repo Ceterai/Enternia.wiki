@@ -25,5 +25,6 @@ Contains following **treasure** loot:
 
 Tags: `set`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_set`  
 In-game ID: `ct_alta_eds_set`  

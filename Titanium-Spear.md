@@ -10,4 +10,5 @@ A spear made for keeping enemies at bay.
 
 Tags: `weapon` `melee` `spear` `alta` `plasma`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protospear`  

@@ -98,5 +98,6 @@ Can be found as loot in:
 
 Tags: `loot`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_pod_loot_tier1`  
 In-game ID: `ct_alta_loot_tier1`  

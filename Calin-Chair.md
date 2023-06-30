@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_chair`  

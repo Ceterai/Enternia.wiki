@@ -35,4 +35,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `combat` `electronic`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret`  

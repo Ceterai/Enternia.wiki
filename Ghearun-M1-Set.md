@@ -30,5 +30,6 @@ Can be found as loot in:
 
 Tags: `set`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_ghearun_set`  
 In-game ID: `ct_ghearun_set`  

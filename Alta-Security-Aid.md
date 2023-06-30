@@ -36,5 +36,6 @@ Contains following **harvest** loot:
 ### Technical Information
 
 Tags: `alta` `alta_city`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_aid`  
 In-game ID: `ct_alta_security_aid`  

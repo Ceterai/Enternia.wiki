@@ -32,4 +32,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn` `light`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_lamp`  

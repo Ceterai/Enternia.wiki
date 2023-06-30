@@ -46,5 +46,6 @@ Contains following **bow** loot:
 
 Tags: `weapon` `ranged` `spawner`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier2_class2` `ct_alta_tier2_class2`  
 In-game ID: `ct_alta_sentry_drone`  

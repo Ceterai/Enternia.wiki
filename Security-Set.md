@@ -32,5 +32,6 @@ Contains following **treasure** loot:
 
 Tags: `set`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_security_set`  
 In-game ID: `ct_alta_security_set`  

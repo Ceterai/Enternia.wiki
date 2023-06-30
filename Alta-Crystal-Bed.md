@@ -31,4 +31,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_city` `alta_garden` `pretty`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_crystal_bed`  

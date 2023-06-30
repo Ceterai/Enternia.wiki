@@ -17,7 +17,7 @@ The mod adds a total of 40 decorative objects:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) [[ Alta Ship Monitor|Alta-Ship-Monitor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) [[ Alta Ship Shelf|Alta-Ship-Shelf ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Broken Alta Ship S.A.I.L|Broken-Alta-Ship-S.A.I.L ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Broken Alta Ship Locker|Broken-Alta-Ship-Locker ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Broken Alta Ship Teleporter|Broken-Alta-Ship-Teleporter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue|Alta-Lenn-Statue ]]

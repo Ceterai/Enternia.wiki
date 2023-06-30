@@ -10,4 +10,5 @@ Each attack of this spear replenishes your energy.
 
 Tags: `weapon` `melee` `spear` `dream` `dreamer` `enternia`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_dream_eater`  

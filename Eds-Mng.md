@@ -36,4 +36,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `wrist` `machinepistol` `alta` `eds` `ionic` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_mng`  

@@ -141,4 +141,5 @@ Can be found as loot in:
 
 Tags: `reagent` `cloth` `armor` `compound` `bionid` `bion` `alta`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bion`  

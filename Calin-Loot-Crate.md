@@ -35,5 +35,6 @@ Can be found as loot in:
 
 Tags: `loot`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_calin_loot`  
 In-game ID: `ct_calin_loot`  

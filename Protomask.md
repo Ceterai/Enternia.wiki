@@ -27,4 +27,5 @@ Can be found as loot in:
 
 Tags: `tier3armour` `upgradeableWeapon`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_mask`  

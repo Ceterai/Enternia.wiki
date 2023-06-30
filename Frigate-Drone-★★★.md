@@ -17,4 +17,5 @@ Can be crafted:
 
 Tags: `weapon` `ranged` `spawner`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_frigate_drone`  

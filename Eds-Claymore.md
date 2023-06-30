@@ -16,6 +16,15 @@ This weapon is now a powerful device that can hold any threat back, no matter ho
 
 **Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
 
+### Crafting
+
+Can be crafted:
+
+  - Other Crafting Tables (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) EDS Claymore x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+
 ### Technical Information
 
 Tags: `weapon` `melee` `broadsword` `sword` `alta` `eds` `upgradeableWeapon`  

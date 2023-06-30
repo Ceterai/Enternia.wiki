@@ -34,4 +34,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `sniperrifle` `alta` `eds` `impulse` `ionic`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_one`  

@@ -49,4 +49,5 @@ Contains following **drop option 4** loot:
 ### Technical Information
 
 Tags: `alterash_prime` `nature` `phospholion`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_phospholion_deposit2`  

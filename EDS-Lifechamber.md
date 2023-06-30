@@ -34,5 +34,6 @@ Contains following **smash** loot:
 ### Technical Information
 
 Tags: `alta` `eds` `light` `misc` `electronic`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  
 In-game ID: `ct_eds_lifechamber`  

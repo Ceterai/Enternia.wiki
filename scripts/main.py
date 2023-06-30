@@ -129,6 +129,42 @@ def generate():
                     print(f'- Created all {super_cat}...')
         print(f'Created all {main_cat}...')
 
+    print(f'Creating homepage...')
+    with load.open_page('', 'Home.md') as home:
+        home.write(f'# {config.MOD_NAME}\n\nWelcome to the mod wiki! Here you can find all information and lore related to it.\n\n## Navigation\n\n<table> <tbody valign="top">\n<tr valign="middle">')
+        for main_cat in objs:
+            home.write(f'<th>\n\n{md.item(md.up(md.safe(main_cat)), md.urlf(main_cat))}\n</th>')
+        home.write(f'</tr>\n<tr>')
+        for main_cat in objs:
+            home.write(f'<td>\n\n')
+            with load.open_page(main_cat, md.filename(md.up(main_cat))) as all_save:
+                if len(objs[main_cat]) > 1:
+                    for super_cat in objs[main_cat]:
+                        if total < 200:
+                            home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(main_cat) + "#" + md.urlf(super_cat))}\n')
+                        else:
+                            home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(super_cat))}\n')
+                        for cat in objs[main_cat][super_cat]:
+                            if len(objs[main_cat][super_cat][cat]):
+                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                                cat_icon = objs[main_cat][super_cat][cat][0].icon
+                                if total < 200:
+                                    home.write(f'  {md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+                                else:
+                                    home.write(f'  {md.list_link(md.up(cat_link), md.urlf(super_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+                else:
+                    for super_cat in objs[main_cat]:
+                        cats_objs = objs[main_cat][super_cat]
+                        for cat in cats_objs:
+                            if len(cats_objs[cat]):
+                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                                cat_icon = objs[main_cat][super_cat][cat][0].icon
+                                if total < 200:
+                                    home.write(f'{md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+                                else:
+                                    home.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)}\n')
+            home.write(f'\n</td>')
+
 def compile():
     pages = load.os.path.join(config.ROOT_TARGET, 'pages')
     paths = [r[0] for r in list(load.os.walk(config.ROOT_TARGET))]

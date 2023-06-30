@@ -24,4 +24,5 @@ Can be used to craft:
 ### Technical Information
 
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_crystal_icecream`  

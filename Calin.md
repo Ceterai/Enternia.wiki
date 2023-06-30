@@ -33,7 +33,7 @@ Since alterash planets don't usually have sand (aside from moondust), altas use 
 
 #### [[ Energy ]]
 
-Altas use crystals as energy containers in production of different technology, most commonly energy cells: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Alta Energy Cell ]]
+Altas use crystals as energy containers in production of different technology, most commonly energy cells: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell ]]
 
 ## Related Resources
 

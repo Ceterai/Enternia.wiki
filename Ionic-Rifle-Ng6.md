@@ -33,4 +33,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `assaultrifle` `alta` `ionic`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ionic_rifle`  

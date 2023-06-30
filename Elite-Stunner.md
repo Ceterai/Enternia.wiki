@@ -10,4 +10,5 @@ An impulse spear used by elite [[ alta|Alta ]] forces to deal with threats.
 
 Tags: `weapon` `melee` `spear` `alta` `plasma`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_stunner`  

@@ -29,4 +29,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `door`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_door`  

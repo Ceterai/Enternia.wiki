@@ -34,5 +34,6 @@ Contains following **smash** loot:
 ### Technical Information
 
 Tags: `alterash_prime` `isoslime`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_isoslime`  
 In-game ID: `ct_isoslime_ceiling2`  

@@ -43,4 +43,5 @@ Can be found as loot in:
 
 Tags: `shield` `alta` `arknight` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_arknight_shield`  

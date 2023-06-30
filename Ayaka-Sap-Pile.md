@@ -29,5 +29,6 @@ Contains following **smash** loot:
 ### Technical Information
 
 Tags: `alterash` `nature` `ayaka`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_sap_blob_small`  
 In-game ID: `ct_ayaka_sap_blob2`  

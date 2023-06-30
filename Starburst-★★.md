@@ -28,4 +28,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `wrist` `shotgun` `alta` `arknights` `stardust`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_starburst`  

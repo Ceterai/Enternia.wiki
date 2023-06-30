@@ -36,5 +36,6 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `misc` `light`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  
 In-game ID: `ct_capsule_blue`  

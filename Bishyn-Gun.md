@@ -44,4 +44,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `shotgun` `cannon` `minelauncher` `crystal` `bishyn` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_gun`  

@@ -21,4 +21,5 @@ Can be crafted:
 
 Tags: `weapon` `ranged` `wand` `alta` `fire`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tsentarish`  

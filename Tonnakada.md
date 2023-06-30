@@ -31,4 +31,5 @@ Unlocks following blueprints/recipes on pickup:
 ### Technical Information
 
 Level: 2  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tonnakada`  

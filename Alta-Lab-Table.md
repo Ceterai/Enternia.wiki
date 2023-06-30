@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `commerce`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_table`  

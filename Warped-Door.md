@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped` `door`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_door`  

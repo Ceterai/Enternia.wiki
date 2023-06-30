@@ -26,4 +26,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `light`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_amplifier`  

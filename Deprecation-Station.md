@@ -23,4 +23,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `crafting` `electronic`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_deprecation_station`  

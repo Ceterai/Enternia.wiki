@@ -21,4 +21,5 @@ Can be found as loot in:
 
 Tags: `tier6armour`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_enternia_chest`  

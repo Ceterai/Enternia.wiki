@@ -31,4 +31,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara` `wired`  
+Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_watcher`  

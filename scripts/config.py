@@ -1,7 +1,3 @@
-
-
-
-
 def link(name: str, url: str, img: str, w: int = 16, h: int = 16):
     return f'<img src="{img}" width="{w}" height="{h}"/> [{name}]({url})'
 def lnk(name: str, img: str, w: int = 16, h: int = 16):
@@ -10,6 +6,7 @@ def lnk(name: str, img: str, w: int = 16, h: int = 16):
 # <img src="([^\s]*)" width="([^\s]*)" height="([^\s]*)"\/> \[(.*)\]\(([^\s]*)\)'
 # {link("$4", "$5", "$1", $2, $3)}'
 
+MOD_NAME = 'My Enternia'
 
 CATEGORIES = {
     'items': {
@@ -79,6 +76,7 @@ CATEGORIES = {
             'seed': 'farmable',
             'other': 'other',
             'storage': 'storage object',
+            'fridgeStorage': 'fridge',
             'decorative': 'decorative object',
             'furniture': 'furniture object',
             'door': 'door',
@@ -86,6 +84,8 @@ CATEGORIES = {
             'light': 'light',
             'crafting': 'crafting object',
             'teleporter': 'teleporter',
+            'teleportMarker': 'teleportation marker',
+            'actionFigure': 'action figure',
         },
     },
     'status-effects': {
@@ -307,5 +307,3 @@ RACES = {
     'penguin': 'https://starbounder.org/Penguin',
     'shadow': 'https://starbounder.org/Shadow',
 }
-
-

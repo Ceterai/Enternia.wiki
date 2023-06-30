@@ -32,4 +32,5 @@ Contains following **drop option 1** loot:
 ### Technical Information
 
 Tags: `stardust` `light`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_stardust_prism`  

@@ -28,4 +28,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_city` `electronic`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pyramid`  

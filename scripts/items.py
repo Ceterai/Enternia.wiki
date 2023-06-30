@@ -137,6 +137,8 @@ class WikiObject:
             self.body = self.body + f'Tags: `{"` `".join(self.tags)}`  \n'
         if self.level:
             self.body = self.body + f'Level: {self.level}  \n'
+        if race := self.obj.get('race'):
+            self.body = self.body + f'Race: {md.item(race.title(), config.RACES[race]) if race in config.RACES else race.title()}  \n'
         if self.loot_uids:
             self.body = self.body + f'Loot table ID(s): `{"` `".join(self.loot_uids.values())}`  \n'
         self.body = self.body + f'In-game ID: `{self.uid}`  \n'

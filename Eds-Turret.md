@@ -26,4 +26,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `electronic`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_turret`  

@@ -37,4 +37,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alterash_prime` `crystal` `bishyn`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_poison_crystal4`  

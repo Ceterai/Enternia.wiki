@@ -26,4 +26,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_city` `pretty`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_statue`  

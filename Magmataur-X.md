@@ -25,4 +25,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `wrist` `rocketlauncher` `fire`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_magmataur_x`  

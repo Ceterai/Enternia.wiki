@@ -29,4 +29,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `pretty`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_sample`  

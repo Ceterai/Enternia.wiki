@@ -87,5 +87,6 @@ Can be found as loot in:
 
 Tags: `gsr`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_gsr_pod`  
 In-game ID: `ct_alta_gsr_pod`  

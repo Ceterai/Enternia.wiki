@@ -43,5 +43,6 @@ Contains following **bow** loot:
 
 Tags: `weapon` `ranged` `spawner`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_class2` `ct_alta_eds_class2`  
 In-game ID: `ct_alta_frigate_drone_empty`  

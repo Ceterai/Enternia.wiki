@@ -26,4 +26,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `newfuelhatch`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_fuel_hatch`  

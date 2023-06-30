@@ -25,4 +25,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `crafting` `bishyn`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_constructor`  

@@ -6,4 +6,5 @@ Throw it down to release the creature captured inside! Contains a random creatur
 
 Tags: `weapon` `ranged` `spawner`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_monster_spawner`  

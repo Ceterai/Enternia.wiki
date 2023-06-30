@@ -19,4 +19,5 @@ Can be crafted:
 
 Tags: `weapon` `ranged` `boomerang` `plasma` `alta`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alistraza`  

@@ -50,4 +50,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `assaultrifle` `alta` `ice` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_sona_rifle`  

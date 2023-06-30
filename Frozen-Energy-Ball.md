@@ -25,4 +25,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alterash_prime` `frozen_energy` `energy` `alternia`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy_ball`  

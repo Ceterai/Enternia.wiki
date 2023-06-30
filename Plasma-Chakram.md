@@ -30,4 +30,5 @@ Can be crafted:
 
 Tags: `weapon` `ranged` `chakram` `plasma` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasma_chakram`  

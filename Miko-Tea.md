@@ -28,4 +28,5 @@ Unlocks following blueprints/recipes on pickup:
 ### Technical Information
 
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_miko_tea`  

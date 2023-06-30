@@ -29,4 +29,5 @@ Can be found as loot in:
 
 Tags: `tier5armour`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_eds_droid_head`  

@@ -26,4 +26,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `machinePistol` `blaster` `alta` `plasma` `upgradeableWeapon`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasmora`  

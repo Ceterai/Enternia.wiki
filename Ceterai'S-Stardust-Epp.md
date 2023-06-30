@@ -4,4 +4,5 @@ Electric, Enternia and Void status immunity. +20% electric resistance. Made by C
 
 ### Technical Information
 
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_stardust_epp`  

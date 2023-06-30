@@ -24,4 +24,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `enterash` `pretty` `enternia`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enterite_sample`  

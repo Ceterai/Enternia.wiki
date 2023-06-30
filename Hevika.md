@@ -4,8 +4,8 @@
 
 #### Crystals
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shards are hevika crystals.
-Used by [[altas|alta ]] as a powerful energy source or as decoration.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shards|Alternia Shard ]] are hevika crystals.
+Used by [[ altas|Alta ]] as a powerful energy source or as decoration.
 
 #### Visual Style
 

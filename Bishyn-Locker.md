@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn` `storage`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_locker`  

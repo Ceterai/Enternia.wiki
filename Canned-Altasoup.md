@@ -21,4 +21,5 @@ Can be found as loot in:
 ### Technical Information
 
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ctcannedfood`  

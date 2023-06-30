@@ -24,4 +24,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alterash` `nature` `storage`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enchanted_chest`  

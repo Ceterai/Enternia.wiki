@@ -22,4 +22,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `spawner`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_eds_drone`  

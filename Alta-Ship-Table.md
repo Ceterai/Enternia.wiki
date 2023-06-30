@@ -32,4 +32,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_table`  

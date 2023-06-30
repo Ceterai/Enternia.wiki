@@ -31,4 +31,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn` `electronic`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_monitor`  

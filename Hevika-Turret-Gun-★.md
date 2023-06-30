@@ -33,4 +33,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `machinepistol` `alta` `hevika` `plasma` `ionic`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret_gun`  

@@ -51,4 +51,5 @@ Can be found as loot in:
 
 Tags: `shield` `alta` `eds` `upgradeableWeapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_shield`  

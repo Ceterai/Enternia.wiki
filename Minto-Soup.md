@@ -24,4 +24,5 @@ Can be crafted:
 ### Technical Information
 
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_minto_soup`  

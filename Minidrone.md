@@ -15,5 +15,6 @@ Contains following **bow** loot:
 ### Technical Information
 
 Tags: `weapon` `ranged` `spawner`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `empty` `ct_alta_tier3_class1`  
 In-game ID: `ct_alta_mini_drone`  

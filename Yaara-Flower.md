@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alterash` `nature` `yaara` `light`  
+Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_lamp`  

@@ -31,4 +31,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `light`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_light`  

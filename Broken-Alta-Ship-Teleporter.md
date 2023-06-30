@@ -16,4 +16,5 @@ Race descriptions:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_teleporter_broken`  

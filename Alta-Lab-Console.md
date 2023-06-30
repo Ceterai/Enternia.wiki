@@ -25,4 +25,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `wired`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_console`  

@@ -18,4 +18,5 @@ Can be crafted:
 ### Technical Information
 
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ctayacandy`  

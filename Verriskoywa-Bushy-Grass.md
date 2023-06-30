@@ -37,4 +37,5 @@ Contains following **drop option 2** loot:
 ### Technical Information
 
 Tags: `alterash` `nature` `verriskoywa`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_grass3`  

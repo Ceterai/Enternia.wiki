@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `light` `crystal` `gheatsyn`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_light`  

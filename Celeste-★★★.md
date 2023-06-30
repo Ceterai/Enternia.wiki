@@ -14,4 +14,5 @@ The blade of this sword is made out of ![ ](https://raw.githubusercontent.com/Ce
 
 Tags: `weapon` `melee` `broadsword` `sword` `alta` `staris` `stardust`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_celeste`  

@@ -65,4 +65,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alterash` `nature` `verriskoywa`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_alto`  

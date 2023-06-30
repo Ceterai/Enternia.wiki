@@ -26,5 +26,6 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `misc`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `remoteteleporter`  
 In-game ID: `ct_alta_lab_teleporter`  

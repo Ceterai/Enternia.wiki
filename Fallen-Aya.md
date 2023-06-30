@@ -30,5 +30,6 @@ Contains following **smash** loot:
 ### Technical Information
 
 Tags: `alterash` `nature` `ayaka`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_aya`  
 In-game ID: `ct_aya_fallen`  

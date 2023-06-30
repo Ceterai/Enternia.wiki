@@ -34,4 +34,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `assaultrifle` `alta` `plasma` `ionic`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_enalnia`  

@@ -35,4 +35,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `shotgun` `cannon` `sona` `brontor` `tavriya` `ice` `alta` `impulse`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_brontor`  

@@ -34,4 +34,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `shotgun` `cannon` `grenadelauncher` `alta` `dreamer` `ionic`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ion_reaper`  

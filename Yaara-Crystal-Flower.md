@@ -30,4 +30,5 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alterash` `nature` `yaara` `light`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_lamp_crystal`  

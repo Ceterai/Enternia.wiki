@@ -15,4 +15,5 @@ Can be crafted:
 ### Technical Information
 
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ionic_stim`  

@@ -22,4 +22,5 @@ Can be used to craft:
 ### Technical Information
 
 Tags: `alta` `alta_city`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alterash_bench`  

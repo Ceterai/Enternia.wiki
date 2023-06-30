@@ -54,4 +54,5 @@ Contains following **drop option 5** loot:
 ### Technical Information
 
 Tags: `alterash_prime` `frozen_energy` `energy` `alternia`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy1`  

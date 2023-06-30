@@ -33,4 +33,5 @@ Can be used to craft:
 ### Technical Information
 
 Tags: `alta`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_energy_source`  

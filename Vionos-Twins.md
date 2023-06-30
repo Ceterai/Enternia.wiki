@@ -28,4 +28,5 @@ A weapon that combines different energies into one, long, powerful paired blade.
 
 Tags: `weapon` `melee` `broadsword` `sword` `twinblade` `alta` `enchanted` `vionos` `upgradeableWeapon`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_enchanted_twins`  

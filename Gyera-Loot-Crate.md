@@ -18,5 +18,6 @@ Can be found as loot in:
 
 Tags: `loot`  
 Level: 1  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_gyera_loot`  
 In-game ID: `ct_gyera_loot`  

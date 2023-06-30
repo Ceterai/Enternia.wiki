@@ -37,4 +37,5 @@ Can be found as loot in:
 
 Tags: `shield` `alta` `crystal`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protolaris`  

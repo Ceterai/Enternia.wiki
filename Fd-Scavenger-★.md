@@ -33,4 +33,5 @@ Can be found as loot in:
 
 Tags: `weapon` `ranged` `sniperrifle` `alta` `faradea` `impulse` `plasma`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_faradea_scavenger`  

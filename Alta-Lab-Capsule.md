@@ -30,5 +30,6 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `misc`  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `capsule`  
 In-game ID: `ct_capsule`  

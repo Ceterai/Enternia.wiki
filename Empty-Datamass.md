@@ -37,4 +37,5 @@ Can be used to craft:
 
 Tags: `reagent` `energy_source` `data_source` `data_storage` `alta` `datamass`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_datamass`  

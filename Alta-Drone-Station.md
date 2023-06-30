@@ -26,4 +26,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `combat` `wired` `spawner`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_drone_spawner`  

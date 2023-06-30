@@ -27,4 +27,5 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `storage` `mechanical` `wired`  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_pod`  

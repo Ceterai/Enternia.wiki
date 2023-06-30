@@ -20,4 +20,5 @@ Can be found as loot in:
 
 ### Technical Information
 
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_protective_collar`  

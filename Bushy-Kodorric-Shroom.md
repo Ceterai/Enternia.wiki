@@ -31,4 +31,5 @@ Contains following **drop option 1** loot:
 ### Technical Information
 
 Tags: `alterash_prime` `nature` `kodorric` `shroom`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_kodorric5`  

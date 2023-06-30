@@ -18,5 +18,6 @@ Can be found as loot in:
 
 Tags: `loot`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_elin_loot`  
 In-game ID: `ct_elin_loot`  
