@@ -1,0 +1,31 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) **Broken EDS Haulter** is an uncommon [physical](https://starbounder.org/Damage) [[ trap|objects#traps ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one is broken.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This haulter seems to be out of order. It's still sharp, so I better be cautious.
+- [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
+- [Avian](https://starbounder.org/Avian): These nails can stop a tank!
+- [Floran](https://starbounder.org/Floran): Tank trapsss!
+- [Glitch](https://starbounder.org/Glitch): Observant. A jagged metal shape used to trap vehicles.
+- [Human](https://starbounder.org/Human): This could stop a tank! Better be careful about those wires aswell.
+- [Hylotl](https://starbounder.org/Hylotl): A broken tank trap. I believe altas call these 'haulters'.
+- [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
+
+This object **doesn't drop itself** when broken.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) Broken EDS Haulter x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
+
+### Technical Information
+
+Tags: `alta` `eds` `combat` `misc`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_eds_haulter_broken`  
+File path (GitHub link): [/objects/alta/eds/haulters/ct_eds_haulter_broken/ct_eds_haulter_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/haulters/ct_eds_haulter_broken/ct_eds_haulter_broken.object)  

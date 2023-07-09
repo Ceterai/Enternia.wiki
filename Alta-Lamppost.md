@@ -1,0 +1,38 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) **Alta Lamppost** is a common [[ light|objects#lights ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A standard alterash civilian lamppost.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Ah, this crystal-blue light makes me feel like home and fills with determination.
+- [Apex](https://starbounder.org/Apex): Tall and thin, provides high area of visibility.
+- [Avian](https://starbounder.org/Avian): Maybe I could make a nest up there...
+- [Floran](https://starbounder.org/Floran): Thisss possst is very tall.
+- [Glitch](https://starbounder.org/Glitch): Observant. The light from this post lights up lots of space.
+- [Human](https://starbounder.org/Human): Uh... Who is this even for?
+- [Hylotl](https://starbounder.org/Hylotl): The height of this lamppost is an interesting choice.
+- [Novakid](https://starbounder.org/Novakid): I'm not climbin' up there.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) Alta Lamppost x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) Alta Lamppost x*1*):
+    - `ct_alterash_lamppost` x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `alta_city` `light`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_lamppost`  
+File path (GitHub link): [/objects/alta/city/lamppost/ct_alta_lamppost.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/lamppost/ct_alta_lamppost.object)  

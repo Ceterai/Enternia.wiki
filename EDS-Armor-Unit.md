@@ -1,0 +1,138 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) **EDS Armor Unit** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Dark metal compound plate made out of multiple layers of deffirent materials. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]-approved.  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) EDS Armor Unit x*1*):
+    - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*8*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair|Alta-Ship-Chair ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Door|Alta-Ship-Door ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch|Alta-Ship-Hatch ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) [[ Alta Ship Shelf|Alta-Ship-Shelf ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) [[ Alta Ship Table|Alta-Ship-Table ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) [[ Alta Ship Container G3|Alta-Ship-Container-G3 ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) [[ Alta Ship Container G2|Alta-Ship-Container-G2 ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/storage/icon.png) [[ Alta Ship Storage|Alta-Ship-Storage ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch|Alta-Ship-FTL-Fuel-Hatch ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Alta Ship Locker|Alta-Ship-Locker ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Alta Ship Teleporter|Alta-Ship-Teleporter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container|EDS-Container ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers|EDS-Containers ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) [[ EDS Gateway|EDS-Gateway ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) [[ EDS Hatch|EDS-Hatch ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) [[ EDS Lamppost|EDS-Lamppost ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) [[ EDS Table|EDS-Table ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|EDS-Haulter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Haulter|Broken-EDS-Haulter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Haulterfence|EDS-Haulterfence ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) [[ EDS Marker|EDS-Marker ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|EDS-Haulter-Wires ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod|EDS-Status-Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|EDS-Terminal ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) [[ EDS Turret|EDS-Turret ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|EDS-Defense-Pod ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) [[ EDS Drone Spawner|EDS-Drone-Spawner ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png) [[ EDS Teleporter|EDS-Teleporter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+  - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light)
+  - <img src="https://starbounder.org/mediawiki/images/d/d3/Electrical_Barrier.gif" width="3" height="15"/> [Electrical Barrier](https://starbounder.org/Electrical_Barrier)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png) [[ Industrial Collar|Industrial-Collar ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/industrial_helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]]
+  - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_crystalline_sword.png) [[ Crystalline Sword WIP|Crystalline-Sword-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_spectre.png) [[ Spectre WIP|Spectre-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_entermace.png) [[ Entermace WIP|Entermace-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_gheablade.png) [[ Gheablade WIP|Gheablade-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_dream_eater.png) [[ Dream Eater WIP|Dream-Eater-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_niverisk.png) [[ Niverisk WIP|Niverisk-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_entropy.png) [[ Entropy ★|Entropy-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_magmataur_x.png) [[ Magmataur X|Magmataur-X ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_oni_nerus.png) [[ Oni-Nerus ★|Oni-Nerus-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_naghurta.png) [[ Naghurta|Naghurta ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_tsentarish.png) [[ Tsentarish ★ WIP|Tsentarish-★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_chest/icon.png) [[ Envirosuit Chestpiece|Envirosuit-Chestpiece ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_legwear/icon.png) [[ Enviroleggings|Enviroleggings ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png) [[ Enviro Set|Enviro-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_pulsecutter.png) [[ Pulsecutter|Pulsecutter ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_chest/icon.png) [[ Combat Uniform|Combat-Uniform ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_helmet/icon.png) [[ Combat Mask|Combat-Mask ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5|Plasma-Rifle-NG5 ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★|Defensive-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_head/icon.png) [[ EDS Droid Head ★|EDS-Droid-Head-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.png) [[ EDS Set|EDS-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_eds.png) [[ EDS Database|EDS-Database ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_edsaugment.png) [[ EDS Augment|EDS-Augment ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) [[ EDS Claymore WIP|EDS-Claymore-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_plasmorbs.png) [[ Plasmorbs|Plasmorbs ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.png) [[ Elite Stunner ★ WIP|Elite-Stunner-★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_pulsar.png) [[ Pulsar|Pulsar ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_chest/icon.png) [[ Dreamer's Plating|Dreamer's-Plating ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_helmet/icon.png) [[ Dreamer's Mask|Dreamer's-Mask ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_legwear/icon.png) [[ Dreamer's Footwear|Dreamer's-Footwear ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enternia_set.png) [[ Dreamer Set|Dreamer-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6|Ionic-Rifle-NG6 ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_ion_reaper.png) [[ Ion Reaper ★|Ion-Reaper-★ ]]
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★|Defensive-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+
+### Technical Information
+
+Tags: `reagent` `armor` `compound` `alta` `eds`  
+Level: 5  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_edsarmor`  
+File path (GitHub link): [/items/generic/crafting/ct_edsarmor.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_edsarmor.item)  

@@ -1,0 +1,54 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) **Plasma Rifle NG5** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
+Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A rifled alternia ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage) blaster, mostly used by combat and elite [[ alta|Alta ]] forces.  
+
+### Primary Ability
+
+**Plasma Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage) discharger.
+Firemodes: auto, semiauto, single.
+
+### Alt Ability
+
+**Combat Switch**: A combat-specific set of functions.
+Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]];
+Hold - change firemodes.
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) **Plasma Rifle NG5X ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
+Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This improved NG5 model has enhanced energy capacity due to the use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
+
+#### Upgraded Primary Ability
+
+**Plasma Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage) discharger.
+Firemodes: auto, semiauto, single.
+
+#### Upgraded Alt Ability
+
+**Combat Switch**: A combat-specific set of functions.
+Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]];
+Hold - change firemodes.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) Plasma Rifle NG5 x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*3*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*3*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+
+### Technical Information
+
+Tags: `weapon` `ranged` `assaultrifle` `alta` `plasma` `upgradeableWeapon`  
+Level: 5  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_plasma_rifle`  
+File path (GitHub link): [/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.activeitem)  

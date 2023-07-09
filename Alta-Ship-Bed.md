@@ -1,0 +1,38 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) **Alta Ship Bed** is a rare [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+These cosy beds can stack on top of each other.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I absolutely love these! You can build these with a window to see outside!
+- [Apex](https://starbounder.org/Apex): A basic bunk bed.
+- [Avian](https://starbounder.org/Avian): This bunk bed looks rather basic.
+- [Floran](https://starbounder.org/Floran): Floran would like to sssleep in bunk bed.
+- [Glitch](https://starbounder.org/Glitch): Sentimental. A bunk bed, not dissimilar from those at the Protectorate academy.
+- [Human](https://starbounder.org/Human): A bunk bed. Not terribly spacious, but surprisingly comfortable.
+- [Hylotl](https://starbounder.org/Hylotl): I have fond memories of sleeping in such a bed at the Protectorate academy.
+- [Novakid](https://starbounder.org/Novakid): A regular bunk bed.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) Alta Ship Bed x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `alta_ship`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_ship_bed`  
+File path (GitHub link): [/objects/alta/ship/bed/ct_alta_ship_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/bed/ct_alta_ship_bed.object)  

@@ -1,0 +1,17 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_top/icon.png) **Social Worker Top** is a common lvl.1 [[ chestwear|clothing#chestwears ]].  
+Can be sold for *15* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A top usually worn by the most altruistic [[ altas|Alta ]].  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]], <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_top/icon.png) Social Worker Top x*1*):
+    - `fabric` x*20*
+
+### Technical Information
+
+Level: 1  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_social_top`  
+File path (GitHub link): [/items/armors/alta/clothing/social_top/ct_alta_social_top.chest](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/clothing/social_top/ct_alta_social_top.chest)  

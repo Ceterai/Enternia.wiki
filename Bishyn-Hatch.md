@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) **Bishyn Hatch** is a common [[ door|objects#doors ]].  
+Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A smooth ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] hatch.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Unlike a gateway, this hatch uses lots of small bishyn crystals to act as way blockers.
+- [Apex](https://starbounder.org/Apex): Don't get distracted while coming through.
+- [Avian](https://starbounder.org/Avian): A green crystal hatch.
+- [Floran](https://starbounder.org/Floran): Floran will ambush sssomeone here.
+- [Glitch](https://starbounder.org/Glitch): Wary. Sharp edges of this hatch looks really dangerous. Not to mention that it's made from poison crystals.
+- [Human](https://starbounder.org/Human): Why can't they use safer materials to build these?
+- [Hylotl](https://starbounder.org/Hylotl): This hatch was made from poisonous materials. Be careful when it closes or you can get hurt.
+- [Novakid](https://starbounder.org/Novakid): A poisonous vertical doorway.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) Bishyn Hatch x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `bishyn` `door`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_bishyn_hatch`  
+File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/ct_bishyn_hatch.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/ct_bishyn_hatch.object)  

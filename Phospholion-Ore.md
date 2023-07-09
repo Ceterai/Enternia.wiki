@@ -1,0 +1,55 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) **Phospholion Ore** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
+Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] is a sturdy metallic material that turns into a sufficient energy source in reaction to radiation.  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) Phospholion Ore x*16*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
+
+Can be used to craft:
+
+  - <img src="https://starbounder.org/mediawiki/images/3/35/Hive_Bed.png" width="18.5" height="5.5"/> [Hive Bed](https://starbounder.org/Hive_Bed)
+  - <img src="https://starbounder.org/mediawiki/images/2/2d/Hive_Chair.png" width="11.25" height="7.5"/> [Hive Chair](https://starbounder.org/Hive_Chair)
+  - `hivechest`
+  - <img src="https://starbounder.org/mediawiki/images/f/f0/Hive_Door.png" width="4.5" height="15"/> [Hive Door](https://starbounder.org/Hive_Door)
+  - <img src="https://starbounder.org/mediawiki/images/e/e0/Hive_Lamp.png" width="5.25" height="10.5"/> [Hive Lamp](https://starbounder.org/Hive_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/1/14/Hive_Table.png" width="15" height="6"/> [Hive Table](https://starbounder.org/Hive_Table)
+  - <img src="https://starbounder.org/mediawiki/images/f/fd/Green_Lamp_Pod.png" width="8" height="8"/> [Green Lamp Pod](https://starbounder.org/Green_Lamp_Pod)
+  - <img src="https://starbounder.org/mediawiki/images/c/cf/Cheap_Light.png" width="6" height="9"/> [Cheap Light](https://starbounder.org/Cheap_Light)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Small Phosphobulb|Irradiated-Small-Phosphobulb ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
+  - <img src="https://starbounder.org/mediawiki/images/6/6f/Tungsten_Ore.png" width="10" height="9"/> [Tungsten Ore](https://starbounder.org/Tungsten_Ore)
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+
+### Technical Information
+
+Tags: `reagent` `armor` `phospholion` `radiation`  
+Level: 4  
+In-game ID: `ct_phospholion`  
+File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_phospholion.item)  

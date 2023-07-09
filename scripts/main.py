@@ -105,11 +105,15 @@ def generate():
                 for super_cat in objs[main_cat]:
                     cats_objs = objs[main_cat][super_cat]
                     if total < 200:
-                        all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
+                        if len(cats_objs) > 1:
+                            all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
                         for cat in cats_objs:
                             if len(cats_objs[cat]):
-                                all_save.write(f'\n## {md.up(config.flat_cats[cat])}s\n\n')
-                                all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {config.flat_cats[cat]}s:\n\n')
+                                if len(cats_objs) > 1:
+                                    all_save.write(f'\n## {md.up(config.flat_cats[cat])}s\n\n')
+                                    all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {config.flat_cats[cat]}s:\n\n')
+                                else:
+                                    all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
                                 cat_link = md.safe(config.flat_cats[cat])
                                 cat_link = md.item(cat_link, md.urlf(main_cat))
                                 all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
@@ -126,7 +130,6 @@ def generate():
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(cat_link + 's'))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
-                    print(f'- Created all {super_cat}...')
         print(f'Created all {main_cat}...')
 
     print(f'Creating homepage...')
@@ -137,32 +140,31 @@ def generate():
         home.write(f'</tr>\n<tr>')
         for main_cat in objs:
             home.write(f'<td>\n\n')
-            with load.open_page(main_cat, md.filename(md.up(main_cat))) as all_save:
-                if len(objs[main_cat]) > 1:
-                    for super_cat in objs[main_cat]:
-                        if total < 200:
-                            home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(main_cat) + "#" + md.urlf(super_cat))}\n')
-                        else:
-                            home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(super_cat))}\n')
-                        for cat in objs[main_cat][super_cat]:
-                            if len(objs[main_cat][super_cat][cat]):
-                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
-                                cat_icon = objs[main_cat][super_cat][cat][0].icon
-                                if total < 200:
-                                    home.write(f'  {md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
-                                else:
-                                    home.write(f'  {md.list_link(md.up(cat_link), md.urlf(super_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
-                else:
-                    for super_cat in objs[main_cat]:
-                        cats_objs = objs[main_cat][super_cat]
-                        for cat in cats_objs:
-                            if len(cats_objs[cat]):
-                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
-                                cat_icon = objs[main_cat][super_cat][cat][0].icon
-                                if total < 200:
-                                    home.write(f'{md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
-                                else:
-                                    home.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)}\n')
+            if len(objs[main_cat]) > 1:
+                for super_cat in objs[main_cat]:
+                    if total < 200:
+                        home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(main_cat) + "#" + md.urlf(super_cat))}\n')
+                    else:
+                        home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(super_cat))}\n')
+                    for cat in objs[main_cat][super_cat]:
+                        if len(objs[main_cat][super_cat][cat]):
+                            cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                            cat_icon = objs[main_cat][super_cat][cat][0].icon
+                            if total < 200:
+                                home.write(f'  {md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+                            else:
+                                home.write(f'  {md.list_link(md.up(cat_link), md.urlf(super_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+            else:
+                for super_cat in objs[main_cat]:
+                    cats_objs = objs[main_cat][super_cat]
+                    for cat in cats_objs:
+                        if len(cats_objs[cat]):
+                            cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                            cat_icon = objs[main_cat][super_cat][cat][0].icon
+                            if total < 200:
+                                home.write(f'{md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
+                            else:
+                                home.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)}\n')
             home.write(f'\n</td>')
 
 def compile():

@@ -1,0 +1,17 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_jacket/icon.png) **Official Jacket** is a common lvl.1 [[ chestwear|clothing#chestwears ]].  
+Can be sold for *15* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A top often used by [[ alta|Alta ]] representatives and officials. A choice of taking responsibility.  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]], <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_jacket/icon.png) Official Jacket x*1*):
+    - `fabric` x*20*
+
+### Technical Information
+
+Level: 1  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_official_jacket`  
+File path (GitHub link): [/items/armors/alta/clothing/official_jacket/ct_alta_official_jacket.chest](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/clothing/official_jacket/ct_alta_official_jacket.chest)  

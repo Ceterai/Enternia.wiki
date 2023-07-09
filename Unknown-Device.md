@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) **Unknown Device** is a rare [[ teleporter|objects#teleporters ]].  
+Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: ... Blocked. No cell, too.
+- [Apex](https://starbounder.org/Apex): Unknown technology. Better be careful with it.
+- [Avian](https://starbounder.org/Avian): What's this? Looks like a door!
+- [Floran](https://starbounder.org/Floran): Floran found treasure! Or not...
+- [Glitch](https://starbounder.org/Glitch): Observing. A lonely tech in the middle of nowhere. I feel you.
+- [Human](https://starbounder.org/Human): Looks like a phone booth. Can I call Earth? ...
+- [Hylotl](https://starbounder.org/Hylotl): There's a big slot on the back. What for?..
+- [Novakid](https://starbounder.org/Novakid): Is this an elevator? I feel not.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) Unknown Device x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*4*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) Unknown Device x*1*):
+    - `ct_eds_backdoor` x*1*
+
+### Technical Information
+
+Tags: `alta` `alta_lab` `teleporter` `light`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_backdoor`  
+File path (GitHub link): [/objects/alta/lab/backdoor/ct_backdoor.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/backdoor/ct_backdoor.object)  

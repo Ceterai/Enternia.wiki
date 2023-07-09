@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) **Bishyn Chair** is a common [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A short ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] chair. [[ Alta|Alta ]]-scan objects like these to get additional info.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These sleek wide chairs are iconic to the space-hungry bishyn architecture style.
+- [Apex](https://starbounder.org/Apex): A short chair inlaid with poisonous crystal. I won't sit here.
+- [Avian](https://starbounder.org/Avian): This chair looks like a cute little throne.
+- [Floran](https://starbounder.org/Floran): A sssmall chair.
+- [Glitch](https://starbounder.org/Glitch): Calm. A gray chair with a hole for a crystal.
+- [Human](https://starbounder.org/Human): I mostly prefer a high back chairs, but this one is cool too.
+- [Hylotl](https://starbounder.org/Hylotl): This chair looks slightly unbalanced on its back.
+- [Novakid](https://starbounder.org/Novakid): A comfy little chair.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) Bishyn Chair x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `bishyn`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_bishyn_chair`  
+File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/ct_bishyn_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/ct_bishyn_chair.object)  

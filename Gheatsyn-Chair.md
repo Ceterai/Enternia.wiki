@@ -1,0 +1,34 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/icon.png) **Gheatsyn Chair** is a common [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A simple chair with inlaid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal in its back.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Similar to other calin chairs, this one is not that comfortable, even if made from gheatsyn.
+- [Apex](https://starbounder.org/Apex): An ordinary gheatsyn chair.
+- [Avian](https://starbounder.org/Avian): This chair has something attractive in it.
+- [Floran](https://starbounder.org/Floran): This chair looksss really sssturdy.
+- [Glitch](https://starbounder.org/Glitch): Curious. Why someone bother to inlay a genuine crystal into the chair?
+- [Human](https://starbounder.org/Human): This chair is shaped like a toilet.
+- [Hylotl](https://starbounder.org/Hylotl): A nice and simple chair.
+- [Novakid](https://starbounder.org/Novakid): Bartender, give me some whiskey!
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/icon.png) Gheatsyn Chair x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn-Crystal ]] x*2*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `gheatsyn`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_gheatsyn_chair`  
+File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/ct_gheatsyn_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chair/ct_gheatsyn_chair.object)  

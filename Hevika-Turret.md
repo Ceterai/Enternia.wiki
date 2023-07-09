@@ -1,0 +1,44 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) **Hevika Turret** is an uncommon <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|objects#wired-objects ]].  
+Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An automated security turret powered by hevika crystals.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A protective peace of technology designed to keep alta labs safe.
+- [Apex](https://starbounder.org/Apex): It's an automated sentry gun.
+- [Avian](https://starbounder.org/Avian): I'm faster than these slowpoke lasers!!
+- [Floran](https://starbounder.org/Floran): Floran don't like bright lasers. Esspecially when they point at Floran.
+- [Glitch](https://starbounder.org/Glitch): Tense. Rule of 3 C - be calm, composured, concentrated.
+- [Human](https://starbounder.org/Human): It's an automatic big gun! Hide!
+- [Hylotl](https://starbounder.org/Hylotl): I wish I would be protected by it, not attacked.
+- [Novakid](https://starbounder.org/Novakid): Wow, dude, relax!! You can kill someone.
+
+This object **doesn't drop itself** when broken.
+
+Slot count: 0
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) Hevika Turret x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*10*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `crystal` `hevika` `combat` `electronic`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_hevika_turret`  
+File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/ct_hevika_turret.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/ct_hevika_turret.object)  

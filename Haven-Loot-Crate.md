@@ -1,0 +1,42 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) **Haven Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Contains random loot from alterash haven chests.  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) Haven Loot Crate x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
+
+### Loot
+
+Contains following **treasure** loot:
+
+- for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+- <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*4* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png" width="12" height="6"/> [Large Cooler](https://starbounder.org/Large_Cooler) x*1* (weight: 0.01)
+- `executivebed` x*1* (weight: 0.02)
+- `executivechair` x*1* (weight: 0.025)
+- `executiveswitch` x*1* (weight: 0.02)
+- `executivedoor` x*1* (weight: 0.02)
+- `executivelight` x*1* (weight: 0.025)
+- `executivetable` x*1* (weight: 0.02)
+- `pinkeyeparasitehead` x*1* (weight: 0.01)
+- `corobocklehead` x*1* (weight: 0.01)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]] x*1* (weight: 0.025)
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `loot`  
+Level: 3  
+Loot table ID(s): `ct_haven_loot`  
+In-game ID: `ct_haven_loot`  
+File path (GitHub link): [/items/active/unsorted/ct_alta_loot/ct_haven_loot.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.activeitem)  

@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) **Alta Crystal Bed** is a common [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A beautiful crystal bed. Like a flower bed, but spiky.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A well-maintained crystal garden with titanium bedding.
+- [Apex](https://starbounder.org/Apex): A well-tended flowerbed. One of the few Apex pleasures.
+- [Avian](https://starbounder.org/Avian): A sickly-sweet smell wafts in the air.
+- [Floran](https://starbounder.org/Floran): Floran once hid in flowers, then jumped out to sssurprise poptop! Poptop not happy.
+- [Glitch](https://starbounder.org/Glitch): Admiration. A remarkably well-cultivated flowerbed.
+- [Human](https://starbounder.org/Human): A flower bed. Best left to those with green fingers.
+- [Hylotl](https://starbounder.org/Hylotl): A rather childish attempt at a floral display.
+- [Novakid](https://starbounder.org/Novakid): A flower bed. Maximum quaintness.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) Alta Crystal Bed x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*4*
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `alta_city` `alta_garden` `pretty`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alta_crystal_bed`  
+File path (GitHub link): [/objects/alta/city/crystal_bed/ct_alta_crystal_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/crystal_bed/ct_alta_crystal_bed.object)  

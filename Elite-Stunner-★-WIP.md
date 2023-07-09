@@ -1,0 +1,24 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.png) **Elite Stunner ★ WIP** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
+Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage) spear used by elite [[ alta|Alta ]] forces to deal with threats.  
+
+### Primary Ability
+
+This ability has no description.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.png) Elite Stunner ★ WIP x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
+
+### Technical Information
+
+Tags: `weapon` `melee` `spear` `alta` `plasma`  
+Level: 6  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_elite_stunner`  
+File path (GitHub link): [/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/ct_alta_spear/ct_elite_stunner.activeitem)  

@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) **EDS Terminal** is a rare [[ wired object|objects#wired-objects ]].  
+Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A militaristic protected terminal owned by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Seems like it'll keep working under any conditions.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A typical EDS terminal. Has a special set of encryptions.
+- [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
+- [Avian](https://starbounder.org/Avian): A useful console with a large holographic interface.
+- [Floran](https://starbounder.org/Floran): Floran push buttons. Make thingsss happen!
+- [Glitch](https://starbounder.org/Glitch): Impressed. A single console can control so many different mechanisms at once.
+- [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
+- [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
+- [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) EDS Terminal x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `eds` `wired`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_eds_terminal`  
+File path (GitHub link): [/objects/alta/eds/decorative/terminal/ct_eds_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/terminal/ct_eds_terminal.object)  

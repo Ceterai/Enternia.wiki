@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) **EDS Containers** is a rare [[ storage object|objects#storage-objects ]].  
+Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] crate containing cargo. What cargo? Who knows.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Some EDS shipping containers. Probably armor and security tech.
+- [Apex](https://starbounder.org/Apex): A mysterious cargo crate.
+- [Avian](https://starbounder.org/Avian): I wonder what's in here.
+- [Floran](https://starbounder.org/Floran): Floran ship Floran in cargo crate. Leap out. Sssurprise!
+- [Glitch](https://starbounder.org/Glitch): Intrigued. A cargo container - anything could be inside.
+- [Human](https://starbounder.org/Human): Ooh, cargo!
+- [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
+- [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
+
+Slot count: 24
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) EDS Containers x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*4*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `alta` `eds` `storage` `commerce`  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_eds_containers`  
+File path (GitHub link): [/objects/alta/eds/decorative/containers/ct_eds_containers.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/containers/ct_eds_containers.object)  

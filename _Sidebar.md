@@ -4,16 +4,7 @@
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [Biomes](Biomes)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png) [Weather](Weather)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [Objects](Objects)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [Crafting](Crafting)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) [Furniture](Furniture)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [Hazards](Traps)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [Crops](Farmables)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [Nature](Breakables)
 - [Plants](Plants)
-  - [Grasses](Plants#Grasses)
-  - [Bushes](Plants#Bushes)
-  - [Trees](Plants#Trees)
-  - [Roots](Plants#Roots)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [Monsters](Monsters)
 
 #### Gameplay
@@ -37,9 +28,19 @@
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [GSR](Loot-Items#Special-Loot-Pods)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [Monster Spawners](Throwable-Items#Monster-Spawners)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_enviro_protection.png) [[Status Effects]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_warped_swarm/icon.png) [Projectiles](Projectiles)
+- ![ ](https://starbounder.org/mediawiki/images/8/81/Tool_Nav_Icon.png) [Modding](Modding)
 
 #### Lore
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [Codexes](Codexes)
-- [[ Species ]]
-  - [[ Factions ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/title/ct_alta_altaya.png" width="16.6" height="16"/> [Species](Species)
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/title/ct_altaya.png" width="16.6" height="16"/> [[ Alta ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) [Factions](Factions)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS ]]
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea ]]
+- [Energy](World#Energy)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [World](World)

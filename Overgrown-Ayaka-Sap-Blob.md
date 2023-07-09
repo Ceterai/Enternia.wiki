@@ -1,0 +1,42 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) **Overgrown Ayaka Sap Blob** is a common [[ breakable|objects#breakables ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A big glob of dripping sap, trapped in some growing roots.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: All this ionic sap has collected from those ayaka roots around it.
+- [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
+- [Avian](https://starbounder.org/Avian): A disgusting resin ball.
+- [Floran](https://starbounder.org/Floran): Floran wants to eat thisss tassty smelling ssssap.
+- [Glitch](https://starbounder.org/Glitch): Disgusted. A viscous resin deposit.
+- [Human](https://starbounder.org/Human): Resin isn't pleasent to touch.
+- [Hylotl](https://starbounder.org/Hylotl): A blob of purple resin.
+- [Novakid](https://starbounder.org/Novakid): Oozing resin.
+
+This object **doesn't drop itself** when broken.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) Overgrown Ayaka Sap Blob x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*2*
+
+### Loot
+
+Contains following **smash** loot:
+
+- for level **1+**:
+- loot pool `ct_smashable_sap_blob` x*1* (weight: always present):
+    - for level **1+** (pool rounds: x*1* (weight: 0.2), x*2* (weight: 0.6), x*3* (weight: 0.2)):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1* (weight: always present)
+
+### Technical Information
+
+Tags: `alterash` `nature` `ayaka`  
+Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
+Loot table ID(s): `ct_smashable_sap_blob_big`  
+In-game ID: `ct_ayaka_sap_blob_ceiling1`  
+File path (GitHub link): [/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/ct_ayaka_sap_blob_ceiling1.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/ct_ayaka_sap_blob_ceiling1.object)  

@@ -1,0 +1,47 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Calin Shield** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
+Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A shield made of charged crystals with a sharpened surface. Pulsating energy stuggers any attackers on impact.  
+
+Shield parameters:
+
+- health: 40
+- min time: 0.2
+- cooldown: 0.45
+- knockback: 10
+
+### Primary Ability
+
+**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stun/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
+Activate block fast enough (parry time) to perform a perfect block.
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystal Heart ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
+Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A crystal shield enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Now you can feel it pulsate with new energy, see the sparks come off of it into nowhere.  
+
+#### Upgraded Primary Ability
+
+**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stun/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
+Activate block fast enough (parry time) to perform a perfect block.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) Calin Shield x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
+
+### Technical Information
+
+Tags: `shield` `crystal` `calin` `upgradeableWeapon`  
+Level: 4  
+In-game ID: `ct_calin_shield`  
+File path (GitHub link): [/items/active/shields/ct_calin_shield.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_calin_shield.activeitem)  

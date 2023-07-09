@@ -1,0 +1,8 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) **Glowstick Omniblue Projectile** is a lvl.10 [[ projectile|projectiles ]].  
+  
+
+### Technical Information
+
+Level: 10  
+In-game ID: `ct_glowstick_omniblue`  
+File path (GitHub link): [/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile)  

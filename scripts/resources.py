@@ -1,5 +1,6 @@
 import config
 import load
+import db
 
 
 def find_objs(uid, obj_lib, loot_lib=None, is_pool=False, first=False) -> list:
@@ -53,9 +54,9 @@ class RecipeLib:
     def get_crafting_tables(self, recipe: dict):
         tags = recipe.get('groups', [])
         sources = []
-        for source in config.RECIPE_SOURCES:
+        for source in db.RECIPE_SOURCES:
             for tag in tags:
-                if tag in config.RECIPE_SOURCES[source]:
+                if tag in db.RECIPE_SOURCES[source]:
                     sources.append(source)
                     break
         return sources or ['Other Crafting Tables']
@@ -176,3 +177,31 @@ class LootLib:
 
     def is_pool(self, loot_item: dict) -> list[dict]:
         return bool(loot_item.get('pool'))
+
+
+
+class CockpitLib:
+
+    def __init__(self):
+        self.patches = load.get_obj(config.COCKPIT_CONFIG)
+        self.tables = self.get_all_tables()
+
+    def get_path(self, patch: dict):
+        return patch.get('path', '')
+
+    def get_value(self, patch: dict):
+        return patch.get('value', {})
+
+    def is_weather(self, path: str):
+        if path[:17] == '/displayWeathers/':
+            return True
+        return False
+
+    def get_all_tables(self):
+        tables = {}
+        for patch in self.patches:
+            tables.update({self.get_path(patch): self.get_value(patch)})
+        return tables
+
+    def get_weather(self):
+        return { k.replace('/displayWeathers/', ''): self.tables[k] for k in self.tables if self.is_weather(k)}
