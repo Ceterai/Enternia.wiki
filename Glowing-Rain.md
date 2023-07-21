@@ -2,8 +2,7 @@
 This sparkling rainfall lights up the sky and land to show the way in the dark!..
 ..why are you looking up? ..oh.
 Beautiful!  
-
-Threat level: 0.0
+Threat level: 0.0  
 
 ### Technical Information
 

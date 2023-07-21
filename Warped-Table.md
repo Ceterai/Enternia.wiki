@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) **Warped Table** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) **Warped Table** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A table made from a giant flower. Or probably a giant flower that looks like a table.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Is it a table, or is it a flower?
 - [Hylotl](https://starbounder.org/Hylotl): I don't think we can use this 'table' for purposes of the table.
 - [Novakid](https://starbounder.org/Novakid): This table isn't going to attack me, is it?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_table`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_table/ct_warped_table.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_table/ct_warped_table.object)  

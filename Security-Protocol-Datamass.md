@@ -18,7 +18,7 @@ As well as by the majority of creators.
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) Security Protocol Datamass x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Empty Datamass|Empty-Datamass ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
 
 Can be used to craft:

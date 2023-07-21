@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) **Gheatsyn Tank** is a common [[ light|objects#lights ]].  
-Can be sold for *25* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) **Gheatsyn Tank** is an uncommon lvl.4 [[ light|objects#lights ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] tank.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A some kind of capsule with something in it.
 - [Hylotl](https://starbounder.org/Hylotl): If I plug this in then the gentle green light will spread in the room.
 - [Novakid](https://starbounder.org/Novakid): Wow, this crystal melts if I switch on this tank. Nice!
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `light`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_tank`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/ct_gheatsyn_tank.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/ct_gheatsyn_tank.object)  

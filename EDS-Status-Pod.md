@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) **EDS Status Pod** is a rare [[ other|objects#others ]].  
-Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) **EDS Status Pod** is a rare lvl.5 [[ other|objects#others ]].  
+Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored status pod with red paint and markings that read '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]'. Certainly not a usual status pod.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): I bet something bad happens.
 - [Novakid](https://starbounder.org/Novakid): A status pod! I sure hope today's my lucky day!
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 16  
 
 ### Crafting
 
@@ -25,9 +27,30 @@ Can be crafted:
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Cave|Crystalline-Prime-Cave ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]]
+
 ### Technical Information
 
 Tags: `alta` `eds` `misc` `electronic`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_status_pod`  
 File path (GitHub link): [/objects/alta/eds/status_pods/ct_eds_status_pod/ct_eds_status_pod.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/status_pods/ct_eds_status_pod/ct_eds_status_pod.object)  

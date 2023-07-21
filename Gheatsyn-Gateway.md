@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/icon.png) **Gheatsyn Gateway** is a common [[ door|objects#doors ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/icon.png) **Gheatsyn Gateway** is an uncommon lvl.4 [[ door|objects#doors ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An exceedingly firm ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] gateway.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A massive rugged gateway.
 - [Hylotl](https://starbounder.org/Hylotl): A robust gateway.
 - [Novakid](https://starbounder.org/Novakid): This gateway is lookin' real sturdy.
+
+Health: 1.5  
 
 ### Crafting
 
@@ -29,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `door`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_gateway`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/ct_gheatsyn_gateway.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_gateway/ct_gheatsyn_gateway.object)  

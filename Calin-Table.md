@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) **Calin Table** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) **Calin Table** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An elegant stylish table. Raised dull edges with light strips prevent any accidents.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): On the Earth we used a tables like that to play billiards.
 - [Hylotl](https://starbounder.org/Hylotl): No way this table is floating.
 - [Novakid](https://starbounder.org/Novakid): Ain't it a pool table?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin` `commerce`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_table`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_table/ct_calin_table.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/ct_calin_table.object)  

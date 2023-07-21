@@ -9,7 +9,7 @@ A massive technical drone able to repair anything, even itself. Slightly more re
 
 ### Passive Ability
 
-**Enviro Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]].
+**Enviro Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]].
 Deals physical damage on touch.
 
 ### Crafting

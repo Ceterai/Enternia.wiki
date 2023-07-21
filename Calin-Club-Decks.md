@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) **Calin Club Decks** is an uncommon [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) **Calin Club Decks** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A clubdecks for a party.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This music is really encouraging!
 - [Hylotl](https://starbounder.org/Hylotl): I can listen to that all day!
 - [Novakid](https://starbounder.org/Novakid): I'm gonna dance all night long!
+
 
 ### Crafting
 
@@ -31,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin` `electronic` `musical`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_clubdecks`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/ct_calin_clubdecks.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/ct_calin_clubdecks.object)  

@@ -6,12 +6,8 @@ A liquid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/thro
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) Gheatsyn Shard x*4*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.01, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) Gheatsyn Shard x*4*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn-Crystal ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) Gheatsyn Shard x*4*):
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
-    - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*4*
-    - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1*
 
 Can be used to craft:
 
@@ -31,6 +27,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop1/icon.png) [[ Gheatsyn Dripping Source|Gheatsyn-Dripping-Source ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop2/icon.png) [[ Gheatsyn Dripping Formation|Gheatsyn-Dripping-Formation ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop3/icon.png) [[ Gheatsyn Dripping Crystal|Gheatsyn-Dripping-Crystal ]]
+  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Accumulator Collar|Accumulator-Collar ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_gheablade.png) [[ Gheablade WIP|Gheablade-WIP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
@@ -55,7 +52,7 @@ Can be used to craft:
   - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
   - <img src="https://starbounder.org/mediawiki/images/1/1d/Javelin.png" width="27" height="3"/> [Javelin](https://starbounder.org/Javelin)
   - <img src="https://starbounder.org/mediawiki/images/1/19/Iron_Hunting_Spear.png" width="16" height="5"/> [Iron Hunting Spear](https://starbounder.org/Iron_Hunting_Spear)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) [[ Advanced Hevika Javelin|Advanced-Hevika-Javelin ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) [[ Ion Javelin ★|Ion-Javelin-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]]
 
 Unlocks following blueprints/recipes on pickup:

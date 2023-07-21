@@ -8,8 +8,8 @@ An armored drone originally created to patrol and protect [[ Elin Gardens|Elin-G
 
 ### Passive Ability
 
-**Protective Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) [[ Autorepeller|Autorepeller ]].
-Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stun/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]].
+**Protective Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) [[ Autorepeller|Autorepeller ]].
+Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]].
 
 ### Crafting
 
@@ -30,11 +30,11 @@ Contains following **default** loot:
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- loot pool `ct_alta_tier1` x*1* (weight: 0.95):
+- loot pool `ct_alta_tier1` x*1* (weight: 0.99):
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]] x*1* (weight: 0.01)
 
 Contains following **bow** loot:
 
@@ -47,8 +47,8 @@ Contains following **bow** loot:
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) [[ Security Droid Power Module ★|Security-Droid-Power-Module-★ ]] x*1* (weight: 0.05)
+- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.99)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) [[ Security Droid Power Module ★|Security-Droid-Power-Module-★ ]] x*1* (weight: 0.01)
 
 ### Technical Information
 

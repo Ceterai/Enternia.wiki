@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) **EDS Drone Spawner** is a legendary [[ breakable|objects#breakables ]].  
-Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) **EDS Drone Spawner** is a legendary lvl.6 [[ breakable|objects#breakables ]].  
+Can be sold for *126* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced device integrated into the walls, able to release ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_drone.png) [[ EDS Drones ★|EDS-Drone-★ ]].  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This green substance smells absolutely horrendous.
 - [Novakid](https://starbounder.org/Novakid): Some sort of green gel. Ain't sure about it.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 12  
 
 ### Crafting
 
@@ -27,6 +29,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `wired` `spawner`  
+Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_drone_spawner`  
 File path (GitHub link): [/objects/alta/eds/drone_spawner/ct_eds_drone_spawner.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/drone_spawner/ct_eds_drone_spawner.object)  

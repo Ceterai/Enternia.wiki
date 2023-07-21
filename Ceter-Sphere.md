@@ -7,9 +7,9 @@ Source of natural energy, safe to use for generating low levels of pure electric
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) Ceter-Sphere x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*4*
-    - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*4*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] x*2*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowstick|Ceterteal-Glowstick ]] x*8*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] x*4*
 
 Can be used to craft:
 

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/icon.png) **Calin Shelf** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/icon.png) **Calin Shelf** is an uncommon lvl.4 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A blue metal shelf with dim light strips powered by a calin crystal.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A blue wall shelf.
 - [Hylotl](https://starbounder.org/Hylotl): I need to arrange my goods.
 - [Novakid](https://starbounder.org/Novakid): An attractive shelf.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_shelf`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/ct_calin_shelf.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/ct_calin_shelf.object)  

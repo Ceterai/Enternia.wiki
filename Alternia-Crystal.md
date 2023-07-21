@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) **Alternia Crystal** is a common <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|objects#breakables ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Found in esetera depths and in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]], this blueish crystal deposit is highly ionized. [[ Alta|Alta ]]-scan for more.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) **Alternia Crystal** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|objects#breakables ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#Esetera ]] depths and in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]], this blueish crystal deposit is highly ionized. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
 
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
 - [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 16  
 
 ### Crafting
 
@@ -45,9 +47,15 @@ Contains following **drop option 3** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]]
+
 ### Technical Information
 
 Tags: `alterash_prime` `crystal` `alternia`  
+Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_alternia_crystal`  
 File path (GitHub link): [/objects/biome/alterash_prime/ionic/ct_alternia_crystal/ct_alternia_crystal.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/ct_alternia_crystal.object)  

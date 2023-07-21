@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) **Alta Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) **Alta Bed** is a common lvl.2 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic titanium bed. Not too comfy.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A good standard bed.
 - [Hylotl](https://starbounder.org/Hylotl): A crude bed.
 - [Novakid](https://starbounder.org/Novakid): Good a place as any to take a nap.
+
 
 ### Crafting
 
@@ -31,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_bed`  
 File path (GitHub link): [/objects/alta/basic/bed/ct_alta_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/bed/ct_alta_bed.object)  

@@ -1,31 +1,38 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionized_air.png) **Ionized Air** is a [[ status effect|status-effects ]].  
-Slowly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] electricity.  
-
-Blocking stat: `ionicStatusImmunity`
-
-Default duration: 5s
-
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) **Ionized Air** is a [[ status effect|status-effects ]].  
+Slowly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) strikes.  
+While in water, damages you regardless and twice as fast.  
+Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#Immunity ]]  
+Default duration: 5s  
 Effect parameters: 
 
+- Animation: 
+
+  - Particles: `ember`  
+  
 - Movement modifiers: 
 
-  - Speed modifier: 1.4
+  - Speed modifier: 1.4  
+  - Air jump modifier: 1.4  
+  
+- Cooldown: 2.0  
+- Energy cost: 10  
+- Damage: 20  
+- Full immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
+- Radio message: `ct_ionized_air_msg`  
+- Radio message immune: `ct_ionized_air_immune_msg`  
+- Liquid i d: 1  
+- Liquid movement modifiers: 
 
-  - Air jump modifier: 1.4
-
-
-- Electric resistance: -0.2
-
-- Tick rate: 200
-
-- Energy cost: 10
-
-- Health damage: 20
-
-- Queue radio message: `True`
-
+  - Speed modifier: 1.4  
+  - Air jump modifier: 1.4  
+  
+- Liquid cooldown: 1.0  
+- Liquid damage: 10  
+- Liquid damage kind: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png" width="16" height="16"/> [Ionic](Enternia#Damage)  
+- Electric resistance: -0.1  
+  
 
 ### Technical Information
 
 In-game ID: `ct_ionized_air`  
-File path (GitHub link): [/stats/effects/ct_ionic_effect/ct_ionized_air.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionic_effect/ct_ionized_air.statuseffect)  
+File path (GitHub link): [/stats/effects/ct_ionized_air.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionized_air.statuseffect)  

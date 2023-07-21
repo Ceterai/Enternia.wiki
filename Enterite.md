@@ -6,7 +6,7 @@ A piece of contained ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/mai
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) Enterite x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.15, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) Enterite x*1*):
     - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*1*
     - <img src="https://starbounder.org/mediawiki/images/f/f2/Hardened_Carapace.png" width="14" height="10"/> [Hardened Carapace](https://starbounder.org/Hardened_Carapace) x*1*
     - <img src="https://starbounder.org/mediawiki/images/5/55/Liquid_Erchius_Fuel.png" width="10" height="14"/> [Liquid Erchius Fuel](https://starbounder.org/Liquid_Erchius_Fuel) x*1*
@@ -20,9 +20,10 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_ion_nade.png) [[ Ion Nade|Ion-Nade ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starmatter.png) [[ Starmatter Tissue|Starmatter-Tissue ]]
+  - `ct_starmatter`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enteraugment.png) [[ Enter-Augment|Enter-Augment ]]
 
 ### Loot

@@ -1,22 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_protospear.png) **Protospear WIP** is an uncommon lvl.4 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A scouting tool used by [[ altas|Alta ]] for travel.  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
+A scouting tool used by [[ altas|Alta ]] for travel. It doesn't have a sharp side, because the purpose of this instrument is not combat-related.  
+Protospears are used to gather energy and covert it into kinetic force, allowing scouts to traverse the harshest terrain.  
 
 ### Primary Ability
 
-A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+**Protocharge**: A sequence of 3 light strikes. Hold to launch yourself into the air.
+
+### Alt Ability
+
+**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_protospear_2.png) **Protea's Spear ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ calin|Calin ]] sword made out of refined crystals and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Seems like it's quickly gathering the energy around it...  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] relic belongs to Protea. Seems like it's yours now. Enjoy!  
 
 #### Upgraded Primary Ability
 
-**Test.**: A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+**Protea's Gift**: A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
+Hold to launch yourself into the air.
+
+#### Upgraded Alt Ability
+
+**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.
 
 ### Crafting
 

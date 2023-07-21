@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/storage/icon.png) **Alta Ship Storage** is a rare [[ storage object|objects#storage-objects ]].  
-Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/storage/icon.png) **Alta Ship Storage** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A nice, spacious, wall-mounted storage solution.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Somewhere to store personal belongings.
 - [Novakid](https://starbounder.org/Novakid): A locker in the wall.
 
-Slot count: 48
+Slot count: 48  
+Health: 3.0  
 
 ### Crafting
 
@@ -28,6 +29,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `storage`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_storage`  
 File path (GitHub link): [/objects/alta/ship/storage/ct_alta_ship_storage.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/storage/ct_alta_ship_storage.object)  

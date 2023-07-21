@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A couch made of plant fibre hide and large vines. Would a floran hurt a plant?  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A nice purple couch.
 - [Hylotl](https://starbounder.org/Hylotl): A comfy soft couch that, presumably, was made from some organic materials.
 - [Novakid](https://starbounder.org/Novakid): A pretty soft couch, I will sit for a bit.
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara`  
+Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_couch`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_couch/ct_yaara_couch.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/ct_yaara_couch.object)  

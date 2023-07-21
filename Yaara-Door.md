@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) **Yaara Door** is a common [[ door|objects#doors ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) **Yaara Door** is a common lvl.1 [[ door|objects#doors ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A door made from interlocking vines.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Ha-ha, is it really a door? It's just a bunch of tangled vines.
 - [Hylotl](https://starbounder.org/Hylotl): Florans can do really amazing stuff, I would say!
 - [Novakid](https://starbounder.org/Novakid): So, how am I supposed to open it?
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara` `door`  
+Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_door`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_door/ct_yaara_door.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/ct_yaara_door.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) **Bishyn Table** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) **Bishyn Table** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] table.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I want to take a lunch break.
 - [Hylotl](https://starbounder.org/Hylotl): This table looks really astonishing.
 - [Novakid](https://starbounder.org/Novakid): Do you wanna take a break?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_table`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/ct_bishyn_table.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/ct_bishyn_table.object)  

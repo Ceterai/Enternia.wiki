@@ -65,7 +65,7 @@ def generate():
                         all_save.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(main_cat) + "#" + md.urlf(super_cat))}\n')
                         for cat in objs[main_cat][super_cat]:
                             if len(objs[main_cat][super_cat][cat]):
-                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                                cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                                 cat_icon = objs[main_cat][super_cat][cat][0].icon
                                 all_save.write(f'  {md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
                     for super_cat in objs[main_cat]:
@@ -74,10 +74,10 @@ def generate():
                         all_save.write(f'There are {get_subtotal(cats_objs)} entries in this category.\n')
                         for cat in cats_objs:
                             if len(cats_objs[cat]):
-                                all_save.write(f'\n### {md.up(config.flat_cats[cat])}s\n\n')
-                                all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {config.flat_cats[cat]}s:\n\n')
+                                all_save.write(f'\n### {md.up(md.many(config.flat_cats[cat]))}\n\n')
+                                all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                 cat_link = md.safe(config.flat_cats[cat])
-                                cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(cat_link + 's'))
+                                cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(md.many(cat_link)))
                                 all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
                         print(f'- Created all {super_cat}...')
                 else:
@@ -85,7 +85,7 @@ def generate():
                         all_save.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(super_cat))}\n')
                         for cat in objs[main_cat][super_cat]:
                             if len(objs[main_cat][super_cat][cat]):
-                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                                cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                                 cat_icon = objs[main_cat][super_cat][cat][0].icon
                                 all_save.write(f'  {md.list_link(md.up(cat_link), md.urlf(super_cat) + "#" + md.urlf(cat_link), cat_icon)} ({len(objs[main_cat][super_cat][cat])} {main_cat})\n')
                     for super_cat in objs[main_cat]:
@@ -95,10 +95,10 @@ def generate():
                             cat_save.write(f'The mod adds a total of {get_subtotal(cats_objs)} {super_cat}.\n')
                             for cat in cats_objs:
                                 if len(cats_objs[cat]):
-                                    cat_save.write(f'\n## {md.up(config.flat_cats[cat])}s\n\n')
-                                    cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {config.flat_cats[cat]}s:\n\n')
+                                    cat_save.write(f'\n## {md.up(md.many(config.flat_cats[cat]))}\n\n')
+                                    cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
-                                    cat_link = md.item(cat_link, md.urlf(super_cat) + "#" + md.urlf(cat_link + 's'))
+                                    cat_link = md.item(cat_link, md.urlf(super_cat) + "#" + md.urlf(md.many(cat_link)))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
                         print(f'- Created all {super_cat}...')
             else:
@@ -110,8 +110,8 @@ def generate():
                         for cat in cats_objs:
                             if len(cats_objs[cat]):
                                 if len(cats_objs) > 1:
-                                    all_save.write(f'\n## {md.up(config.flat_cats[cat])}s\n\n')
-                                    all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {config.flat_cats[cat]}s:\n\n')
+                                    all_save.write(f'\n## {md.up(md.many(config.flat_cats[cat]))}\n\n')
+                                    all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                 else:
                                     all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
                                 cat_link = md.safe(config.flat_cats[cat])
@@ -121,14 +121,14 @@ def generate():
                         all_save.write(f'The mod adds a total of {total} {main_cat}.\n\n## Navigation\n\n')
                         for cat in cats_objs:
                             if len(cats_objs[cat]):
-                                cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                                cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                                 cat_icon = objs[main_cat][super_cat][cat][0].icon
                                 all_save.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)} ({len(cats_objs[cat])} {main_cat})\n')
                                 with load.open_page(main_cat, md.filename(md.up(cat_link))) as cat_save:
                                     cat_save.write(f'> Main page: {md.build_item(main_cat)}\n\n')
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {cat_link}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
-                                    cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(cat_link + 's'))
+                                    cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(md.many(cat_link)))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
         print(f'Created all {main_cat}...')
 
@@ -148,7 +148,7 @@ def generate():
                         home.write(f'{md.list_link(md.up(md.safe(super_cat)), md.urlf(super_cat))}\n')
                     for cat in objs[main_cat][super_cat]:
                         if len(objs[main_cat][super_cat][cat]):
-                            cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                            cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                             cat_icon = objs[main_cat][super_cat][cat][0].icon
                             if total < 200:
                                 home.write(f'  {md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')
@@ -159,7 +159,7 @@ def generate():
                     cats_objs = objs[main_cat][super_cat]
                     for cat in cats_objs:
                         if len(cats_objs[cat]):
-                            cat_link = md.safe(f'{config.flat_cats[cat]}s')
+                            cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                             cat_icon = objs[main_cat][super_cat][cat][0].icon
                             if total < 200:
                                 home.write(f'{md.list_link(md.up(cat_link), md.urlf(main_cat) + "#" + md.urlf(cat_link), cat_icon)}\n')

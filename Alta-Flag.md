@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) **Alta Flag** is a common [[ teleportation marker|objects#teleportation-markers ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) **Alta Flag** is a common lvl.1 [[ teleportation marker|objects#teleportation-markers ]].  
 Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An [[ alta|Alta ]] flag. The symbol of Alliana. Use ^green;[E]^white; to bookmark a teleportation location.  
 
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This Alta flag can act as a way point, enabling me to return to this point using a teleporter.
 - [Novakid](https://starbounder.org/Novakid): I can bookmark this Alta flag for quick teleportin'.
 
+
 ### Crafting
 
 Can be crafted:
@@ -24,6 +25,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_flag`  
 File path (GitHub link): [/objects/alta/basic/flag/ct_alta_flag.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/flag/ct_alta_flag.object)  

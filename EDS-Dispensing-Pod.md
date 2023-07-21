@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/energy_condenser/icon.png) **EDS Dispensing Pod** is a legendary [[ other|objects#others ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/energy_condenser/icon.png) **EDS Dispensing Pod** is a legendary lvl.6 [[ other|objects#others ]].  
+Can be sold for *224* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A material dispensing pod.  
 
 Race descriptions:
@@ -11,11 +11,14 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This is like a gashapon machine, but useful!
 - [Hylotl](https://starbounder.org/Hylotl): A pod that supplies basic materials.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 24  
 
 ### Technical Information
 
 Tags: `alta` `eds` `misc` `electronic`  
+Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_energy_condenser`  
 File path (GitHub link): [/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object)  

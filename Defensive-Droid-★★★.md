@@ -9,7 +9,7 @@ A protective machine that could take on a tank.
 
 ### Passive Ability
 
-**EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]].
+**EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]].
 Deals physical damage on touch.
 
 ### Crafting
@@ -33,8 +33,8 @@ Contains following **default** loot:
 - loot pool `ct_alta_eds` x*1* (weight: always present):
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.995)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]] x*1* (weight: 0.005)
 
 Contains following **bow** loot:
 
@@ -45,8 +45,8 @@ Contains following **bow** loot:
 - loot pool `ct_alta_eds` x*1* (weight: always present):
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.995)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]] x*1* (weight: 0.005)
 
 ### Technical Information
 

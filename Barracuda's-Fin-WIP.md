@@ -1,14 +1,15 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_barracuda_fin.png) **Barracuda's Fin WIP** is an uncommon lvl.3 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 All what's left from a mysterious beast. If it's this big, who knows what a giant this was...  
 
 ### Primary Ability
 
-**Test.**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Jaw Strike**: WIP. A sequence of 4 (+1) heavy strikes. Hold to perform a Fang Discharge.
 
 ### Alt Ability
 
-**Test.**: Test.
+**Finspin**: WIP. Hold to perform a Spin Slash.
 
 ### Item Upgrades
 
@@ -18,11 +19,11 @@ A refined, hardened Barracuda's Fin. With the power of ![ ](https://raw.githubus
 
 #### Upgraded Primary Ability
 
-**Test.**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Perfect Strike**: A sequence of 4 (+1) heavy strikes. Hold to perform an Energy Charge.
 
 #### Upgraded Alt Ability
 
-**Test.**: Test.
+**Steelspin**: Hold to perform a Super Spin Slash.
 
 ### Crafting
 

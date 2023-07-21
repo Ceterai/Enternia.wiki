@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) **Yaara Root** is an uncommon [[ cooking ingredient|generic-items#cooking-ingredients ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) **Yaara Root** is an uncommon lvl.3 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A living thriving piece of evolved plant matter charged with alternia crystals. Can be used for cooking and crafting.  
+A living thriving piece of evolved plant matter called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]]. Can be used for cooking and crafting.  
 
 ### Crafting
 
@@ -24,7 +24,10 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/icon.png) [[ Crystal Yaara Node|Crystal-Yaara-Node ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/icon.png) [[ Eyed Yaara Node|Eyed-Yaara-Node ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/icon.png) [[ Yaara Node|Yaara-Node ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
@@ -38,16 +41,12 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) [[ Yaara Cabinet|Yaara-Cabinet ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) [[ Yaara Door|Yaara-Door ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) [[ Yaara Watcher|Yaara-Watcher ]]
-  - `redstim`
-  - `yellowstim`
-  - `antidote`
-  - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack)
-  - <img src="https://starbounder.org/mediawiki/images/0/04/Green_stim_pack.png" width="7" height="14"/> [Green Stim Pack](https://starbounder.org/Green_Stim_Pack)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
+  - <img src="https://starbounder.org/mediawiki/images/c/c8/Living_Root.png" width="14" height="13"/> [Living Root](https://starbounder.org/Living_Root)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_impulse_nade.png) [[ Impulse Nade|Impulse-Nade ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4|Impulse-Rifle-NG4 ]]
   - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre)
 
@@ -59,16 +58,22 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_baobab_stem/icon.png) [[ Bulbous Yaara Stem|Bulbous-Yaara-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png) [[ Yaara Bush|Yaara-Bush ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_yaara/3.png) [[ Yaara Dangling Thorns|Yaara-Dangling-Thorns ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/icon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
 
 ### Technical Information
 
+Level: 3  
 In-game ID: `ct_yaara_root`  
 File path (GitHub link): [/items/generic/produce/ct_yaara_root.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_root.item)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) **EDS Hatch** is an uncommon [[ door|objects#doors ]].  
-Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) **EDS Hatch** is an uncommon lvl.4 [[ door|objects#doors ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] blast hatch. Be careful when standing on top of it!  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A spaceship hatch.
 - [Hylotl](https://starbounder.org/Hylotl): A basic ship hatch.
 - [Novakid](https://starbounder.org/Novakid): A hatch, the type you'd find on a ship.
+
+Health: 3.0  
 
 ### Crafting
 
@@ -30,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `eds` `door`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_hatch`  
 File path (GitHub link): [/objects/alta/eds/decorative/hatch/ct_eds_hatch.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/hatch/ct_eds_hatch.object)  

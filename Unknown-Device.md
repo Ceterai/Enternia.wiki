@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) **Unknown Device** is a rare [[ teleporter|objects#teleporters ]].  
-Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) **Unknown Device** is a rare lvl.5 [[ teleporter|objects#teleporters ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
 
 Race descriptions:
@@ -13,6 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): There's a big slot on the back. What for?..
 - [Novakid](https://starbounder.org/Novakid): Is this an elevator? I feel not.
 
+Health: 16  
+
 ### Crafting
 
 Can be crafted:
@@ -25,9 +27,16 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) Unknown Device x*1*):
     - `ct_eds_backdoor` x*1*
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]]
+
 ### Technical Information
 
 Tags: `alta` `alta_lab` `teleporter` `light`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_backdoor`  
 File path (GitHub link): [/objects/alta/lab/backdoor/ct_backdoor.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/backdoor/ct_backdoor.object)  

@@ -6,7 +6,7 @@ A crystal shard full of pure ![ ](https://raw.githubusercontent.com/Ceterai/Ente
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shard x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.15, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shard x*1*):
     - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
     - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
     - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Water](https://starbounder.org/Water) x*1*
@@ -50,13 +50,11 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]]
   - `ct_cetereye`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]]
-  - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim ★|Hevikai-Stim-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]
@@ -64,7 +62,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starsteel.png) [[ Starsteel Bar|Starsteel-Bar ]]
+  - `ct_starsteel`
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal)
 
 ### Loot

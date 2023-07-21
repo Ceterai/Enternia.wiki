@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) **Gheatsyn Crystal** is a common [[ breakable|objects#breakables ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) **Gheatsyn Crystal** is an uncommon lvl.4 [[ breakable|objects#breakables ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A smashable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal. Can be used for cooking, crafting furniture and useful items. [[ Alta|Alta ]]-scan for more.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Green crystals. Pretty. I hope I don't smash them!
 - [Novakid](https://starbounder.org/Novakid): I just got the strongest urge to smash this 'ere crystal.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -88,9 +89,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `misc`  
+Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_gheatsyn_crystal`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/ct_gheatsyn_crystal.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/ct_gheatsyn_crystal.object)  

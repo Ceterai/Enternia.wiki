@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is a common [[ light|objects#lights ]].  
-Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is an uncommon lvl.4 [[ light|objects#lights ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative wall light made out of a crystal. Small sparks shine around it from time to time.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A small crystal light.
 - [Hylotl](https://starbounder.org/Hylotl): The brightness of this wall light is incredible, considering its size.
 - [Novakid](https://starbounder.org/Novakid): This little buddy sure produces a lot of light. Neat!
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `light`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_light`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/ct_hevika_light.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/ct_hevika_light.object)  

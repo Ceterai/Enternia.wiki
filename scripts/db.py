@@ -1,8 +1,11 @@
 from config import ROOT_REPO as ROOT
 
 
-def link(name: str, url: str, img: str, w: int = 16, h: int = 16):
-    return f'<img src="{img}" width="{w}" height="{h}"/> [{name}]({url})'
+def img(i: str, w: int = 16, h: int = 16):
+    return f'<img src="{i}" width="{w}" height="{h}"/>'
+
+def link(name: str, url: str, i: str, w: int = 16, h: int = 16):
+    return f'{img(i, w, h)} [{name}]({url})'
 
 RECIPE_SOURCES = {
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]': [
@@ -31,6 +34,9 @@ RECIPE_SOURCES = {
     ],
     f'{link("Tabula Rasa", "https://community.playstarbound.com/resources/the-tabula-rasa.3222/", "https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/", 8, 12)}': [
         'mod',
+    ],
+    f'{link("Treasured Trophies", "https://starbounder.org/Treasured_Trophies", "https://starbounder.org/mediawiki/images/2/2b/Treasured_Trophies.gif", 17, 9)}': [
+        'treasuredtrophies',
     ],
 }
 
@@ -88,8 +94,10 @@ PAGES = {
     'Alternia': ROOT + '/damage/ct_plasma.png',
     'Enternia': ROOT + '/damage/ct_ionic.png',
 
+    'Aric': ROOT + '/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png',
     'Ayaka': ROOT + '/objects/biome/alterash/ayaka/ct_aya_pile/icon.png',
     'Isoslime': ROOT + '/items/throwables/ct_isoslime_ball.png',
+    'Koywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
     'Nivera': ROOT + '/objects/biome/alterash/warped/ct_nivera_thorns/icon.png',
     'Tonnova': ROOT + '/items/throwables/ct_tonna.png',
     'Warped': ROOT + '/items/throwables/ct_warped_hive.png',
@@ -127,10 +135,14 @@ ALIASES = {
     'koywa miko': 'Verriskoywa-Miko-Flower',
     'koywa faro flower': 'Verriskoywa-Faro-Flower',
     'koywa faro': 'Verriskoywa-Faro-Flower',
-    'c.t.': 'Project-Ceterai',
+    'C.T.': 'Project-Ceterai',
     'veraltai': 'Verriskoywa-Alto-Flower#Veraltai',
     'alta food': 'Alta#Food',
     'ghearun': 'Gheatsyn#Ghearun',
+    'impulse status immunity': 'Ceternia#Immunity',
+    'plasma status immunity': 'Alternia#Immunity',
+    'ionic status immunity': 'Enternia#Immunity',
+    'hevikai status immunity': 'Hevikai Block',
 }
 
 ICONS = {
@@ -151,6 +163,10 @@ ICONS = {
     'koywa faro flower': ROOT + '/objects/biome/alterash/koywa/flowers/faro/icon.png',
     'koywa faro': ROOT + '/objects/biome/alterash/koywa/flowers/faro/icon.png',
     'ghearun': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png',
+    'impulse status immunity': ROOT + '/stats/effects/ct_pulse_block.png',
+    'plasma status immunity': ROOT + '/stats/effects/ct_plasma_block.png',
+    'ionic status immunity': ROOT + '/stats/effects/ct_ionicblockade.png',
+    'hevikai status immunity': ROOT + '/stats/effects/ct_hevikai_block.png',
 }
 
 WIKI_LINKS = {
@@ -159,6 +175,12 @@ WIKI_LINKS = {
     'prism crystal': ("Prism Crystal", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
     'prism': ("Prism", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
     'cloud': ("Cloud", "https://starbounder.org/Cloud", "https://starbounder.org/mediawiki/images/d/d2/Cloud.png", 16, 16),
+    'electric resistance': ('Electric Resistance', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
+    'electricStatusImmunity': ('Electric Status Immunity', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
+    'electrified': ('Electrified', 'https://starbounder.org/Electrified', 'https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png', 16, 16),
+    'ct_impulse': ('Impulse', 'Ceternia#Damage', ROOT + '/damage/ct_impulse.png', 16, 16),
+    'ct_plasma': ('Plasma', 'Alternia#Damage', ROOT + '/damage/ct_plasma.png', 16, 16),
+    'ct_ionic': ('Ionic', 'Enternia#Damage', ROOT + '/damage/ct_ionic.png', 16, 16),
 
     # Items
     'prisiliteore': ("Prism Shard", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
@@ -183,7 +205,6 @@ WIKI_LINKS = {
     'liquidfuel': ("Liquid Erchius Fuel", "https://starbounder.org/Liquid_Erchius_Fuel", "https://starbounder.org/mediawiki/images/5/55/Liquid_Erchius_Fuel.png", 10, 14),
     
     'crystalplant': ("Crystal Plant", "https://starbounder.org/Crystal_Plant", "https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png", 13, 12),
-    'crystalplantseed': ("Crystal Plant Seed", "https://starbounder.org/Crystal_Plant_Seed", "https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png", 15, 14),
     'geode': ("Geode", "https://starbounder.org/Geode", "https://starbounder.org/mediawiki/images/4/43/Geode.png", 12, 11),
     'crystalbackpackback': ("Crystal Backpack", "https://starbounder.org/Crystal_Backpack", "https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png", 16, 16),
 
@@ -255,6 +276,41 @@ WIKI_LINKS = {
     'outposttable': ('Basic Metal Table', 'https://starbounder.org/Basic_Metal_Table', 'https://starbounder.org/mediawiki/images/9/9e/Basic_Metal_Table.png', 17.25, 6),
     'bluelight': ('Blue Light', 'https://starbounder.org/Blue_Light', 'https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png', 6, 0.75),
 
+    # Biome Objects
+    'capsulesmall': ('Small Capsule', 'https://starbounder.org/Small_Capsule', 'https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png', 10, 10),
+    'capsulemed': ('Medium Capsule', 'https://starbounder.org/Medium_Capsule', 'https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png', 10, 12),
+    'capsulebig': ('Large Capsule', 'https://starbounder.org/Large_Capsule', 'https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png', 10, 16),
+    'statuspod': ('Status Pod', 'https://starbounder.org/Status_Pod', 'https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif', 8, 16),
+    'prismrock1': ('Small Prism Crystal', 'https://starbounder.org/Prism_Shard', 'https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png', 10, 10),
+    'prismrock2': ('Rigid Prism Crystal', 'https://starbounder.org/Prism_Shard', 'https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png', 10, 10),
+    'prismrock3': ('Fragile Prism Crystal', 'https://starbounder.org/Prism_Shard', 'https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png', 10, 10),
+    'flowerblue': ('Blue Flower', 'https://starbounder.org/Blue_Flower', 'https://starbounder.org/mediawiki/images/9/9d/Blue_Flower.png', 10, 16),
+    'flowerred': ('Red Flower', 'https://starbounder.org/Red_Flower', 'https://starbounder.org/mediawiki/images/3/31/Red_Flower.png', 8, 16),
+    'crystallinebush1': ('Crystalline Bush', 'https://starbounder.org/Crystalline_Bush', 'https://starbounder.org/mediawiki/images/0/0e/Crystalline_Bush.png', 16.5, 12),
+    'crystallinebush2': ('Crystalline Bush 2', 'https://starbounder.org/Crystalline_Bush_(2)', 'https://starbounder.org/mediawiki/images/8/8d/Crystalline_Bush2.png', 15, 12),
+    'crystallinebush3': ('Crystalline Bush 3', 'https://starbounder.org/Crystalline_Bush_(3)', 'https://starbounder.org/mediawiki/images/6/65/Crystalline_Bush3.png', 12, 12),
+    'crystallinebush4': ('Crystalline Bush 4', 'https://starbounder.org/Crystalline_Bush_(4)', 'https://starbounder.org/mediawiki/images/6/65/Crystalline_Bush4.png', 12, 12),
+    'crystalcavebush1': ('Crystal Deposit', 'https://starbounder.org/Crystalline_Bush', 'https://starbounder.org/mediawiki/images/archive/0/0e/20151127192824%21Crystalline_Bush.png', 18, 12),
+    'crystalcavebush2': ('Crystal Deposit 2', 'https://starbounder.org/Crystalline_Bush_(2)', 'https://starbounder.org/mediawiki/images/archive/8/8d/20151127192816%21Crystalline_Bush2.png', 18, 12),
+    'crystalcavebush3': ('Crystal Deposit 3', 'https://starbounder.org/Crystalline_Bush_(3)', 'https://starbounder.org/mediawiki/images/archive/6/65/20151127192810%21Crystalline_Bush3.png', 12, 12),
+    'crystalcavebush4': ('Crystal Deposit 4', 'https://starbounder.org/Crystalline_Bush_(4)', 'https://starbounder.org/mediawiki/images/archive/6/65/20151127192803%21Crystalline_Bush4.png', 12, 12),
+    'crystalplantseed': ("Crystal Plant Seed", "https://starbounder.org/Crystal_Plant_Seed", "https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png", 15, 14),
+    'wildcrystalplantseed': ("Crystal Plant Seed", "https://starbounder.org/Crystal_Plant_Seed", "https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png", 15, 14),
+    'ceilingspike1': ("Ceiling Spike", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'ceilingspike2': ("Ceiling Spike 2", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'ceilingspike3': ("Ceiling Spike 3", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'ceilingspike4': ("Ceiling Spike 4", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'groundspike1': ("Ground Spike", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'groundspike2': ("Ground Spike 2", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'groundspike3': ("Ground Spike 3", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'groundspike4': ("Ground Spike 4", "https://starbounder.org/Bone_Spike", "https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png", 6, 12),
+    'teslaspike': ("Tesla Spike", "https://starbounder.org/Tesla_Spike", "https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png", 12, 12),
+    'bioshroom1': ("Bioshroom", "https://starbounder.org/Mushroom", "https://starbounder.org/mediawiki/images/8/8c/Mushroom.png", 16, 16),
+    'bioshroom2': ("Tiny Bioshroom", "https://starbounder.org/Mushroom", "https://starbounder.org/mediawiki/images/8/8c/Mushroom.png", 16, 16),
+    'bioshroom3': ("Double Bioshroom", "https://starbounder.org/Mushroom", "https://starbounder.org/mediawiki/images/8/8c/Mushroom.png", 16, 16),
+    'bioshroom4': ("Bright Bioshroom", "https://starbounder.org/Mushroom", "https://starbounder.org/mediawiki/images/8/8c/Mushroom.png", 16, 16),
+    'bioshroom5': ("Dark Bioshroom", "https://starbounder.org/Mushroom", "https://starbounder.org/mediawiki/images/8/8c/Mushroom.png", 16, 16),
+
     # Blocks
     'cloudblock': ("Cloud", "https://starbounder.org/Cloud", "https://starbounder.org/mediawiki/images/d/d2/Cloud.png", 16, 16),
     'obsidian': ("Obsidian", "https://starbounder.org/Obsidian", "https://starbounder.org/mediawiki/images/2/23/Obsidian.png", 10, 10),
@@ -262,6 +318,8 @@ WIKI_LINKS = {
     'moondust': ("Moondust", "https://starbounder.org/Moondust", "https://starbounder.org/mediawiki/images/f/fc/Moondust.png", 10, 10),
     'moonrock': ("Moonrock", "https://starbounder.org/Moonrock", "https://starbounder.org/mediawiki/images/b/b8/Moonrock.png", 10, 10),
     'moonstone': ("Moonstone", "https://starbounder.org/Moonstone", "https://starbounder.org/mediawiki/images/b/b6/Moonstone.png", 10, 10),
+    'rock14': ("Granite Rock", "https://starbounder.org/Granite_Rock", "https://starbounder.org/mediawiki/images/e/eb/Granite_Rock.png", 12, 12),
+    'crystalblock': ("Crystal Block", "https://starbounder.org/Crystal_Block", "https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png", 14, 13),
 
     # Loot tables
     'luminousCaveChestTreasure': ("Luminous Cave Chest Treasure", "https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure", "https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png", 12, 10.5),
@@ -271,4 +329,10 @@ WIKI_LINKS = {
     'costume': ('Costume Treasure', 'https://starbounder.org/Treasure#Costume', 'https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png', 16, 16),
     'tool': ('Instrument Treasure', 'https://starbounder.org/Tool_(treasure)', 'https://starbounder.org/mediawiki/images/6/67/Platinum_Drill.png', 24, 11.25),
 
+}
+
+WIKI_ICONS = {
+    '/interface/statuses/nova.png': ("https://starbounder.org/mediawiki/images/6/65/Status_Nova.png", 16, 16),
+    '/interface/statuses/swimboost.png': ("https://starbounder.org/mediawiki/images/b/b6/Status_Swim_Boost.png", 16, 16),
+    '/interface/statuses/jumpboost.png': ("https://starbounder.org/mediawiki/images/8/85/Status_Jump_Boost_2.png", 16, 16),
 }

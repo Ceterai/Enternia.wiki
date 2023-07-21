@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/icon.png) **Gheatsyn Console** is a common [[ wired object|objects#wired-objects ]].  
-Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/icon.png) **Gheatsyn Console** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console floating on a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Wow, this console is floating on a crystal!
 - [Hylotl](https://starbounder.org/Hylotl): A control panel.
 - [Novakid](https://starbounder.org/Novakid): A control panel which, surprisingly, controls stuff!
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_console`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/ct_gheatsyn_console.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_console/ct_gheatsyn_console.object)  

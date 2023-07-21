@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) **Gheatsyn Terminal** is a common [[ wired object|objects#wired-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) **Gheatsyn Terminal** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A green ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] console.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This pop-out green screen is really cool!
 - [Hylotl](https://starbounder.org/Hylotl): A screen on this terminal is themed to the materials from which it was made.
 - [Novakid](https://starbounder.org/Novakid): A nice lookin' green handy console.
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_terminal`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/ct_gheatsyn_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/ct_gheatsyn_terminal.object)  

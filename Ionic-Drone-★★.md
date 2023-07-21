@@ -9,8 +9,8 @@ An advanced armored drone filled with enternia energy. Has ranged attacks and sp
 
 ### Passive Ability
 
-**Supercharged Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_mind.png) [[ Mind Field|Mind-Field ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud/ct_ionic_clouds.png) [[ Ionic Clouds|Ionic-Clouds ]].
-Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_ionic_shock.png) [[ Ionic Shock|Ionic-Shock ]].
+**Supercharged Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png) [[ Mind Field|Mind-Field ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_clouds.png) [[ Ionic Clouds|Ionic-Clouds ]].
+Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock|Ionic-Shock ]].
 
 ### Crafting
 

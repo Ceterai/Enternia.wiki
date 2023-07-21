@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) **Alta Chair** is a common [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) **Alta Chair** is a common lvl.2 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium chair with minimal details and a sturdy stand.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pretty soft chair. Reminds me of being at home.
 - [Hylotl](https://starbounder.org/Hylotl): Almost the luxury Hylotl are used to. There's satisfaction to be gained here.
 - [Novakid](https://starbounder.org/Novakid): This kinda chair makes me wanna put my feet up!
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `misc`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_chair`  
 File path (GitHub link): [/objects/alta/basic/chair/ct_alta_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/chair/ct_alta_chair.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare [[ light|objects#lights ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare lvl.5 [[ light|objects#lights ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tiny wall light made with isolating airtight materials. Works perfectly even in outer space.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a light.
 - [Hylotl](https://starbounder.org/Hylotl): A light fixture.
 - [Novakid](https://starbounder.org/Novakid): A tiny light.
+
+Health: 2.5  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `light`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_light`  
 File path (GitHub link): [/objects/alta/ship/light/ct_alta_ship_light.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/light/ct_alta_ship_light.object)  

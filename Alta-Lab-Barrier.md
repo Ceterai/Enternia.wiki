@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon [[ door|objects#doors ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon lvl.4 [[ door|objects#doors ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It's some sort of electrical barrier. Looks dangerous...  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a gate made from electricity. Who makes a door like this?
 - [Hylotl](https://starbounder.org/Hylotl): The Hylotl are very cautious with electrical currents.
 - [Novakid](https://starbounder.org/Novakid): A big rowdy spark of electric energy.
+
+Health: 2.0  
 
 ### Crafting
 
@@ -26,6 +28,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `door` `electronic` `hazard` `trap` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_barrier`  
 File path (GitHub link): [/objects/alta/lab/barrier/ct_alta_lab_barrier.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/barrier/ct_alta_lab_barrier.object)  

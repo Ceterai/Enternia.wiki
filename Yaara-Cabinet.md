@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common lvl.1 [[ storage object|objects#storage-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The cabinet made of plant fibre stretched between four large vines.  
 
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A bit strangely designed cabinet, but very imposing.
 - [Novakid](https://starbounder.org/Novakid): Those vines are lookin' pretty impressive, I would say.
 
-Slot count: 40
+Slot count: 40  
+Health: 1.5  
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara` `storage`  
+Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_cabinet`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/ct_yaara_cabinet.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/ct_yaara_cabinet.object)  

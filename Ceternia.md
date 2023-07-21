@@ -11,13 +11,18 @@ Instead, it applies different [[ impulse effects|Status Effects#Impulse-Effects 
 
 Impulse projectiles often have **super high speed** and behave similar to **laser projectiles**. They usually can also **pierce** through their targets.
 
+#### Immunity
+
+Immunity to all impulse effects is provided via ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_impulse_block.png) **Impulse Status Immunity**.  
+Additionally, negative aspects of most impulse effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).
+
+### Visual Style
+
+The color of ceternia is called **ceterteal**. There are special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowsticks|Ceterteal Glowstick ]] meant to immitate that color, which you can also commonly find on any [[ alta ]] piece of technology, clothing and symbolics.
+
 #### Meaning
 
 Ceternia is part of [[ stardust ]] energy. As part of stardust, it represents thoughts, feelings and conciousness. This is why ceternia energy usually can only be found in live things like plants.
-
-#### Visual Style
-
-The color of ceternia is called **ceterteal**. There are special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowsticks|Ceterteal Glowstick ]] meant to immitate that color, which you can also commonly find on any [[ alta ]] piece of technology, clothing and symbolics.
 
 ## Related Resources
 
@@ -33,6 +38,10 @@ The color of ceternia is called **ceterteal**. There are special ![ ](https://ra
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4 ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_2.png) [[ Impulse Rifle NG4X ★|Impulse Rifle NG4 ]]
+
+#### Consumable
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack ]]
 
 #### Throwable
 

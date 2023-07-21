@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) **Verriskoywa Faro Flower** is a common [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) **Verriskoywa Faro Flower** is a common lvl.1 [[ breakable|objects#breakables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, yellow reed flower.  
 
@@ -12,7 +12,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -49,9 +50,14 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `verriskoywa`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_faro`  
 File path (GitHub link): [/objects/biome/alterash/koywa/flowers/faro/ct_verriskoywa_faro.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/koywa/flowers/faro/ct_verriskoywa_faro.object)  

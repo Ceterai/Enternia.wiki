@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) **EDS Claymore WIP** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
 
 ### Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
+**Heavy Strike**: WIP. Performs a series of 3 heavy strikes.
 
 ### Alt Ability
 
@@ -12,13 +13,13 @@ This ability has no description.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/alternia_sword.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore_2.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This weapon is now a powerful device that can hold any threat back, no matter how far away it is.  
 
 #### Upgraded Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
+**Heavy Strike**: WIP. Performs a series of 3 heavy strikes.
 
 #### Upgraded Alt Ability
 

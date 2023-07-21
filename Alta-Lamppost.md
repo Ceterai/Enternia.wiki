@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) **Alta Lamppost** is a common [[ light|objects#lights ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) **Alta Lamppost** is a common lvl.2 [[ light|objects#lights ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A standard alterash civilian lamppost.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Uh... Who is this even for?
 - [Hylotl](https://starbounder.org/Hylotl): The height of this lamppost is an interesting choice.
 - [Novakid](https://starbounder.org/Novakid): I'm not climbin' up there.
+
+Health: 1.5  
 
 ### Crafting
 
@@ -30,9 +32,16 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
+
 ### Technical Information
 
 Tags: `alta` `alta_city` `light`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lamppost`  
 File path (GitHub link): [/objects/alta/city/lamppost/ct_alta_lamppost.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/lamppost/ct_alta_lamppost.object)  

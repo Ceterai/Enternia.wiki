@@ -12,7 +12,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): These 'fruits' can be useful in fights.
 - [Novakid](https://starbounder.org/Novakid): Please tell me that this plant isn't alive!
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Loot
 
@@ -26,6 +27,10 @@ Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]] x*1* (weight: 1.0)
+
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]
 
 ### Technical Information
 

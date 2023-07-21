@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) **Bishyn Sample** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) **Bishyn Sample** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] sample. The stand is powered by the crystal itself. An exhibit of prosperity.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a pity it's poisonous, otherwise I would sell this crystal.
 - [Hylotl](https://starbounder.org/Hylotl): Yeah, a poisonous sample... What else I haven't seen here?
 - [Novakid](https://starbounder.org/Novakid): As I would say - watch, but don't touch!
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_sample`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/ct_bishyn_sample.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/ct_bishyn_sample.object)  

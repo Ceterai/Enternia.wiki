@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) **EDS Lamppost** is an uncommon [[ light|objects#lights ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) **EDS Lamppost** is an uncommon lvl.4 [[ light|objects#lights ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced reinforced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] lamppost. Designed to be seen from long distances in dark and foggy environments.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Uh... Who is this even for?
 - [Hylotl](https://starbounder.org/Hylotl): The height of this lamppost is an interesting choice.
 - [Novakid](https://starbounder.org/Novakid): I'm not climbin' up there.
+
+Health: 8  
 
 ### Crafting
 
@@ -27,9 +29,17 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
+
 ### Technical Information
 
 Tags: `alta` `eds` `light`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_lamppost`  
 File path (GitHub link): [/objects/alta/eds/decorative/lamppost/ct_eds_lamppost.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/lamppost/ct_eds_lamppost.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) **Bishyn Chest** is a common [[ storage object|objects#storage-objects ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) **Bishyn Chest** is an uncommon lvl.4 [[ storage object|objects#storage-objects ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A scary looking crystal chest.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Won't open it. It has toxic crystals around it.
 - [Novakid](https://starbounder.org/Novakid): Some kind of crystals are growin' around this chest.
 
-Slot count: 16
+Slot count: 16  
+Health: 1.5  
 
 ### Crafting
 
@@ -25,13 +26,45 @@ Can be crafted:
 
 ### Loot
 
+Contains following `ct_bishynChest` treasure:
+- for planet level **0+**:
+  - loot pool `ct_bishyn_loot`:
+    - for level **0+** (pool rounds: x*4* (weight: 0.1), x*5* (weight: 0.4), x*6* (weight: 0.4), x*7* (weight: 0.1)):
+    - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1* (weight: 0.85)
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.35)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) [[ Bishyn Bed|Bishyn-Bed ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) [[ Bishyn Chair|Bishyn-Chair ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ Bishyn Chest|Bishyn-Chest ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) [[ Bishyn Door|Bishyn-Door ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) [[ Bishyn Hatch|Bishyn-Hatch ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) [[ Bishyn Lamp|Bishyn-Lamp ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) [[ Bishyn Wall Light|Bishyn-Wall-Light ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) [[ Bishyn Locker|Bishyn-Locker ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) [[ Bishyn Monitor|Bishyn-Monitor ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Sample|Bishyn-Sample ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) [[ Bishyn Table|Bishyn-Table ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) [[ Bishyn Terminal|Bishyn-Terminal ]] x*1* (weight: 0.025)
+    - `thinkingcaphead` x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) [[ Shady Bishyn Crystal|Shady-Bishyn-Crystal ]] x*1* (weight: 0.15)
+    - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.15)
+    - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Bishyn Nade|Bishyn-Nade ]] x*4* (weight: 0.25)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_bishyn_spear.png) [[ Bishyn Spear WIP|Bishyn-Spear-WIP ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]] x*1* (weight: 0.02)
+
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]]
+
 ### Technical Information
 
 Tags: `crystal` `bishyn` `storage`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_chest`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/ct_bishyn_chest.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/ct_bishyn_chest.object)  

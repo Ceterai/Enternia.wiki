@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_bed/icon.png) **Warped Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_bed/icon.png) **Warped Bed** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bed with tentacle-like vines and different colorful glowing bulbs of random sizes.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I-I-I t-think I prefer to stay awake tonight.
 - [Hylotl](https://starbounder.org/Hylotl): A horrifying living bed. You can sleep here if you want to see a nightmare.
 - [Novakid](https://starbounder.org/Novakid): This bed won't look that scary if we bring some music with us.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_bed`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_bed/ct_warped_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_bed/ct_warped_bed.object)  

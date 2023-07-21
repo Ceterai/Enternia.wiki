@@ -1,5 +1,20 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) **Eva Prime** is a [[ minibiome|biomes ]].  
-This atmospheric area mainly consists of highly-ionized air and semi-dense <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [clouds](https://starbounder.org/Cloud). Staying in such environment for too long can lead to an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
+This atmospheric area mainly consists of highly-ionized air and semi-dense <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [clouds](https://starbounder.org/Cloud). Staying in such environment for too long can lead to an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
+Main block: <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud)  
+
+### Surface
+
+#### Treasure
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
+- `rainbowchest`
+
+### Underground
+
+#### Treasure
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
+- `rainbowchest`
 
 ### Technical Information
 

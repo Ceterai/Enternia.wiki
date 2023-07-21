@@ -1,0 +1,19 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png) **Plasma Stim Pack** is a rare lvl.5 [[ medicine item|consumable-items#medicine-items ]].  
+Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Provides 60s of 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#Immunity ]].  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png) Plasma Stim Pack x*1*):
+    - <img src="https://starbounder.org/mediawiki/images/0/00/Medical_Syringe.png" width="7" height="15"/> [Medical Syringe](https://starbounder.org/Medical_Syringe) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+    - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
+
+### Technical Information
+
+Level: 5  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_plasma_stim`  
+File path (GitHub link): [/items/generic/other/ct_plasma_stim.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/other/ct_plasma_stim.consumable)  

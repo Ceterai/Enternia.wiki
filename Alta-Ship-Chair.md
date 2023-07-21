@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) **Alta Ship Chair** is a rare [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) **Alta Ship Chair** is a rare lvl.1 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A comfortable reinforced chair that stands firmly on the ground.  
 
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pretty soft chair. Reminds me of being at home.
 - [Hylotl](https://starbounder.org/Hylotl): Almost the luxury Hylotl are used to. There's satisfaction to be gained here.
 - [Novakid](https://starbounder.org/Novakid): This kinda chair makes me wanna put my feet up!
+
+Health: 2.5  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `misc`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_chair`  
 File path (GitHub link): [/objects/alta/ship/chair/ct_alta_ship_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/chair/ct_alta_ship_chair.object)  

@@ -11,7 +11,7 @@ Shield parameters:
 
 ### Primary Ability
 
-**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stun/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
+**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
 Activate block fast enough (parry time) to perform a perfect block.
 
 ### Item Upgrades
@@ -22,7 +22,7 @@ A crystal shield enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/En
 
 #### Upgraded Primary Ability
 
-**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stun/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
+**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
 Activate block fast enough (parry time) to perform a perfect block.
 
 ### Crafting

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bedroll covered with a blanket and some growth. The small light over the head shines dimly.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A comfy bed to sleep on.
 - [Hylotl](https://starbounder.org/Hylotl): A stylish floran bed with soft warm blanket.
 - [Novakid](https://starbounder.org/Novakid): This bed is lookin' wonderful.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara`  
+Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_bed`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_bed/ct_yaara_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/ct_yaara_bed.object)  

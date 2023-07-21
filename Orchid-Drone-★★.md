@@ -8,7 +8,7 @@ This [[ alta|Alta ]] drone is very special! She's also extremely shy, so please 
 
 ### Passive Ability
 
-**Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]] and a bit of love.
+**Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]] and a bit of love.
 Deals physical damage on touch.
 
 ### Crafting
@@ -25,11 +25,11 @@ Can be crafted:
 Contains following **default** loot:
 
 - for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
-- loot pool `ct_alta_tier1` x*1* (weight: 0.95):
+- loot pool `ct_alta_tier1` x*1* (weight: 0.995):
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]] x*1* (weight: 0.005)
 
 Contains following **bow** loot:
 
@@ -42,8 +42,8 @@ Contains following **bow** loot:
     - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) [[ Security Droid Power Module ★|Security-Droid-Power-Module-★ ]] x*1* (weight: 0.05)
+- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.995)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) [[ Security Droid Power Module ★|Security-Droid-Power-Module-★ ]] x*1* (weight: 0.005)
 
 ### Technical Information
 

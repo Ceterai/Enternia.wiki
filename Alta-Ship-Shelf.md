@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) **Alta Ship Shelf** is a rare [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) **Alta Ship Shelf** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small reinforsed shelf piece that can be used as storade of walking bridge.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a wall shelf.
 - [Hylotl](https://starbounder.org/Hylotl): A blue wall shelf for displaying curios.
 - [Novakid](https://starbounder.org/Novakid): A blue wall shelf.
+
+Health: 2.5  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_shelf`  
 File path (GitHub link): [/objects/alta/ship/shelf/ct_alta_ship_shelf.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/shelf/ct_alta_ship_shelf.object)  

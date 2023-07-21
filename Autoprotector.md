@@ -1,21 +1,17 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) **Autoprotector** is a [[ status effect|status-effects ]].  
-Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]] to you when your health is lower than 20%.  
-
-Blocking stat: `emiJam`
-
-Default duration: 10s
-
+Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]] to you when your health is lower than 30%.  
+Blocking stat: `emiJam`  
+Default duration: 10s  
 Effect parameters: 
 
 - Effect config: 
 
-  - Name: `Autoprotection`
-
-  - Type: `ct_autoprotection`
-
-  - Duration: 10
-
-
+  - Name: `Autoprotection`  
+  - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]  
+  - Min health percent: 0.3  
+  - Duration: 10  
+  
+  
 
 ### Technical Information
 

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) **Nivera-Overgrown Geyser** is a rare [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) **Nivera-Overgrown Geyser** is a rare lvl.1 [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small geyser wrapped in growing nivera vines.  
 
@@ -11,6 +11,7 @@ Race descriptions:
 - [Glitch](https://starbounder.org/Glitch): Confident. There's no indication this geyser will erupt.
 - [Human](https://starbounder.org/Human): Plants have crept all over this little geyser.
 - [Hylotl](https://starbounder.org/Hylotl): This little geyser seems inert, but I should stay away just in case.
+
 
 ### Crafting
 
@@ -26,9 +27,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `warped` `nivera`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_nivera_geyser`  
 File path (GitHub link): [/objects/biome/alterash/warped/ct_nivera_geyser/ct_nivera_geyser.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/ct_nivera_geyser/ct_nivera_geyser.object)  

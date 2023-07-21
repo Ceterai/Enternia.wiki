@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) **Hevika Terminal** is a common [[ wired object|objects#wired-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) **Hevika Terminal** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal-powered terminal. Can be used to control stuff.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Can I play games on it?
 - [Hylotl](https://starbounder.org/Hylotl): Seems like this terminal is powered via some blue crystal below it.
 - [Novakid](https://starbounder.org/Novakid): All these terminals are really somethin'.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_terminal`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/ct_hevika_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/ct_hevika_terminal.object)  

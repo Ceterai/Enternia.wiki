@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) **Enhanced Moonrock** is a common [[ breakable|objects#breakables ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) **Enhanced Moonrock** is a rare lvl.5 [[ breakable|objects#breakables ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems suspicious.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Something is happening. Why is this here?
 - [Novakid](https://starbounder.org/Novakid): I'm dozing off...
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 10  
 
 ### Crafting
 
@@ -31,9 +33,14 @@ Contains following **drop option 1** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] x*1* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2* (weight: 1.0)
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]]
+
 ### Technical Information
 
 Tags: `enterash` `nature` `enternia`  
+Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enhancedmoonrock`  
 File path (GitHub link): [/objects/biome/enterash/rocks/ct_enhancedmoonrock/ct_enhancedmoonrock.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/ct_enhancedmoonrock.object)  

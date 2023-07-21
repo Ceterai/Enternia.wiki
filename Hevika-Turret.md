@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) **Hevika Turret** is an uncommon <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|objects#wired-objects ]].  
-Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) **Hevika Turret** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|objects#wired-objects ]].  
+Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An automated security turret powered by hevika crystals.  
 
 Race descriptions:
@@ -13,9 +13,10 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): I wish I would be protected by it, not attacked.
 - [Novakid](https://starbounder.org/Novakid): Wow, dude, relax!! You can kill someone.
 
-This object **doesn't drop itself** when broken.
 
-Slot count: 0
+This object **doesn't drop itself** when broken.  
+Slot count: 0  
+Health: 8  
 
 ### Crafting
 
@@ -39,6 +40,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `combat` `electronic`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/ct_hevika_turret.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/ct_hevika_turret.object)  

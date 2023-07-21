@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) **Alta Ship Container G2** is a rare [[ storage object|objects#storage-objects ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) **Alta Ship Container G2** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crate containing cargo. What cargo? Who knows.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
 - [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
 
-Slot count: 24
+Slot count: 24  
+Health: 4.0  
 
 ### Crafting
 
@@ -34,6 +35,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `storage` `commerce`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_container_medium`  
 File path (GitHub link): [/objects/alta/ship/container_medium/ct_alta_ship_container_medium.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/container_medium/ct_alta_ship_container_medium.object)  

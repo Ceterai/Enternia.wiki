@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) **Alta Table** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) **Alta Table** is a common lvl.2 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic table made out of titanium.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A table.
 - [Hylotl](https://starbounder.org/Hylotl): An unattractive table.
 - [Novakid](https://starbounder.org/Novakid): Just a table.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `commerce`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_table`  
 File path (GitHub link): [/objects/alta/basic/table/ct_alta_table.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/table/ct_alta_table.object)  

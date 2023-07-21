@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary [[ wired object|objects#wired-objects ]].  
-Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary lvl.6 [[ wired object|objects#wired-objects ]].  
+Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced terminal. Seems like it'll keep working under any conditions.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
 - [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
 - [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+Health: 2.5  
 
 ### Crafting
 
@@ -26,6 +28,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `wired`  
+Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_terminal`  
 File path (GitHub link): [/objects/alta/ship/terminal/ct_alta_ship_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/terminal/ct_alta_ship_terminal.object)  

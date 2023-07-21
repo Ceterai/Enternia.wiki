@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) **Bishyn Lamp** is a common [[ light|objects#lights ]].  
-Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) **Bishyn Lamp** is an uncommon lvl.4 [[ light|objects#lights ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A weirdly shaped crystal lamp.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's just a bunch of crystals placed one upon another. How do they even lit up?
 - [Hylotl](https://starbounder.org/Hylotl): With the way it glows, this crystal lamp somehow resembles a flashlight.
 - [Novakid](https://starbounder.org/Novakid): How is this grotesque lamp even workin'?
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn` `light`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_lamp`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/ct_bishyn_lamp.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/ct_bishyn_lamp.object)  

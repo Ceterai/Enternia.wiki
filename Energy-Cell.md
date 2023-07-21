@@ -7,7 +7,7 @@ This medium-capacity energy cell was developed by Tserera scientists and is desi
 Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) Energy Cell x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Empty Datamass|Empty-Datamass ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*2*
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
 
@@ -43,7 +43,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/teleporter/icon.png) [[ Alta Lab Teleporter|Alta-Lab-Teleporter ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Unknown Device|Unknown-Device ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Life Chamber|Life-Chamber ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Door|Alta-Ship-Door ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch|Alta-Ship-Hatch ]]
@@ -87,9 +87,6 @@ Can be used to craft:
   - <img src="https://starbounder.org/mediawiki/images/0/00/Pod_Chest.png" width="8.75" height="5"/> [Pod Chest](https://starbounder.org/Pod_Chest)
   - <img src="https://starbounder.org/mediawiki/images/4/47/Titanium_Console.gif" width="8.5" height="6"/> [Titanium Console](https://starbounder.org/Titanium_Console)
   - <img src="https://starbounder.org/mediawiki/images/d/d3/Electrical_Barrier.gif" width="3" height="15"/> [Electrical Barrier](https://starbounder.org/Electrical_Barrier)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Altered Halogen Pack|Altered-Halogen-Pack ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png) [[ Protective Collar|Protective-Collar ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ Omniblue Visor|Omniblue-Visor ]]

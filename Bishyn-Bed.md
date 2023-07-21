@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *35* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A stunningly clean bed on a crystal base.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Some kind of sturdy crystal bed.
 - [Hylotl](https://starbounder.org/Hylotl): A deceptively attractive bed.
 - [Novakid](https://starbounder.org/Novakid): A tough lookin' bed.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_bed`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/ct_bishyn_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/ct_bishyn_bed.object)  

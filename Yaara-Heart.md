@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare lvl.1 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A gigantic flower surrounded by ionized thorns. Looks like it's somehow important.  
 
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This astonishing flower somehow feels important.
 - [Novakid](https://starbounder.org/Novakid): That's pretty big flower if I've ever seen one.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 50  
 
 ### Crafting
 
@@ -47,9 +49,14 @@ Contains following **drop option 3** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 1.0)
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `yaara`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_heart`  
 File path (GitHub link): [/objects/biome/alterash/yaara/ct_yaara_heart/ct_yaara_heart.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/ct_yaara_heart/ct_yaara_heart.object)  

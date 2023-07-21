@@ -16,7 +16,7 @@ Activate block fast enough (parry time) to perform a perfect block.
 
 ### Passive Ability
 
-**Adaptive Shield**: Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_analyzed.png) [[ Analyzed|Analyzed ]] to enemies on hit, making them weaker.
+**Adaptive Shield**: Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_analyzed.png) [[ Analyzed|Analyzed ]] to enemies on hit, making them weaker.
 
 ### Crafting
 

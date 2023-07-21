@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) **Alta Crafting Station** is an uncommon [[ crafting object|objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) **Alta Crafting Station** is an uncommon lvl.1 [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for crafting [[ alta|Alta ]] technology and resources.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A crafting table out of a titanium. Do you need to have another workbench just to create this one?
 - [Hylotl](https://starbounder.org/Hylotl): The simplicity of its design compliments the simplicity of its functionality.
 - [Novakid](https://starbounder.org/Novakid): Basic lookin' bench.
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `crafting`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_crafting_station`  
 File path (GitHub link): [/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object)  

@@ -71,21 +71,22 @@ CATEGORIES = {
     },
     'objects': {
         'object list': {
-            'breakable': 'breakable',
-            'trap': 'trap',
-            'seed': 'farmable',
-            'other': 'other',
-            'storage': 'storage object',
-            'fridgeStorage': 'fridge',
             'decorative': 'decorative object',
             'furniture': 'furniture object',
+            'storage': 'storage object',
+            'fridgeStorage': 'fridge',
+            'light': 'light',
             'door': 'door',
             'wire': 'wired object',
-            'light': 'light',
             'crafting': 'crafting object',
             'teleporter': 'teleporter',
             'teleportMarker': 'teleportation marker',
             'actionFigure': 'action figure',
+            'breakable': 'breakable',
+            'trap': 'trap',
+            'seed': 'farmable',
+            'sapling': 'sapling',
+            'other': 'other',
         },
     },
     'status effects': {
@@ -117,6 +118,15 @@ CATEGORIES = {
             'projectile': 'projectile',
         },
     },
+    'plants': {
+        'plant list': {
+            'bush': 'bush',
+            'grass': 'grass',
+            'sapling': 'tree',
+            'treetop': 'foliage',
+            'treestem': 'stem',
+        },
+    },
 }
 flat_cats: dict[str, str] = {}
 for m in CATEGORIES:
@@ -132,6 +142,7 @@ PATHS = [
     'monsters',
     'weather',
     'projectiles',
+    'plants',
 ]
 
 LOOT_PATHS = [
@@ -147,3 +158,4 @@ ROOT_TARGET = 'D://Dev/Enternia.wiki'
 ROOT_REPO = 'https://raw.githubusercontent.com/Ceterai/Enternia/main'
 ROOT_REPO_FILES = 'https://github.com/Ceterai/Enternia/blob/main'
 COCKPIT_CONFIG = ROOT_SOURCE + '/interface/cockpit/cockpit.config.patch.init.json'  # Custom Path
+CHESTS_CONFIG = ROOT_SOURCE + '/treasure/default.treasurechests.patch'

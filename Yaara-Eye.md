@@ -8,6 +8,7 @@ Can be used to craft:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_mohitava_cocktail.png) [[ Mohitava|Mohitava ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) [[ Yaarings|Yaarings ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack|Impulse-Stim-Pack ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]]
 
 Unlocks following blueprints/recipes on pickup:
@@ -18,6 +19,7 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/icon.png) [[ Eyed Yaara Leaves|Eyed-Yaara-Leaves ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 

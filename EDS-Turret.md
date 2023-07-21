@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) **EDS Turret** is a rare <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|objects#wired-objects ]].  
-Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) **EDS Turret** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|objects#wired-objects ]].  
+Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored automated security turret. Seems like anyone could become its target. Mark on the back says '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]'.  
 
 Race descriptions:
@@ -13,9 +13,10 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A reminder of the extreme lengths the some will go to.
 - [Novakid](https://starbounder.org/Novakid): An automated gun has no soul to keep in it check.
 
-This object **doesn't drop itself** when broken.
 
-Slot count: 0
+This object **doesn't drop itself** when broken.  
+Slot count: 0  
+Health: 12  
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `electronic`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_turret`  
 File path (GitHub link): [/objects/alta/eds/turret/ct_eds_turret.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/turret/ct_eds_turret.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) **EDS Containers** is a rare [[ storage object|objects#storage-objects ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) **EDS Containers** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] crate containing cargo. What cargo? Who knows.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
 - [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
 
-Slot count: 24
+Slot count: 24  
+Health: 4.0  
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `eds` `storage` `commerce`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_containers`  
 File path (GitHub link): [/objects/alta/eds/decorative/containers/ct_eds_containers.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/containers/ct_eds_containers.object)  

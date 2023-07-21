@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) **Alta Bench** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) **Alta Bench** is a common lvl.2 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bench found in [[ alta|Alta ]] cities, parks and labs.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a bench that fits several people. At least three!
 - [Hylotl](https://starbounder.org/Hylotl): A wide bench.
 - [Novakid](https://starbounder.org/Novakid): If I had time to rest my legs, I would do it on this here bench. But I don't.
+
+Health: 1.5  
 
 ### Crafting
 
@@ -30,9 +32,15 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
+
 ### Technical Information
 
 Tags: `alta` `alta_city`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_bench`  
 File path (GitHub link): [/objects/alta/city/bench/ct_alta_bench.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/bench/ct_alta_bench.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) **EDS Marker** is an uncommon [[ other|objects#others ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) **EDS Marker** is an uncommon lvl.3 [[ other|objects#others ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one was repurposed to mark a nearby threat.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A marked tank trap. I believe altas call these 'haulters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 12  
 
 ### Crafting
 
@@ -29,9 +31,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]]
+
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `misc`  
+Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter_marker`  
 File path (GitHub link): [/objects/alta/eds/haulters/ct_eds_haulter_marker/ct_eds_haulter_marker.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/haulters/ct_eds_haulter_marker/ct_eds_haulter_marker.object)  

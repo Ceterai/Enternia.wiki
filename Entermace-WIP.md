@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_entermace.png) **Entermace WIP** is a legendary lvl.6 1-handed [physical](https://starbounder.org/Damage) [[ axe|active-items#axes ]].  
 Can be sold for *336* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 A strange weapon covered in rough, dark ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] soil. Is this a golden shine or mystical glow of the void?..  
 
 ### Primary Ability

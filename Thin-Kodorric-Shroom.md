@@ -12,7 +12,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This oshroom casts a beautiful light like a gentle blanket around it.
 - [Novakid](https://starbounder.org/Novakid): An glowin' plant. Its light is welcome.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -38,6 +39,10 @@ Contains following **drop option 2** loot:
 Contains following **drop option 3** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
+
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]
 
 ### Technical Information
 

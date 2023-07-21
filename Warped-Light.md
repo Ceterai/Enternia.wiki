@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_light/icon.png) **Warped Light** is a common [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_light/icon.png) **Warped Light** is a common lvl.1 [[ light|objects#lights ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An organic biolight, that softly flickers in the dark.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Please tell me that this bulb won't explode.
 - [Hylotl](https://starbounder.org/Hylotl): Just forget about the origin of this wall light. Now. It's. Just. A. Wall. Light.
 - [Novakid](https://starbounder.org/Novakid): Wow, a little glowin' orb!
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped` `light`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_light`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_light/ct_warped_light.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_light/ct_warped_light.object)  

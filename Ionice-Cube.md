@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) **Ionice Cube** is a common [[ cooking ingredient|generic-items#cooking-ingredients ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) **Ionice Cube** is a common lvl.1 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A cube of ionized water found on alterash planets.  
 
@@ -32,5 +32,6 @@ Can be used to craft:
 
 ### Technical Information
 
+Level: 1  
 In-game ID: `ct_ionice_cube`  
 File path (GitHub link): [/items/generic/food/other/ct_ionice_cube.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_ionice_cube.item)  

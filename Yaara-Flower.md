@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_icon.png) **Yaara Flower** is a common [[ light|objects#lights ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_icon.png) **Yaara Flower** is a common lvl.1 [[ light|objects#lights ]].  
+Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A flower that functions as a lamp. Like a sunflower, but not.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A powered flower. Heh.
 - [Hylotl](https://starbounder.org/Hylotl): An interesting idea for a lamp.
 - [Novakid](https://starbounder.org/Novakid): A pretty lamp.
+
 
 ### Crafting
 
@@ -27,9 +28,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `yaara` `light`  
+Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_lamp`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp.object)  

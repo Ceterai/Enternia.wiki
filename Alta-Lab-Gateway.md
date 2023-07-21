@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) **Alta Lab Gateway** is an uncommon [[ door|objects#doors ]].  
-Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) **Alta Lab Gateway** is an uncommon lvl.4 [[ door|objects#doors ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protective bionid blast door.  
 
 Race descriptions:
@@ -13,6 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A robust executive door.
 - [Novakid](https://starbounder.org/Novakid): This door sure is swish.
 
+Health: 3.0  
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +27,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `door`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_gateway`  
 File path (GitHub link): [/objects/alta/lab/gateway/ct_alta_lab_gateway.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/gateway/ct_alta_lab_gateway.object)  

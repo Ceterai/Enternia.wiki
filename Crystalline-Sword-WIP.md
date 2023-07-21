@@ -1,25 +1,26 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_crystalline_sword.png) **Crystalline Sword WIP** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 The blade of this sword is made out of crystalline cave crystals. A bit rough around the edges, but still quite powerful.  
 
 ### Primary Ability
 
-**Bishyn Blade**: A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.
+**Crystalline Blade**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.
 Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_enchanted_twins_2.png) **Crystal Razor ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_crystalline_sword_2.png) **Crystal Razor ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-It's interesting what a ceter-eye can do to a sword.  
+A combat tool created as an art piece by an unknown Faradea Legend.  
 
 #### Upgraded Primary Ability
 
-**Test.**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Razor Blade**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
 
 #### Upgraded Alt Ability
 
-**Test.**: Test.
+**Super Spin**: Hold to perform a Super Spin.
 
 ### Crafting
 

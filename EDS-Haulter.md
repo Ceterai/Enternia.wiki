@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Haulter** is an uncommon <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Haulter** is an uncommon lvl.4 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. Consists of a tanktrap and barbed wires. Electrified.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): An electrified tank trap. I believe altas call these 'haulters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 12  
 
 ### Crafting
 
@@ -26,6 +28,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `misc`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter`  
 File path (GitHub link): [/objects/alta/eds/haulters/ct_eds_haulter/ct_eds_haulter.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/haulters/ct_eds_haulter/ct_eds_haulter.object)  

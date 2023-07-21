@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) **Gheatsyn Minifridge** is an uncommon [[ fridge|objects#fridges ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) **Gheatsyn Minifridge** is a rare lvl.5 [[ fridge|objects#fridges ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A minifridge that seems to be running on crystal energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This minifridge seems to run on the energy it extracts from these crystals. Pretty useful.
 - [Novakid](https://starbounder.org/Novakid): It has them crystals for damn batteries! Neat!
 
-Slot count: 12
+Slot count: 12  
+Health: 1.5  
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn` `cooking` `storage`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_minifridge`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/ct_gheatsyn_minifridge.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/ct_gheatsyn_minifridge.object)  

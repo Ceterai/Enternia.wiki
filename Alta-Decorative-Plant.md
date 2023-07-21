@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) **Alta Decorative Plant** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) **Alta Decorative Plant** is a common lvl.2 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative plant in a big titanium vase.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Reminds me of waiting rooms.
 - [Hylotl](https://starbounder.org/Hylotl): A disgusting fake plastic plant.
 - [Novakid](https://starbounder.org/Novakid): A fake plant - nature, without the work.
+
+Health: 1.5  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_city` `alta_garden` `pretty`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_plant`  
 File path (GitHub link): [/objects/alta/city/plant/ct_alta_plant.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/plant/ct_alta_plant.object)  

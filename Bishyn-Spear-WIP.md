@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_bishyn_spear.png) **Bishyn Spear WIP** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 Be careful - the blade of this spear is made out of poisonous crystals.  
 
 ### Primary Ability
 
-**Bishyn Blade**: A sequence of 3 light strikes. Hold to perform a Hold Strike.
+**Bishyn Blade**: WIP. A sequence of 3 light strikes. Hold to perform a Hold Strike.
 Enters a charged state every 10 seconds, making next 4 hits deal bonus <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) damage.
 
 ### Item Upgrades

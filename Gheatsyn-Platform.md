@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) **Gheatsyn Platform** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/icon.png) **Gheatsyn Platform** is an uncommon lvl.4 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A floating ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] platform.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A smooth platform. It's floating in the air!
 - [Hylotl](https://starbounder.org/Hylotl): A stylish levitating platform.
 - [Novakid](https://starbounder.org/Novakid): A solid lookin' flying platform.
+
 
 ### Crafting
 
@@ -29,6 +30,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `gheatsyn`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_platform`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/ct_gheatsyn_platform.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_platform/ct_gheatsyn_platform.object)  

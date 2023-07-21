@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/icon.png) **Gheatorn Horns** is a common [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/icon.png) **Gheatorn Horns** is a common lvl.1 [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Found in esetera on some alterash prime planets, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystals are growing inside rocks. [[ Alta|Alta ]]-scan for more.  
 
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A glowing, sound-emitting stone.
 - [Novakid](https://starbounder.org/Novakid): Big ol' green rock that rings like a church bell. It's a head scratcher alright.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 12  
 
 ### Crafting
 
@@ -44,9 +46,14 @@ Contains following **drop option 3** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+
 ### Technical Information
 
 Tags: `gheatorn` `crystal` `gheatsyn` `misc`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_gheatorn_horns`  
 File path (GitHub link): [/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/ct_gheatorn_horns.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/ct_gheatorn_horns.object)  

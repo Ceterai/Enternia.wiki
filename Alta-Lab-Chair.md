@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) **Alta Lab Chair** is an uncommon [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) **Alta Lab Chair** is an uncommon lvl.1 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A metal chair with bion plates and silk cushioning. Very comfortable and doesn't get in the way of work.  
 
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A sturdy looking but disarmingly comfy chair.
 - [Hylotl](https://starbounder.org/Hylotl): I'm not sure how it's standing up, but it is outrageously attractive.
 - [Novakid](https://starbounder.org/Novakid): This chair is floatin' in the air.
+
+Health: 2.0  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_lab`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_chair`  
 File path (GitHub link): [/objects/alta/lab/chair/ct_alta_lab_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/chair/ct_alta_lab_chair.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) **Warped Chair** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) **Warped Chair** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chair made from spiked nivera vines with a seat made from purple warped vein matter.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Everything about this chair is wrong! Just everything!
 - [Hylotl](https://starbounder.org/Hylotl): This chair has a really interesting swirl around its back. Although everything else about it is terrifying.
 - [Novakid](https://starbounder.org/Novakid): A frightfully lookin' chair with sharp spikes.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_chair`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_chair/ct_warped_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_chair/ct_warped_chair.object)  

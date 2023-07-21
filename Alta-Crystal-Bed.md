@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) **Alta Crystal Bed** is a common [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) **Alta Crystal Bed** is a common lvl.2 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A beautiful crystal bed. Like a flower bed, but spiky.  
 
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A flower bed. Best left to those with green fingers.
 - [Hylotl](https://starbounder.org/Hylotl): A rather childish attempt at a floral display.
 - [Novakid](https://starbounder.org/Novakid): A flower bed. Maximum quaintness.
+
+Health: 1.5  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_city` `alta_garden` `pretty`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_crystal_bed`  
 File path (GitHub link): [/objects/alta/city/crystal_bed/ct_alta_crystal_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/crystal_bed/ct_alta_crystal_bed.object)  

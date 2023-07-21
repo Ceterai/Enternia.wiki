@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) **Alta Ship Hatch** is a rare [[ door|objects#doors ]].  
-Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) **Alta Ship Hatch** is a rare lvl.5 [[ door|objects#doors ]].  
+Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hatch suitable for a spaceship.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A spaceship hatch.
 - [Hylotl](https://starbounder.org/Hylotl): A basic ship hatch.
 - [Novakid](https://starbounder.org/Novakid): A hatch, the type you'd find on a ship.
+
+Health: 4.0  
 
 ### Crafting
 
@@ -27,6 +29,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `door`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_hatch`  
 File path (GitHub link): [/objects/alta/ship/hatch/ct_alta_ship_hatch.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/hatch/ct_alta_ship_hatch.object)  

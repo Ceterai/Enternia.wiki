@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) **Phospholion Formation** is a common [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) **Phospholion Formation** is a common lvl.1 [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This natural metallic formation can be used in crafting to get the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]] it's made of!  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Oh, a rock!
 - [Hylotl](https://starbounder.org/Hylotl): Something is inside that rock. Perhaps this is a deposit of some sort.
 - [Novakid](https://starbounder.org/Novakid): I can see metal 'n there!
+
 
 ### Crafting
 
@@ -30,8 +31,13 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
+
 ### Technical Information
 
 Tags: `alterash_prime` `nature` `phospholion`  
+Level: 1  
 In-game ID: `ct_phospholion_formation`  
 File path (GitHub link): [/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/ct_phospholion_formation.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/ct_phospholion_formation.object)  

@@ -64,7 +64,7 @@ Contains following **treasure** loot:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) [[ Vizhus Worm Plushie|Vizhus-Worm-Plushie ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Testing Ball|Testing-Ball ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.01)
     - <img src="https://starbounder.org/mediawiki/images/5/5c/Space_Synth.png" width="18" height="15"/> [Space Synth](https://starbounder.org/Space_Synth) x*1* (weight: 0.005)
     - <img src="https://starbounder.org/mediawiki/images/1/1b/Square_Wave.png" width="18" height="15"/> [Square Wave](https://starbounder.org/Square_Wave) x*1* (weight: 0.005)
 - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.1)

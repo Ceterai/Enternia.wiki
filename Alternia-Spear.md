@@ -30,9 +30,9 @@ Can be crafted:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png) Alternia Spear x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*20*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starsteel.png) [[ Starsteel Bar|Starsteel-Bar ]] x*8*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starmatter.png) [[ Starmatter Tissue|Starmatter-Tissue ]] x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_starfire.png) [[ Starfire Essence|Starfire-Essence ]] x*2*
+    - `ct_starsteel` x*8*
+    - `ct_starmatter` x*2*
+    - `ct_starfire` x*2*
 
 ### Technical Information
 

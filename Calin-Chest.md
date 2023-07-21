@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) **Calin Chest** is a common [[ storage object|objects#storage-objects ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) **Calin Chest** is an uncommon lvl.4 [[ storage object|objects#storage-objects ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A dark metal pod chest.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A simple chest with simple contents inside it.
 - [Novakid](https://starbounder.org/Novakid): A heavy chest. Does it have some valuable goods inside?
 
-Slot count: 24
+Slot count: 24  
+Health: 1.5  
 
 ### Crafting
 
@@ -25,13 +26,43 @@ Can be crafted:
 
 ### Loot
 
+Contains following `ct_calinChest` treasure:
+- for planet level **0+**:
+  - loot pool `ct_calin_loot`:
+    - for level **0+** (pool rounds: x*4* (weight: 0.1), x*5* (weight: 0.4), x*6* (weight: 0.4), x*7* (weight: 0.1)):
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2* (weight: 0.45)
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 0.25)
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.15)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/icon.png) [[ Calin Bed|Calin-Bed ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) [[ Calin Chair|Calin-Chair ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) [[ Calin Console|Calin-Console ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) [[ Calin Club Decks|Calin-Club-Decks ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) [[ Calin Gateway|Calin-Gateway ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) [[ Calin Hatch|Calin-Hatch ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) [[ Calin Lamp|Calin-Lamp ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ Calin Sample|Calin-Sample ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/icon.png) [[ Calin Shelf|Calin-Shelf ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) [[ Calin Table|Calin-Table ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) [[ Calin Terminal|Calin-Terminal ]] x*1* (weight: 0.025)
+    - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.15)
+    - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_calin_sword.png) [[ Calin Sword WIP|Calin-Sword-WIP ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]] x*1* (weight: 0.02)
+
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]]
+
 ### Technical Information
 
 Tags: `crystal` `calin` `storage`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_chest`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/ct_calin_chest.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/ct_calin_chest.object)  

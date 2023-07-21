@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) **Warped Door** is a common [[ door|objects#doors ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) **Warped Door** is a common lvl.1 [[ door|objects#doors ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vine door that slightly glows in the dark. The bulb in the middle seems to be its own plant.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a pity that this bulb wasn't made from gold.
 - [Hylotl](https://starbounder.org/Hylotl): What a horrific door.
 - [Novakid](https://starbounder.org/Novakid): Poor door. Each time when it's closing it tries to hand over this egg to its another part but no way.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped` `door`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_door`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_door/ct_warped_door.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_door/ct_warped_door.object)  

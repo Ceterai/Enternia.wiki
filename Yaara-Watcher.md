@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon lvl.3 [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly sentient plant-based contraption that detects movement in big area and can be wired.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I feel some gaze on me.
 - [Hylotl](https://starbounder.org/Hylotl): It's some kind of a tracking device, it reacts to my movements.
 - [Novakid](https://starbounder.org/Novakid): Does this thing watch my steps, or am I imagining things?
+
 
 ### Crafting
 
@@ -31,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `yaara` `wired`  
+Level: 3  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_watcher`  
 File path (GitHub link): [/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/ct_yaara_watcher.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/ct_yaara_watcher.object)  

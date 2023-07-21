@@ -96,6 +96,8 @@ class LootLib:
         result = {}
         for i, option in enumerate(obj.get('breakDropOptions', []) + obj.get('smashDropOptions', [])):
             result.update({f'drop option {i + 1}': [[0, {'pool': [{'weight':1.0,'item':item} for item in option], 'poolRounds':[[1.0, 1]]}]]})
+        for i, option in enumerate(obj.get('dropConfig', {}).get('drops', [])):
+            result.update({f'drop option {i + 1}': [[0, {'pool': [{'weight':1.0,'item':[item.get('item'), item.get('count', 1)]} for item in option], 'poolRounds':[[1.0, 1]]}]]})
         return result
 
     def find_loot_that_drops_obj(self, obj_uid: str) -> list[str]:
@@ -116,10 +118,10 @@ class LootLib:
     def find_objs_that_drop_obj(self, obj_uid: str, obj_lib: list) -> list[str]:
         result = []
         for obj in obj_lib:
-            for option in (obj.obj.get('breakDropOptions', []) + obj.obj.get('smashDropOptions', [])):
+            for option in (obj.obj.get('breakDropOptions', []) + obj.obj.get('smashDropOptions', []) + obj.obj.get('dropConfig', {}).get('drops', [])):
                 item_uid = None
                 for item in option:
-                    item = item[0] if type(item) == list else item
+                    item = item[0] if type(item) == list else (item.get('item') if type(item) == dict else item)
                     if obj_uid == item:
                         item_uid = item
                         break
@@ -205,3 +207,66 @@ class CockpitLib:
 
     def get_weather(self):
         return { k.replace('/displayWeathers/', ''): self.tables[k] for k in self.tables if self.is_weather(k)}
+
+
+
+class ChestLib:
+
+    def __init__(self):
+        self.patches = load.get_obj(config.CHESTS_CONFIG)
+        self.tables = self.get_all_tables()
+
+    def get_path(self, patch: dict):
+        return patch.get('path', '')
+
+    def get_value(self, patch: dict):
+        return patch.get('value', {})
+
+    def get_all_tables(self):
+        tables = {}
+        for patch in self.patches:
+            tables.update({self.get_path(patch).replace('/', ''): self.get_value(patch)})
+        return tables
+
+    def get_loot(self):
+        return { k: { { r.get('minimumLevel'): r.get('treasurePool') } for r in self.tables[k] } for k in self.tables }
+
+    def get_objs_per_chest(self):
+        result = {}
+        for k in self.tables:
+            chests = []
+            for r in self.tables[k]:
+                chests.extend(r.get('containers'))
+            result.update({k: chests})
+        return result
+
+    def get_objs_flat(self):
+        chests = []
+        for r in (k := self.get_objs_per_chest()):
+            chests.extend(k[r])
+        return chests
+
+    def get_chests_per_obj(self):
+        result = {}
+        for k in self.tables:
+            for r in self.tables[k]:
+                for c in r.get('containers'):
+                    result[c] = result.get(c, []) + [k]
+        return result
+
+    def get_pools_per_obj(self):
+        result = {}
+        for k in self.tables:
+            for r in self.tables[k]:
+                for c in r.get('containers'):
+                    result[c] = result.get(c, {})
+                    result[c][k] = result[c].get(k, {})
+                    result[c][k][r.get('minimumLevel')] = result[c][k].get(r.get('minimumLevel'), [])
+                    result[c][k][r.get('minimumLevel')] = result[c][k][r.get('minimumLevel')] + [r.get('treasurePool')]
+        return result
+
+    def get_objs_by_chest(self, chest_uid: str):
+        return self.get_objs_per_chest().get(chest_uid, [])
+
+    def get_pools_by_obj(self, uid: str):
+        return self.get_pools_per_obj().get(uid, {})

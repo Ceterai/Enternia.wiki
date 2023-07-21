@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) **Bishyn Locker** is an uncommon [[ storage object|objects#storage-objects ]].  
-Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) **Bishyn Locker** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker with crystal sliding doors.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Some space to store up my goods.
 - [Novakid](https://starbounder.org/Novakid): Wow, that ol' fella has a really scary sharp mouth, dontcha think?
 
-Slot count: 48
+Slot count: 48  
+Health: 1.5  
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `bishyn` `storage`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_locker`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/ct_bishyn_locker.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/ct_bishyn_locker.object)  

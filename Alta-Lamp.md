@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) **Alta Lamp** is a common [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) **Alta Lamp** is a common lvl.2 [[ light|objects#lights ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small titanium lamp. Could be put on a matching [[ alta|Alta ]] table!  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A little lamp made of blue crystal.
 - [Hylotl](https://starbounder.org/Hylotl): This light gives me a feeling of peace.
 - [Novakid](https://starbounder.org/Novakid): I'm gonna add this to my collection. Always wanted a crystal lamp.
+
 
 ### Crafting
 
@@ -31,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `light`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lamp`  
 File path (GitHub link): [/objects/alta/basic/lamp/ct_alta_lamp.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/lamp/ct_alta_lamp.object)  

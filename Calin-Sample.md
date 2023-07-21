@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) **Calin Sample** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) **Calin Sample** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal sample. The stand is powered by the crystal itself. An exhibit of entertainment.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A big blue crystal.
 - [Hylotl](https://starbounder.org/Hylotl): It's a crystal sample. Nothing more, nothing less.
 - [Novakid](https://starbounder.org/Novakid): Can I see a reflection in it?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_sample`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/ct_calin_sample.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/ct_calin_sample.object)  

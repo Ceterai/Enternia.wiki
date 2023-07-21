@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) **Deprecation Station** is a legendary [[ crafting object|objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) **Deprecation Station** is a legendary lvl.1 [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Get rewards for deprecated or lost items from Enternia mod.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): For wiring tools and accessories, this is the go to workstation.
 - [Novakid](https://starbounder.org/Novakid): A workstation for all things wirin' related.
 
+
 ### Crafting
 
 Can be crafted:
@@ -23,6 +24,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `crafting` `electronic`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_deprecation_station`  
 File path (GitHub link): [/objects/alta/crafting/deprecation_station/ct_deprecation_station.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/deprecation_station/ct_deprecation_station.object)  

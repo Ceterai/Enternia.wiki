@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Alta Ship Locker** is a legendary [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Alta Ship Locker** is a legendary lvl.1 [[ storage object|objects#storage-objects ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker. Store some stuff, why don't you?  
 
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): An elegant storage solution.
 - [Novakid](https://starbounder.org/Novakid): A locker, for puttin' things in.
 
-Slot count: 64
+Slot count: 64  
+Health: 2.5  
 
 ### Crafting
 
@@ -28,6 +29,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_ship` `storage`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_locker`  
 File path (GitHub link): [/objects/alta/ship/special/locker/ct_alta_ship_locker.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker.object)  

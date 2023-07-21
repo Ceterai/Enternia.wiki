@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary [[ other|objects#others ]].  
-Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary lvl.6 [[ other|objects#others ]].  
+Can be sold for *476* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Accepts Liquid Erchius as fuel for the [[ alta|Alta ]] ship's FTL drive.  
 
 Race descriptions:
@@ -13,7 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): The humble FTL fuel hatch. Fuel is the lifeblood of exploration.
 - [Novakid](https://starbounder.org/Novakid): FTL fuel goes in here!
 
-Slot count: 6
+Slot count: 6  
 
 ### Crafting
 
@@ -28,6 +28,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `newfuelhatch`  
+Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_fuel_hatch`  
 File path (GitHub link): [/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch.object)  

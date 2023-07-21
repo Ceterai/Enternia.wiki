@@ -8,7 +8,7 @@ Small armored [[ alta|Alta ]] drone. Usually nests inside larger drones.
 
 ### Passive Ability
 
-**Basic Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
+**Basic Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
 Deals physical damage on touch.
 
 ### Loot

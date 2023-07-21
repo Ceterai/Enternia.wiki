@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) **Calin Terminal** is a common [[ wired object|objects#wired-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) **Calin Terminal** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pretty blue terminal. The calin is used both as a stand and autonomous energy source.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I'm gonna push here!!
 - [Hylotl](https://starbounder.org/Hylotl): This terminal is fascinating. Not to mention that it's almost floating.
 - [Novakid](https://starbounder.org/Novakid): Ain't this terminal floatin'?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_terminal`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/ct_calin_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/ct_calin_terminal.object)  

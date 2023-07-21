@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) **Alta Door** is a common [[ door|objects#doors ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) **Alta Door** is a common lvl.2 [[ door|objects#doors ]].  
+Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium door with crystals instead of glass.  
 
 Race descriptions:
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A robust titanium door.
 - [Novakid](https://starbounder.org/Novakid): Now this is a sturdy lookin' door!
 
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +26,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `door`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_door`  
 File path (GitHub link): [/objects/alta/basic/door/ct_alta_door.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/door/ct_alta_door.object)  

@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) **Fallen Aya** is a common [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) **Fallen Aya** is a common lvl.1 [[ breakable|objects#breakables ]].  
 Can be sold for *9* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A fallen fruit, partly smashed from the impact. Could still be edible.  
+A fallen fruit from a nearby ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]], partly smashed from the impact. Could still be edible.  
 
 Race descriptions:
 
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A fallen fruit. I could pick it up, but should I?
 - [Novakid](https://starbounder.org/Novakid): A fruit! Let's take it!!
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -29,9 +30,14 @@ Contains following **smash** loot:
 - for level **1+** (pool rounds: x*0* (weight: 0.8), x*1* (weight: 0.2)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `ayaka`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_aya`  
 In-game ID: `ct_aya_fallen`  

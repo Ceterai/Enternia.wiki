@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) **Hevika Chair** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) **Hevika Chair** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A mostly titanium chair with reinforced stand and a soft segmented back for comfort.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This chair so gorgeous, you can even sleep on it.
 - [Hylotl](https://starbounder.org/Hylotl): An amazing chair that you can sleep on. Not to mention that its back is illegally soft.
 - [Novakid](https://starbounder.org/Novakid): You spin me right 'round, baby, right 'round!
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_chair`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/ct_hevika_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/ct_hevika_chair.object)  

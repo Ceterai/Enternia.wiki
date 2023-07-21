@@ -112,7 +112,7 @@ The mod adds a total of 8 backwears:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_device/icon.png) [[ Deprecation Device|Deprecation-Device ]]
 
-## EPPs
+## Epps
 
 The mod adds a total of 5 EPPs:
 

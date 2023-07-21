@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) **EDS Defense Pod** is a legendary [[ trap|objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) **EDS Defense Pod** is a legendary lvl.6 [[ trap|objects#traps ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced version of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] status pod. This one doesn't seem like it's full of nice things...  
 
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): I bet something bad happens.
 - [Novakid](https://starbounder.org/Novakid): A status pod! I sure hope today's my lucky day!
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 24  
 
 ### Crafting
 
@@ -28,6 +30,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `eds` `combat` `misc` `electronic`  
+Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_defense_pod`  
 File path (GitHub link): [/objects/alta/eds/status_pods/ct_eds_defense_pod/ct_eds_defense_pod.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/status_pods/ct_eds_defense_pod/ct_eds_defense_pod.object)  

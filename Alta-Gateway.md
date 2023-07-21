@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common [[ door|objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common lvl.2 [[ door|objects#doors ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This door is airtight and made with incredibly strong materials.  
 
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It looks like a reliable door to keep things out. Or in.
 - [Hylotl](https://starbounder.org/Hylotl): This doorway is slanted. Maybe to remind us to see things from different angles.
 - [Novakid](https://starbounder.org/Novakid): It's like a normal doorway. But diagonal.
+
+Health: 2.0  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_city` `door`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_gateway`  
 File path (GitHub link): [/objects/alta/city/gateway/ct_alta_gateway.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/gateway/ct_alta_gateway.object)  

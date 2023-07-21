@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) **Warped Drainer** is an uncommon [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) **Warped Drainer** is an uncommon lvl.3 [[ wired object|objects#wired-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This mechanism made out of weird plants sucks in liquids around it. Looks like a hungry plant monster.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An odd living creature.
 - [Hylotl](https://starbounder.org/Hylotl): Seems like this creature sucks liquids around it for some reason.
 - [Novakid](https://starbounder.org/Novakid): This thing is lookin' really bizarre.
+
 
 ### Crafting
 
@@ -31,6 +32,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped` `wired`  
+Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_drainer`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_drainer/ct_warped_drainer.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/ct_warped_drainer.object)  

@@ -15,7 +15,7 @@ Shield parameters:
 
 ### Passive Ability
 
-**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
 
 ### Item Upgrades
 
@@ -29,7 +29,7 @@ Armor of this shield has beed encrusted with ![ ](https://raw.githubusercontent.
 
 #### Upgraded Passive Ability
 
-**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
 
 ### Crafting
 

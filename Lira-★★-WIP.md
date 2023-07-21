@@ -1,11 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_lira.png) **Lira ★★ WIP** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *616* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 Each attack of this spear replenishes your energy.  
 
 ### Primary Ability
 
-A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+**Octavia's Wrath**: WIP. You can hear harmonical humming coming from this instrument.
 
 ### Crafting
 

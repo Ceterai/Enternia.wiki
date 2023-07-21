@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) **Gharus Spice** is an uncommon [[ cooking ingredient|generic-items#cooking-ingredients ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) **Gharus Spice** is an uncommon lvl.1 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pristine mix of various herbs and spices from different [[ alta|Alta ]] cuisines.  
 
@@ -24,5 +24,6 @@ Can be used to craft:
 
 ### Technical Information
 
+Level: 1  
 In-game ID: `ct_gharus_spice`  
 File path (GitHub link): [/items/generic/food/other/ct_gharus_spice.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_gharus_spice.item)  

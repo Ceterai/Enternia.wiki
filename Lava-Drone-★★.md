@@ -9,7 +9,7 @@ This drone likes to swim in lava. Made out of a highly resistant material.
 
 ### Passive Ability
 
-**Magma-Robot**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
+**Magma-Robot**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
 Deals <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) damage on touch, applying [[ Burning|Burning ]].
 
 ### Crafting
@@ -27,14 +27,14 @@ Can be crafted:
 Contains following **default** loot:
 
 - for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
-- loot pool `ct_alta_tier4` x*1* (weight: 0.95):
+- loot pool `ct_alta_tier4` x*1* (weight: 0.995):
     - for level **1+** (pool rounds: x*1* (weight: 1.0)):
     - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
         - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) [[ C.T. Alternia Droid Head ★|C.T.-Alternia-Droid-Head-★ ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) [[ C.T. Alternia Droid Head ★|C.T.-Alternia-Droid-Head-★ ]] x*1* (weight: 0.005)
 
 Contains following **bow** loot:
 

@@ -1,16 +1,16 @@
-The mod adds a total of 376 items.
+The mod adds a total of 378 items.
 
 ## Navigation
 
 - [[ Generic Items|generic-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Crafting Materials|generic-items#crafting-materials ]] (18 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Crafting Materials|generic-items#crafting-materials ]] (15 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Cooking Ingredients|generic-items#cooking-ingredients ]] (6 items)
 - [[ Enhancement Items|enhancement-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceteraugment.png) [[ EPP Augments|enhancement-items#EPP-augments ]] (5 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Pet Collars|enhancement-items#pet-collars ]] (4 items)
 - [[ Consumable Items|consumable-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) [[ Food Items|consumable-items#food-items ]] (5 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Medicine Items|consumable-items#medicine-items ]] (2 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Medicine Items|consumable-items#medicine-items ]] (7 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Prepared Food Items|consumable-items#prepared-food-items ]] (44 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) [[ Drinks|consumable-items#drinks ]] (22 items)
 - [[ Throwable Items|throwable-items ]]

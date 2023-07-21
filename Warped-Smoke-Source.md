@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) **Warped Smoke Source** is a common [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) **Warped Smoke Source** is a common lvl.1 [[ breakable|objects#breakables ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Red smoke billows from this point.  
 
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Smoke, but no fire? Quite the conundrum.
 - [Novakid](https://starbounder.org/Novakid): I see smoke, did someone leave a kettle boilin'?
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -30,9 +31,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]
+
 ### Technical Information
 
 Tags: `alterash` `warped` `misc`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_smoker`  
 File path (GitHub link): [/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object)  

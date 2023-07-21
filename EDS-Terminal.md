@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) **EDS Terminal** is a rare [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) **EDS Terminal** is a rare lvl.1 [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A militaristic protected terminal owned by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Seems like it'll keep working under any conditions.  
 
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
 - [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
 - [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+Health: 2.0  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `eds` `wired`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_terminal`  
 File path (GitHub link): [/objects/alta/eds/decorative/terminal/ct_eds_terminal.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/terminal/ct_eds_terminal.object)  

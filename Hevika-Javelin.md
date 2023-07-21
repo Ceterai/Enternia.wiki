@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) **Hevika Javelin** is a rare [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A throwing spear made out of hevika crystals. Can be used for hunting or upgraded at an [[ alta|Alta ]] crafting station.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) **Hevika Javelin** is a rare lvl.5 [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A throwing spear made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] crystals. Can be used for hunting or upgraded at an [[ alta|Alta ]] crafting station.  
 
 ### Crafting
 
@@ -16,7 +16,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) [[ Advanced Hevika Javelin|Advanced-Hevika-Javelin ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) [[ Ion Javelin ★|Ion-Javelin-★ ]]
 
 ### Loot
 
@@ -26,5 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_javelin`  
 File path (GitHub link): [/items/throwables/ct_hevika_javelin.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_hevika_javelin.thrownitem)  

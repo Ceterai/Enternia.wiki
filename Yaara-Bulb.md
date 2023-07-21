@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) **Yaara Bulb** is a common [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) **Yaara Bulb** is a common lvl.1 [[ light|objects#lights ]].  
 Can be sold for *13* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A natural biolight source in form of a tiny bulb that looks like a flower.  
 
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): I looks like this flower is just a part of a bigger plant.
 - [Novakid](https://starbounder.org/Novakid): It's shinin' with colorful lights!
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
@@ -43,9 +44,14 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `yaara` `light`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_bulb`  
 File path (GitHub link): [/objects/biome/alterash/yaara/ct_yaara_bulb/ct_yaara_bulb.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/ct_yaara_bulb/ct_yaara_bulb.object)  

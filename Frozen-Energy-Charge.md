@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) **Frozen Energy Charge** is a common [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) **Frozen Energy Charge** is a common lvl.1 [[ breakable|objects#breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ball of lightning got frozen. How is that even possible?  
 
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
 - [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 8  
 
 ### Crafting
 
@@ -46,16 +48,21 @@ Contains following **drop option 3** loot:
 Contains following **drop option 4** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `frozenwater` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 1.0)
 
 Contains following **drop option 5** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `frozenwater` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 1.0)
+
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 
 ### Technical Information
 
 Tags: `alterash_prime` `frozen_energy` `energy` `alternia`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy1`  
 File path (GitHub link): [/objects/biome/alterash_prime/ionic/ct_frozen_energy1/ct_frozen_energy1.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/ct_frozen_energy1.object)  

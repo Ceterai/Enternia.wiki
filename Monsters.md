@@ -1,14 +1,13 @@
-The mod adds a total of 40 monsters.
+The mod adds a total of 39 monsters.
 
 ## Organic Monsters
 
-The mod adds a total of 5 organic monsters:
+The mod adds a total of 4 organic monsters:
 
 - [[ Crystal Poptop|Crystal-Poptop ]]
 - [[ Rare Crystal Poptop|Rare-Crystal-Poptop ]]
 - [[ Stardust Poptop|Stardust-Poptop ]]
-- [[ Adult Albino Poptop|Adult-Albino-Poptop ]]
-- [[ Prismantler|Prismantler ]]
+- [[ Valley Poptop|Valley-Poptop ]]
 
 ## Robotic Monsters
 

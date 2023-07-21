@@ -11,12 +11,12 @@ Shield parameters:
 
 ### Primary Ability
 
-**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
+**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
 Activate block fast enough (parry time) to perform a perfect block.
 
 ### Passive Ability
 
-**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
+**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
 
 ### Item Upgrades
 
@@ -26,12 +26,12 @@ This shield shines deemly in the dark. You can barely make out a wisper - "Stars
 
 #### Upgraded Primary Ability
 
-**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
+**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
 Activate block fast enough (parry time) to perform a perfect block.
 
 #### Upgraded Passive Ability
 
-**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_generator/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
+**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]] status effect.
 
 ### Crafting
 

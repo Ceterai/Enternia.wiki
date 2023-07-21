@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) **Hevika Console** is a common [[ wired object|objects#wired-objects ]].  
-Can be sold for *29* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) **Hevika Console** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium control console with a reinforced stand. The crystals at the bottom shine with electricity.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Rule №1 — I'm always right. Rule №2 — If I see a console, I touch it. Rule №3 — If I'm wrong look at Rule №1.
 - [Hylotl](https://starbounder.org/Hylotl): This control panel was performed in contrasting colors.
 - [Novakid](https://starbounder.org/Novakid): I'm gonna push some buttons.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_console`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/ct_hevika_console.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/ct_hevika_console.object)  

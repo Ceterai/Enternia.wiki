@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon [[ other|objects#others ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon lvl.4 [[ other|objects#others ]].  
+Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An emergency aid station that dispences various madicine. Needs time to recharge.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
 - [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 12  
 
 ### Crafting
 
@@ -38,6 +40,7 @@ Contains following **harvest** loot:
 ### Technical Information
 
 Tags: `alta` `alta_city`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_aid`  
 In-game ID: `ct_alta_security_aid`  

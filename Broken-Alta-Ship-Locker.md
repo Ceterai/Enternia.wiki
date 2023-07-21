@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Broken Alta Ship Locker** is a rare [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Broken Alta Ship Locker** is a rare lvl.1 [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker. Store some stuff, why don't you?  
 
@@ -13,9 +13,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Storage. It's not currently powered.
 - [Novakid](https://starbounder.org/Novakid): A locker. Ain't much use 'til it's fixed.
 
+
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin` `storage`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_locker_broken`  
 File path (GitHub link): [/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object)  

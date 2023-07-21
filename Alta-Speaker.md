@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/speaker/icon.png) **Alta Speaker** is an uncommon [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/speaker/icon.png) **Alta Speaker** is an uncommon lvl.3 [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A music source that can switch music tracks when off, and playing them when on.  
+Is this thing on?  
 
 Race descriptions:
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): The tuning knob is stuck in one spot.
 - [Hylotl](https://starbounder.org/Hylotl): Silence...
 - [Novakid](https://starbounder.org/Novakid): It don't seem to be workin'.
+
 
 ### Crafting
 
@@ -26,6 +27,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta`  
+Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_speaker`  
 File path (GitHub link): [/objects/alta/basic/speaker/ct_alta_speaker.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/speaker/ct_alta_speaker.object)  

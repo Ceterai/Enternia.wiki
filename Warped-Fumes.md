@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) **Warped Fumes** is an uncommon [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) **Warped Fumes** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 For when you need a quick light source.  
 
@@ -30,5 +30,6 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 3  
 In-game ID: `ct_warped_glowbomb`  
 File path (GitHub link): [/items/throwables/ct_warped_glowbomb.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_glowbomb.thrownitem)  

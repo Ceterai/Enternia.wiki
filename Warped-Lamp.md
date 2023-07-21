@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) **Warped Lamp** is a common [[ light|objects#lights ]].  
-Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) **Warped Lamp** is a common lvl.1 [[ light|objects#lights ]].  
+Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some red vines with glowing bits entangled into a lamp-like form. Are they alive?  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Lets pretend that this is a Christmas tree.
 - [Hylotl](https://starbounder.org/Hylotl): A plexus of these vines creates together a fine lamp. If you can forget about that it's a living being.
 - [Novakid](https://starbounder.org/Novakid): What a handy living lamp.
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `warped` `light`  
+Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_lamp`  
 File path (GitHub link): [/objects/biome/alterash/warped/decorative/ct_warped_lamp/ct_warped_lamp.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/ct_warped_lamp.object)  

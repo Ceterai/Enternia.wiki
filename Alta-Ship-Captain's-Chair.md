@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) **Alta Ship Captain's Chair** is a legendary [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) **Alta Ship Captain's Chair** is a legendary lvl.1 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The Captain sits here to fly the ship.  
 
@@ -13,6 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Sitting on the Captain's chair allows me to fly this ship.
 - [Novakid](https://starbounder.org/Novakid): The Captain's chair. The guy who sits here decides where the ship goes! That's me!
 
+Health: 2.5  
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +27,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `captainschair`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_captains_chair`  
 File path (GitHub link): [/objects/alta/ship/special/captains_chair/ct_alta_ship_captains_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/captains_chair/ct_alta_ship_captains_chair.object)  

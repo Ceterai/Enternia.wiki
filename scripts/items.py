@@ -5,20 +5,25 @@ import md
 import db
 
 
+COCKPIT_LIB = resources.CockpitLib()
+CHEST_LIB = resources.ChestLib()
+
+
 class WikiObject:
 
     def __init__(self, file_path: str, obj: dict = None):
         self.obj = obj if obj else load.get_obj(file_path)
         self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
 
-        self.uid = (self.obj.get('itemName') or self.obj.get('objectName') or self.obj.get('name') or self.obj.get('type') or self.obj.get('projectileName')) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
+        self.uid = get_uid((self.obj,)) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
         self.cat = get_cat(file_path, self.obj.get('category'), self.obj)
         self.rarity = get_attr((self.obj, self.obj.get('itemConfig', {}),), ('rarity',))
         self.level = self.obj.get('level')
         self.price = get_price((self.obj, self.obj.get('itemConfig', {}),), self.level or 1)
         self.tags = self.obj.get('itemTags', []) or self.obj.get('colonyTags', [])
         self.loot_uids = self.get_loot_uids()
-        self.pit = resources.CockpitLib().get_weather().get(self.uid, {}) if file_path[-8:] == '.weather' else {}
+        self.pit = COCKPIT_LIB.get_weather().get(self.uid, {}) if file_path[-8:] == '.weather' else {}
+        self.chest = CHEST_LIB.get_pools_by_obj(self.uid)
 
         self.name = get_name((self.obj, self.obj_extra,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
         self.desc = get_desc((self.obj, self.obj_extra,))
@@ -31,6 +36,8 @@ class WikiObject:
         self.link = md.item(self.name, self.name_wiki, self.icon)
         self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '_')
 
+        self.surface = get_placeables(self.obj.get('surfacePlaceables', {}))
+        self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}))
         self.abils: dict[str, dict] = {}
         for abil in ('primary', 'alt', 'passive',):
             if abil_obj := get_attr((self.obj, self.obj_extra,), (abil + 'Ability',)):
@@ -55,20 +62,36 @@ class WikiObject:
         self.body = self.get_headline(cat, obj_lib)
         # Racial descriptions
         if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), self.obj[key]) for key in self.obj if 'Description' in key] if k1 in db.RACES]:
-            self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), db.RACES[k1])}: {k2}' for k1, k2 in races) + '\n'
+            self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), db.RACES[k1])}: {k2}' for k1, k2 in races) + '\n\n'
         # Object params
-        if get_attr((self.obj,), ('smashable', 'smashOnBreak', 'breakDropOptions')) != None: self.body = self.body + f'\nThis object **doesn\'t drop itself** when broken.\n'
-        self.body = self.body + get_stat_desc(self.obj, 'slotCount')
+        if get_attr((self.obj,), ('smashable', 'smashOnBreak', 'breakDropOptions')) != None: self.body = self.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'slotCount')
         # Shield params
         shield = [self.obj.get('baseShieldHealth', 0), self.obj.get('minActiveTime', 0.0), self.obj.get('cooldownTime', 0.0), self.obj.get('knockback', 0)]
         if shield[0]:
             self.body = self.body + f'\nShield parameters:\n\n- health: {shield[0]}\n- min time: {shield[1]}\n- cooldown: {shield[2]}\n- knockback: {shield[3]}\n'
         # Weather params
-        self.body = self.body + get_stat_desc(self.obj, 'threat', 'Threat level')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'threat', 'Threat level')
         # Effect params
-        self.body = self.body + get_stat_desc(self.obj, 'blockingStat')
-        self.body = self.body + get_stat_desc(self.obj, 'defaultDuration', metric='s')
-        self.body = self.body + get_stat_desc(self.obj, 'effectConfig', 'Effect parameters')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'blockingStat')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'defaultDuration', metric='s')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'effectConfig', 'Effect parameters')
+        # Plant params
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'health')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'shape')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'middleMinSize')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'middleMaxSize')
+        # Sapling params
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'fixedStem', 'Stem/Stipe')
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'fixedFoliage', 'Foliage/Cap')
+        # Biome params
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'mainBlock')
+        if self.obj.get('subBlocks'):
+            self.body = self.body + get_stat_desc(self.obj, obj_lib, 'subBlocks', 'Secondary block options')
+        if self.surface.get('all'):
+            self.body = self.body + '\n### Surface\n' + get_placeable_desc(self.surface, obj_lib)
+        if self.caves.get('all'):
+            self.body = self.body + '\n### Underground\n' + get_placeable_desc(self.caves, obj_lib)
         # Abilities
         self.body = self.body + self.get_abils_desc(obj_lib, '### ')
         # Codex
@@ -106,12 +129,20 @@ class WikiObject:
             self.loot_tables = {**loot_lib.find_loot_of_obj(self.loot_uids), **loot_lib.find_obj_loot_of_obj(self.obj)}
             self.loot_sources = loot_lib.find_loot_that_drops_obj(self.uid)
             self.loot_sources_objects = loot_lib.find_objs_that_drop_obj(self.uid, obj_lib)
-            if self.loot_tables or self.loot_sources or self.loot_sources_objects:
+            if self.loot_tables or self.loot_sources or self.loot_sources_objects or self.chest:
                 self.body = self.body + f'\n### Loot\n'
             if self.loot_tables:
                 for loot_table_name in self.loot_tables:
                     self.body = self.body + f'\nContains following **{loot_table_name}** loot:\n\n'
                     self.body = self.body + get_loot_list(loot_lib, obj_lib, self.loot_tables[loot_table_name])
+            if self.chest:
+                for chest in self.chest:
+                    self.body = self.body + f'\nContains following `{chest}` treasure:\n'
+                    for l in self.chest[chest]:
+                        self.body = self.body + f'- for planet level **{l}+**:\n'
+                        for pool in self.chest[chest][l]:
+                            self.body = self.body + f'  - loot pool `{pool}`:\n'
+                            self.body = self.body + get_loot_list(loot_lib, obj_lib, loot_lib.find_loot_of_obj({l: pool})[l], '    ')
             if self.loot_sources or self.loot_sources_objects:
                 self.body = self.body + f'\nCan be found as loot in:\n\n'
                 all_objs = []
@@ -127,6 +158,8 @@ class WikiObject:
                         all_objs.extend(item_objs)
                 for item_obj in resources.get_sorted_objs(resources.get_unique_objs(all_objs)):
                     self.body = self.body + get_body_list_item('', item_obj)
+        if found := get_biomes(self.uid, obj_lib):
+            self.body = self.body + '\n### Found In Biomes\n\n- ' + '\n- '.join([md.replace(f, obj_lib, True) for f in found]) + '\n'
         # Other
         self.body = self.body + f'\n### Technical Information\n\n'
         if self.tags: self.body = self.body + f'Tags: `{"` `".join(self.tags)}`  \n'
@@ -164,6 +197,9 @@ def get_attr(objs: list[dict], attr_names: list[str], default = None):
                 return obj[name]
     return default
 
+def get_uid(objs: list[dict]) -> str:
+    return get_attr(objs, ('itemName', 'objectName', 'name', 'type', 'projectileName',), '')
+
 def get_name(objs: list[dict]) -> str:
     return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
 
@@ -182,6 +218,10 @@ def get_cat(file_path: str, cat: str, obj: dict) -> str:
     elif file_path[-12:] == '.monstertype': return obj.get('baseParameters', {}).get('statusSettings', {}).get('statusProperties', {}).get('targetMaterialKind', 'organic') + 'monster'
     if file_path[-8:] == '.weather': return 'weather'
     if file_path[-11:] == '.projectile': return 'projectile'
+    if file_path[-12:] == '.modularstem': return 'treestem'
+    if file_path[-15:] == '.modularfoliage': return 'treetop'
+    if file_path[-5:] == '.bush': return 'bush'
+    if file_path[-6:] == '.grass': return 'grass'
     else: return cat
 
 def get_price(objs: list[dict], level: int):
@@ -198,8 +238,10 @@ def get_element(obj: dict):
 def get_icon_link(obj: dict, uid: str, file_path_relative: str, pit: dict = {}) -> str:
     icon = (obj.get('icon') or obj.get('inventoryIcon') or obj.get('damageKindImage') or pit.get('icon') or '').split(':')[0]
     if not icon:
-        if not obj.get('category'): return icon
+        if obj.get('shape'): icon = f'/{file_path_relative}/saplingicon.png'
+        elif not obj.get('category'): return icon
         else: icon = uid + '.png'
+    if icon in db.WIKI_ICONS: return db.WIKI_ICONS[icon]
     icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
     return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
 
@@ -246,12 +288,77 @@ def get_loot_list(loot_lib: resources.LootLib, obj_lib: list, loot_tables: list,
                 result = result + prefix + get_body_list_item(item_uid, item_obj, amount, f.get('weight', 0.0), '')
     return result
 
-def get_stat_val(stat, metric: str = ''):
+def get_stat_val(stat, obj_lib: list, metric: str = ''):
     if type(stat) in (int, float):
         return str(stat) + ((metric) if metric.replace(' ', '') else '')
     if type(stat) == dict:
-        return '\n\n' + '\n'.join([get_stat_desc(stat, stat_name, metric='  ', prefix=metric+'- ') for stat_name in stat])
+        return '\n\n' + ''.join([get_stat_desc(stat, obj_lib, stat_name, metric='  ', prefix=metric+'- ') for stat_name in stat])
+    if type(stat) == str:
+        return md.replace(stat, obj_lib, True)
+    if type(stat) == list:
+        return ', '.join([get_stat_val(s, obj_lib) for s in stat])
     return md.qs(str(stat))
 
-def get_stat_desc(obj: dict, stat_name: str, name: str = None, metric: str = '', prefix: str = '\n'):
-    return f'{prefix}{name or md.camel_to_name(stat_name)}: {get_stat_val(stat, metric)}\n' if (stat := obj.get(stat_name)) != None else ''
+def get_stat_desc(obj: dict, obj_lib: list, stat_name: str, name: str = None, metric: str = '', prefix: str = ''):
+    return f'{prefix}{name or md.camel_to_name(stat_name)}: {get_stat_val(stat, obj_lib, metric)}  \n' if (stat := obj.get(stat_name)) != None else ''
+
+def get_placeables(obj: dict):
+    items: list[dict[str]] = obj.get('items', [])
+    objects = []
+    bushes = []
+    grasses = []
+    treetops = []
+    treestems = []
+    treasure = []
+    for item in items:
+        if 'objectSets' in item:
+            for obj_set in item['objectSets']:
+                for obj in obj_set.get('pool', []):
+                    objects.append(obj[1])
+        if 'bushes' in item:
+            for bush in item['bushes']:
+                if bush: bushes.append(bush.get('name'))
+        if 'grasses' in item:
+            for grass in item['grasses']:
+                if grass: grasses.append(grass)
+        if 'treeFoliageList' in item:
+            for grass in item['treeFoliageList']:
+                if grass: treetops.append(grass)
+        if 'treeStemList' in item:
+            for grass in item['treeStemList']:
+                if grass: treestems.append(grass)
+        if 'treasureBoxSets' in item:
+            for grass in item['treasureBoxSets']:
+                for chest in CHEST_LIB.get_objs_by_chest(grass):
+                    treasure.append(chest)
+    return {
+        'objects': objects,
+        'bushes': bushes,
+        'grasses': grasses,
+        'treetops': treetops,
+        'treestems': treestems,
+        'treasure': treasure,
+        'all': objects + bushes + grasses + treetops + treestems + treasure,
+    }
+
+def get_placeable_desc(items: dict, obj_lib: list):
+    body = ''
+    if items.get('objects'):
+        body = body + '\n#### [[ Objects ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('objects')))]) + '\n'
+    if items.get('treasure'):
+        body = body + '\n#### Treasure\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treasure')))]) + '\n'
+    if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
+        body = body + '\n#### [[ Plants ]]\n'
+        if items.get('bushes'):
+            body = body + '\n##### [[ Bushes|Plants#Bushes ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
+        if items.get('grasses'):
+            body = body + '\n##### [[ Grasses|Plants#Grasses ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
+        if items.get('treetops'):
+            body = body + '\n##### [[ Foliage|Plants#Foliages ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
+        if items.get('treestems'):
+            body = body + '\n##### [[ Stems|Plants#Stems ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
+    return body
+
+def get_biomes(uid: str, obj_lib: list):
+    biomes = [obj.uid for obj in obj_lib if uid in (obj.surface.get('all', []) + obj.caves.get('all', []))]
+    return list(set(biomes))

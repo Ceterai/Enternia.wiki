@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hive of warped flies. These tiny poisonous creatures can become quite a threat when a hive is disturbed.  
 
@@ -32,5 +32,6 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 3  
 In-game ID: `ct_warped_hive`  
 File path (GitHub link): [/items/throwables/ct_warped_hive.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_hive.thrownitem)  

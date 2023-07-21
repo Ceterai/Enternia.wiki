@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) **Alta Lab Console** is an uncommon [[ wired object|objects#wired-objects ]].  
-Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) **Alta Lab Console** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A control console.  
 
 Race descriptions:
@@ -13,6 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A console for something unknown.
 - [Novakid](https://starbounder.org/Novakid): If I press enough buttons it might do somethin'.
 
+Health: 2.0  
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +27,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_lab` `wired`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_console`  
 File path (GitHub link): [/objects/alta/lab/console/ct_alta_lab_console.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/console/ct_alta_lab_console.object)  

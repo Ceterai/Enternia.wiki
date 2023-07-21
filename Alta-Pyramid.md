@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare lvl.5 [[ furniture object|objects#furniture-objects ]].  
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pyramid-like alterash structure.  
 
@@ -13,6 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
 - [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
 
+Health: 60  
+
 ### Crafting
 
 Can be crafted:
@@ -25,9 +27,14 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) Alta Pyramid x*1*):
     - `ct_alterash_pyramid` x*1*
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+
 ### Technical Information
 
 Tags: `alta` `alta_city` `electronic`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pyramid`  
 File path (GitHub link): [/objects/alta/city/pyramid/ct_alta_pyramid.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/pyramid/ct_alta_pyramid.object)  

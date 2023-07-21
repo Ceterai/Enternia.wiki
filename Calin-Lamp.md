@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) **Calin Lamp** is a common [[ light|objects#lights ]].  
-Can be sold for *17* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) **Calin Lamp** is an uncommon lvl.4 [[ light|objects#lights ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing calin lamp. The mix of lights and shadows reminds of water light reflection.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A little lamp made of blue crystal.
 - [Hylotl](https://starbounder.org/Hylotl): This light gives me a feeling of peace.
 - [Novakid](https://starbounder.org/Novakid): I'm gonna add this to my collection. Always wanted a crystal lamp.
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin` `light`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_lamp`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/ct_calin_lamp.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/ct_calin_lamp.object)  

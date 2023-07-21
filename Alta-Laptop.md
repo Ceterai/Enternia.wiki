@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) **Alta Laptop** is an uncommon [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) **Alta Laptop** is an uncommon lvl.3 [[ decorative object|objects#decorative-objects ]].  
 Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small yet extremely powerful computing device, used mostly for playing videogames.  
 
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A basic computer.
 - [Novakid](https://starbounder.org/Novakid): It's a computer screen.
 
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +26,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `electronic` `wired`  
+Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_laptop`  
 File path (GitHub link): [/objects/alta/basic/laptop/ct_alta_laptop.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/laptop/ct_alta_laptop.object)  

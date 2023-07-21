@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A massive teleportation portal, connects to bookmarked locations. Currently broken.  
 
 Race descriptions:
@@ -13,9 +13,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This teleporter is off.
 - [Novakid](https://starbounder.org/Novakid): Ship's teleporter. I need to power her up!
 
+
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_teleporter_broken`  
 File path (GitHub link): [/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium bedding on a reinforced stand with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]] under the top.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I think I saw a similar beds when I went to the infirmary.
 - [Hylotl](https://starbounder.org/Hylotl): A sturdy, but attractive crystal bed made in soft colors. This harmonic combination gives a feeling of comfort.
 - [Novakid](https://starbounder.org/Novakid): Ain't this bed lookin' like it ran away from the hospital?
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `hevika`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_bed`  
 File path (GitHub link): [/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/ct_hevika_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/ct_hevika_bed.object)  

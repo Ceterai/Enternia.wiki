@@ -1,14 +1,15 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_enchanted_twins.png) **Vionos Twins WIP** is an uncommon lvl.4 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 Someone did the seemingly impossible - used anomaly energy to create a tool. You can sense slight magnetic pulls.  
 
 ### Primary Ability
 
-**Resonation**: A sequence of 3 heavy strikes. Hold to perform a Spin Slash.
+**Resonation**: WIP. A sequence of 3 heavy strikes. Hold to perform a Spin Slash.
 
 ### Alt Ability
 
-Test.
+WIP. Hold to perform a Spin Slash.
 
 ### Item Upgrades
 
@@ -18,11 +19,11 @@ A weapon that combines different energies into one, long, powerful paired blade.
 
 #### Upgraded Primary Ability
 
-**Test.**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Dual Resonation**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
 
 #### Upgraded Alt Ability
 
-**Test.**: Test.
+**Super Spin Slash**: Hold to perform a Super Spin Slash.
 
 ### Crafting
 

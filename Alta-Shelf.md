@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) **Alta Shelf** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) **Alta Shelf** is a common lvl.2 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic titanium shelf with small crystal markings.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A blue wall shelf.
 - [Hylotl](https://starbounder.org/Hylotl): I need to arrange my goods.
 - [Novakid](https://starbounder.org/Novakid): An attractive shelf.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_shelf`  
 File path (GitHub link): [/objects/alta/basic/shelf/ct_alta_shelf.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/shelf/ct_alta_shelf.object)  

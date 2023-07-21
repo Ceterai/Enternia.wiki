@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) **Alta Teleporter** is an uncommon [[ teleportation marker|objects#teleportation-markers ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) **Alta Teleporter** is an uncommon lvl.4 [[ teleportation marker|objects#teleportation-markers ]].  
+Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A one-way titanium teleporter. Oddly enough, this doesn't feel like [[ alta|Alta ]] technology.  
 
 Race descriptions:
@@ -13,7 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This teleporter appears to have been broken for some time.
 - [Novakid](https://starbounder.org/Novakid): This ol' teleporter doesn't seem to be workin'.
 
-This object **doesn't drop itself** when broken.
+
+This object **doesn't drop itself** when broken.  
+Health: 8  
 
 ### Crafting
 
@@ -28,6 +30,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `alta_city` `misc`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `remoteteleporter`  
 In-game ID: `ct_alta_teleporter`  

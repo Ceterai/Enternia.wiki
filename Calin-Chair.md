@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A sleek chair that almost looks like it's levitating. The back and top part are flexible for comfort.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A sturdy looking but disarmingly comfy chair.
 - [Hylotl](https://starbounder.org/Hylotl): I'm not sure how it's standing up, but it is outrageously attractive.
 - [Novakid](https://starbounder.org/Novakid): This chair is floatin' in the air.
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_chair`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/ct_calin_chair.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/ct_calin_chair.object)  

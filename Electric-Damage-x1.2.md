@@ -1,14 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electricdamageboost/ct_electricdamageboost.png) **Electric Damage x1.2** is a [[ status effect|status-effects ]].  
   
-
-Default duration: 0s
-
+Default duration: 0s  
 Effect parameters: 
 
-- Damage modifier: 1.2
-
-- Consume energy: 0
-
+- Damage modifier: 1.2  
+- Consume energy: 0  
+  
 
 ### Technical Information
 

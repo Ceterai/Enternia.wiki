@@ -4,7 +4,7 @@ This material is often obtained from biocrystal growth, like tonnovas, bulbonid 
 It's natural luminescent abilities make it easy to detect, but it's complex bion connectios require special tools break apart.
 For this reason, materials made from bion compounds are very sturdy and agile.
 
-Most natural bionid objects, like tonnova trees or bulbonid, drop ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid ]] when destroyed.
+Most natural bionid objects, like tonnova trees or bulbonid, drop ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|bionid ore ]] when destroyed.
 
 #### Bion
 

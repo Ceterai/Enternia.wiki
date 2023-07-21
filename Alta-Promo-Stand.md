@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) **Alta Promo Stand** is a common [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) **Alta Promo Stand** is a common lvl.2 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium platform with a holographic ad.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Seems like its broken.
 - [Hylotl](https://starbounder.org/Hylotl): You can't see anything here. This monitor needs to be configured first.
 - [Novakid](https://starbounder.org/Novakid): I can't make out anythin' on it. Is it broken?
+
 
 ### Crafting
 
@@ -32,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_city` `electronic`  
+Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_stand_promo`  
 File path (GitHub link): [/objects/alta/city/stand_promo/ct_alta_stand_promo.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/stand_promo/ct_alta_stand_promo.object)  

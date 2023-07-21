@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) **Alta Ship Table** is a rare [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) **Alta Ship Table** is a rare lvl.5 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced table with a heavy stand and safety handles on all sides. Airtight compartments included.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A cool executive table.
 - [Hylotl](https://starbounder.org/Hylotl): A table that outdoes even Hylotl craftsmanship.
 - [Novakid](https://starbounder.org/Novakid): I could throw some mighty fancy parties with a table like this.
+
+Health: 2.5  
 
 ### Crafting
 
@@ -32,6 +34,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_ship`  
+Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_table`  
 File path (GitHub link): [/objects/alta/ship/table/ct_alta_ship_table.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/table/ct_alta_ship_table.object)  

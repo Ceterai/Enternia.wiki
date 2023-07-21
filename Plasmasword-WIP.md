@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_plasmasword.png) **Plasmasword WIP** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 A combat tool used by [[ alta|Alta ]] soldiers in melee fights. The energy powering this sword creates a thin ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage) cover over its blade.  
 
 ### Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
+**Plasmic Razor**: WIP. The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
 
 ### Item Upgrades
 
@@ -14,7 +15,7 @@ The blade of this sword is pure plasma, entirely made out of concentrated ![ ](h
 
 #### Upgraded Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
+**Plasmic Razor**: WIP. The rim of this tool is made out of plasma. Can provide up to 3 combo hits.
 
 ### Crafting
 

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) **Alta Lab Bed** is an uncommon [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *56* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) **Alta Lab Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *55* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced bed with a life support system.  
 
 Race descriptions:
@@ -12,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): The most fun I've had in bed since I ate cheese before going to sleep.
 - [Hylotl](https://starbounder.org/Hylotl): I am speechless with wonder at how comfortable this bed is.
 - [Novakid](https://starbounder.org/Novakid): This has to be the best darn bed I've slept in.
+
+Health: 2.0  
 
 ### Crafting
 
@@ -31,6 +33,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `alta` `alta_lab`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_bed`  
 File path (GitHub link): [/objects/alta/lab/bed/ct_alta_lab_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/bed/ct_alta_lab_bed.object)  

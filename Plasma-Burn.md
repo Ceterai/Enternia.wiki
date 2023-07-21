@@ -1,24 +1,24 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_plasma_burn.png) **Plasma Burn** is a [[ status effect|status-effects ]].  
-Repeatedly damages you with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] electricity.  
-
-Blocking stat: `plasmaStatusImmunity`
-
-Default duration: 3s
-
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) **Plasma Burn** is a [[ status effect|status-effects ]].  
+Repeatedly damages you with pure ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage). Having ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#Immunity ]] blocks the effect, <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) minimizes the damage, [[ Fire Status Immunity|Fire-Status-Immunity ]] decreases the damage, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]] increases the damage.  
+Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#Immunity ]]  
+Default duration: 4s  
 Effect parameters: 
 
-- Damage kind: `ct_plasma`
+- Interval: 1.0  
+- Health percentage: 0.03  
+- Damage kind: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_plasma_burn.png) [[ Pure Plasma|Pure-Plasma ]]  
+- Animation: 
 
-- Bolt interval: 1.4
-
-- Jump distance: 8
-
-- Health damage factor: 0.03
-
-- Damage clamp range: `[2, 8]`
-
+  - Color: `fade=0050c0=0.25`  
+  - Particles: `sparks_dense`  
+  - Lights: `mid`  
+  
+- Semi immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
+- Mini immunity: `fireStatusImmunity`  
+- Vulnerability: `hevikai`  
+  
 
 ### Technical Information
 
 In-game ID: `ct_plasma_burn`  
-File path (GitHub link): [/stats/effects/ct_ionic_shock/ct_plasma_burn.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionic_shock/ct_plasma_burn.statuseffect)  
+File path (GitHub link): [/stats/effects/ct_plasma_burn.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_plasma_burn.statuseffect)  

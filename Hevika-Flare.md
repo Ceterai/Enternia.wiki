@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) **Hevika Flare** is an uncommon [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *3* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) **Hevika Flare** is an uncommon lvl.4 [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *5* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Good for lighting up a dark cave before you dive into it. Lasts 60 seconds.  
 
 ### Crafting
@@ -22,5 +22,7 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_flare`  
 File path (GitHub link): [/items/throwables/ct_hevika_flare.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_hevika_flare.thrownitem)  

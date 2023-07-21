@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) **Enterite Sample** is a legendary [[ decorative object|objects#decorative-objects ]].  
-Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) **Enterite Sample** is a legendary lvl.6 [[ decorative object|objects#decorative-objects ]].  
+Can be sold for *196* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems pretty. Pretty suspicious.  
 
 Race descriptions:
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Something is happening. Why is this here?
 - [Novakid](https://starbounder.org/Novakid): I'm dozing off...
 
+
 ### Crafting
 
 Can be crafted:
@@ -24,6 +25,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `enterash` `pretty` `enternia`  
+Level: 6  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enterite_sample`  
 File path (GitHub link): [/objects/biome/enterash/rocks/ct_enterite_sample/ct_enterite_sample.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/enterash/rocks/ct_enterite_sample/ct_enterite_sample.object)  

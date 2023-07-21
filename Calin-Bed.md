@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/icon.png) **Calin Bed** is a common [[ furniture object|objects#furniture-objects ]].  
-Can be sold for *34* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/icon.png) **Calin Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A beautiful bed with crystals on the corners. Well-balanced and light.  
 
 Race descriptions:
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An awesome bed. Bet I could get a good sleep here.
 - [Hylotl](https://starbounder.org/Hylotl): A really glorious bed.
 - [Novakid](https://starbounder.org/Novakid): Wow, this bed is really ravishin'!
+
 
 ### Crafting
 
@@ -30,6 +31,7 @@ Can be found as loot in:
 ### Technical Information
 
 Tags: `crystal` `calin`  
+Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_bed`  
 File path (GitHub link): [/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/ct_calin_bed.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/ct_calin_bed.object)  

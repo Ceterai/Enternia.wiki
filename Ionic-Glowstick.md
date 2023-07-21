@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) **Ionic Glowstick** is a common [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) **Ionic Glowstick** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Creates an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) bioluminescent glow when thrown. Is made from rare crystallic materials.  
 
 ### Crafting
@@ -9,6 +9,11 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) Ionic Glowstick x*2*):
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*3*
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*2*
+
+Can be used to craft:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
 
 Unlocks following blueprints/recipes on pickup:
 
@@ -25,5 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_glowstick_ionic`  
 File path (GitHub link): [/items/throwables/ct_glowstick_ionic.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_glowstick_ionic.thrownitem)  

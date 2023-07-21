@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) **Enchanted Chest** is a common [[ storage object|objects#storage-objects ]].  
-Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) **Enchanted Chest** is a common lvl.2 [[ storage object|objects#storage-objects ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A spherical natural growth with some space inside.  
 
 Race descriptions:
@@ -13,7 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): What an abhorrent chest.
 - [Novakid](https://starbounder.org/Novakid): It's not a very inviting chest, but I still want what's inside.
 
-Slot count: 16
+Slot count: 16  
+Health: 1.5  
 
 ### Crafting
 
@@ -23,9 +24,32 @@ Can be crafted:
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
 
+### Loot
+
+Contains following `ct_enchanted_chest` treasure:
+- for planet level **0+**:
+  - loot pool `ct_enchanted_loot`:
+    - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+    - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*1* (weight: 1.0)
+    - `alienglowplant1` x*1* (weight: 0.02)
+    - `alienbed` x*1* (weight: 0.025)
+    - `alienchair` x*1* (weight: 0.025)
+    - `alienchest` x*1* (weight: 0.02)
+    - `aliendoor` x*1* (weight: 0.025)
+    - `alientable` x*1* (weight: 0.025)
+    - `badgooplush` x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.png) [[ Enchanted Blaster|Enchanted-Blaster ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_enchanted_twins.png) [[ Vionos Twins WIP|Vionos-Twins-WIP ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]] x*1* (weight: 0.025)
+
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]]
+
 ### Technical Information
 
 Tags: `alterash` `nature` `storage`  
+Level: 2  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enchanted_chest`  
 File path (GitHub link): [/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object)  

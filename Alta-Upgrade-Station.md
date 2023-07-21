@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare [[ crafting object|objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare lvl.1 [[ crafting object|objects#crafting-objects ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for upgrading technology and resources.  
 
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): The simplicity of its design compliments the simplicity of its functionality.
 - [Novakid](https://starbounder.org/Novakid): Basic lookin' bench.
 
+
 ### Crafting
 
 Can be crafted:
@@ -25,6 +26,7 @@ Can be crafted:
 ### Technical Information
 
 Tags: `alta` `crafting` `gheatsyn`  
+Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_upgrade_station`  
 File path (GitHub link): [/objects/alta/crafting/upgrade_station/ct_alta_upgrade_station.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/upgrade_station/ct_alta_upgrade_station.object)  

@@ -45,7 +45,7 @@ After upgrade they will have:
 
 - level 6 and a start next to their name (★);
 - increased firepower to match level 6 damage multiplier;
-- some weapons will get an [[ attachment|Attachments ]];
+- some weapons will get an [[ attachment|Weapons#Attachments ]];
 - upgraded abilities and their names & descriptions;
 - a different skin (weapons only, at least for now).
 
@@ -196,7 +196,7 @@ Checkout full item list here: [[ Items: Active Items|Active-Items ]]
 
 ### Armor
 
-This section here only showcases upgradeable armor.
+This section is here only to showcase upgradeable armor.
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protomask|Protomask ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protea's Mask ★|Protomask ]]

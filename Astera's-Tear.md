@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) **Astera's Tear** is a rare [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) **Astera's Tear** is a legendary lvl.6 [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A launchable spear made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] asteroids. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]'s gift.  
 
 ### Crafting
@@ -19,5 +19,7 @@ Can be found as loot in:
 
 ### Technical Information
 
+Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_astera_tear`  
 File path (GitHub link): [/items/throwables/ct_astera_tear.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_astera_tear.thrownitem)  

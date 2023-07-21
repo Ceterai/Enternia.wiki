@@ -1,7 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_peak.png) **Ionic Peak** is a [[ weather type|weather ]].  
-You feel very nauseous. Millions of invisible ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) specs travel through your body, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_effect/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
-
-Threat level: 0.5
+You feel very nauseous. Millions of invisible ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) specs travel through your body, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
+Threat level: 0.5  
 
 ### Technical Information
 

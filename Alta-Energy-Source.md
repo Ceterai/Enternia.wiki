@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) **Alta Energy Source** is an uncommon [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) **Alta Energy Source** is an uncommon lvl.3 [[ wired object|objects#wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some sort of crystal energy extractor. Perhaps an [[ alta|Alta ]] could provide more insight.  
 
@@ -12,6 +12,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A metal pyramid.
 - [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
 - [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
+
 
 ### Crafting
 
@@ -33,6 +34,7 @@ Can be used to craft:
 ### Technical Information
 
 Tags: `alta`  
+Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_energy_source`  
 File path (GitHub link): [/objects/alta/basic/energy_source/ct_alta_energy_source.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/energy_source/ct_alta_energy_source.object)  

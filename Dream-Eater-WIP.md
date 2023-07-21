@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_dream_eater.png) **Dream Eater WIP** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
 Each strike of this tool replenishes your energy. Use it to quickly recharge its special ability!  
 
 ### Primary Ability
 
-**Dream Siphon**: A sequence of 4 light physical strikes. Hold to perform a Super Heavy Slash.  
+**Dream Siphon**: WIP. A sequence of 4 light physical strikes. Hold to perform a Super Heavy Slash.  
 Every strike recharges energy slightly.
 
 ### Crafting

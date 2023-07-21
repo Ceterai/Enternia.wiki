@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_winged_halberd.png) **Winged Halberd ★ WIP** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Each attack of this spear replenishes your energy.  
+[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
+An instrument used by legendary eva [[ altas|Alta ]].  
 
 ### Primary Ability
 
-A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
+**Ark Flight**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
 Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
 
 ### Crafting
