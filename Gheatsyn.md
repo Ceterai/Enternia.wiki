@@ -1,12 +1,12 @@
 > Main page: [[ Calin ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn** is a [[ crystallic|World#Crystallic ]] family that is able to go through a unique process when electrified, where it becomes liquid. Can usually be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheaprism ]] scapes.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn** is a [[ crystallic|World#crystallic ]] family that is able to go through a unique process when electrified, where it becomes liquid. Can usually be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheaprism ]] scapes.
 
 #### Crystals
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystals|Gheatsyn Crystal ]] are energy crystals able to liquify when electrified. These are the main building material for [[ gheatsyn decorations|Gheatsyn#Decorative ]]. When broken, turn into **gheatsyn shards**.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shards|Gheatsyn Shard ]] can be used as **Gheatsyn Charges** - projectiles of liquid crystal plasma. They are also one of the main ingredients for the [[ calin alta cuisine|Alta#Calin ]] dishes.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shards|Gheatsyn Shard ]] can be used as **Gheatsyn Charges** - projectiles of liquid crystal plasma. They are also one of the main ingredients for the [[ calin alta cuisine|Alta#calin ]] dishes.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_sample/icon.png) [[ Gheatsyn Samples|Gheatsyn Sample ]] are big refined gheatsyn formations protected by special materials to prevent any **tsyntex** - the chemical reaction that turns gheatsyn crystals into liquid state. These samples are often used as components of large technological constructions.
 
@@ -15,7 +15,7 @@
 Gheatsyn decor is often made from dark metals, incrusted with gheatsyn that often act as baterries for the object, or even lightsources.
 This style is often used in certain alta labs.
 
-#### [[ Energy|World#Energy ]]
+#### [[ Energy|World#energy ]]
 
 Altas use gheatsyn as liquid energy accumulators for various small devices
 
@@ -83,11 +83,11 @@ Altas use gheatsyn as liquid energy accumulators for various small devices
 
 ##### Armor
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set|Clothing#Ghearun M1 Set]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_ghearun_helmet/icon.png) [[Ghearun M1 Helm|Clothing#Ghearun M1 Helm]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_ghearun_chest/icon.png) [[Ghearun M1 Chest|Clothing#Ghearun M1 Chest]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_ghearun_legwear/icon.png) [[Ghearun M1 Greaves|Clothing#Ghearun M1 Greaves]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_ghearun_back/icon.png) [[Ghearun M1 Forcefield|Clothing#Ghearun M1 Forcefield]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[Ghearun M1 Helm]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_chest/icon.png) [[Ghearun M1 Chest]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[Ghearun M1 Greaves]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) [[Ghearun M1 Forcefield]]
 
 ##### Materials
 

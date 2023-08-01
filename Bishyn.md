@@ -1,6 +1,6 @@
 > Main page: [[ Calin ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn** are poisonous crystals found in [[ crystallic|World#Crystallic ]] esetera depths of [[ alterash prime ]] planets.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn** are poisonous crystals found in [[ crystallic|World#crystallic ]] esetera depths of [[ alterash prime ]] planets.
 
 #### Visual Style
 

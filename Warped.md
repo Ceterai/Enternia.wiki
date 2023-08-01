@@ -25,17 +25,6 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Anglure ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Hive Tree ]]
 
-### [[ Plants ]]
-
-#### Trees & Roots
-
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid3.png" width="16" height="16"/> [[Warped Roots]]
-
-#### Bushes & Grass
-
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_warped/3.png" width="16" height="16"/> [[Warped Shrub]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_warped/2.png" width="5" height="16"/>   [[Warped Springs]]
-
 ### [[ Objects ]]
 
 #### Natural
@@ -80,3 +69,17 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 #### Loot
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate ]]
+
+### [[ Plants ]]
+
+#### [[ Bushes|Plants#Bushes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_warped/5.png) [[ Warped Plant|Warped-Plant ]]
+
+#### [[ Grasses|Plants#Grasses ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_warped/5.png) [[ Warped Growth|Warped-Growth ]]
+
+#### [[ Roots|Plants#Stems ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]

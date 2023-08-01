@@ -1,6 +1,6 @@
 > Main pages: [[ Calin ]], [[ Alternia ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika** is the name of [[ crystallic|World#Crystallic ]] areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika** is the name of [[ crystallic|World#crystallic ]] areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
 
 #### Crystals
 
@@ -11,7 +11,7 @@ Used by [[ altas|Alta ]] as a powerful energy source or as decoration.
 
 The energy hevika crystals produce is used everywhere, but can be primarily seen in certain alta [[ labs|Alta#Alta Labs ]], like [[ Hevika Ordis|Alta#Hevika Ordis ]] facilities. Thus, hevika decorations are mostly lab equipment with hevika crystals attached to it, made mostly from titanium with reinforced stands.
 
-#### [[ Energy|World#Energy ]]
+#### [[ Energy|World#energy ]]
 
 Altas use alternia shards of hevika crystal as relatively powerful energy sources: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source ]]
 

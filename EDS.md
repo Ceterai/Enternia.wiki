@@ -2,7 +2,7 @@
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) **Elerune Defensive System** is a "Security and Defences" project that formed as a reaction to a serious spike in danger caused by exploration of new worlds, discoveries of unstable energy sources and the creation of kaiters.
 
-EDS manufactures protective and destructive equipment, as well as security devices such as [[combat drones|EDS Drone]], [[battle droids|EDS Droid]] and [[stationary turrets|EDS Turret]].
+EDS manufactures protective and destructive equipment, as well as security devices such as [[ combat drones|EDS#robots ]] and [[ stationary turrets|EDS Turret ]].
 All of the mentioned devices, as well as multiple defensive protocols and alta security systems, are controlled by EDS's decentralized multifunctional AI.
 
 #### Visual Style
@@ -10,7 +10,7 @@ All of the mentioned devices, as well as multiple defensive protocols and alta s
 The reinforced platings that cover EDS structures can withstand powerful energy strikes and even rocket blasts.
 This is achieved by the usage of armor units made from a special metal compound.
 
-The dark cybermilitaristic style used by EDS is called Ectolar.
+The dark cybermilitaristic style used by EDS is called **Ectolar**.
 
 The **red** stripes are the official EDS markings and are the easiest way to recognize EDS technology.
 
@@ -47,14 +47,14 @@ All EDS equipment is focused on protection, like increased armor, energy shields
 ##### Armor
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.png) [[ EDS Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_helmet/icon.png) [[EDS Helmet|Clothing#EDS Helmet]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_chest/icon.png) [[EDS Body Armor|Clothing#EDS Body Armor]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_legwear/icon.png) [[EDS Armored Greaves|Clothing#EDS Armored Greaves]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[EDS Helmet|Clothing#EDS Helmet]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_chest/icon.png) [[EDS Body Armor|Clothing#EDS Body Armor]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[EDS Armored Greaves|Clothing#EDS Armored Greaves]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_droid_set.png) [[ EDS Droid Set ★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_droid_head/icon.png) [[EDS Droid Head ★|Clothing#EDS Droid Head ★]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_droid_back/icon.png) [[EDS Droid Defense System ★|Clothing#EDS Droid Defense System ★]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_beret/icon.png) [[ EDS Duty Beret ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/ct_alta_eds_visor/icon.png) [[ EDS Visor ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_head/icon.png) [[EDS Droid Head ★|Clothing#EDS Droid Head ★]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[EDS Droid Defense System ★|Clothing#EDS Droid Defense System ★]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor ]]
 
 ##### Other
 
@@ -101,6 +101,6 @@ These are effects commonly provided by EDS equipment and can be used by EDS robo
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|Status Effects#EDS Autoshielder ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Static Shield|Status Effects#EDS Static Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection_module.png) [[ EDS Protection Module|Status Effects#EDS Protection Module ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_protection/ct_eds_protection.png) [[ EDS Protection|Status Effects#EDS Protection ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electric_aura/ct_eds_rocket_aimbot.png) [[ EDS Rocket Aimbot|Status Effects#EDS Rocket Aimbot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|Status Effects#EDS Protection Module ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection.png) [[ EDS Protection|Status Effects#EDS Protection ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_rocket_aimbot.png) [[ EDS Rocket Aimbot|Status Effects#EDS Rocket Aimbot ]]

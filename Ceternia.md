@@ -1,6 +1,6 @@
-> Main page: [[ Energy|World#Energy ]]
+> Main page: [[ Energy|World#energy ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) **Ceternia** is a type of [[ energy|World#Energy ]] commonly found in [[ plants|Yaara ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Alterash ]] planets and is considered to be the most safe and harmless compared to other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]].
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) **Ceternia** is a type of [[ energy|World#energy ]] commonly found in [[ plants|Yaara ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Alterash ]] planets and is considered to be the most safe and harmless compared to other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]].
 
 While most plants have pure ceternia energy flowing through them, due to [[ alta ]] influence a lot of plants got overly saturated with a more prominent type of energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]]. Plants with such saturation can be commonly found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara ]] groves.
 
@@ -14,7 +14,12 @@ Impulse projectiles often have **super high speed** and behave similar to **lase
 #### Immunity
 
 Immunity to all impulse effects is provided via ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_impulse_block.png) **Impulse Status Immunity**.  
-Additionally, negative aspects of most impulse effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).
+Additionally, negative aspects of most impulse effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).  
+Can be accquired via the use of items, for example:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_epp/icon.png) [[ Ceter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_augment.png) [[ Ceternia Augment ]]
 
 ### Visual Style
 
@@ -33,6 +38,10 @@ Ceternia is part of [[ stardust ]] energy. As part of stardust, it represents th
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[Yaara Heart]]
 
 ### [[ Items ]]
+
+#### Clothing
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_epp/icon.png) [[ Ceter-EPP ]]
 
 #### Weapons
 
@@ -53,3 +62,7 @@ Ceternia is part of [[ stardust ]] energy. As part of stardust, it represents th
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root ]]
+
+#### Other
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_augment.png) [[ Ceternia Augment ]]

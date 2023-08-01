@@ -1,8 +1,8 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calin** are general [[ crystallic|World#Crystallic ]] caves and crystals found on [[ alterash prime ]] planets. These are generic types of crystals that can also be found in crystalline areas.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calin** are general [[ crystallic|World#crystallic ]] caves and crystals found on [[ alterash prime ]] planets. These are generic types of crystals that can also be found in crystalline areas.
 
 #### Crystals
 
-<img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Calin crystals](https://starbounder.org/Crystal) (or cals for short) have a wast variety of uses among [[ altas|alta ]], from being energy accumulators to basic decorations, as well as a whole alta [[ cuisine|Alta#Calin ]] dedicated to calin-based food.
+<img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Calin crystals](https://starbounder.org/Crystal) (or cals for short) have a wast variety of uses among [[ altas|alta ]], from being energy accumulators to basic decorations, as well as a whole alta [[ cuisine|Alta#calin ]] dedicated to calin-based food.
 
 This is one of the most common and abundant resources on [[ alterash ]] planets - it can be found in caves, asteroids, in form of deposits and even growing on [[ ayaka ]] trees and [[ yaara ]] plants.
 
@@ -31,7 +31,7 @@ This style is often used in alta clubs, gaming centers and other entertainment-r
 
 Since alterash planets don't usually have sand (aside from moondust), altas use crystal glass instead, made from refined re-crystallized cals.
 
-#### [[ Energy|World#Energy ]]
+#### [[ Energy|World#energy ]]
 
 Altas use crystals as energy containers in production of different technology, most commonly energy cells: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell ]]
 

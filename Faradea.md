@@ -29,8 +29,9 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 
 #### Throwable
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★ ]]
 
+<!--
 #### Armor
 
 - Scavenger Set
@@ -56,6 +57,7 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 - Faradea Cooker
 - Faradea Trap
 - Faradea Pod
+-->
 
 #### Other
 

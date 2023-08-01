@@ -1,6 +1,6 @@
-> Main page: [[ Energy|World#Energy ]]
+> Main page: [[ Energy|World#energy ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) **Enternia** is a type of [[ energy|World#Energy ]] commonly found in form of essence, static and in [[ rocks or asteroids|Astera ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ Enterash ]] planets and is considered to be the most powerful and hard to contain compared to other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]].
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) **Enternia** is a type of [[ energy|World#energy ]] commonly found in form of essence, static and in [[ rocks or asteroids|Astera ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ Enterash ]] planets and is considered to be the most powerful and hard to contain compared to other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]].
 
 In the most extreme cases this kind of energy can break the boundaries of usual energy spectrum, creating an anomaly called the [[ Void Energy ]]. Areas with such snomalies are referred to as [[ Void ]].
 
@@ -14,7 +14,12 @@ Plasma projectiles often have **high speed** and can **ricoshet** off of surface
 #### Immunity
 
 Immunity to all ionic effects is provided via ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) **Ionic Status Immunity**.  
-Additionally, negative aspects of most ionic effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).
+Additionally, negative aspects of most ionic effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).  
+Can be accquired via the use of items, for example:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ]]
 
 ### Visual Style
 
@@ -38,6 +43,10 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 
 ### [[ Items ]]
 
+#### Clothing
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
+
 #### Weapons
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6 ]]
@@ -57,3 +66,7 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere ]]
+
+#### Other
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ]]

@@ -1,6 +1,6 @@
 > Main page: [[ Calin ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is a [[ crystallic|World#Crystallic ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime ]] variation of the original [crystalline biome](https://starbounder.org/Crystalline).
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is a [[ crystallic|World#crystallic ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime ]] variation of the original [crystalline biome](https://starbounder.org/Crystalline).
 
 ## Related Resources
 

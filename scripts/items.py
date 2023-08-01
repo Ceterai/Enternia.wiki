@@ -25,8 +25,8 @@ class WikiObject:
         self.pit = COCKPIT_LIB.get_weather().get(self.uid, {}) if file_path[-8:] == '.weather' else {}
         self.chest = CHEST_LIB.get_pools_by_obj(self.uid)
 
-        self.name = get_name((self.obj, self.obj_extra,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
-        self.desc = get_desc((self.obj, self.obj_extra,))
+        self.name = get_name((self.obj_extra, self.obj,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
+        self.desc = get_desc((self.obj_extra, self.obj,))
         self.name_wiki = md.urlf(self.name)
 
         self.file_path_full = file_path

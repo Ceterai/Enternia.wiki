@@ -7,7 +7,7 @@ The underground here is filled with bushes and rare ayaka roots.
 
 You can find these gardens on every Alterash planet and is likely the first thing you'll see - this mostly plain terrain with little danger around is a great place for landing.
 
-What awaits you in the distance? What lies beneath the surface? What hides up high behind those clouds? Time to find out! **Welcome to Alterash.**
+What awaits you in the distance? What lies beneath the surface? What hides up high behind those clouds? Time to find out! **Welcome to [[ Alterash ]].**
 
 ### Resources
 
@@ -23,7 +23,7 @@ What awaits you in the distance? What lies beneath the surface? What hides up hi
 [Liquids](https://starbounder.org/Liquid)
 </th> <th>
 
-[[ Loot Tables ]]
+[[ Loot Items ]]
 </th> </tr>
 <tr><td>
 
@@ -41,7 +41,7 @@ What awaits you in the distance? What lies beneath the surface? What hides up hi
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Alta Tier 1 Loot Crate ]]
 
 </td></tr>
 <tr valign="middle"><th>
@@ -78,9 +78,9 @@ What awaits you in the distance? What lies beneath the surface? What hides up hi
 
 </td><td>
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Tree ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Forest Ayaka ]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/2.png" width="16" height="16"/> [[ Garden Bush ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ Alterash Garden Bush ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid3.png) [[ Ayaka Roots ]]
 
 </td></tr>
@@ -103,7 +103,7 @@ Not all creatures from the table below will be present in a single biome at a ti
 <tr><td>
 
 - <img src="https://starbounder.org/mediawiki/images/0/05/Narfin.gif" width="16" height="16"/> [Narfin](https://starbounder.org/Narfin)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Alta Scout Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone ]]
 
 </td><td>
 

@@ -128,7 +128,7 @@ def generate():
                                     cat_save.write(f'> Main page: {md.build_item(main_cat)}\n\n')
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {cat_link}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
-                                    cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(md.many(cat_link)))
+                                    cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
         print(f'Created all {main_cat}...')
 

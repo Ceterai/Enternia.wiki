@@ -12,7 +12,8 @@ RECIPE_SOURCES = {
         'alta_constructor1', 'alta_constructor2', 'alta_constructor3', 'alta_constructor4', 'alta_constructor5', 'alta_constructor6',
     ],
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]': [
-        'alta_t1', 'alta_t2', 'alta_t3', 'alta_t4', 'alta_t1+', 'alta_t2+', 'alta_t3+', 'alta_t4+', 'alta_max',
+        "alta_t1", "alta_t1+", "alta_t2", "alta_t2+", "alta_t2m", "alta_t3", "alta_t3+", "alta_t3m", "alta_t3mm",
+        "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm", "alta_max",
     ],
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]': [
         'alta_codex',
@@ -54,9 +55,9 @@ ELEMENTS = {
     'ice': f'{link("ice", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png", 16, 16)}',
     'poison': f'{link("poison", "https://starbounder.org/Weapons#Elemental_Damage", "https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png", 16, 16)}',
     'water': '[water](https://starbounder.org/Weapons#Elemental_Damage)',
-    'impulse': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage)',
-    'plasma': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage)',
-    'ionic': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage)',
+    'impulse': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage)',
+    'plasma': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage)',
+    'ionic': '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage)',
 }
 
 RACES = {
@@ -118,12 +119,12 @@ ALIASES = {
     'planet': 'Planets',
     'biome': 'Biomes',
     'weapon': 'Weapons',
-    'energy': 'World#Energy',
-    'antorash': 'Alterash#Antorash',
-    'evarus': 'Alterash#Evarus',
-    'esetera': 'Alterash-Prime#Esetera',
-    'evarus prime': 'Alterash-Prime#Evarus-Prime',
-    'ion core': 'Alterash-Prime#Ion-Core',
+    'energy': 'World#energy',
+    'antorash': 'Alterash#antorash',
+    'evarus': 'Alterash#evarus',
+    'esetera': 'Alterash-Prime#esetera',
+    'evarus prime': 'Alterash-Prime#evarus-prime',
+    'ion core': 'Alterash-Prime#ion-core',
     'izoslime': 'Isoslime',
     'izopoi': 'Isoslime',
     'ayaka sap': 'Ionic-Ferment',
@@ -136,13 +137,14 @@ ALIASES = {
     'koywa faro flower': 'Verriskoywa-Faro-Flower',
     'koywa faro': 'Verriskoywa-Faro-Flower',
     'C.T.': 'Project-Ceterai',
-    'veraltai': 'Verriskoywa-Alto-Flower#Veraltai',
-    'alta food': 'Alta#Food',
-    'ghearun': 'Gheatsyn#Ghearun',
-    'impulse status immunity': 'Ceternia#Immunity',
-    'plasma status immunity': 'Alternia#Immunity',
-    'ionic status immunity': 'Enternia#Immunity',
+    'veraltai': 'Verriskoywa-Alto-Flower#veraltai',
+    'alta food': 'Alta#food',
+    'ghearun': 'Gheatsyn#ghearun',
+    'impulse status immunity': 'Ceternia#immunity',
+    'plasma status immunity': 'Alternia#immunity',
+    'ionic status immunity': 'Enternia#immunity',
     'hevikai status immunity': 'Hevikai Block',
+    'crystal poison': 'Crystal-Poisoned',
 }
 
 ICONS = {
@@ -167,6 +169,7 @@ ICONS = {
     'plasma status immunity': ROOT + '/stats/effects/ct_plasma_block.png',
     'ionic status immunity': ROOT + '/stats/effects/ct_ionicblockade.png',
     'hevikai status immunity': ROOT + '/stats/effects/ct_hevikai_block.png',
+    'crystal poison': ROOT + '/stats/effects/ct_crystal_poison.png',
 }
 
 WIKI_LINKS = {
@@ -178,9 +181,9 @@ WIKI_LINKS = {
     'electric resistance': ('Electric Resistance', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
     'electricStatusImmunity': ('Electric Status Immunity', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
     'electrified': ('Electrified', 'https://starbounder.org/Electrified', 'https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png', 16, 16),
-    'ct_impulse': ('Impulse', 'Ceternia#Damage', ROOT + '/damage/ct_impulse.png', 16, 16),
-    'ct_plasma': ('Plasma', 'Alternia#Damage', ROOT + '/damage/ct_plasma.png', 16, 16),
-    'ct_ionic': ('Ionic', 'Enternia#Damage', ROOT + '/damage/ct_ionic.png', 16, 16),
+    'ct_impulse': ('Impulse', 'Ceternia#damage', ROOT + '/damage/ct_impulse.png', 16, 16),
+    'ct_plasma': ('Plasma', 'Alternia#damage', ROOT + '/damage/ct_plasma.png', 16, 16),
+    'ct_ionic': ('Ionic', 'Enternia#damage', ROOT + '/damage/ct_ionic.png', 16, 16),
 
     # Items
     'prisiliteore': ("Prism Shard", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
