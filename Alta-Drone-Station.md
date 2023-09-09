@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) **Alta Drone Station** is an uncommon lvl.3 [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) **Alta Drone Station** is an uncommon lvl.3 [[ breakable|Breakables ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This strange device contains ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drones|Scout-Drone ]]. They can be released via a node signal.  
 

@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) **Aya Punch** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A sweet aya punch. Simple, but powerful.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A sweet aya punch. Simple, but powerful.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) **Bluesweet Punch** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. An aya punch with extra ayas and extra sweetness. The name checks out.  
+[[ Runeva alta cuisine|Alta#runeva ]]. An aya punch with extra ayas and extra sweetness. The name checks out.  
 
 ### Crafting
 

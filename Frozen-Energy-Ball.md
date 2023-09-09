@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) **Frozen Energy Ball** is an uncommon lvl.4 [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) **Frozen Energy Ball** is an uncommon lvl.4 [[ breakable|Breakables ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ball of lightning got frozen. How is that even possible? ([[ Alta|Alta ]]-scan for more)  
 
@@ -35,6 +35,7 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
 
 ### Found In Biomes
 

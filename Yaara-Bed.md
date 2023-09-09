@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) **Yaara Bed** is a common lvl.1 [[ furniture object|Furniture-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bedroll covered with a blanket and some growth. The small light over the head shines dimly.  
 

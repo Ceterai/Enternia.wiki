@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) **Alta Security Terminal** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) **Alta Security Terminal** is an uncommon lvl.4 [[ wired object|Wired-objects ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic console-like device on a sturdy titanium base. Can be used to operate nearby security measures.  
 

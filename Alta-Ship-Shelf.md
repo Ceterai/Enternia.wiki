@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) **Alta Ship Shelf** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) **Alta Ship Shelf** is a rare lvl.5 [[ decorative object|Decorative-objects ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small reinforsed shelf piece that can be used as storade of walking bridge.  
 
@@ -29,6 +29,7 @@ Can be crafted:
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

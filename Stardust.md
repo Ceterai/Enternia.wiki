@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) **Stardust** is a legendary [[ crafting material|generic-items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) **Stardust** is a legendary lvl.8 [[ crafting material|generic-items#crafting-materials ]].  
 Put in a bowl and carefully mixed together.  
 
 ### Crafting
@@ -34,7 +34,6 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Elin Ayaka|Elin-Ayaka ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
@@ -48,17 +47,17 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) [[ Stardust Prism|Stardust-Prism ]]
   - `ct_cetereye`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Catalyst ★★★|Catalyst-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) [[ Vizhus Worm Plushie|Vizhus-Worm-Plushie ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_astralis.png) [[ Astralis ★★ WIP|Astralis-★★-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_celeste.png) [[ Celeste ★★★ WIP|Celeste-★★★-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_sinigai.png) [[ Sinigai ★★ WIP|Sinigai-★★-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_staris_sword.png) [[ Staris Sword ★ WIP|Staris-Sword-★-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_dream_eater.png) [[ Dream Eater WIP|Dream-Eater-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_lira.png) [[ Lira ★★ WIP|Lira-★★-WIP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_winged_halberd.png) [[ Winged Halberd ★ WIP|Winged-Halberd-★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_astralis.png) [[ Astralis ★★ WIP|Astralis-★★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png) [[ Celeste ★★★ WIP|Celeste-★★★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_sinigai.png) [[ Sinigai ★★ WIP|Sinigai-★★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png) [[ Staris Sword ★ WIP|Staris-Sword-★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_dream_eater.png) [[ Dream Eater WIP|Dream-Eater-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png) [[ Lira ★★ WIP|Lira-★★-WIP ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_winged_halberd.png) [[ Winged Halberd ★ WIP|Winged-Halberd-★-WIP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_bipolaris.png) [[ Bipolaris ★|Bipolaris-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_alistraza.png) [[ Alistraza|Alistraza ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png) [[ Alternia Spear|Alternia-Spear ]]
@@ -75,6 +74,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `reagent`  
+Tags: `reagent` `stardust` `energy_source` `life_source`  
+Level: 8  
 In-game ID: `ct_stardust`  
 File path (GitHub link): [/items/generic/crafting/ct_stardust.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_stardust.item)  

@@ -24,6 +24,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

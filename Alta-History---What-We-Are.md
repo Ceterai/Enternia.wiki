@@ -1,0 +1,33 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) **Alta History - What We Are** is a legendary [[ codex item|codexes#codex-items ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An important part of alta history. For some reason, it reads like... a fairytale?  
+Seems like this is Part 4.
+
+
+Contains following information:
+
+Alta research has come a long way. From stardust, to crystals, to nature, to culture, to oceans, to space.  
+They have created cities, laboratories, mines, factions, companies, even their own subspecies, and even their own enemies.  
+They've come a long way, so long that a lot of them forgot their original purpose.
+
+They've become their own thing, with each alta finding her purpose the same way as the ones that came before them.  
+What does the future hold for them? Only the time will show.  
+- Ceterai
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) Alta History - What We Are x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_alta_lore_4-codex`  
+File path (GitHub link): [/codex/alta/ct_alta_lore_4.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_lore_4.codex)  

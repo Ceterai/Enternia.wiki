@@ -25,16 +25,16 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Stem|Tonnova-Stem ]]
@@ -59,12 +59,12 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 #### [[ Plants ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Stem|Tonnova-Stem ]]

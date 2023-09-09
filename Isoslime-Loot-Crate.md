@@ -17,15 +17,23 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*3* (weight: 0.5)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*2* (weight: 0.35)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 0.15)
-- <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.15)
-- <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) [[ Isoslime Puddle|Isoslime-Puddle ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_blob/icon.png) [[ Isoblob|Isoblob ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]] x*1* (weight: 0.025)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*3* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*2* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 0.1)
+- <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) [[ Isoslime Puddle|Isoslime-Puddle ]] x*1* (weight: 0.03)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime_blob/icon.png) [[ Isoblob|Isoblob ]] x*1* (weight: 0.01)
+- `slimechair` x*1* (weight: 0.09)
+- `slimebed` x*1* (weight: 0.07)
+- `slimehide` x*1* (weight: 0.07)
+- `slimetorch` x*4* (weight: 0.09)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]] x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.03)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) [[ Isoslime In Cooking|Isoslime-In-Cooking ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]] x*1* (weight: 0.02)
 
 Can be found as loot in:
 

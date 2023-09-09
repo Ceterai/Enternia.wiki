@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) **Warped Table** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) **Warped Table** is a common lvl.1 [[ furniture object|Furniture-objects ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A table made from a giant flower. Or probably a giant flower that looks like a table.  
 

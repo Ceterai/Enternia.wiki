@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) **Gheatorn Arc** is a common lvl.1 [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) **Gheatorn Arc** is a common lvl.1 [[ breakable|Breakables ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A green glowing rock formation in a shape of an arc. It's a result of a slow ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal growth process. [[ Alta|Alta ]]-scan for more.  
 

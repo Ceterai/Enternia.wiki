@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare lvl.5 [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) **Alta Ship Light** is a rare lvl.5 [[ light|Lights ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tiny wall light made with isolating airtight materials. Works perfectly even in outer space.  
 
@@ -29,6 +29,7 @@ Can be crafted:
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

@@ -42,6 +42,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/2/23
 
 - `alienchest`
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
+Status effects: `biomeairless`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

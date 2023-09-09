@@ -1,6 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) **Enterite** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A piece of contained ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] energy. You can almost... hear it? ...Somehow it feels important.  
+These minerals are able to gather enternia from the air around them, saturating themselves with it. A rock full of dreams and ambitions, waiting for the rest of the puzzle to come in place.
+
 
 ### Crafting
 
@@ -19,12 +21,10 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) [[ Enterite Sample|Enterite-Sample ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_ion_nade.png) [[ Ion Nade|Ion-Nade ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]]
   - `ct_starmatter`
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enteraugment.png) [[ Enter-Augment|Enter-Augment ]]
 
 ### Loot
 

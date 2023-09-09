@@ -1,13 +1,14 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) **GSR Pod ★★★** is a legendary lvl.6 2-handed [[ special loot pod|loot-items#special-loot-pods ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) **GSR Pod ★★★** is a legendary lvl.6 2-handed [[ special loot pod|loot-items#special-loot-pods ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crate with special aid sent to you by the stars. Signature on the back says [[ MECA|MECA ]].  
-Sometimes simply called starpods, these mysterious containers are sometimes found in the deepest corners of the world, and seem to be filled to the brim by various treasure and legendary equipment. Who makes them and how do they get there? No one knows.  
+Sometimes simply called starpods, these mysterious containers are sometimes found in the deepest corners of the world, and seem to be filled to the brim by various treasure and legendary equipment. Who makes them and how do they get there? No one knows.
+
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) GSR Pod ★★★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) GSR Pod ★★★ x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
@@ -19,7 +20,7 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*10* (weight: 1.0)):
-- loot pool `ct_alta_gsr_m1` x*1* (weight: 0.775):
+- loot pool `ct_gsr_m1` x*1* (weight: 0.725):
     - for level **0+** (pool rounds: x*1* (weight: 1.0)):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4* (weight: 0.02)
     - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*4* (weight: 0.02)
@@ -29,7 +30,17 @@ Contains following **treasure** loot:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4|Impulse-Rifle-NG4 ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.png) [[ Enchanted Blaster|Enchanted-Blaster ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]] x*1* (weight: 0.01)
-- loot pool `ct_alta_gsr_m2` x*1* (weight: 0.2):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) [[ Protospear WIP|Protospear-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Barracuda's Fin|Barracuda's-Fin ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ Vionos Twins WIP|Vionos-Twins-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png) [[ Calin Sword WIP|Calin-Sword-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment ★|Warped-Augment-★ ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) [[ Poison Cloud Collar|Poison-Cloud-Collar ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]] x*1* (weight: 0.01)
+- loot pool `ct_gsr_m2` x*1* (weight: 0.25):
     - for level **0+** (pool rounds: x*1* (weight: 1.0)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2* (weight: 0.02)
@@ -56,9 +67,21 @@ Contains following **treasure** loot:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang|Ararang ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram|Plasma-Chakram ]] x*1* (weight: 0.01)
-- loot pool `ct_alta_gsr_m3` x*1* (weight: 0.025):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.png) [[ Crystalline Sword WIP|Crystalline-Sword-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) [[ EDS Claymore WIP|EDS-Claymore-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) [[ Gheablade WIP|Gheablade-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) [[ Bishyn Spear WIP|Bishyn-Spear-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk.png) [[ Niverisk WIP|Niverisk-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) [[ Bishyn Augment ★|Bishyn-Augment-★ ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_hevika_augment.png) [[ Hevika Augment ★|Hevika-Augment-★ ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment ★|Warped-Augment-★ ]] x*1* (weight: 0.01)
+- loot pool `ct_gsr_m3` x*1* (weight: 0.025):
     - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-    - loot pool `ct_alta_gsr_m3_t1` x*1* (weight: 0.4):
+    - loot pool `ct_gsr_m3_t1` x*1* (weight: 0.48):
         - for level **0+** (pool rounds: x*1* (weight: 1.0)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2* (weight: 0.02)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*2* (weight: 0.02)
@@ -75,7 +98,10 @@ Contains following **treasure** loot:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_naghurta.png) [[ Naghurta|Naghurta ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_alistraza.png) [[ Alistraza|Alistraza ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]] x*1* (weight: 0.01)
-    - loot pool `ct_alta_gsr_m3_t2` x*1* (weight: 0.3):
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png) [[ Entermace WIP|Entermace-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_dream_eater.png) [[ Dream Eater WIP|Dream-Eater-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_spectre.png) [[ Spectre WIP|Spectre-WIP ]] x*1* (weight: 0.01)
+    - loot pool `ct_gsr_m3_t2` x*1* (weight: 0.32):
         - for level **0+** (pool rounds: x*1* (weight: 1.0)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris-★ ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_ion_reaper.png) [[ Ion Reaper ★|Ion-Reaper-★ ]] x*1* (weight: 0.01)
@@ -87,18 +113,24 @@ Contains following **treasure** loot:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_oni_nerus.png) [[ Oni-Nerus ★|Oni-Nerus-★ ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_tsentarish.png) [[ Tsentarish ★ WIP|Tsentarish-★-WIP ]] x*1* (weight: 0.01)
-    - loot pool `ct_alta_gsr_m3_t3` x*1* (weight: 0.2):
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png) [[ Elite Stunner ★ WIP|Elite-Stunner-★-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_winged_halberd.png) [[ Winged Halberd ★ WIP|Winged-Halberd-★-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png) [[ Staris Sword ★ WIP|Staris-Sword-★-WIP ]] x*1* (weight: 0.01)
+    - loot pool `ct_gsr_m3_t3` x*1* (weight: 0.16):
         - for level **0+** (pool rounds: x*1* (weight: 1.0)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]] x*1* (weight: 0.01)
-    - loot pool `ct_alta_gsr_m3_t4` x*1* (weight: 0.1):
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_astralis.png) [[ Astralis ★★ WIP|Astralis-★★-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_sinigai.png) [[ Sinigai ★★ WIP|Sinigai-★★-WIP ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png) [[ Lira ★★ WIP|Lira-★★-WIP ]] x*1* (weight: 0.01)
+    - loot pool `ct_gsr_m3_t4` x*1* (weight: 0.04):
         - for level **0+** (pool rounds: x*1* (weight: 1.0)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]] x*1* (weight: 0.01)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png) [[ Celeste ★★★ WIP|Celeste-★★★-WIP ]] x*1* (weight: 0.01)
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
@@ -109,6 +141,6 @@ Can be found as loot in:
 Tags: `gsr`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_gsr_pod`  
-In-game ID: `ct_alta_gsr_pod`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.activeitem)  
+Loot table ID(s): `ct_gsr_pod`  
+In-game ID: `ct_gsr_pod`  
+File path (GitHub link): [/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.activeitem)  

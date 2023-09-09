@@ -6,7 +6,7 @@ Good for lighting up a dark cave before you dive into it. Lasts 60 seconds.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) Hevika Flare x*4*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) Hevika Flare x*4*):
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*2*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*

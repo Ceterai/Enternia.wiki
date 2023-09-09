@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_stand/icon.png) **Alta Security Stand** is a rare lvl.5 [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_stand/icon.png) **Alta Security Stand** is a rare lvl.5 [[ breakable|Breakables ]].  
 Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This strange device dispences a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]] each 8-16 seconds.  
 

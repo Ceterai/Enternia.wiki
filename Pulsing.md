@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) **Pulsing** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#Damage) [[ projectile|projectiles ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) **Pulsing** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) [[ projectile|projectiles ]].  
   
 
 ### Technical Information

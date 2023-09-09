@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctpie.png) **Aya-Gil Pie** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. Nice addition to the gil-tsay stew.  
+[[ Runeva alta cuisine|Alta#runeva ]]. Nice addition to the gil-tsay stew.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctpie.png) **Runeva Pie** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A carefully crafted pie from peak-ripe ayas and gils.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A carefully crafted pie from peak-ripe ayas and gils.  
 
 ### Crafting
 

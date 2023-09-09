@@ -44,19 +44,19 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/3/35
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - `algae`
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - `geometricfoliage`
 - `icespherefoliage`
 - `purewhitey`
 - `snowblank`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - `geometricstem`
 - `icespherestem`
@@ -102,7 +102,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/3/35
 
 #### [[ Plants ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `ceilingice`
 - `ceilingiceballs`

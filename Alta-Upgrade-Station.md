@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare lvl.1 [[ crafting object|objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) **Alta Upgrade Station** is a rare lvl.1 [[ crafting object|Crafting-objects ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for upgrading technology and resources.  
 

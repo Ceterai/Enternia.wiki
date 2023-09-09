@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary lvl.6 [[ other|objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Alta Ship FTL Fuel Hatch** is a legendary lvl.6 [[ other|Others ]].  
 Can be sold for *476* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Accepts Liquid Erchius as fuel for the [[ alta|Alta ]] ship's FTL drive.  
 

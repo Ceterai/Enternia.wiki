@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon lvl.3 [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) **Yaara Watcher** is an uncommon lvl.3 [[ wired object|Wired-objects ]].  
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly sentient plant-based contraption that detects movement in big area and can be wired.  
 

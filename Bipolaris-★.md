@@ -5,7 +5,7 @@ A tool of presicion that doesn't choose sides, but is able to switch between the
 ### Primary Ability
 
 **Dual Blast**: Able to switch resulting energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ plasma balls|Plasma-Ball ]] to accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ ions|Ion ]].
-Firemodes: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage).
+Firemodes: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage).
 
 ### Alt Ability
 
@@ -26,7 +26,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 

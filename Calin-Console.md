@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) **Calin Console** is an uncommon lvl.4 [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) **Calin Console** is an uncommon lvl.4 [[ wired object|Wired-objects ]].  
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console on a crystal rack.  
 

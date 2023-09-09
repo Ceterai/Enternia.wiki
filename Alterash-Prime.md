@@ -136,8 +136,7 @@ A **Subsurface layer** biome that acts as a ceiling for the layer below. Contain
 
 #### Esetera
 
-Esetera (eng. "Empty Place") is an underground abyss on Alterash Prime. A gargantuan space, formed by the unstable ionized nature of the planet. [[ Altas|Alta ]] generally use this space to hide their laboratories and facilities from [[ kaiter|Kaiter ]] scouting groups and military squads. Most of these structures can be found nearly halfway down to the bottom, almost engraved into the massive natural pillars that literally "hold" the surface of the planet. This is due to the fact that [[ Esetera Depths|Alterash Prime#esetera-depths ]] - the bottom of Esetera, and its actual "surface" - posseses even more danger due to its instability and numerous
-hazards.
+Esetera (eng. "Empty Place") is an underground abyss on Alterash Prime. A gargantuan space, formed by the unstable ionized nature of the planet. [[ Altas|Alta ]] generally use this space to hide their laboratories and facilities from [[ kaiter|Kaiter ]] scouting groups and military squads. Most of these structures can be found nearly halfway down to the bottom, almost engraved into the massive natural pillars that literally "hold" the surface of the planet. This is due to the fact that [[ Esetera Depths|Alterash Prime#esetera-depths ]] - the bottom of Esetera, and its actual "surface" - posseses even more danger due to its instability and numerous hazards. Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ What Is Esetera ]]  
 
 Ingame Esetera occupies almost half of [[ Subsurface|Alterash Prime#esetera-entrance ]], whole Shallow Underground and [[ Mid Underground|Alterash Prime#esetera-depths ]] layers of the planet.  
 The **Shallow Underground layer**, or the main part of Esetera, consists of asteroid-like islands held up by massive natural moonrock pillars, sometimes with numerous labs and stations attached to them.  
@@ -163,16 +162,17 @@ Ingame Esetera Depths are a generally traversable surface-like space with mostly
 
 The **Deep Underground layer** are regular deep caves with mostly hard-to-break materials. Contains the largest amount of ionic crystals.
 
-The air in Esetera Depths and Esetera Caves is overcharged, meaning that without special protection, the player will constantly experience an negative effects.  
+The air in Esetera Depths and Esetera Caves is overcharged, meaning that without special protection, the player will constantly experience negative effects.  
 This effect is absent near the Core layer of the planet.  
 Contains following biomes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] (primary)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]]
 
-#### Core
+#### Ion Core
 
-This is a mostly barren layer with dense materials. Contains following biomes:
+This is a mostly barren core layer with dense materials close to the ionic core of the planet. Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ion_core.png) [[ Ion Core Monitoring ]]  
+Contains following biomes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] (primary)
 
@@ -212,12 +212,10 @@ These are all [[weather configs|Weather#weather-config]] the game choses from wh
 
 ### Planet Lore
 
-This electrified planet is the primary and only home of [[altas|Alta]]. Rumors are that the planet was chosen due to its unfriendly, yet habitable, adaptable climate. Filled with [[stardust|Stardust]] and [[alternia|Alternia]], this planet is full of efficient energy sources and valuable resources.
+This electrified planet is the primary and only home of [[ altas|Alta ]]. Rumors are that the planet was chosen due to its unfriendly, yet habitable, adaptable climate. Filled with [[ stardust|Stardust ]] and [[ alternia|Alternia ]], this planet is full of efficient energy sources and valuable resources.
 
 ### Trivia
 
-- spawns only as a planet and not as a satellite;
-- in early versions had ID `ctforest` and was called Enternia. It contained only one surface biome with the same name and ID;
 - its body mostly consists of the same blocks that can usually be only found on moons.
 
 

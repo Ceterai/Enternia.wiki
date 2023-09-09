@@ -1,0 +1,21 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) **Alter-EPP** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
+Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An EPP with an augment slot. Adds 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]].  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasmoblockade|Plasmoblockade ]]  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) Alter-EPP x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*8*
+    - `refinedferozium` x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1*
+
+### Technical Information
+
+Level: 6  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_alternia_epp`  
+File path (GitHub link): [/items/armors/alta/tier6/alternia/epp/ct_alternia_epp.back](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/alternia/epp/ct_alternia_epp.back)  

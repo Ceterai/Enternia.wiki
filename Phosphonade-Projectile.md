@@ -4,4 +4,4 @@
 ### Technical Information
 
 In-game ID: `ct_phosphonade`  
-File path (GitHub link): [/projectiles/throwable/ct_nades/ct_phosphonade/ct_phosphonade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/ct_phosphonade/ct_phosphonade.projectile)  
+File path (GitHub link): [/projectiles/throwable/ct_nades/phospholion/nade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/phospholion/nade.projectile)  

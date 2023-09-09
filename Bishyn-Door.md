@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) **Bishyn Door** is an uncommon lvl.4 [[ door|objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) **Bishyn Door** is an uncommon lvl.4 [[ door|Doors ]].  
 Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A solid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] door.  
 

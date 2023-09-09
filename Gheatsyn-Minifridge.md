@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) **Gheatsyn Minifridge** is a rare lvl.5 [[ fridge|objects#fridges ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) **Gheatsyn Minifridge** is a rare lvl.5 [[ fridge|Fridges ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A minifridge that seems to be running on crystal energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
 

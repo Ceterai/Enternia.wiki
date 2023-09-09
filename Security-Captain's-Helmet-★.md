@@ -1,17 +1,19 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) **Security Captain's Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) **Security Captain's Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
 Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A standard protocol helmet worn by [[ alta|Alta ]] security captains.  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]]  
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) Security Captain's Helmet ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) Security Captain's Helmet ★ x*1*):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*8*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) Security Captain's Helmet ★ x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_helmet/icon.png) [[ Security Helmet|Security-Helmet ]] x*1*
+    - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk) x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) Security Captain's Helmet ★ x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png) [[ Security Helmet|Security-Helmet ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*640*
 
 ### Loot
@@ -27,4 +29,4 @@ Tags: `tier4armour`
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_captain_helmet`  
-File path (GitHub link): [/items/armors/alta/tier4/security_captain_helmet/ct_alta_security_captain_helmet.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier4/security_captain_helmet/ct_alta_security_captain_helmet.head)  
+File path (GitHub link): [/items/armors/alta/tier4/security/captain_helmet/ct_alta_security_captain_helmet.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier4/security/captain_helmet/ct_alta_security_captain_helmet.head)  

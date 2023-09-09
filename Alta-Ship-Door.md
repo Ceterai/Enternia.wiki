@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) **Alta Ship Door** is a rare lvl.5 [[ door|objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) **Alta Ship Door** is a rare lvl.5 [[ door|Doors ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A door suitable for a spaceship.  
 

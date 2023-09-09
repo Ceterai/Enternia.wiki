@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Broken Alta Ship Teleporter** is a rare lvl.5 [[ decorative object|Decorative-objects ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A massive teleportation portal, connects to bookmarked locations. Currently broken.  
 

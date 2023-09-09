@@ -23,9 +23,11 @@ Altas use gheatsyn as liquid energy accumulators for various small devices
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun** is a special lab network that developed geology-related tech and equipment to help advance all geological research of alterash planets.
 
+Since the lab network primarily specializes in geology, maning and excavation, there's a related specific set of rules developed by them: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol ]]
+
 #### Equipment
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun M1** is an equipment set often worn by [[ Ghearun Researchers|Sets#Ghearun-Researcher ]].
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun M1** is an equipment set often worn by [[ Ghearun Researchers|Ghearun M1 Set ]].
 
 #### Guardians
 
@@ -76,12 +78,12 @@ Altas use gheatsyn as liquid energy accumulators for various small devices
 
 ### [[ Items ]]
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★|Tsyntex ]]
 
-##### Armor
+#### Armor
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[Ghearun M1 Helm]]
@@ -89,10 +91,14 @@ Altas use gheatsyn as liquid energy accumulators for various small devices
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[Ghearun M1 Greaves]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) [[Ghearun M1 Forcefield]]
 
-##### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard ]]
 
-##### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate ]]

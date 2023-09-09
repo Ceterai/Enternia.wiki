@@ -9,7 +9,7 @@ Most warped growth drops <img src="https://starbounder.org/mediawiki/images/f/f8
 
 #### Yonnur
 
-Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A bioluminescent material that is often used as a natural source of light.
+Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A bioluminescent material that is often used as a natural source of light. More: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment ]]
 
 ## Related Resources
 
@@ -17,6 +17,7 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest ]]
 
+<!--
 ### [[ Monsters ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Flies ]]
@@ -24,7 +25,7 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Sporgus ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Anglure ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Warped Hive Tree ]]
-
+-->
 ### [[ Objects ]]
 
 #### Natural
@@ -45,28 +46,32 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 
 ### [[ Items ]]
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun.png) [[ Warped Gun ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun_2.png) [[ Biowarper ★|Warped Gun ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) [[ Warped Fumes ]]
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_warpball.png" width="16" height="16"/> [[ Warpball ]]
 
-#### Augments & Collars
+#### [[ Enhancement Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) [[ Poison Cloud Collar ]]
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="16" height="16"/> [Glowfibre](https://starbounder.org/Glow_Fibre)
 - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison)
 
-#### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate ]]
 

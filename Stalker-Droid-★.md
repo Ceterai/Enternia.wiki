@@ -12,6 +12,16 @@ This hightech droid has an integrated invisibility tech prototype. Can teleport,
 **Camouflager**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Camouflage 50%.
 Deals physical damage on touch.
 
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) Stalker Droid ★ x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+
 ### Loot
 
 Contains following **default** loot:
@@ -24,7 +34,9 @@ Contains following **default** loot:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) [[ C.T. Alternia Droid Head ★|C.T.-Alternia-Droid-Head-★ ]] x*1* (weight: 0.005)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Anroid Head ★|Elite-Anroid-Head-★ ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Anroid Head ★|Dreamer-Anroid-Head-★ ]] x*1* (weight: 0.002)
 
 Contains following **bow** loot:
 

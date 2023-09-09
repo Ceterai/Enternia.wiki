@@ -13,7 +13,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png) [[ Plasma Stim Pack|Plasma-Stim-Pack ]]
 
 Unlocks following blueprints/recipes on pickup:
 
@@ -25,6 +25,7 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
 

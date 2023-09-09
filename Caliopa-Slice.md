@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) **Caliopa Slice** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A pizza with crystal toppings that taste similar to pineapple. That's right, you can run but you can't hide.  
+[[ Calin alta cuisine|Alta#calin ]]. A pizza with crystal toppings that taste similar to pineapple. That's right, you can run but you can't hide.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) **Caliopa Stuffed Crust Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. This caliopa has a stuffed crust! Delicious!  
+[[ Calin alta cuisine|Alta#calin ]]. This caliopa has a stuffed crust! Delicious!  
 
 ### Crafting
 

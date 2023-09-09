@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) **Irradiated Phosphobubble** is a common <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|objects#traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) **Irradiated Phosphobubble** is a common <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bulb of irradiated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]].  
 

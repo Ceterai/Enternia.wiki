@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A properly cooked gil insides with mashed seeds, served in its fresh salty outsides for extra flavor.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A properly cooked gil insides with mashed seeds, served in its fresh salty outsides for extra flavor.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada Split** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. This perfectly crafted gillikada has a thin, satisfying crust covering its gentle mash. Very fulfilling.  
+[[ Runeva alta cuisine|Alta#runeva ]]. This perfectly crafted gillikada has a thin, satisfying crust covering its gentle mash. Very fulfilling.  
 
 ### Crafting
 
@@ -25,6 +25,12 @@ Unlocks following blueprints/recipes on pickup:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
 
 ### Technical Information
 

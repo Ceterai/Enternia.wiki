@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common lvl.1 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) **Yaara Couch** is a common lvl.1 [[ furniture object|Furniture-objects ]].  
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A couch made of plant fibre hide and large vines. Would a floran hurt a plant?  
 

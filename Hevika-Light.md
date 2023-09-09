@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is an uncommon lvl.4 [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) **Hevika Light** is an uncommon lvl.4 [[ light|Lights ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative wall light made out of a crystal. Small sparks shine around it from time to time.  
 

@@ -1,5 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) **Plasmablast** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#Damage) [[ projectile|projectiles ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) **Plasmablast** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) [[ projectile|projectiles ]].  
   
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]  
 
 ### Technical Information
 

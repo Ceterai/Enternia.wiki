@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common lvl.1 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) **Yaara Cabinet** is a common lvl.1 [[ storage object|Storage-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The cabinet made of plant fibre stretched between four large vines.  
 

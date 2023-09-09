@@ -37,7 +37,7 @@ Secondary block options: `snow`, `slush`, <img src="https://starbounder.org/medi
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - `algae`
 - `alien`
@@ -51,14 +51,14 @@ Secondary block options: `snow`, `slush`, <img src="https://starbounder.org/medi
 - `toxiccoral`
 - `toxicoshroom`
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - `geometricfoliage`
 - `icespherefoliage`
 - `purewhitey`
 - `snowblank`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - `geometricstem`
 - `icespherestem`
@@ -86,7 +86,7 @@ Secondary block options: `snow`, `slush`, <img src="https://starbounder.org/medi
 
 #### [[ Plants ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `ceilingice`
 - `ceilingiceballs`

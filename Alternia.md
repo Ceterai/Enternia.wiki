@@ -7,7 +7,7 @@ Crystals with an overflowing amount of saturated alternia can be dangerous, as t
 ### [Damage](https://starbounder.org/Damage)
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) **Plasma** is the main damage type produced by alternia. It's a subtype of <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) damage and is affected by <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Resistance](https://starbounder.org/Electric_Resistance), but unlike its base type, it doesn't apply <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
-Instead, it applies different [[ plasma effects|Status Effects#Plasma-Effects ]], like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_plasma_burn.png) [[ Plasma Burn ]].
+Instead, it applies different [[ plasma effects|Status Effects#Plasma-Effects ]], like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn ]].
 
 Plasma projectiles often have **medium speed** and behave similar to **fire-based projectiles**.
 
@@ -47,7 +47,7 @@ Alternia is part of [[ stardust ]] energy. As part of stardust, it represents kn
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_epp/icon.png) [[ Alter-EPP ]]
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5 ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Plasma Rifle NG5X ★|Plasma Rifle NG5 ]]
@@ -58,17 +58,17 @@ Alternia is part of [[ stardust ]] energy. As part of stardust, it represents kn
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) [[ Plasma Nade ]]
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere ]]
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-#### Other
+#### [[ Enhancement Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ Alternia Augment ]]

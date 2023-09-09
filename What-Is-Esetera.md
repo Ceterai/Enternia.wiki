@@ -1,0 +1,38 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) **What Is Esetera** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A small ebook that explains the gigantic empty space inside of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.  
+This space spans across multiple geological layers of the planet, and thus should be traversed with extreme caution.
+
+
+Contains following information:
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ Esetera|Alterash-Prime#esetera ]], or The Empty Place, is an underground abyss on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets. A gargantuan space, formed by the unstable ionized nature of [[ Io Structs|Io-Structs ]].  
+[[ Altas|Alta ]] generally use this space to hide their laboratories and facilities from kaiter scouting groups and military squads.
+
+Most of these structures can be found nearly halfway down to the bottom, almost engraved into the massive natural pillars that literally "hold" the surface of the planet.  
+This is due to the fact that Esetera Depths posseses even more danger due to its instability and numerous hazards.
+
+The bottom of Esetera, or its actual "surface", is called [[ Esetera Depths|Esetera-Depths ]]. Apart from ubiquitous dangers, the surface is strewn with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]], as well as numerous deep caves that sometimes can lead right to the core of the planet.  
+ These caves, also known as Esetera Caves, act as a natural shield, protecting the core of the planet from high ionization.
+
+[[ Esetera Caves|Esetera-Caves ]] are regular deep caves with mostly hard-to-break materials. Contains the largest amount of ionic crystals.  
+The air in Esetera Depths and Esetera Caves is overcharged, meaning that without special protection, the player will constantly experience negative effects.  
+ This effect is absent near the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core|Alterash-Prime#ion-core ]] of the planet.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) What Is Esetera x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_esetera-codex`  
+File path (GitHub link): [/codex/alta/ct_esetera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_esetera.codex)  

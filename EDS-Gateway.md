@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) **EDS Gateway** is an uncommon lvl.4 [[ door|objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) **EDS Gateway** is an uncommon lvl.4 [[ door|Doors ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced vertical hatch with dark red lines all over it. A powerful blast door made by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]].  
 

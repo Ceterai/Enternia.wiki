@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) **Calin Chair** is an uncommon lvl.4 [[ furniture object|Furniture-objects ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A sleek chair that almost looks like it's levitating. The back and top part are flexible for comfort.  
 

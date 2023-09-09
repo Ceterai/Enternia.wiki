@@ -35,11 +35,11 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 #### [[ Plants ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - `hive`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - `hive`
 - `podvine`

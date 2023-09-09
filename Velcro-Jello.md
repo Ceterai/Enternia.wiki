@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctvelcrojello.png) **Velcro Jello** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. Sweet jello, filled with electric particles, giving it a nice sour aftertaste. And making it quite sticky too - don't put it in your pocket!  
+[[ Nia alta cuisine|Alta#nia ]]. Sweet jello, filled with electric particles, giving it a nice sour aftertaste. And making it quite sticky too - don't put it in your pocket!  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctvelcrojello.png) **Velcro Desert** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. This jello turned out so good you even put it in your pocket! Not sure why you would do that.  
+[[ Nia alta cuisine|Alta#nia ]]. This jello turned out so good you even put it in your pocket! Not sure why you would do that.  
 
 ### Crafting
 

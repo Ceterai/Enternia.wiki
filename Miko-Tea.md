@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) **Miko Tea** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. A carefully crafted mixture of rare herbs brewed with passion. A perfect drink to make for a loved one.  
+[[ Yava alta cuisine|Alta#yava ]]. A carefully crafted mixture of rare herbs brewed with passion. A perfect drink to make for a loved one.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) **Yae Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. A nice variation on the miko tea if you really want to show off for some reason. Good job I guess.  
+[[ Yava alta cuisine|Alta#yava ]]. A nice variation on the miko tea if you really want to show off for some reason. Good job I guess.  
 
 ### Crafting
 

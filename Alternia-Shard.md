@@ -1,6 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) **Alternia Shard** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal shard full of pure ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] energy. ...Somehow it feels important.  
+These shards are overflowing with energy. A too high concentration of these can even lead to environments with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ overcharged air|Overcharged-Air ]], with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] being the most prominent example, as well as the entirety of [[ esetera depths|esetera-depths ]] and [[ esetera caves|esetera-caves ]].
+
 
 ### Crafting
 
@@ -47,14 +49,16 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) [[ Hevika Light|Hevika-Light ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_monitor/icon.png) [[ Hevika Monitor|Hevika-Monitor ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) [[ Hevika Turret|Hevika-Turret ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime|Ayaka-Prime ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]]
   - `ct_cetereye`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim ★|Hevikai-Stim-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_hevika_augment.png) [[ Hevika Augment ★|Hevika-Augment-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]

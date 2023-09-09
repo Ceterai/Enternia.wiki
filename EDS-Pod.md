@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) **EDS Pod** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) **EDS Pod** is a rare lvl.5 [[ storage object|Storage-objects ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored pod with red markings all over it. Can be used as a storage unit. Belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]].  
 
@@ -31,66 +31,87 @@ Contains following `ct_elin_pod` treasure:
 - for planet level **0+**:
   - loot pool `ct_elin_loot`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.5)
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.5)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1* (weight: 0.5)
-    - `geometricbed` x*1* (weight: 0.02)
-    - `geometricchair` x*1* (weight: 0.025)
-    - `geometricswitch` x*1* (weight: 0.02)
-    - `geometricdoor` x*1* (weight: 0.02)
-    - `geometriclight` x*1* (weight: 0.025)
-    - `geometrictable` x*1* (weight: 0.02)
-    - `mindwurmplush` x*1* (weight: 0.01)
-    - `plainorbplush` x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]] x*1* (weight: 0.025)
+    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.1)
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1* (weight: 0.1)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Elin Ayaka|Elin-Ayaka ]] x*1* (weight: 0.01)
+    - `geometricbed` x*1* (weight: 0.05)
+    - `geometricchair` x*1* (weight: 0.07)
+    - `geometricswitch` x*1* (weight: 0.04)
+    - `geometricdoor` x*1* (weight: 0.04)
+    - `geometriclight` x*1* (weight: 0.07)
+    - `geometrictable` x*1* (weight: 0.05)
+    - `mindwurmplush` x*1* (weight: 0.02)
+    - `plainorbplush` x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.06)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]] x*1* (weight: 0.02)
 
 Contains following `ct_faradea_pod` treasure:
 - for planet level **0+**:
   - loot pool `ct_faradea_loot`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]] x*2* (weight: 0.05)
-    - <img src="https://starbounder.org/mediawiki/images/e/e4/Standing_Desk.png" width="6" height="6"/> [Standing Desk](https://starbounder.org/Standing_Desk) x*1* (weight: 0.02)
-    - <img src="https://starbounder.org/mediawiki/images/9/9e/Basic_Metal_Table.png" width="17.25" height="6"/> [Basic Metal Table](https://starbounder.org/Basic_Metal_Table) x*1* (weight: 0.02)
-    - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light) x*1* (weight: 0.02)
-    - `blueflask` x*1* (weight: 0.02)
-    - `arcademachine` x*1* (weight: 0.01)
-    - `arcadeblue` x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.001)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.25)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]] x*2* (weight: 0.15)
+    - `arcademachine` x*1* (weight: 0.02)
+    - `arcadeblue` x*1* (weight: 0.02)
+    - <img src="https://starbounder.org/mediawiki/images/e/e4/Standing_Desk.png" width="6" height="6"/> [Standing Desk](https://starbounder.org/Standing_Desk) x*1* (weight: 0.08)
+    - <img src="https://starbounder.org/mediawiki/images/9/9e/Basic_Metal_Table.png" width="17.25" height="6"/> [Basic Metal Table](https://starbounder.org/Basic_Metal_Table) x*1* (weight: 0.08)
+    - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light) x*1* (weight: 0.08)
+    - `blueflask` x*1* (weight: 0.08)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png) [[ Industrial Collar|Industrial-Collar ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.0395)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.0005)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]] x*3* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]] x*1* (weight: 0.06)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) [[ Brawl Of Legends Poster|Brawl-Of-Legends-Poster ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]] x*1* (weight: 0.02)
 
 Contains following `ct_eds_pod` treasure:
 - for planet level **0+**:
   - loot pool `ct_eds_loot`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.2)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.2)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container|EDS-Container ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers|EDS-Containers ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) [[ EDS Gateway|EDS-Gateway ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) [[ EDS Hatch|EDS-Hatch ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) [[ EDS Lamppost|EDS-Lamppost ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) [[ EDS Marker|EDS-Marker ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) [[ EDS Table|EDS-Table ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|EDS-Terminal ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret|EDS-Duty-Beret ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.15)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|EDS-Haulter ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|EDS-Haulter-Wires ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container|EDS-Container ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers|EDS-Containers ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) [[ EDS Gateway|EDS-Gateway ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) [[ EDS Hatch|EDS-Hatch ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) [[ EDS Lamppost|EDS-Lamppost ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) [[ EDS Marker|EDS-Marker ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) [[ EDS Table|EDS-Table ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|EDS-Terminal ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret|EDS-Duty-Beret ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_eds_claymore.png) [[ EDS Claymore WIP|EDS-Claymore-WIP ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.002)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_edsaugment.png) [[ EDS Augment|EDS-Augment ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]] x*1* (weight: 0.025)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) [[ EDS Claymore WIP|EDS-Claymore-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_augment.png) [[ EDS Augment|EDS-Augment ]] x*1* (weight: 0.008)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_aimbot_augment.png) [[ EDS Aimbot Augment ★★|EDS-Aimbot-Augment-★★ ]] x*1* (weight: 0.0015)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.0005)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Server Connector Log|EDS-Server-Connector-Log ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]] x*1* (weight: 0.02)
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
 
 ### Technical Information
 

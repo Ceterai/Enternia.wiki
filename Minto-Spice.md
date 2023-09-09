@@ -22,6 +22,12 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_onitti_motsu.png) [[ Onitti Motsu Soup|Onitti-Motsu-Soup ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) [[ Rimar Motsu Soup|Rimar-Motsu-Soup ]]
 
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
+
 ### Technical Information
 
 Level: 1  

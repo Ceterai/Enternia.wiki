@@ -14,6 +14,7 @@ class WikiObject:
     def __init__(self, file_path: str, obj: dict = None):
         self.obj = obj if obj else load.get_obj(file_path)
         self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
+        self.wiki: dict = get_attr((self.obj, self.obj_extra,), ('wiki',), {})
 
         self.uid = get_uid((self.obj,)) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
         self.cat = get_cat(file_path, self.obj.get('category'), self.obj)
@@ -92,12 +93,17 @@ class WikiObject:
             self.body = self.body + '\n### Surface\n' + get_placeable_desc(self.surface, obj_lib)
         if self.caves.get('all'):
             self.body = self.body + '\n### Underground\n' + get_placeable_desc(self.caves, obj_lib)
+        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'statusEffects')
         # Abilities
         self.body = self.body + self.get_abils_desc(obj_lib, '### ')
         # Codex
         if pages := self.obj.get('contentPages', []):
-            codex = md.clean('\n\n'.join(['\n'.join(page.split('  ')) for page in pages]))
-            self.body = self.body + f'\nContains following information:  \n```\n{codex}\n```\n'
+            if self.wiki.get('preserveContents'):
+                codex = md.clean('\n\n'.join(['\n'.join(page.split('  ')) for page in pages]))
+                self.body = self.body + f'\nContains following information:  \n```\n{codex}\n```\n'
+            else:
+                codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), obj_lib)
+                self.body = self.body + f'\nContains following information:\n\n{codex}\n'
         # Upgrades
         if self.obj_upgrades:
             self.body = self.body + '\n### Item Upgrades\n\n' + '\n'.join([obj.get_headline(cat, obj_lib) + obj.get_abils_desc(obj_lib, '#### Upgraded ') for obj in self.obj_upgrades])
@@ -178,7 +184,7 @@ class WikiObject:
         level = f' lvl.{self.level}' if self.level else ''
         headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
         price = f'Can be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else ''
-        long_desc = (md.enrich(l, obj_lib) + '  \n') if (l := self.obj.get('longdescription')) else ''
+        long_desc = (md.enrich(l, obj_lib) + '\n\n') if (l := self.obj.get('longdescription')) else ''
         return f'{headline}{price}{md.enrich(self.desc, obj_lib)}  \n{long_desc}'
 
     def get_abils_desc(self, obj_lib: list, prefix: str = '##### ', def_desc: str = 'This ability has no description.'):
@@ -350,13 +356,13 @@ def get_placeable_desc(items: dict, obj_lib: list):
     if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
         body = body + '\n#### [[ Plants ]]\n'
         if items.get('bushes'):
-            body = body + '\n##### [[ Bushes|Plants#Bushes ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
+            body = body + '\n##### [[ Bushes|Plants#bushes ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
         if items.get('grasses'):
-            body = body + '\n##### [[ Grasses|Plants#Grasses ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
+            body = body + '\n##### [[ Grasses|Plants#grasses ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
         if items.get('treetops'):
-            body = body + '\n##### [[ Foliage|Plants#Foliages ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
+            body = body + '\n##### [[ Foliage|Plants#foliages ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
         if items.get('treestems'):
-            body = body + '\n##### [[ Stems|Plants#Stems ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
+            body = body + '\n##### [[ Stems|Plants#stems ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
     return body
 
 def get_biomes(uid: str, obj_lib: list):

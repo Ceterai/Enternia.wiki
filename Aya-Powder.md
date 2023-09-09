@@ -21,14 +21,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Boiled Ayas|Boiled-Ayas ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[ Energy Mines|Energy-Mines ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
 
 ### Loot
 
@@ -36,6 +30,7 @@ Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya-Pile ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 
 ### Technical Information
 

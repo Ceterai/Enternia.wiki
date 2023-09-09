@@ -1,0 +1,42 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) **Crystalline Primification** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A compact [[ ebook|ebook ]] that contains several pages describing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ crystalline prime|Crystalline Prime ]] and the "prime" phenomenon as a whole.  
+
+Contains following information:
+
+Primification is the process of amplifying the energy or power within an entity by releasing its capabilities.  
+  
+  
+  
+  
+Altas call certain things "Prime" whenever they enter their true or enhanced form.  
+  
+  
+  
+  
+Thus, [[ Cristalline Prime|Cristalline-Prime ]] is an energy-enhanced <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline) environment, full of charged crystalline bushes.
+
+This phenomenon can occur naturally on terraformed moonlike planets, or on similar Io structs like alterash prime planets.  
+  
+  
+  
+  
+More information is available in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Altas & Crystals|Altas-&-Crystals ]] database, since crystalline is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ calin|Calin ]] subtype.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) Crystalline Primification x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_crystalline_prime-codex`  
+File path (GitHub link): [/codex/alta/ct_crystalline_prime.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_crystalline_prime.codex)  

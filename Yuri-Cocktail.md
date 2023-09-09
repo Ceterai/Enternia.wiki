@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_yuri_cocktail.png) **Yuri Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. The drink of love.  
+[[ Yava alta cuisine|Alta#yava ]]. The drink of love.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_yuri_cocktail.png) **Yuri Deluxe ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. You can't describe the emotions that fill you whenever you drink this. What is this?  
+[[ Yava alta cuisine|Alta#yava ]]. You can't describe the emotions that fill you whenever you drink this. What is this?  
 
 ### Crafting
 

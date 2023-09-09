@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) **Alta Lab Terminal** is a rare lvl.5 [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) **Alta Lab Terminal** is a rare lvl.5 [[ wired object|Wired-objects ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic terminal on a metal stand.  
 

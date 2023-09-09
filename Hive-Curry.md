@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) **Hive Curry** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. Healthy, spicy, squishy. Do you like bugs?  
+[[ Yava alta cuisine|Alta#yava ]]. Healthy, spicy, squishy. Do you like bugs?  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) **Spice-Hive Curry** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. Don't try this if you're even slightly scared of larva, spices, taste, or eating in general.  
+[[ Yava alta cuisine|Alta#yava ]]. Don't try this if you're even slightly scared of larva, spices, taste, or eating in general.  
 
 ### Crafting
 

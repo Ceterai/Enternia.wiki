@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) **Staris Soup** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-like taste experience! This dreamy aftertaste fills you with determination.  
+[[ Calin alta cuisine|Alta#calin ]]. A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-like taste experience! This dreamy aftertaste fills you with determination.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) **Perfect Staris Soup ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *882* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A dish of the fallen! What are these feelings inside of you? Have you ever felt them before?  
+[[ Calin alta cuisine|Alta#calin ]]. A dish of the fallen! What are these feelings inside of you? Have you ever felt them before?  
 
 ### Crafting
 

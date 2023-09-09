@@ -24,11 +24,11 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `colourfulflower`
 - `grass`
@@ -43,12 +43,12 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 - `thickpetals`
 - `viney`
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka Stem|Garden-Ayaka-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]
@@ -74,11 +74,11 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `colourfulflower`
 - `grass`
@@ -93,7 +93,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 - `thickpetals`
 - `viney`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 

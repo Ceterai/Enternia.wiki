@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) **Hevika Bed** is an uncommon lvl.4 [[ furniture object|Furniture-objects ]].  
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium bedding on a reinforced stand with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]] under the top.  
 

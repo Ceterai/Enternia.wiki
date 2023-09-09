@@ -15,7 +15,7 @@ When broken, yaara hearts drop ![ ](https://raw.githubusercontent.com/Ceterai/En
 
 #### Yaara Keepers
 
-Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara Keepers|Factions#Other ]] - [plant-like humanoid creatures](https://starbounder.org/Floran) that guard yaara plants from hostile forms of life.
+Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara Keepers|About Yaara Keepers ]] - [plant-like humanoid creatures](https://starbounder.org/Floran) that guard yaara plants from hostile forms of life.
 
 ## Related Resources
 
@@ -60,7 +60,7 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 ### [[ Items ]]
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core ]]
@@ -69,10 +69,14 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye ]]
 
-#### Augments & Collars
+#### [[ Enhancement Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar ]]
 
-#### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/yaara.png) [[ About Yaara Keepers ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate ]]

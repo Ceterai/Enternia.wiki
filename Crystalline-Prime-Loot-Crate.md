@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from crystalline prime biome chests.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ crystalline prime|Crystalline Prime ]] biome chests.  
 
 ### Crafting
 
@@ -15,14 +15,15 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- <img src="https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png" width="12" height="10.5"/> [Crystal Chest Treasure](https://starbounder.org/Crystal_Chest) x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Geode](https://starbounder.org/Geode) x*1* (weight: 0.85)
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.35)
-- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.15)
-- <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_crystalline_sword.png) [[ Crystalline Sword WIP|Crystalline-Sword-WIP ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]] x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Geode](https://starbounder.org/Geode) x*1* (weight: 0.24)
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.16)
+- <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.04)
+- `crystalTreasure` x*1* (weight: 0.32)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.png) [[ Crystalline Sword WIP|Crystalline-Sword-WIP ]] x*1* (weight: 0.04)
+- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) [[ Crystalline Primification|Crystalline-Primification ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]] x*1* (weight: 0.02)
 
 Can be found as loot in:
 

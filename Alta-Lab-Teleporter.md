@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/teleporter/icon.png) **Alta Lab Teleporter** is a legendary lvl.6 [[ teleporter|objects#teleporters ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/teleporter/icon.png) **Alta Lab Teleporter** is a legendary lvl.6 [[ teleporter|Teleporters ]].  
 Can be sold for *595* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A personal teleporter, connects to bookmarked locations. Since when do [[ altas|Alta ]] have teleporters?  
 

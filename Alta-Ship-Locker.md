@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Alta Ship Locker** is a legendary lvl.1 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Alta Ship Locker** is a legendary lvl.1 [[ storage object|Storage-objects ]].  
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker. Store some stuff, why don't you?  
 

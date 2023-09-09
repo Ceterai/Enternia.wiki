@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) **Broken Alta Ship S.A.I.L** is a rare lvl.1 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) **Broken Alta Ship S.A.I.L** is a rare lvl.1 [[ decorative object|Decorative-objects ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Ship-based Artificial Intelligence Lattice, or S.A.I.L for short.  
 

@@ -15,19 +15,28 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*4* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png" width="12" height="6"/> [Large Cooler](https://starbounder.org/Large_Cooler) x*1* (weight: 0.01)
-- `executivebed` x*1* (weight: 0.02)
-- `executivechair` x*1* (weight: 0.025)
-- `executiveswitch` x*1* (weight: 0.02)
-- `executivedoor` x*1* (weight: 0.02)
-- `executivelight` x*1* (weight: 0.025)
-- `executivetable` x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*4* (weight: 0.1)
+- `grassseeds` x*4* (weight: 0.15)
+- `flowerygrassseeds` x*4* (weight: 0.15)
+- `giantflower1` x*1* (weight: 0.01)
+- `giantflower2` x*1* (weight: 0.01)
+- `giantflower3` x*1* (weight: 0.01)
+- `giantflower4` x*1* (weight: 0.01)
+- `executivebed` x*1* (weight: 0.05)
+- `executivechair` x*1* (weight: 0.06)
+- `executiveswitch` x*1* (weight: 0.05)
+- `executivedoor` x*1* (weight: 0.05)
+- `executivelight` x*1* (weight: 0.06)
+- `executivetable` x*1* (weight: 0.05)
+- `toxicflowerback` x*1* (weight: 0.02)
 - `pinkeyeparasitehead` x*1* (weight: 0.01)
 - `corobocklehead` x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]] x*1* (weight: 0.025)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]] x*1* (weight: 0.02)
+- `fireflowerpot` x*1* (weight: 0.05)
+- `flowerlamp` x*1* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Haven Toxins|Haven-Toxins ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]] x*1* (weight: 0.02)
 
 Can be found as loot in:
 

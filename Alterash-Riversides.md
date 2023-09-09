@@ -2,7 +2,7 @@
 This steppe area is riddled with rivers and underground waters and thus has rich vegetation that you would commonly find in places like these, like thickets of reeds and willow-like trees. [[ Altas|Alta ]] use this coastal zone for resorts and camping, using the reeds as crafting materials for tents and deck chairs. Underneath the ground you can find many different semi-flooded caves with crystal-clear water and interesting rock formations.
 
 This place is a home to brightly-colored ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ verriskoywa|Koywa ]] flowers, these swampy plains are full of tall grass and willow-like trees called [[ gianas|gianas ]].  
-Professional chefs often come here in search of a rare spice - [[ veraltai|Verriskoywa-Alto-Flower#Veraltai ]], made from petals of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ koywa altos|Verriskoywa-Alto-Flower ]].
+Professional chefs often come here in search of a rare spice - [[ veraltai|Verriskoywa-Alto-Flower#veraltai ]], made from petals of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ koywa altos|Verriskoywa-Alto-Flower ]].
 
 Under the ground there are harmless [[moonrock stalactites|Lunatai Stalactite]] with water from the rivers slowly dripping onto just as harmless [[moonrock stalagmites|Lunatai Stalagmite]], forming dense electrified ponds right under the surface.  
 Main block: <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)  
@@ -37,11 +37,11 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 
 #### [[ Plants ]]
 
-##### [[ Bushes|Plants#Bushes ]]
+##### [[ Bushes|Plants#bushes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_verriskoywa_grass/6.png) [[ Verriskoywa Grass|Verriskoywa-Grass ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `grass`
 - `testflower`
@@ -52,11 +52,11 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 - `testflower6`
 - `testflower7`
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - `willowy`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - `skeletal`
 
@@ -79,7 +79,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 
 #### [[ Plants ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `testflower`
 - `testflower2`
@@ -89,7 +89,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 - `testflower6`
 - `testflower7`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
 

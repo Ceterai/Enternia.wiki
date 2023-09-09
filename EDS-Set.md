@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.png) **EDS Set** is a rare lvl.5 1-handed [[ equipment set|loot-items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) **EDS Set** is a rare lvl.5 1-handed [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
@@ -7,7 +7,7 @@ Is cheaper to craft this way than separately.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.png) EDS Set x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) EDS Set x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ Security Set|Security-Set ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*14*
 
@@ -16,16 +16,16 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **1+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_long.png) [[ Tech Docs EDS Set|Tech-Docs-EDS-Set ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]] x*1* (weight: always present)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs EDS Set|Tech-Docs-EDS-Set ]] x*1* (weight: always present)
 
 ### Technical Information
 
 Tags: `set`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_eds_set`  
-In-game ID: `ct_alta_eds_set`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_eds_set.activeitem)  
+Loot table ID(s): `ct_eds_set`  
+In-game ID: `ct_eds_set`  
+File path (GitHub link): [/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.activeitem)  

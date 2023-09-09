@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare lvl.5 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) **Alta Pyramid** is a rare lvl.5 [[ furniture object|Furniture-objects ]].  
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pyramid-like alterash structure.  
 

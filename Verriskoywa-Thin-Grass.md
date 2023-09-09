@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/thin/icon.png) **Verriskoywa Thin Grass** is a common lvl.1 [[ breakable|objects#breakables ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/thin/icon.png) **Verriskoywa Thin Grass** is a common lvl.1 [[ breakable|Breakables ]].  
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A patch of tall grass. Be sure to check for critters!  
 

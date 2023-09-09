@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) **Niatto Motsu Soup** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. A regular herb-based [[ alta|Alta ]] soup but based on nia ingredients.  
+[[ Nia alta cuisine|Alta#nia ]]. A regular herb-based [[ alta|Alta ]] soup but based on nia ingredients.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) **Perfect Niatto Motsu** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. A perfectly crafted motsu based on nia ingredients.  
+[[ Nia alta cuisine|Alta#nia ]]. A perfectly crafted motsu based on nia ingredients.  
 
 ### Crafting
 

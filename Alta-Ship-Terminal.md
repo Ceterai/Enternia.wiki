@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary lvl.6 [[ wired object|objects#wired-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) **Alta Ship Terminal** is a legendary lvl.6 [[ wired object|Wired-objects ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced terminal. Seems like it'll keep working under any conditions.  
 

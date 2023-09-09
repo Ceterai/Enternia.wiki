@@ -1,0 +1,27 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) **Dreamer's Enhancer** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
+Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A worn device that enhances a dreamer's abilities. Has an augment slot.  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_clouds.png) [[ Ionic Clouds|Ionic-Clouds ]]  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) Dreamer's Enhancer x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*8*
+    - `refinedviolium` x*6*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ Dreamer Set|Dreamer-Set ]]
+
+### Technical Information
+
+Level: 6  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_dreamer_enhancer`  
+File path (GitHub link): [/items/armors/alta/tier6/dreamer/enhancer/ct_dreamer_enhancer.back](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/dreamer/enhancer/ct_dreamer_enhancer.back)  

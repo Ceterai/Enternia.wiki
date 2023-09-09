@@ -8,7 +8,7 @@ import config
 def get_obj(file_path) -> dict[str, str]:
     with open(file_path, encoding="utf-8") as fp:
         lines = ''.join(fp.readlines())
-        lines = re.sub(r'(\/\/.*)\n', r'\n', lines)
+        lines = re.sub(r'((?<!:)\/\/.*)\n', r'\n', lines)
         # print(lines)
         lines = lines.replace('\n', ' ')
         return pyjson5.loads(lines)

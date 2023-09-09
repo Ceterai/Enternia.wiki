@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) **Zandarm Tart** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. A dish form weird ingredients that somehow tastes good.  
+[[ Nia alta cuisine|Alta#nia ]]. A dish form weird ingredients that somehow tastes good.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) **Zandarm Prime** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Nia [[ alta|Alta ]] cuisine. This tart turned out amazing. The tingy filling slowly oozes from the side, waiting to be eaten.  
+[[ Nia alta cuisine|Alta#nia ]]. This tart turned out amazing. The tingy filling slowly oozes from the side, waiting to be eaten.  
 
 ### Crafting
 

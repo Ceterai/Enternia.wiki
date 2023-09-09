@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is an uncommon lvl.4 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) **Bishyn Bed** is an uncommon lvl.4 [[ furniture object|Furniture-objects ]].  
 Can be sold for *35* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A stunningly clean bed on a crystal base.  
 

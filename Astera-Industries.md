@@ -1,0 +1,31 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) **Astera Industries** is a legendary [[ codex item|codexes#codex-items ]].  
+Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that contains information about [[ alta labs|alta-labs ]] and mines on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] asteroids.  
+There are relatively big asteroids floating around astera perfectly fit for big industrial compounds like these. Altas call them [[ moonrock space islands|moonrock-space-islands ]].
+
+
+Contains following information:
+
+By astera, [[ altas|Alta ]] usually mean a cosmic area surrounding any [[ Io structs|Io-structs ]], most commonly ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
+More often than not such spaces are filled with asteroids rich on minerals, <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], and alien life forms.  
+That's why it's not uncommon to find different alta industries scattered throughout astera.
+
+These industries include [[ alta space stations|alta-space-stations ]] for bypassing ships, mining facilities that gather the minerals and crystals from all around, and research labs where altas perform cosmos-related studies and experiments. This is where a lot of stardust-related research comes from, as well as research about astera itself, the Io structs and the moon-like nature of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] planets.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) Astera Industries x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_astera-codex`  
+File path (GitHub link): [/codex/alta/ct_astera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_astera.codex)  

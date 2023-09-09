@@ -1,59 +1,73 @@
 > Main page: [[ Items|items ]]
 
-The mod adds a total of 77 clothing.
+The mod adds a total of 98 clothing.
 
 ## Chest Armors
 
 The mod adds a total of 9 chest armors:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_chest/icon.png) [[ Security Armor|Security-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_chest/icon.png) [[ Combat Uniform|Combat-Uniform ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_chest/icon.png) [[ Envirosuit Chestpiece|Envirosuit-Chestpiece ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_chest/icon.png) [[ C.T. Alternia Suit|C.T.-Alternia-Suit ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_chest/icon.png) [[ Dreamer's Plating|Dreamer's-Plating ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_chest/icon.png) [[ Ghearun M1 Chest|Ghearun-M1-Chest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png) [[ Security Armor|Security-Armor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/chest/icon.png) [[ Envirosuit Chestpiece|Envirosuit-Chestpiece ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/chest/icon.png) [[ Combat Uniform|Combat-Uniform ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/chest/icon.png) [[ C.T. Suit|C.T.-Suit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/chest/icon.png) [[ Dreamer's Plating|Dreamer's-Plating ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/chest/icon.png) [[ Ghearun M1 Chest|Ghearun-M1-Chest ]]
 
 ## Head Armors
 
-The mod adds a total of 17 head armors:
+The mod adds a total of 31 head armors:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protomask|Protomask ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protea's Mask ★|Protomask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain's-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_helmet/icon.png) [[ Security Helmet|Security-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_helmet_mk2/icon.png) [[ Advanced Security Helmet ★|Advanced-Security-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_helmet/icon.png) [[ Combat Mask|Combat-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_head/icon.png) [[ EDS Droid Head ★|EDS-Droid-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_helmet/icon.png) [[ Envirosuit Helmet|Envirosuit-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★|Envirosuit-MkII-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/industrial_helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_droid_head/icon.png) [[ C.T. Alternia Droid Head ★|C.T.-Alternia-Droid-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) [[ C.T. Alternia Visor|C.T.-Alternia-Visor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_helmet/icon.png) [[ Elite Ceter-Helm|Elite-Ceter-Helm ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_helmet/icon.png) [[ Dreamer's Mask|Dreamer's-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protea's Mask ★|Protomask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/proto/helmet/icon.png) [[ Protohelmet|Protohelmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain's-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png) [[ Security Helmet|Security-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet_mk2/icon.png) [[ Security MkII Helmet ★|Security-MkII-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android Head ★|Enviro-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet/icon.png) [[ Envirosuit Helmet|Envirosuit-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/rebreather/icon.png) [[ Envirosuit Rebreather ★|Envirosuit-Rebreather-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android Head ★|Combat-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/helmet/icon.png) [[ Combat Helmet ★|Combat-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png) [[ Combat Mask|Combat-Mask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ Combat MKII Mask ★★|Combat-MKII-Mask-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Adnroid Head ★|EDS-Adnroid-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet_mk2/icon.png) [[ EDS MkII Helmet ★★|EDS-MkII-Helmet-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/proto_helmet/icon.png) [[ EDS Proto Helmet ★|EDS-Proto-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/bishyn/helmet/icon.png) [[ Bishyn Helmet ★|Bishyn-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/industrial/helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Anroid Head ★|Dreamer-Anroid-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/helmet/icon.png) [[ Dreamer's Mask|Dreamer's-Mask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Anroid Head ★|Elite-Anroid-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) [[ Elite Ceter-Helm|Elite-Ceter-Helm ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]]
 
 ## Leg Armors
 
 The mod adds a total of 9 leg armors:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_legwear/icon.png) [[ Security Greaves|Security-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat_legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_legwear/icon.png) [[ Enviroleggings|Enviroleggings ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_legwear/icon.png) [[ C.T. Alternia Walkers|C.T.-Alternia-Walkers ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_legwear/icon.png) [[ Elite Energy Greaves|Elite-Energy-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_legwear/icon.png) [[ Dreamer's Footwear|Dreamer's-Footwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[ Ghearun M1 Greaves|Ghearun-M1-Greaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/legwear/icon.png) [[ Security Greaves|Security-Greaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png) [[ Enviroleggings|Enviroleggings ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png) [[ C.T. Walkers|C.T.-Walkers ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/legwear/icon.png) [[ Dreamer's Footwear|Dreamer's-Footwear ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) [[ Elite Energy Greaves|Elite-Energy-Greaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/legwear/icon.png) [[ Ghearun M1 Greaves|Ghearun-M1-Greaves ]]
 
 ## Chestwears
 
@@ -70,12 +84,15 @@ The mod adds a total of 8 chestwears:
 
 ## Headwears
 
-The mod adds a total of 13 headwears:
+The mod adds a total of 16 headwears:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret|EDS-Duty-Beret ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/hologlasses/icon.png) [[ Hologlasses|Hologlasses ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png) [[ Industrial Collar|Industrial-Collar ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png) [[ Oxygen Mask|Oxygen-Mask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png) [[ Protective Collar|Protective-Collar ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask/icon.png) [[ Respiratory Mask|Respiratory-Mask ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask_colorful/icon.png) [[ Colored Respiratory Mask|Colored-Respiratory-Mask ]]
@@ -106,18 +123,22 @@ The mod adds a total of 8 backwears:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png) [[ Tidy Backpack|Tidy-Backpack ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Altered Halogen Pack|Altered-Halogen-Pack ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png) [[ Scientific Backpack|Scientific-Backpack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_droid_back/icon.png) [[ Security Droid Power Module ★|Security-Droid-Power-Module-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security_pack/icon.png) [[ Life Support Pack|Life-Support-Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds_droid_back/icon.png) [[ EDS Droid Defense System ★|EDS-Droid-Defense-System-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/enviro_protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_back/icon.png) [[ Security Droid Powermod ★|Security-Droid-Powermod-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png) [[ Life Support Pack|Life-Support-Pack ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png) [[ EDS Android Defensystem ★|EDS-Android-Defensystem-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_device/icon.png) [[ Deprecation Device|Deprecation-Device ]]
 
 ## Epps
 
-The mod adds a total of 5 EPPs:
+The mod adds a total of 9 EPPs:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_generator/icon.png) [[ Elite Imperial Generator ★|Elite-Imperial-Generator-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_protector/icon.png) [[ Elite Ceter-Protector|Elite-Ceter-Protector ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) [[ Ghearun M1 Forcefield|Ghearun-M1-Forcefield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Alter-EPP|Alter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/core/icon.png) [[ C.T. Energy Core|C.T.-Energy-Core ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia/epp/icon.png) [[ Ceter-EPP|Ceter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) [[ Dreamer's Enhancer|Dreamer's-Enhancer ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Imperial Generator ★|Elite-Imperial-Generator-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Alta Protector|Elite-Alta-Protector ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png) [[ Ghearun M1 Forcefield|Ghearun-M1-Forcefield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/stardust_epp/icon.png) [[ Ceterai's Stardust EPP|Ceterai's-Stardust-EPP ]]

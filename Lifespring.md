@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifespring** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. A fresh alto koywa stuffed into a yaara spring. Looks like a heart!  
+[[ Yava alta cuisine|Alta#yava ]]. A fresh alto koywa stuffed into a yaara spring. Looks like a heart!  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifesapling** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. The alto koywa merged perfectly with yaara roots, making it even more fulfilling.  
+[[ Yava alta cuisine|Alta#yava ]]. The alto koywa merged perfectly with yaara roots, making it even more fulfilling.  
 
 ### Crafting
 
@@ -26,6 +26,12 @@ Unlocks following blueprints/recipes on pickup:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) [[ Yaara Tea|Yaara-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) [[ Koywa Tea|Koywa-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]]
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
 ### Technical Information
 

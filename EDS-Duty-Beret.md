@@ -6,7 +6,7 @@ Decorative on-duty [[ alta|Alta ]] ![ ](https://raw.githubusercontent.com/Cetera
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) EDS Duty Beret x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.65, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) EDS Duty Beret x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
     - <img src="https://starbounder.org/mediawiki/images/c/c1/Red_Dye.png" width="8" height="12"/> [Red Dye](https://starbounder.org/Red_Dye) x*1*
 
@@ -14,8 +14,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - `ct_alta_eds_officer_set`
-  - `ct_alta_eds_op_set`
+  - `ct_eds_officer_set`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information

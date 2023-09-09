@@ -6,6 +6,8 @@
 
 Despite the poisonous nature of bishyn crystals, they are often used for decoration. As an example, [[ altas ]] tend to use them to decorate offices and penthouses.
 
+A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative ]]
+
 ## Related Resources
 
 ### [[ Biomes ]]
@@ -45,24 +47,28 @@ Despite the poisonous nature of bishyn crystals, they are often used for decorat
 
 ### [[ Items ]]
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★|Bishyn Gun ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Bishyn Nade ]]
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison)
 
-#### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate ]]
 
 ### [[ Effects|Status-Effects ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_debuff/ct_crystal_poison.png) [[ Crystal-Poisoned|Status Effects#Crystal-Poisoned ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ Crystal-Poisoned|Status Effects#Crystal-Poisoned ]]

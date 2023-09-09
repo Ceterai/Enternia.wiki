@@ -32,6 +32,6 @@ The white substance under the shell, although seems solid at furst, can be grind
 
 ### [[ Items ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna ]]

@@ -1,6 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) **Alta Crafting Station** is an uncommon lvl.1 [[ crafting object|objects#crafting-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) **Alta Crafting Station** is an uncommon lvl.1 [[ crafting object|Crafting-objects ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for crafting [[ alta|Alta ]] technology and resources.  
+Upgrades: T3, T3+, T4, T4+, T5, T5+, T6, T6+, Ultimate.  
 
 Race descriptions:
 

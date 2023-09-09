@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) **Crystal Jam** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. Slightly fluorescent soury jam made from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
+[[ Calin alta cuisine|Alta#calin ]]. Slightly fluorescent soury jam made from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) **Crystalline Jam** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. This pristine condiment with great sour-sweet balance and perfectly melted gheatsyn is glowing in the dark.  
+[[ Calin alta cuisine|Alta#calin ]]. This pristine condiment with great sour-sweet balance and perfectly melted gheatsyn is glowing in the dark.  
 
 ### Crafting
 

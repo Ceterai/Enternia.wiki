@@ -1,0 +1,21 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) **Enternia Augment ★★** is a legendary lvl.6 [[ EPP augment|enhancement-items#EPP-augments ]].  
+Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP|Enter-EPP ]], condenced into an augment.  
+Adds 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]].  
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) Enternia Augment ★★ x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*3*
+    - `refinedviolium` x*2*
+    - <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> [Diamond](https://starbounder.org/Diamond) x*2*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]] x*1*
+
+### Technical Information
+
+Level: 6  
+Race: [[ Alta|Alta ]]  
+In-game ID: `ct_enternia_augment`  
+File path (GitHub link): [/items/augments/back/ct_enternia_augment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_enternia_augment.augment)  

@@ -3,7 +3,10 @@ Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 Salty! At least on the outside.  
 If you peel off it's tasty coat you'll reveal sweet insides filled with small nutty seeds that are thankfully fully okay to swallow.  
 Together this fruit makes a pretty unique sweet and salty combination with a slight hint of a nut, making it hard to forget and pretty easy to distinquish.  
-The easily separated flavors of this fruit make it very convenient for cooking.  
+The easily separated flavors of this fruit make it very convenient for cooking.
+
+Some varieties of gil can have slight taste differences, with some tasting somewhat similar to a [rambutan](https://en.wikipedia.org/wiki/Rambutan) (pulp only).
+
 
 ### Crafting
 
@@ -28,6 +31,7 @@ Unlocks following blueprints/recipes on pickup:
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Wild Gil Seeds|Wild-Gil-Seeds ]]
 
 ### Technical Information

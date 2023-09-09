@@ -30,6 +30,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 #### Treasure
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]  
 
 ### Technical Information
 

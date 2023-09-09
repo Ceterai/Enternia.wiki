@@ -1,4 +1,4 @@
-> Main page: [[ Alta ]]
+> Main pages: [[ Alta ]], [[ Factions ]]
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) **Faradea** is a large organized group of [[ alta ]] mercenaries recognized mainly by **yellow straps** on their uniforms and equipment.
 
@@ -21,13 +21,13 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 
 ### Technology
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus_2.png) [[ Faradeus Prime ★|Faradeus ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★ ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★ ]]
 
@@ -59,6 +59,6 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 - Faradea Pod
 -->
 
-#### Other
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate ]]

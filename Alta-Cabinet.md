@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) **Alta Cabinet** is a common lvl.2 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) **Alta Cabinet** is a common lvl.2 [[ storage object|Storage-objects ]].  
 Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium locker. Has mechanical connectors to stack these on top of each other.  
 

@@ -19,7 +19,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 
 #### [[ Plants ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `corals`
 - `pebbles`
@@ -28,17 +28,18 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 - `waterplant2`
 - `waterplant3`
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - `flowy`
 - `kelpy`
 - `leafy`
 - `wavy`
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - `kelp`
 - `seaweed`
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

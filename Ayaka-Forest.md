@@ -40,7 +40,7 @@ No ores spawn in this biome.
 
 </td><td>
 
-- <img src="https://starbounder.org/mediawiki/images/0/00/Pod_Chest.png" width="16" height="10"/> [[Alta Tier 1 Pod]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Alta Tier 1 Loot Crate ]]
 - <img src="https://starbounder.org/mediawiki/images/2/20/Weapon_Chest.png" width="16" height="10"/> [Weapon Treasure](https://starbounder.org/Treasure)
 
 </td></tr>
@@ -62,10 +62,10 @@ No ores spawn in this biome.
 - <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule)
 - <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule)
 - <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/0/00/Pod_Chest.png" width="16" height="10"/> [Pod Chest](https://starbounder.org/Pod_Chest)
 - <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)
 - <img src="https://starbounder.org/mediawiki/images/2/20/Weapon_Chest.png" width="16" height="10"/> [Weapon Chest](https://starbounder.org/Weapon_Chest)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[Life Chamber]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber ]]
 
 </td><td>
 
@@ -79,9 +79,9 @@ No ores spawn in this biome.
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[Aya]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwood.png) [[Ayaka Wood]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[Ionic Ferment]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment ]]
 
 </td><td>
 

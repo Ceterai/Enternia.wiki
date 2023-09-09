@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon lvl.4 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon lvl.4 [[ decorative object|Decorative-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It looks like a server. I wonder what kind of games could be hosted on that.  
 

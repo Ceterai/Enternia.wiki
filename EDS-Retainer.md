@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png) **EDS Retainer** is a rare lvl.5 [[ other|objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png) **EDS Retainer** is a rare lvl.5 [[ other|Others ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
 

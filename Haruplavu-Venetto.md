@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) **Haruplavu Venetto** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. An elegant turn on gillicada mashed with baked ayas.  
+[[ Runeva alta cuisine|Alta#runeva ]]. An elegant turn on gillicada mashed with baked ayas.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) **Venetto Prime ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *938* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A well-made haruplavu that somehow tastes very different from the original. Still incredibly tasty.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A well-made haruplavu that somehow tastes very different from the original. Still incredibly tasty.  
 
 ### Crafting
 

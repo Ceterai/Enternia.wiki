@@ -1,6 +1,8 @@
+> Main pages: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Altas & Crystals ]]
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calin** are general [[ crystallic|World#crystallic ]] caves and crystals found on [[ alterash prime ]] planets. These are generic types of crystals that can also be found in crystalline areas.
 
-#### Crystals
+#### [[ Crystals|Altas & Crystals ]]
 
 <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Calin crystals](https://starbounder.org/Crystal) (or cals for short) have a wast variety of uses among [[ altas|alta ]], from being energy accumulators to basic decorations, as well as a whole alta [[ cuisine|Alta#calin ]] dedicated to calin-based food.
 
@@ -26,6 +28,8 @@ Starbound crystals (unused by the mod):
 
 Calin decor is often made from dark metals, incrusted with cals that often act as baterries for the object, or even lightsources.
 This style is often used in alta clubs, gaming centers and other entertainment-related facilities found in alta cities.
+
+As an example, a brochure can be found promoting such a clubhouse: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) [[ Alta Clubhouse Brochure ]]
 
 #### [Glass](https://starbounder.org/Glass)
 
@@ -113,15 +117,19 @@ These aren't added by the mod and cannot be found on alterash planets, but can b
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png) [[ Crystal Pillar Hat ]]
 - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" width="16" height="16"/> [Crystal Backpack](https://starbounder.org/Crystal_Backpack)
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-#### Other
+#### [[ Shields|Weapons#shields ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Crystal Heart ★|Calin Shield ]]
 
-#### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) [[ Alta Clubhouse Brochure ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate ]]

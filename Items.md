@@ -1,4 +1,4 @@
-The mod adds a total of 378 items.
+The mod adds a total of 453 items.
 
 ## Navigation
 
@@ -6,20 +6,20 @@ The mod adds a total of 378 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Crafting Materials|generic-items#crafting-materials ]] (15 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Cooking Ingredients|generic-items#cooking-ingredients ]] (6 items)
 - [[ Enhancement Items|enhancement-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceteraugment.png) [[ EPP Augments|enhancement-items#EPP-augments ]] (5 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Pet Collars|enhancement-items#pet-collars ]] (4 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ EPP Augments|enhancement-items#EPP-augments ]] (22 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Pet Collars|enhancement-items#pet-collars ]] (6 items)
 - [[ Consumable Items|consumable-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) [[ Food Items|consumable-items#food-items ]] (5 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Medicine Items|consumable-items#medicine-items ]] (7 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Prepared Food Items|consumable-items#prepared-food-items ]] (44 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) [[ Drinks|consumable-items#drinks ]] (22 items)
 - [[ Throwable Items|throwable-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Throwable Items|throwable-items#throwable-items ]] (26 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Throwable Items|throwable-items#throwable-items ]] (26 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Monster Spawners|throwable-items#monster-spawners ]] (25 items)
 - [[ Loot Items|loot-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Loot Crate Items|loot-items#loot-crate-items ]] (28 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_alta_gsr_pod.png) [[ Special Loot Pods|loot-items#special-loot-pods ]] (1 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_alternia_set.png) [[ Equipment Sets|loot-items#equipment-sets ]] (13 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ Special Loot Pods|loot-items#special-loot-pods ]] (1 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Equipment Sets|loot-items#equipment-sets ]] (13 items)
 - [[ Active Items|active-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Shields|active-items#shields ]] (8 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster.png) [[ Unique Weapons|active-items#unique-weapons ]] (8 items)
@@ -32,19 +32,19 @@ The mod adds a total of 378 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.png) [[ Pistols|active-items#pistols ]] (5 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Chakrams|active-items#chakrams ]] (2 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_alistraza.png) [[ Boomerangs|active-items#boomerangs ]] (2 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Toys|active-items#toys ]] (1 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Toies|active-items#toies ]] (1 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.png) [[ Tools|active-items#tools ]] (1 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_bishyn_spear.png) [[ Spears|active-items#spears ]] (9 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_heavy/ct_barracuda_fin.png) [[ Broadswords|active-items#broadswords ]] (6 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_light/ct_entermace.png) [[ Axes|active-items#axes ]] (2 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) [[ Spears|active-items#spears ]] (9 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Broadswords|active-items#broadswords ]] (6 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png) [[ Axes|active-items#axes ]] (2 items)
 - [[ Clothing|clothing ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Chest Armors|clothing#chest-armors ]] (9 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Head Armors|clothing#head-armors ]] (17 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Leg Armors|clothing#leg-armors ]] (9 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Chest Armors|clothing#chest-armors ]] (9 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Head Armors|clothing#head-armors ]] (31 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Leg Armors|clothing#leg-armors ]] (9 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_croptop/icon.png) [[ Chestwears|clothing#chestwears ]] (8 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ Headwears|clothing#headwears ]] (13 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ Headwears|clothing#headwears ]] (16 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_shorts/icon.png) [[ Legwears|clothing#legwears ]] (8 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png) [[ Backwears|clothing#backwears ]] (8 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia_generator/icon.png) [[ Epps|clothing#EPPs ]] (5 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Epps|clothing#EPPs ]] (9 items)
 - [[ Codexes|codexes ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/ct_datamass_arco.png) [[ Codex Items|codexes#codex-items ]] (28 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Codex Items|codexes#codex-items ]] (63 items)

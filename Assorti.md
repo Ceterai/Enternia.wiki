@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Assorti** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A healthy mix of ayas and tsays.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A healthy mix of ayas and tsays.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Aya-Tsay Salad** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. This dish went beyond a simple assorti and became a full-fledged salad with proper slicing, mixing & dressing.  
+[[ Runeva alta cuisine|Alta#runeva ]]. This dish went beyond a simple assorti and became a full-fledged salad with proper slicing, mixing & dressing.  
 
 ### Crafting
 

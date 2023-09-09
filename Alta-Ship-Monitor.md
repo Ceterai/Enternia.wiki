@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) **Alta Ship Monitor** is a rare lvl.5 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) **Alta Ship Monitor** is a rare lvl.5 [[ decorative object|Decorative-objects ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small monitor. But what does it display?  
 

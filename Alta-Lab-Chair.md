@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) **Alta Lab Chair** is an uncommon lvl.1 [[ furniture object|objects#furniture-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) **Alta Lab Chair** is an uncommon lvl.1 [[ furniture object|Furniture-objects ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A metal chair with bion plates and silk cushioning. Very comfortable and doesn't get in the way of work.  
 

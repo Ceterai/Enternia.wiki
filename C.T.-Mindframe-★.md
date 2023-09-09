@@ -1,20 +1,26 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) **C.T. Mindframe ★** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) **C.T. Mindframe ★** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A misterious device, that you can put on your head. What is its purpose? The label on the side reads 'Mark II'.  
+A misterious device, that you can put on your head. What is its purpose? The label on the side reads 'Mark II'. Has built-in breath protection.  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png) [[ Mind Field|Mind-Field ]], 
+
+- Stat: `breathProtection`  
+- Amount: 1.0  
+  
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) C.T. Mindframe ★ x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
     - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*32*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*6*
     - `refinedferozium` x*6*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_helmet/icon.png) [[ C.T. Alternia Visor|C.T.-Alternia-Visor ]] x*1*
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) C.T. Mindframe ★ x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*960*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia_mindframe/icon.png) C.T. Mindframe ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) C.T. Mindframe ★ x*1*):
     - `cthead2` x*1*
 
 ### Technical Information
@@ -22,5 +28,5 @@ Can be crafted:
 Tags: `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_alternia_mindframe`  
-File path (GitHub link): [/items/armors/alta/tier6/alternia_mindframe/ct_alta_alternia_mindframe.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/alternia_mindframe/ct_alta_alternia_mindframe.head)  
+In-game ID: `ct_ceterai_mindframe`  
+File path (GitHub link): [/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head)  

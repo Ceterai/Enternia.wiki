@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Yaara Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. This tea is blooming with life.  
+[[ Yava alta cuisine|Alta#yava ]]. This tea is blooming with life.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Ceternia Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. Perhapts a tad too much life in this one. You can feel its stare and menacing presence.  
+[[ Yava alta cuisine|Alta#yava ]]. Perhapts a tad too much life in this one. You can feel its stare and menacing presence.  
 
 ### Crafting
 

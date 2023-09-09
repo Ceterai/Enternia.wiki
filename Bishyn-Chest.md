@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) **Bishyn Chest** is an uncommon lvl.4 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) **Bishyn Chest** is an uncommon lvl.4 [[ storage object|Storage-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A scary looking crystal chest.  
 
@@ -29,29 +29,33 @@ Can be crafted:
 Contains following `ct_bishynChest` treasure:
 - for planet level **0+**:
   - loot pool `ct_bishyn_loot`:
-    - for level **0+** (pool rounds: x*4* (weight: 0.1), x*5* (weight: 0.4), x*6* (weight: 0.4), x*7* (weight: 0.1)):
-    - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1* (weight: 0.85)
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) [[ Bishyn Bed|Bishyn-Bed ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) [[ Bishyn Chair|Bishyn-Chair ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ Bishyn Chest|Bishyn-Chest ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) [[ Bishyn Door|Bishyn-Door ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) [[ Bishyn Hatch|Bishyn-Hatch ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) [[ Bishyn Lamp|Bishyn-Lamp ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) [[ Bishyn Wall Light|Bishyn-Wall-Light ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) [[ Bishyn Locker|Bishyn-Locker ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) [[ Bishyn Monitor|Bishyn-Monitor ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Sample|Bishyn-Sample ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) [[ Bishyn Table|Bishyn-Table ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) [[ Bishyn Terminal|Bishyn-Terminal ]] x*1* (weight: 0.025)
-    - `thinkingcaphead` x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) [[ Shady Bishyn Crystal|Shady-Bishyn-Crystal ]] x*1* (weight: 0.15)
-    - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.15)
-    - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Bishyn Nade|Bishyn-Nade ]] x*4* (weight: 0.25)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]] x*1* (weight: 0.025)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/ct_alta_spear/ct_bishyn_spear.png) [[ Bishyn Spear WIP|Bishyn-Spear-WIP ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]] x*1* (weight: 0.02)
+    - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+    - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1* (weight: 0.1)
+    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.1)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) [[ Bishyn Nade|Bishyn-Nade ]] x*4* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) [[ Bishyn Nade|Bishyn-Nade ]] x*3* (weight: 0.15)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Sample|Bishyn-Sample ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_bed/icon.png) [[ Bishyn Bed|Bishyn-Bed ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chair/icon.png) [[ Bishyn Chair|Bishyn-Chair ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ Bishyn Chest|Bishyn-Chest ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_door/icon.png) [[ Bishyn Door|Bishyn-Door ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) [[ Bishyn Hatch|Bishyn-Hatch ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_lamp/icon.png) [[ Bishyn Lamp|Bishyn-Lamp ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_light/icon.png) [[ Bishyn Wall Light|Bishyn-Wall-Light ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_locker/icon.png) [[ Bishyn Locker|Bishyn-Locker ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_monitor/icon.png) [[ Bishyn Monitor|Bishyn-Monitor ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_table/icon.png) [[ Bishyn Table|Bishyn-Table ]] x*1* (weight: 0.03)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) [[ Bishyn Terminal|Bishyn-Terminal ]] x*1* (weight: 0.02)
+    - `thinkingcaphead` x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) [[ Bishyn Augment ★|Bishyn-Augment-★ ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/bishyn/helmet/icon.png) [[ Bishyn Helmet ★|Bishyn-Helmet-★ ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) [[ Bishyn Spear WIP|Bishyn-Spear-WIP ]] x*1* (weight: 0.015)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]] x*1* (weight: 0.015)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) [[ Shady Bishyn Crystal|Shady-Bishyn-Crystal ]] x*1* (weight: 0.04)
+    - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.04)
+    - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative|Unika-Offices-Initiative ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]] x*1* (weight: 0.02)
 
 Can be found as loot in:
 

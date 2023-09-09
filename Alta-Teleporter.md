@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) **Alta Teleporter** is an uncommon lvl.4 [[ teleportation marker|objects#teleportation-markers ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) **Alta Teleporter** is an uncommon lvl.4 [[ teleportation marker|Teleportation-markers ]].  
 Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A one-way titanium teleporter. Oddly enough, this doesn't feel like [[ alta|Alta ]] technology.  
 

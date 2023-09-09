@@ -23,7 +23,7 @@ Secondary block options: `waste`, <img src="https://starbounder.org/mediawiki/im
 
 #### [[ Plants ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Akollic Cap|Akollic-Cap ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Coroplic Cap|Coroplic-Cap ]]
@@ -32,7 +32,7 @@ Secondary block options: `waste`, <img src="https://starbounder.org/mediawiki/im
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Perolic Cap|Perolic-Cap ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Vyralic Cap|Vyralic-Cap ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_bulb/saplingicon.png) [[ Bulbous Aric Stipe|Bulbous-Aric-Stipe ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_bulb/saplingicon.png) [[ Spotful Bulbaric Stipe|Spotful-Bulbaric-Stipe ]]
@@ -89,7 +89,7 @@ Secondary block options: `waste`, <img src="https://starbounder.org/mediawiki/im
 
 #### [[ Plants ]]
 
-##### [[ Foliage|Plants#Foliages ]]
+##### [[ Foliage|Plants#foliages ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Akollic Cap|Akollic-Cap ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Coroplic Cap|Coroplic-Cap ]]
@@ -98,7 +98,7 @@ Secondary block options: `waste`, <img src="https://starbounder.org/mediawiki/im
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Perolic Cap|Perolic-Cap ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Vyralic Cap|Vyralic-Cap ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_bulb/saplingicon.png) [[ Bulbous Aric Stipe|Bulbous-Aric-Stipe ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_bulb/saplingicon.png) [[ Spotful Bulbaric Stipe|Spotful-Bulbaric-Stipe ]]

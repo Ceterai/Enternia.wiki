@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) **Ion** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#Damage) [[ projectile|projectiles ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) **Ion** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) [[ projectile|projectiles ]].  
   
 
 ### Technical Information

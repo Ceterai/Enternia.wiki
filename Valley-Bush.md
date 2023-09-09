@@ -1,6 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) **Valley Bush** is a [[ bush|plants ]].  
 A bright pink bush.  
-These types of bushes are believed to be blossoming springs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] trees.  
+These types of bushes are believed to be blossoming springs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] trees.
+
 
 Race descriptions:
 

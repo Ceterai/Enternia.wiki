@@ -1,4 +1,4 @@
-The mod adds a total of 63 status effects.
+The mod adds a total of 60 status effects.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_analyzed.png) [[ Analyzed|Analyzed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]
@@ -25,6 +25,7 @@ The mod adds a total of 63 status effects.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_crystals.png) [[ Overcharged Crystals|Overcharged-Crystals ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasmoblockade|Plasmoblockade ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_bursts.png) [[ Plasma Bursts|Plasma-Bursts ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png) [[ Poison Clouds|Poison-Clouds ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]]
@@ -39,10 +40,6 @@ The mod adds a total of 63 status effects.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_emergency_healer.png) [[ Emergency Healer|Emergency-Healer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electricdamageboost/ct_electricdamageboost.png) [[ Electric Damage x1.2|Electric-Damage-x1.2 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electricdamageboost/ct_electricdamageboost.png) [[ Electric Damage x1.5|Electric-Damage-x1.5 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electricdamageboost/ct_electricdamageboostenter.png) [[ Enter-Energy|Enter-Energy ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electricdamageboost/ct_electricdamageboostenter.png) [[ Enter-Energy 2.5x|Enter-Energy-2.5x ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_energy_shield.png) [[ Energy Shield|Energy-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_force_shield.png) [[ Force Shield|Force-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]

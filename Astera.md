@@ -37,6 +37,7 @@ Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png
 
 - `alienchest`
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
+Status effects: `biomeairless`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

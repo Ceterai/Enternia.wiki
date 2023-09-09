@@ -1,10 +1,11 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Scout's Lightwear** is an uncommon lvl.3 [[ chest armor|clothing#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) **Scout's Lightwear** is an uncommon lvl.3 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *640* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Regular protective wear of [[ alta|Alta ]] scouts on Alterash.  
+Status effects: <img src="https://starbounder.org/mediawiki/images/b/b6/Status_Swim_Boost.png" width="16" height="16"/> [[ Swim Boosters|Swim-Boosters ]]  
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) **Protea's Jacket ★** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) **Protea's Jacket ★** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *1190* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 
 This protective jacket is encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Label on the inner side reads "From Protea <3".  
@@ -13,7 +14,7 @@ This protective jacket is encrusted with ![ ](https://raw.githubusercontent.com/
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) Scout's Lightwear x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) Scout's Lightwear x*1*):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*10*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
     - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk) x*1*
@@ -31,4 +32,4 @@ Tags: `tier3armour` `upgradeableWeapon`
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_lightwear`  
-File path (GitHub link): [/items/armors/alta/tier3/scout_lightwear/ct_alta_scout_lightwear.chest](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier3/scout_lightwear/ct_alta_scout_lightwear.chest)  
+File path (GitHub link): [/items/armors/alta/tier3/scout/lightwear/ct_alta_scout_lightwear.chest](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier3/scout/lightwear/ct_alta_scout_lightwear.chest)  

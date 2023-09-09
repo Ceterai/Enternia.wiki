@@ -1,45 +1,78 @@
-An artifical race of humanoids, primarily found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Alterash ]] planets and their [[ subtypes|Alterash#difficulty ]]. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
+An artifical species of humanoids, primarily found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash ]] planets and their [[ subtypes|Alterash#difficulty ]]. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
 
 Due to their partial resistance to electricity, altas mainly reside on planets with highly ionized atmosphere to avoid unwanted conflicts with other races and be able to do their research in peace and privacy.
-Unfortunately, a failed series of experiments that led to creation of [[ kaiters|Kaiter ]] caused altas to invest into development of a number of combat and security technology, and in some cases even relocate their numerous laboratories and entire facilities away from surface.
+Unfortunately, a failed series of experiments that led to creation of [[ kaiters|Kaiter ]] and other threats caused altas to invest into development of a number of combat and security technology, and in some cases even relocate their numerous laboratories and entire facilities away from surface.
 
 Most of the alta research is based on studying [[ stardust ]] and the types of energy it provides - [[ ceternia ]], [[ alternia ]] and [[ enternia ]].
 The second one being most common energy source on Alterash planets, and the mosts balanced in terms of power and safety, altas often use alternia energy as their main source of electricity and power (see [[ alta technology|Alta#technology ]]).
 
-Alta culture is based around entertainment and healthy lifestyle. Due to the fine-grained craftmanship of their brains and artificially standardized perception there are almost to no conflicts in their society, which has led to cultural stagnation and conservation.
-The "light and simple" architectural style, as well as furniture design and clothing style commonly used by altas is called **Arcolar**, and is considered the main style for all governmental infrastructure.
+For more information on the history of altas as a species, check out an Alta History series of codexes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta History I ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta History II ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta History III ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta History IV ]]
+
+These codexes can be found in random alta pods of specific tiers, alta history I - in tier 4 pods, II - in tier 3 pods and so on.
 
 ### Culture
 
+Alta culture is based around entertainment and healthy lifestyle. Due to the fine-grained craftmanship of their brains and artificially standardized perception there are almost to no conflicts in their society, which has led to cultural stagnation and conservation.
+The "light and simple" architectural style, as well as furniture design and clothing style commonly used by altas is called **Arcolar**, and is considered the main style for all governmental infrastructure.  
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) [[ Alta Decorations|Alta#objects ]]  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/body.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/ct_alta_chair.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/ct_alta_table.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/body.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/body.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/ct_hevika_sample.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/ct_alta_flower_bed.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/ct_alta_bench.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/ct_alta_cabinet.png" /> <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/ct_alta_statue.png" />
+</p>
+
+#### Crystals
+
+The lives of altas revolve heavily around <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [[ crystals|Calin#crystals ]]. It's unknown exactly why, but the main theories is that since altas were created with the help of stardust, an inherently crystallic material, or simply because crystals are an abundant resource available to altas in all shapes and sizes.
+
+There's a codex that describes this connection in-depth: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Altas & Crystals ]]
+
 #### Food
 
-Mostly plant-based meals, made from fruits, crops and spices that can be found on alterash planets. Although limited in choice of ingridients, altas have
-created a giant number of recipes with great variety of flavors and aethtetics.
+> Main pages: [[ Food ]]
+
+Mostly plant-based meals, made from fruits, crops and spices that can be found on alterash planets. Although limited in choice of ingridients, altas have created a giant number of recipes with great variety of flavors and aethtetics.
 
 The most common types of dishes and drinks are **tea**, **freshes**, non-alcoholic **cocktails**, full-course **meals**, **soups**, **motsus**, which are soup-like easy tonna-based meals, and, obviously, **cakes**.
 
 There are four main **cuisines** that are prominent among altas.
 Mostly dependant on the choice of ingredients, dishes of the same cuisine often have similar effects.
 
+Check out the ultimate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta Culinary Guide ]] for more information on the cooking culture of altas.
+
+There's also an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta Chef's Guide ]] for advanced recipes, that provides an insight into alta cooking history.
+
 ##### Runeva
 
-A cuisine mostly based on three ingredients found in great abundance all over alterash planets - [[ aya ]], [[ gil ]] and [[ tsay ]].
+A cuisine mostly based on three ingredients found in great abundance all over alterash planets - [[ aya ]], [[ gil ]] and [[ tsay ]].  
 These dishes often improve **movement and stamina** and other related parameters.
+
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/books/ct_gyera.png) [[ Runeva Cuisine Book ]] for more information.
 
 ##### Calin
 
 A crystal-based cuisine consisting primarily of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ gheatsyn ]] crystals and different rare edible <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [crystal plants](https://starbounder.org/Crystal_Plant).
 The effects of these dishes often include slight **luminescence and thorns**, but can also cause brief ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ crystal poison|Crystal-Poisoned ]] if underprepared.
 
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/books/ct_gyera.png) [[ Calin Cuisine Book ]] for more information.
+
 ##### Nia
 
 Produce full of ionic energy makes up most of nia cuisine ingredients, like [[ tonna ]], [[ ionic ferment ]], etc.
 The effects are as expected - increased **energy and energy regen** and the like.
 
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/books/ct_gyera.png) [[ Nia Cuisine Book ]] for more information.
+
 ##### Yava
 
 A purely herb-based cuisine that takes advantage of numerous vitamin-high plants that grow on alterash planets, like [[ yaara ]] and [[ koywa ]].
 Main effects are **health improvement and regeneration**.
+
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/books/ct_gyera.png) [[ Yava Cuisine Book ]] for more information.
 
 <!--
 ### Subspecies
@@ -57,32 +90,39 @@ Altayas are the main alta species and compile the majority of their population. 
 
 ### Factions
 
-For a full list of factions, see [[ Factions ]].
+> Main pages: [[ Factions ]]
 
 #### Militaristic Factions
 
-- [[ EDS ]]
-- [[ Faradea ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea ]]
+
+Altas are a relatively peaceful species, so most militaristic factions and combat-related ordises are focused on either protection or helping other altas.
 
 #### Science & Research Foundations
 
-- [[ A.R.C.O. ]]
-- [[ Ghearun|Gheatsyn#ghearun ]]
-- [[ Hevika Ordis|Alta#hevika-ordis ]]
-- [[ Tserera ]]
-- [[ Yava Gyera Ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Alta#hevika-ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Tserera ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Yava Gyera Ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_alternia_set.png) [[ Project C.T.|Project Ceterai ]]
 
-Most alta laboratories are located underground, often hidden in [[ esetera|Alterash Prime#Esetera ]] spaces.
-The equipment is mostly made from bion compounds and powered by energy cells.
-Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Decorations|Hevika#decorative ]]
+Most alta laboratories are located underground, often hidden in [[ esetera|Alterash Prime#esetera ]] spaces.  
+The equipment is mostly made from bion compounds and powered by energy cells.  
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Decorations|Alta#objects ]]
 
 ##### Hevika Ordis
 
 Special Research facilities focused on studying [[ alternia ]] energy.
 These labs became the source of the [[ hevikai ]] epidemic due to a failed experiment.
 
-The visual style of hevika labs is represented by titanium furniture on reinforced stands, utilizing ionic energy pulled directly from overcharged hevika crystals.
-Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) [[ Hevika Decorations|Hevika#Decorative ]]
+The visual style of hevika labs is represented by titanium furniture on reinforced stands, utilizing ionic energy pulled directly from overcharged hevika crystals.  
+Related resources:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message ]]
+
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) [[ Hevika Decorations|Hevika#decorative ]]
 
 #### Alliana
 
@@ -92,15 +132,19 @@ The empress lives in a citadel in the middle of the city, guarded by the ![ ](ht
 
 The city itself, including the citadel, is protected by a special [[ Imperial Aura|Status Effects#Imperial Aura ]], making in all that more impenetrable.
 
+Full list of decor: [[ Alta Capital Decorations|Alta#objects ]], [[ Alta Citadel Decorations|Alta#objects ]]
+
 ##### Security Force
 
 Alta cities are generally protected an monitored by the security forces, consisting of the following combat units:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocops|Metrocop-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ Security Guards|Security-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) [[ Security Captains ★|Security-Captain-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Droids ★|Security-Droid-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Guards ★|Advanced-Security-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) [[ Security Captains ★|Security-Captain-Set-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Androids ★|Security-Droid-Set-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Guards ★|Advanced-Security-Set-★ ]]
+
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta City Decorations|Alta#objects ]]
 
 #### Al'deron
 
@@ -108,11 +152,30 @@ A gargantuan mothership traveling through space, acts as an almost separate gove
 
 Just like Alliana citadel, Al'deron is guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_ceternia_set.png) [[ elite forces|Elite-Set ]].
 
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Decorations|Alta#objects ]]
+
 #### Other Factions
+
+##### Elin's Gardens
+
+These gardens, also known as Birth Gardens, are yaara-based literal gardens, often located underground. These are places where altas get dorn, or rather synthesized.
+
+As the name suggests, the governing entity of these places is considered alta by the name of Elin, also known as "Mother of Altas", and is one of the four main governing entities for altas, together with Alliana, Mira and Celestia.
+
+Elin gardens are often heavily guarded by - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elin_drone.png) [[ Elin Drones ★|Elin Drone ★ ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guards ★|Elin Guard Helmet ★ ]].
+
+Full list of decor: [[ Elin Decorations|Alta#objects ]]
 
 ##### Perizhad
 
 A fasion company. You'll find that most clothing items in the mod mention this name in the description.
+
+##### Unika
+
+A furniture company that focuses both on interior and exterior decor. A lot of alta decoration styles were created by this company.  
+In-game, you can find mentions of it in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative ]].
+
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Decorations|Bishyn#decorative ]]
 
 <!--
 ### Lore
@@ -137,7 +200,7 @@ A fasion company. You'll find that most clothing items in the mod mention this n
 
 ## Technology
 
-Most alta technology runs on crystals and is made out of following materials:
+Most alta technology runs on [[ crystals|Alta#crystals ]] and is made out of following materials:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood ]]
 - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar)
@@ -245,9 +308,9 @@ Ship (Tier 4)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) [[ Alta Ship Container Large ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) [[ Alta Ship Container G2 ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) [[ Alta Ship Container Medium ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) [[ Alta Ship Container G3 ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Gateway ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) [[ Alta Ship Light ]]
@@ -263,8 +326,8 @@ Ship (Tier 4)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Alta Ship Teleporter ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) [[ Alta Ship Captains Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship Fuel Hatch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) [[ Alta Ship Captain's Chair ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Alta Ship Locker ]]
 
 </td></tr>
@@ -449,7 +512,7 @@ Some of the drones, like scout or security ones, are peaceful by default.
 ##### Small Drones
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone ]] - Tier 1, Peaceful
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystal Drone ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone ]] - Tier 2, Peaceful
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elin_drone.png) [[ Elin Drone ★ ]]
@@ -458,13 +521,13 @@ Some of the drones, like scout or security ones, are peaceful by default.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_eds_drone.png) [[ EDS Drone ★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_ionic_drone.png) [[ Ionic Drone ★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_elite_drone.png) [[ Elite Drone ]] - Tier 4, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone ★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_lava_drone.png) [[ Lava Drone ★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Mini Drone ]] - Tier 0, Aggressive
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrone ]] - Tier 0, Aggressive
 
 ##### Miniboss Drones
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shield Drone ★★★ ]] - Tier 1, Peaceful
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★ ]] - Tier 1, Peaceful
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★ ]] - Tier 2, Peaceful
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_engineer_drone.png) [[ Engineer Drone ★★★ ]] - Tier 3, Aggressive
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ Frigate Drone ★★★ ]] - Tier 4, Aggressive
@@ -483,6 +546,20 @@ Some of the drones, like scout or security ones, are peaceful by default.
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★ ]] - Tier 3, Aggressive
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]] - Tier 4, Aggressive
+
+#### Androids
+
+These are humanoid drones resemling altas themselves. Ar often used as direct companions to an alta squad.
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Android ★|Security-Droid-Head-★ ]] - Tier 2
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android ★|Enviro Android Head ★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android ★|Combat Android Head ★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android ★|EDS Android Head ★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android ★|Elite Android Head ★ ]] - Tier 4
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android ★|C.T. Android Head ★ ]] - Tier 4
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android ★|Dreamer Android Head ★ ]] - Tier 4
+
+> Note: these are technically not mosters, but rather NPC equipment.
 
 ### Equipment
 

@@ -2,7 +2,7 @@ import re
 import db
 
 def star(s: str) -> str:
-    return s.replace('', '★').replace('оЂ¤', '★')
+    return s.replace('', '★').replace('оЂ¤', '★').replace('«', '❤')
 
 def safe(s: str) -> str:
     return star(s).replace(': ', ' ').replace(':_', ' ').replace(':', ' ').replace(':-', ' ').replace('/', ' by ').rstrip()
@@ -23,7 +23,7 @@ def qs(s: str) -> str:
     return f'`{s}`' if s else ''
 
 def many(s: str) -> str:
-    return '' if not s else (s + 'es' if s[-1] == 's' or s[-1] == 'h' else s + 's')
+    return '' if not s else (s + 'es' if s[-1] == 's' or s[-1] == 'h' else (s[:-1] + 'ies' if s[-1] == 'y' else s + 's'))
 
 def item(name: str, link: str, icon: str = None) -> str:
     return (f'{icon} ' if icon else '') + (f'[[ {name}|{link} ]]' if link[:8] != 'https://' and link[:7] != 'http://' else f'[{name}]({link})')
@@ -41,7 +41,7 @@ def build_list_link(name: str, icon: str = None) -> str:
     return list_item(build_item(name, icon))
 
 def mini(s: str) -> str:
-    return safe(s).replace('★', '').lower().replace('\'', '').replace(' ', '').replace('-', '').replace('.', '').replace('_', '')
+    return safe(s).replace('★', '').replace('❤', '').lower().replace('\'', '').replace(' ', '').replace('-', '').replace('.', '').replace('_', '')
 
 def compare(s1: str, s2: str) -> str:
     return mini(s1) == mini(s2)
@@ -64,7 +64,7 @@ def enrich(s: str, obj_lib: list) -> str:
     for i in range(len(segments)):
         if '^!end;' in segments[i]:
             segments[i] = replace(segments[i][:-6], obj_lib)
-    return ''.join(segments)
+    return star(''.join(segments))
 
 def replace(s: str, obj_lib: list, uid=False) -> str:
     l = lambda s1, s2: s1.title() if uid else s2

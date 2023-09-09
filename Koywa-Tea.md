@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Koywa Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. A tea brewed from various koywa herbs. Very healthy.  
+[[ Yava alta cuisine|Alta#yava ]]. A tea brewed from various koywa herbs. Very healthy.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Riverside Surprise** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. A regular herb tea with a special touch. You feel recognizably better after drinking it.  
+[[ Yava alta cuisine|Alta#yava ]]. A regular herb tea with a special touch. You feel recognizably better after drinking it.  
 
 ### Crafting
 

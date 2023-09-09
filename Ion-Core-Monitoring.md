@@ -1,0 +1,37 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) **Ion Core Monitoring** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains gathered metrics from monitoring an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] environment.  
+Seems like this is an [[ alta|Alta ]] report on the state of the core of one of the ionic planets.
+
+
+Contains following information:
+
+The core stability has regular fluctuations as usual, and the ion radiation seems to be still so far.  
+All readings are stable, the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] energy will by at its peak in approx. 14 hours.  
+Monitoring equipment:  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]] ID: AIN-35af1f20 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]] ID: AIC-f4f1904c  
+Responsible team: A.R.C.O. RS-17 "Vera"
+
+Further report:  
+ An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png) [[ arco|A.R.C.O. Research ]] scout, codename [[ "Ion Fortress"|"Ion-Fortress" ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
+ All findings went to the coordination center.  
+ No anomalies detected during the scouting, as well as no ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ viona|Enchanted Datamass ]] energy this time.  
+Last time an enchanted item was found, along with a small-size anomaly, which could be a potential threat to the core's stability.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) Ion Core Monitoring x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_ion_core-codex`  
+File path (GitHub link): [/codex/alta/ct_ion_core.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ion_core.codex)  

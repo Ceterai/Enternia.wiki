@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) **Gloopy Kodorric Shroom** is a common [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) **Gloopy Kodorric Shroom** is a common [[ light|Lights ]].  
 A toxic glowing oshroom.  
 
 Race descriptions:

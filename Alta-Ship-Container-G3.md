@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) **Alta Ship Container G3** is a rare lvl.5 [[ storage object|objects#storage-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) **Alta Ship Container G3** is a rare lvl.5 [[ storage object|Storage-objects ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A shipping container. Probably doesn't contain a ship.  
 

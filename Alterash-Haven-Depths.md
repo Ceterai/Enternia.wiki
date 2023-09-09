@@ -25,7 +25,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 
 #### [[ Plants ]]
 
-##### [[ Stems|Plants#Stems ]]
+##### [[ Stems|Plants#stems ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 

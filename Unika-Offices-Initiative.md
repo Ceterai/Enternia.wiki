@@ -1,0 +1,30 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) **Unika Offices Initiative** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A promotional brochure promoting some sleek, stylish [[ alta|Alta ]] furniture made from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals.  
+
+Contains following information:
+
+< UNIKA ORD. > Any busy office environment should stay clean, simple, effective and professional. All of those styling requirements can be achieved with Unika Office Furniture - made from robust, easy to maintain materials, including beautiful refined ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn crystals|Shiny Bishyn Crystal ]]!
+
+If you're worried about getting any amount of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ crystal poisoning|Crystal-Poisoned ]] - don't! The crystals are properly refined and desaturated, and contain safe levels of energy. All extracted poison particles are used as a polish material for the surface parts, giving them pretty gloss and making them nice to the touch!  
+Current set is accomplished in a modern-esc maxi-mini style called [[ Seturna|Bishyn#visual-style ]] and provides proper wholesome, finished look to a space of almost any size.
+
+If you're interested or have any questions - contact us at ---undecodable code string---
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) Unika Offices Initiative x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_bishyn-codex`  
+File path (GitHub link): [/codex/alta/ct_bishyn.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_bishyn.codex)  

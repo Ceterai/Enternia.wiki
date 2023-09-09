@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common lvl.2 [[ door|objects#doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) **Alta Gateway** is a common lvl.2 [[ door|Doors ]].  
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This door is airtight and made with incredibly strong materials.  
 

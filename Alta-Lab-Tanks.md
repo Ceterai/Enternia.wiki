@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) **Alta Lab Tanks** is an uncommon lvl.4 [[ decorative object|objects#decorative-objects ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) **Alta Lab Tanks** is an uncommon lvl.4 [[ decorative object|Decorative-objects ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Empty interconnected tanks. The glass seems to be made out of crystals.  
 

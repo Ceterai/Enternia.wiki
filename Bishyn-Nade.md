@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) **Bishyn Nade** is an uncommon lvl.4 [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) **Bishyn Nade** is an uncommon lvl.4 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A poison crystal shrapnel blast device. 2 in 1.  
 
@@ -6,7 +6,7 @@ A poison crystal shrapnel blast device. 2 in 1.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) Bishyn Nade x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) Bishyn Nade x*1*):
     - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*2*
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
@@ -25,5 +25,5 @@ Can be found as loot in:
 
 Level: 4  
 Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_bishyn_nade`  
-File path (GitHub link): [/items/throwables/ct_alta_bishyn_nade.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_alta_bishyn_nade.thrownitem)  
+In-game ID: `ct_bishyn_nade`  
+File path (GitHub link): [/items/throwables/ct_bishyn_nade.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_bishyn_nade.thrownitem)  

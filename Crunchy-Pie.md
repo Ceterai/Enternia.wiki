@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) **Crunchy Pie** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A regular pie with crunchy filling that tastes like pineapple.  
+[[ Calin alta cuisine|Alta#calin ]]. A regular pie with crunchy filling that tastes like pineapple.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) **Crystal Pie** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A crunchy pineapple pie with extra steps. Totally worth it.  
+[[ Calin alta cuisine|Alta#calin ]]. A crunchy pineapple pie with extra steps. Totally worth it.  
 
 ### Crafting
 

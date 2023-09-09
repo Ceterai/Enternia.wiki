@@ -1,0 +1,35 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) **Arknight's Handbook** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An ebook containing brief notes about duty and responsibilities.  
+This was written by a beginner arknight alta as part of her learning experience.
+
+
+Contains following information:
+
+According to the [[ Arknight Protocol|Arknight-Protocol ]], my duties include patroling, general help and coordination, as well as emergencies and missions.  
+As a proper [[ arknight|arknight ]], I should be able to quickly reconize threats and respond to other altas' calls for help.  
+ On regular patrolling, I should be aware of my surroundings both in above and below, on the ground.  
+ In case a threat occurs on the ground, I can use the deploy pod, a manual dispatch, or an evamech if I'm in a squad.
+
+In case of a threat from above, I can use an AAP (anti-airthreat protection) to neutralize the threat.  
+On group missions, I should always coordinate with my squad to bring us success.  
+I should also be aware of general information regarding the region I'm in so I can help lost altas find their home.  
+Every [[ alta|Alta ]] matters.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) Arknight's Handbook x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_arknight-codex`  
+File path (GitHub link): [/codex/alta/ct_arknight.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_arknight.codex)  

@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) **Natal Punch** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A punch high on calcium.  
+[[ Calin alta cuisine|Alta#calin ]]. A punch high on calcium.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) **Natal Punch Deluxe** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Calin [[ alta|Alta ]] cuisine. A punch so high on calcium it might grow bones and run away, so better drink it quickly.  
+[[ Calin alta cuisine|Alta#calin ]]. A punch so high on calcium it might grow bones and run away, so better drink it quickly.  
 
 ### Crafting
 

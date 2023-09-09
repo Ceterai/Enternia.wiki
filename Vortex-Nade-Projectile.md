@@ -4,4 +4,4 @@
 ### Technical Information
 
 In-game ID: `ct_vortex_nade`  
-File path (GitHub link): [/projectiles/throwable/ct_nades/ct_vortex_nade/ct_vortex_nade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/ct_vortex_nade/ct_vortex_nade.projectile)  
+File path (GitHub link): [/projectiles/throwable/ct_nades/vortex/nade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/vortex/nade.projectile)  

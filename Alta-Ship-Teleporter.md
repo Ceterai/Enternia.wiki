@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Alta Ship Teleporter** is a legendary lvl.6 [[ teleporter|objects#teleporters ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) **Alta Ship Teleporter** is a legendary lvl.6 [[ teleporter|Teleporters ]].  
 Can be sold for *595* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A massive teleportation portal, connects to bookmarked locations. Since when do [[ altas|Alta ]] have teleporters?  
 

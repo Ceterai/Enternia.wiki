@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon lvl.4 [[ other|objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) **Alta Security Aid** is an uncommon lvl.4 [[ other|Others ]].  
 Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An emergency aid station that dispences various madicine. Needs time to recharge.  
 

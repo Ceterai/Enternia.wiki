@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) **Waterblaster** is a legendary lvl.3 1-handed [water](https://starbounder.org/Weapons#Elemental_Damage) [[ toy|active-items#toys ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) **Waterblaster** is a legendary lvl.3 1-handed [water](https://starbounder.org/Weapons#Elemental_Damage) [[ toy|active-items#toies ]].  
 Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Shoots happy water sprinkles. Hold LMB to charge a water balloon!  
 

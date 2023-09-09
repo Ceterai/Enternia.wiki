@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) **Time Drifter Figurine** is a legendary lvl.6 [[ action figure|objects#action-figures ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) **Time Drifter Figurine** is a legendary lvl.6 [[ action figure|Action-figures ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The label reads, "A Time Drifter Reward."  
 

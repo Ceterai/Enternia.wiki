@@ -1,4 +1,4 @@
-> Main pages: [[ Items ]]
+> Main pages: [[ Consumable Items ]]
 
 This mod adds following types of [food](https://starbounder.org/Food):
 

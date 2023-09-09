@@ -1,0 +1,36 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) **Calin Cuisine Book** is an uncommon [[ codex item|codexes#codex-items ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An ebook containing various crystal-based [[ alta|Alta ]] recipes and their history. (Unlocks some calin recipes)  
+[[ Alta culture|alta#culture ]] revolves heavily around crystals and their utilization. This [[ ebook|ebook ]] describes different calin recipes and the culture around them.
+
+
+Contains following information:
+
+[[ Calin cuisine|Alta#calin ]], as the name suggests, is based on edible <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) and [[ crystallic|World#crystallic ]] ingredients.  
+Most common produce like [[ carels|carels ]] figure in almost every calin dish out there.  
+But due to the sheer variety of crystals in [[ Io|Io ]], some dishes can use very rare finds in their recipes.
+
+As an example, [[ Jinighat|Jinighat ]] is an advanced alta dish that uses very rare crystals in its recipe, called [[ cojils|cojils ]].  
+[[ Cojil|Cojil ]] is a soury-hot crystal that can be found in volcanic underwater environments.
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Calin Cuisine Book x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_alta_food_calin-codex`  
+File path (GitHub link): [/codex/alta/ct_alta_food_calin.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_food_calin.codex)  

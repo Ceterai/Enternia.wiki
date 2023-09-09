@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Vermont Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. A spicy tea mixture with sweetness of ayas. A good choice if you caught a cold or just feeling spicy.  
+[[ Runeva alta cuisine|Alta#runeva ]]. A spicy tea mixture with sweetness of ayas. A good choice if you caught a cold or just feeling spicy.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Exotic Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Runeva [[ alta|Alta ]] cuisine. This definitely tastes weird. Good weird, I think you're onto something.  
+[[ Runeva alta cuisine|Alta#runeva ]]. This definitely tastes weird. Good weird, I think you're onto something.  
 
 ### Crafting
 

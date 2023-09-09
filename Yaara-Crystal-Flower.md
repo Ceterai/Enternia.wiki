@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) **Yaara Crystal Flower** is a rare lvl.1 [[ light|objects#lights ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) **Yaara Crystal Flower** is a rare lvl.1 [[ light|Lights ]].  
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A not-sunflower lamp covered in crystals. Looks like they grow right from the plant.  
 
@@ -13,6 +13,7 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): An interesting idea for a lamp.
 - [Novakid](https://starbounder.org/Novakid): A pretty lamp.
 
+Status effects:   
 
 ### Crafting
 

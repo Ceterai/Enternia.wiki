@@ -1,8 +1,8 @@
-> Main pages: [[ Calin ]], [[ Alternia ]]
+> Main pages: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Altas & Crystals ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]]
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika** is the name of [[ crystallic|World#crystallic ]] areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
 
-#### Crystals
+#### [[ Crystals|Altas & Crystals ]]
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shards|Alternia Shard ]] are hevika crystals.
 Used by [[ altas|Alta ]] as a powerful energy source or as decoration.
@@ -15,11 +15,13 @@ The energy hevika crystals produce is used everywhere, but can be primarily seen
 
 Altas use alternia shards of hevika crystal as relatively powerful energy sources: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source ]]
 
-#### Hevikai
+#### [[ Hevikai ]]
+
+> Main page: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai ]]
 
 An alta decease that stems from exposure to overcharged ionic crystals. The energy imbalance causes them to "malfunction", lose their mind and even start developing crystals all over their bodies under extreme exposure.
 
-The deseace was first discovered because of a failed experiment by [[ Hevika Ordis|Alta#Hevika Ordis ]], which resulted in a local outbrake and a consecutive tragedy.
+The deseace was first discovered because of a failed experiment by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Alta#hevika-ordis ]], which resulted in a local outbrake and a consecutive tragedy.
 
 Any affected-beyond-return altas are considered a danger and are referred to by the name of the decease - as the hevikai or the hevikai altas.
 
@@ -59,11 +61,11 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 
 ### [[ Items ]]
 
-#### Weapons
+#### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★ ]]
 
-#### Throwable
+#### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin ]]
@@ -71,12 +73,16 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick ]]
 
-#### Materials
+#### [[ Materials|Generic Items#crafting-materials ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere ]]
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="10" height="14"/> [Crystal](https://starbounder.org/Crystal)
 
-#### Loot
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message ]]
+
+#### [[ Loot Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate ]]

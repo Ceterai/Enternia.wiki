@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Broken Alta Ship FTL Fuel Hatch** is a rare lvl.1 [[ other|objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) **Broken Alta Ship FTL Fuel Hatch** is a rare lvl.1 [[ other|Others ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A broken FTL fuel hatch for some [[ alta|Alta ]] machinery. This won't do!  
 

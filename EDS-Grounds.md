@@ -65,7 +65,7 @@ Secondary block options: `snow`, `slush`, <img src="https://starbounder.org/medi
 
 #### [[ Plants ]]
 
-##### [[ Grasses|Plants#Grasses ]]
+##### [[ Grasses|Plants#grasses ]]
 
 - `ceilingice`
 - `ceilingiceballs`

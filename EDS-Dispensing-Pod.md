@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/energy_condenser/icon.png) **EDS Dispensing Pod** is a legendary lvl.6 [[ other|objects#others ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/energy_condenser/icon.png) **EDS Dispensing Pod** is a legendary lvl.6 [[ other|Others ]].  
 Can be sold for *224* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A material dispensing pod.  
 

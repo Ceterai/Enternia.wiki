@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) **Yaarizza Slice** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. Yaara roots make this pizza satisfyingly crunchy.  
+[[ Yava alta cuisine|Alta#yava ]]. Yaara roots make this pizza satisfyingly crunchy.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) **Yaarizza Extra Toppings Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Yava [[ alta|Alta ]] cuisine. This yaarizza ended up with extra toppings. More deliciousness for you I guess!  
+[[ Yava alta cuisine|Alta#yava ]]. This yaarizza ended up with extra toppings. More deliciousness for you I guess!  
 
 ### Crafting
 

@@ -1,0 +1,30 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) **Brawl Of Legends Poster** is a rare [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A poster covered in yellow markings. It's about a fighting contest.
+The bottom line says "![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]" in capital letters.  
+
+Contains following information:
+
+Are you brave enough to face the best Faradea Legends around? Come to this season's Brawl of Legends - Intrepid Stars!  
+In this season, [[ alta|Alta ]] mercs from all around can compete in a series of battles against each other to determine a new [[ Faradea Legend|Faradea#legends ]].  
+Engage in *regulated combat with other [[ altas|Alta ]] and opponents of crowd's choice and prove that you are the true Legend!
+
+This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ F.D. Scavenger|FD-Scavenger-★ ]]!
+
+### Crafting
+
+Can be crafted:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) Brawl Of Legends Poster x*1*):
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
+
+### Technical Information
+
+In-game ID: `ct_faradea-codex`  
+File path (GitHub link): [/codex/alta/ct_faradea.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_faradea.codex)  

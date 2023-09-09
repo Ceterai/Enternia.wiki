@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) **Alta Flag** is a common lvl.1 [[ teleportation marker|objects#teleportation-markers ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) **Alta Flag** is a common lvl.1 [[ teleportation marker|Teleportation-markers ]].  
 Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An [[ alta|Alta ]] flag. The symbol of Alliana. Use ^green;[E]^white; to bookmark a teleportation location.  
 
