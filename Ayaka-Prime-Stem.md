@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) **Ayaka Prime Stem** is a [[ stem|plants ]].  
-An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]]-saturated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ ayaka stem|Ayaka-Stem ]]. Part of any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ ayaka prime|Ayaka-Prime ]].  
+An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]]-saturated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]. Part of any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime|Ayaka-Prime ]].  
 Health: 50  
 Shape: `ct_ayaka`  
 Middle min size: 7  
@@ -14,9 +14,9 @@ Contains following **drop option 1** loot:
 
 ### Found In Biomes
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
 
 ### Technical Information
 

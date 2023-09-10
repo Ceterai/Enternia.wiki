@@ -10,7 +10,7 @@ def get_obj(file_path) -> dict[str, str]:
         lines = ''.join(fp.readlines())
         lines = re.sub(r'((?<!:)\/\/.*)\n', r'\n', lines)
         # print(lines)
-        lines = lines.replace('\n', ' ')
+        lines = lines.replace('\n', '  ')
         return pyjson5.loads(lines)
 
 def is_obj_file(name: str) -> bool:
@@ -31,7 +31,7 @@ def get_files(path: str) -> list[str]:
     file_names = os.listdir(dir_path)
     # print(file_names)
     file_paths = [os.path.join(dir_path, file_name) for file_name in file_names if is_obj_file(file_name)]
-    [print(file_path) for file_path in file_paths]
+    # [print(file_path) for file_path in file_paths]  <------------------------------------------------------------------------
     return file_paths
 
 def get_paths(roots: list[str]) -> list[str]:

@@ -7,7 +7,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) Elin Guard Helmet ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) Elin Guard Helmet ★ x*1*):
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*8*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2*

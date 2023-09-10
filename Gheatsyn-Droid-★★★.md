@@ -16,7 +16,7 @@ Deals physical damage on touch, applying ![ ](https://raw.githubusercontent.com/
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) Gheatsyn Droid ★★★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) Gheatsyn Droid ★★★ x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*2*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*10*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/icon.png) **Yaara Node** is a common lvl.2 [[ tree|Trees ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) **Yaara Node** is a common lvl.2 [[ tree|Trees ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] "trees" are actually nodes of intertwined yaara growth. Though they look like trees, technically they're more like bushes.  
 
@@ -14,14 +14,14 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
 
 Health: 1.5  
-Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/icon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]  
-Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/icon.png) [[ Yaara Leaves|Yaara-Leaves ]]  
+Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]  
+Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ Yaara Leaves|Yaara-Leaves ]]  
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/icon.png) Yaara Node x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) Yaara Node x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]] x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]] x*2*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2*

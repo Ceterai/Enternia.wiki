@@ -1,12 +1,18 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) **Alta's Recommendation Letter** is a common [[ codex item|codexes#codex-items ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] containing a job application response.  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] containing a job application response.  
 
 Contains following information:
 
-Hi Tifa! I'm glad to inform you that our review found an extensive list of positions available for you! Please review the list below and let me know if any option suits you. - coordinator - general servicer - social worker (cleaning and/or gardening positions) - caretaker (advanced)
+Hi Tifa! I'm glad to inform you that our review found an extensive list of positions available for you! Please review the list below and let me know if any option suits you.  
+- coordinator  
+- general servicer  
+- social worker (cleaning and/or gardening positions)  
+- caretaker (advanced)
 
-Your request was approved by Alliana Citadel and local Elin Gardens and we can't wait to be working with you! Let's show poor lost altas care, love and support together! - Aria S., Corfal Coordinator
+Your request was approved by Alliana Citadel and local Elin Gardens and we can't wait to be working with you!  
+Let's show poor lost altas care, love and support together!  
+- Aria S., Corfal Coordinator
 
 ### Loot
 

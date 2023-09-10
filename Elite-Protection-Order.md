@@ -5,8 +5,11 @@ An order report for large amount of equipment. Most of the data is encrypted.
 Contains following information:
 
 MOTHERSHIP 'ALDERON' > Comm Center > Handle F9-A3BA12F9 > Order #231042  
+  
 The order for: 'Elite Set Battalion Equipment' has been completed successfully. Please check in with the attached details for final confirmation.  
+  
 Source: Alliana Citadel  
+  
 - the rest of the data is encrypted -
 
 ### Crafting
@@ -29,7 +32,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Imperial Generator ★|Elite-Imperial-Generator-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_augment.png) [[ Ceternia Augment ★★|Ceternia-Augment-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_elite_augment.png) [[ Elite Augment ★★|Elite-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Anroid Head ★|Elite-Anroid-Head-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]]
 
 ### Loot
 

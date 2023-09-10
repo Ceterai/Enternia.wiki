@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) **Flooded Alterash Caves** is a [[ cave minibiome|biomes ]].  
 A set of flooded caves with various seaweeds and fish. Contains various ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ koywa|Koywa ]] loot and lots of <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [moondust](https://starbounder.org/Moondust).  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust), <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)  
 
@@ -39,7 +40,6 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 
 - `kelp`
 - `seaweed`
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

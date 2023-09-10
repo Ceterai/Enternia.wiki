@@ -5,7 +5,7 @@ An advanced armored drone operated by ![ ](https://raw.githubusercontent.com/Cet
 
 ### Primary Ability
 
-**Transformer**: Will fire semi-auto bursts of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charges|Ionic-Charge ]] when in range. Will transform into an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid|EDS-Droid-★ ]] on low health.
+**Transformer**: Will fire semi-auto bursts of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charge|Ionic-Charge ]] when in range. Will transform into an [[ EDS Droid ★|EDS-Droid-★ ]] on low health.
 
 ### Passive Ability
 

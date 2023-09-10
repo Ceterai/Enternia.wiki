@@ -1,7 +1,7 @@
 A light-gray a metal-like material that is able to react with radiation by expanding into a contained energy source.
 
 There are in-game docs containing mentions of phospholion.
-From ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/paper/ct_docs_short.png) [[Energy Mines|Energy-Mines]] codex:
+From ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[Energy Mines|Energy-Mines]] codex:
 
 ```
 The energy mine is a separate part of object 17, going 20 levels underground. It
@@ -41,6 +41,8 @@ Phospholion deposits often found in alterash prime mines drop ![ ](https://raw.g
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation ]]
 
+<!--
+
 #### Decorative
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) [[ Phospholion Bed ]]
@@ -51,6 +53,8 @@ Phospholion deposits often found in alterash prime mines drop ![ ](https://raw.g
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Phospholion Orb ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_table/icon.png) [[ Phospholion Table ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) [[ Phospholion ... ]]
+
+-->
 
 ### [[ Items ]]
 

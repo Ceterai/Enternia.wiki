@@ -6,7 +6,7 @@ A dangerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/g
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) Phosphonade x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) Phosphonade x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1*
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*

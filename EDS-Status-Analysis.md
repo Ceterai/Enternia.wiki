@@ -1,11 +1,13 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) **EDS Status Analysis** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains some conclusive notes.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] contains some conclusive notes.  
 
 Contains following information:
 
 ...No response. Still. Constant retries are so useless at this point it's probably a better idea to take decisive measures.  
+  
 The whole EDS system has officially gone out of control. Or, as server status says, 'in autopilot mode'.  
+  
 Hopefully this reaches Alliana soon, the situation in already dangerous regions might become lethal if EDS goes rogue and decides to attack researchers.
 
 ### Crafting

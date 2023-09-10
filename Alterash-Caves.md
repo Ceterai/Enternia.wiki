@@ -2,6 +2,7 @@
 Lush shallow caves full of growth and prisms.
 
 *"Did you go down a cave to mine some minerals? Huh, dig depper, in this cave you will find only... jungles."* - Lenn  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock), <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)  
 
@@ -54,7 +55,6 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 - `vine2`
 - `vine3`
 - `vine4`
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

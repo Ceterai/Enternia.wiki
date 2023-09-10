@@ -3,7 +3,7 @@ Welcome to our little reserve! Here you can find some rare species of trees and 
 
 These gardens are [[ alta|Alta ]] nature preservation parks, nice areas created for relaxation and to be a safe place for rare specimens of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] flora and fauna. For this reason, rare flowers called [[ versalias|versalias ]] can be found much more frequently here than in any other place on alterash planets.  
 Other than that, this biome mostly consists of imported fruitless ayakas prime and rare benches and street lamps.  
-The underground area is mostly filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ ayaka roots|Ayaka-Roots ]] and stardust crystals.
+The underground area is mostly filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]] and stardust crystals.
 
 These preservation parks vere created by the initiative of [[ Iora Gyera Ordis|Iora-Gyera-Ordis ]] to transfer prime nature specimens from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets elsewhere with suitable yet safe conditions for their existance.  
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  

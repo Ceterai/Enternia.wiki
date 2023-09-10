@@ -1,131 +1,88 @@
-![banner](https://user-images.githubusercontent.com/61030725/172638499-8eb6a038-9677-4b86-abe0-c3b692e5d40a.png)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) **Warped Forest** is a [[ minibiome|biomes ]].  
+This land is covered in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] growth. Numerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ nivera|Nivera ]] plants can be found here, as well as luminous bushes full of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [glow fibre](https://starbounder.org/Glow_Fibre). Be careful though - this area is full of poison and wicked monsters!  
+Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
+Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb/Granite_Rock.png" width="12" height="12"/> [Granite Rock](https://starbounder.org/Granite_Rock), <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian)  
 
-**Yaara Grove** is a mini [[ biome|Biomes ]].  
-A cavey land that has once been overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara ]].
-Somewhere in the depths of these jungles you'll be able to find majestic giant flowers - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Hearts|Yaara#Yaara-Heart ]]. In fact, the entire grove is just a one big yaara plant that has been streching and growing, spreading its roots everywhere. Those giant flowers are the places of concentration of its energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]].
+### Surface
 
+#### [[ Objects ]]
 
-### Resources
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Tiny Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Double Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Bright Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Dark Bioshroom](https://starbounder.org/Mushroom)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Young Thorns|Nivera-Young-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Rose Thorns|Nivera-Rose-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Coral Thorns|Nivera-Coral-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Twisted Thorns|Nivera-Twisted-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Wild Warped Hive Seed|Wild-Warped-Hive-Seed ]]
 
-<table> <tbody valign="top">
-<tr valign="middle"><th>
+#### Treasure
 
-[Blocks](https://starbounder.org/Blocks)
-</th> <th>
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
 
-[Ores](https://starbounder.org/Ore)
-</th> <th>
+#### [[ Plants ]]
 
-[Liquids](https://starbounder.org/Liquid)
-</th> <th>
+##### [[ Bushes|Plants#bushes ]]
 
-[[ Loot Tables ]]
-</th> </tr>
-<tr><td>
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="16" height="16"/> [Moonrock](https://starbounder.org/Moonrock)
+##### [[ Grasses|Plants#grasses ]]
 
-</td><td>
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shards](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/3/34/Titanium_Ore.png" width="8" height="8"/> [Titanium Ore](https://starbounder.org/Titanium_Ore)
+### Underground
 
-</td><td>
+#### [[ Objects ]]
 
-- <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Ionized Water](https://starbounder.org/Water)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Tiny Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Double Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Bright Bioshroom](https://starbounder.org/Mushroom)
+- <img src="https://starbounder.org/mediawiki/images/8/8c/Mushroom.png" width="16" height="16"/> [Dark Bioshroom](https://starbounder.org/Mushroom)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) [[ Nivera-Overgrown Geyser|Nivera-Overgrown-Geyser ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Young Thorns|Nivera-Young-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Rose Thorns|Nivera-Rose-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Coral Thorns|Nivera-Coral-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Twisted Thorns|Nivera-Twisted-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) [[ Warped Smoke Source|Warped-Smoke-Source ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Wild Warped Hive Seed|Wild-Warped-Hive-Seed ]]
+- `floodlights`
+- `industrialcanister`
+- `outpostcargocrate`
+- `outpostcargocrateshort`
+- `prisonfloodlight`
 
-</td><td>
+#### Treasure
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot|Loot#Yaara-Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
 
-</td></tr>
-<tr valign="middle"><th>
+#### [[ Plants ]]
 
-[[ Objects ]]
-</th> <th>
+##### [[ Bushes|Plants#bushes ]]
 
-[[ Natural Objects|Objects ]]
-</th> <th>
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
-[[ Items ]]
-</th> <th>
+##### [[ Grasses|Plants#grasses ]]
 
-[[ Plants ]]
-</th> </tr>
-<tr><td>
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod ]]
+##### [[ Stems|Plants#stems ]]
 
-</td><td>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[Yaara Bulb]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Prime Roots]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Unicorn Roots]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Thorny Roots]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[Yaara Snaky Roots]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[Yaara Heart]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_icon.png) [[Yaara Flower]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) [[Yaara Crystal Flower]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[Yaara Orb]]
-
-</td><td>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay ]]
-
-</td><td>
-
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/icon.png" width="16" height="16"/> [[ Yaara Node ]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Vines ]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png" width="16" height="16"/> [[ Yaara Bush ]]
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_yaara/2.png" width="16" height="16"/> [[ Yaara Dangling Thorns ]]
-
-</td></tr>
-</tbody> </table>
-
-### Wildlife
-
-All monsters spawned in this biome have **immunity to electric status effects**.  
-All randomly generated monsters have **jungle colors**.
-Not all creatures from the table below will be present in a single biome at a time.
-
-<table> <tbody valign="top">
-<tr valign="middle"><th>
-
-[[ Monsters ]]
-</th><th>
-
-[[ Critters ]]
-</th></tr>
-<tr><td>
-
-- <img src="https://starbounder.org/mediawiki/images/0/05/Narfin.gif" width="16" height="16"/> [Narfin](https://starbounder.org/Narfin)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Alta Scout Drone ]]
-
-</td><td>
-
-- <img src="https://starbounder.org/mediawiki/images/3/3d/Armadillo.gif" width="20" height="12"/> [Armadillo](https://starbounder.org/Critter)
-- <img src="https://starbounder.org/mediawiki/images/b/b7/Blood_Toad.gif" width="16" height="16"/> [Blood Toad](https://starbounder.org/Critter)
-- <img src="https://starbounder.org/mediawiki/images/2/2e/Bouncer.gif" width="16" height="16"/> [Bouncer](https://starbounder.org/Critter)
-- <img src="https://starbounder.org/mediawiki/images/7/7b/Crab.gif" width="18" height="16"/> [Crab](https://starbounder.org/Critter)
-- <img src="https://starbounder.org/mediawiki/images/f/fa/Floran_Scab.gif" width="18" height="16"/> [Floran Scab](https://starbounder.org/Critter)
-- <img src="https://starbounder.org/mediawiki/images/5/5f/Phoenixfly.png" width="16" height="16"/> [Fireflies](https://starbounder.org/Bugs)
-- <img src="https://starbounder.org/mediawiki/images/5/5f/Phoenixfly.png" width="16" height="16"/> [Bioluminescent Fireflies](https://starbounder.org/Bugs)
-
-</td></tr>
-</tbody> </table>
-
-### Trivia
-
-- Although this biome appears on all Alterash planets as the landing biome, it cannot be found anywhere else on the planet.
-
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
 ### Technical Information
 
-Planet types: [[ Alterash ]]  
-Biome ID: `ct_alterash_garden`  
-Region IDs: `ct_alterash_garden`
+In-game ID: `ct_alterash_warped`  
+File path (GitHub link): [/biomes/alterash/antorash/ct_alterash_warped.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/antorash/ct_alterash_warped.biome)  

@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) **Gheatsyn Shard** is a common [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A liquid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal shard that can be used as a throwable poisonous charge or as a crafting material.  
-It can also be used in cooking after proper preparation, according to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ calin cuisine book|Calin-Cuisine-Book ]].
+It can also be used in cooking after proper preparation, according to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]].
 
 
 ### Crafting
@@ -41,7 +41,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Imperial Generator ★|Elite-Imperial-Generator-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png) [[ EDS Android Defensystem ★|EDS-Android-Defensystem-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Adnroid Head ★|EDS-Adnroid-Head-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]]

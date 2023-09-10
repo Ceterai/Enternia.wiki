@@ -4,7 +4,7 @@ A techno wand able to manipulate orbs of pure magma. Some think wands are obsole
 
 ### Primary Ability
 
-**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorbs|Magmorb ]].
+**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorb|Magmorb ]].
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorb|Magmorb ]];
 Hold - create a Magma Shield.
 
@@ -12,7 +12,7 @@ Hold - create a Magma Shield.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_tsentarish.png) Tsentarish ★ WIP x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_tsentarish.png) Tsentarish ★ WIP x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
     - <img src="https://starbounder.org/mediawiki/images/b/b1/Scorched_Core.png" width="12" height="11"/> [Scorched Core](https://starbounder.org/Scorched_Core) x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*

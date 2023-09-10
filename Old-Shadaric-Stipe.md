@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) **Old Shadaric Stipe** is a [[ stem|plants ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) [[ Shady Aric Stipe|Shady-Aric-Stipe ]] reeks with holes and age patterns. Some very old ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] growth.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) [[ Shady Aric Stipe|Shady-Aric-Stipe ]] reeks with holes and age patterns. Some very old ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] growth.  
 Health: 25  
 Shape: `mushroompatch`  
 Middle min size: 2  

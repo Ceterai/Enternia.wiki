@@ -8,7 +8,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) **Protea's Vectors ★** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *525* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 
-These protective leggings with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals once belonged to Protea. They're yours now. Enjoy!  
+These protective leggings with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] crystals once belonged to Protea. They're yours now. Enjoy!  
 
 ### Crafting
 

@@ -17,23 +17,35 @@ Contains following information:
   
   
   
+  
  A MOD GUIDE  
+  
 Here's a list of stuff you could try to achieve!  
+  
 [ ] Craft the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]! Need to start with something, and this neat little table will give you a way around it! [[ Can be found in tier 1 Inventor's Table.|Can-be-found-in-tier-1-Inventor's-Table. ]]  
+  
 [ ] [[ Max it out!|Max-it-out! ]] Welp, not so easy now, huh. Might want to explore? [[ Datamasses can be found in random chests or in Alta Datacenter.|Datamasses-can-be-found-in-random-chests-or-in-Alta-Datacenter. ]]
 
 EXPLORE: ALTERASH (T3-4)  
+  
 [ ] Reach and explore an [[ alterash planet|alterash-planet ]]! This is where the mod progression starts! [[ Can be found near Temperate Stars.|Can-be-found-near-Temperate-Stars. ]]  
+  
 [ ] Dig deep and explore ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]]! An underworld deep in alterash caves, with secret labs and bunkers! [[ Or... Should you try and reach the asteroids?..|Or...-Should-you-try-and-reach-the-asteroids?.. ]]
 
 EXPLORE: ALTERASH PRIME (T4-5)  
+  
 [ ] Reach and explore an [[ alterash prime planet|alterash-prime-planet ]]! Is it me, or is it getting cold in here?.. [[ Can be found near Frozen Stars.|Can-be-found-near-Frozen-Stars. ]]  
+  
 [ ] Explore the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]]. SO MANY CRYSTALS!! AND COLORS!!! [[ Be careful not to fall too deep though...|Be-careful-not-to-fall-too-deep-though... ]]  
+  
 [ ] Reach the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]]. Tier 5 materials, lots of treasure... Wait, what's this? [[ Some things are yet to be understood.|Some-things-are-yet-to-be-understood. ]]
 
 CRAFT YOURSELF T6 ARMOR!  
+  
 [ ] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] fills Elite Set with protective energy! [[ Can be found in Yaara Groves on alterash planets.|Can-be-found-in-Yaara-Groves-on-alterash-planets. ]]  
-[ ] Those Alternia Set parts require some potent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shards|Alternia-Shard ]]! [[ Can be found in Hevika Caves on alterash prime planets.|Can-be-found-in-Hevika-Caves-on-alterash-prime-planets. ]]  
+  
+[ ] Those Alternia Set parts require some potent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]]! [[ Can be found in Hevika Caves on alterash prime planets.|Can-be-found-in-Hevika-Caves-on-alterash-prime-planets. ]]  
+  
 [ ] Let all that ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] send you to sleep, Dreamer! [[ Can be found on asteroids of alterash prime planets.|Can-be-found-on-asteroids-of-alterash-prime-planets. ]]
 
 ### Crafting

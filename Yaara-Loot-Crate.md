@@ -6,7 +6,7 @@ Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) Yaara Loot Crate x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) Yaara Loot Crate x*1*):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*4*
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
@@ -27,9 +27,9 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]] x*1* (weight: 0.006)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]] x*1* (weight: 0.006)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]] x*1* (weight: 0.004)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/icon.png) [[ Yaara Node|Yaara-Node ]] x*1* (weight: 0.004)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/icon.png) [[ Crystal Yaara Node|Crystal-Yaara-Node ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/icon.png) [[ Eyed Yaara Node|Eyed-Yaara-Node ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ Yaara Node|Yaara-Node ]] x*1* (weight: 0.004)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/saplingicon.png) [[ Crystal Yaara Node|Crystal-Yaara-Node ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ Eyed Yaara Node|Eyed-Yaara-Node ]] x*1* (weight: 0.002)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) [[ Yaara Bed|Yaara-Bed ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_cabinet/icon.png) [[ Yaara Cabinet|Yaara-Cabinet ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) [[ Yaara Couch|Yaara-Couch ]] x*1* (weight: 0.04)

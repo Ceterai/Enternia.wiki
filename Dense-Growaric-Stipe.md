@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_growth/saplingicon.png) **Dense Growaric Stipe** is a [[ stem|plants ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_growth/saplingicon.png) [[ Overgrown Aric Stipe|Overgrown-Aric-Stipe ]] is very dense. Whatever that means for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] shrooms.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_growth/saplingicon.png) [[ Overgrown Aric Stipe|Overgrown-Aric-Stipe ]] is very dense. Whatever that means for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] shrooms.  
 Health: 35  
 Shape: `mushroompatch`  
 Middle min size: 8  

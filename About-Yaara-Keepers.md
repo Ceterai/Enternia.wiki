@@ -1,17 +1,21 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) **About Yaara Keepers** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An encoded ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that smells like plants.  
+An encoded ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] that smells like plants.  
 Seems like this datamass was written by an unknown elin gardener, or an elin scout, since the visual patterns match Elin's signature visual style.
 
 
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]] megaplants grow to sizes so big, they tend to develop their own small ecosystem with its own flora and fauna.  
+  
 This way, some yaara groves tend to get inhabitated by what altas call Yaara Keepers - primitive and aggressive humanoid plant creatures making the grove their home and protecting it from threats.  
+  
 The two biggest threats here being [[ altas|Alta ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]].
 
-Yaara keepers consider altas a threat because altas try to utilize and "invade" ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]], sometimes saturating them with "blue fire" - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]].  
-Obviously, yaara keepers are also hostile towards warped, since warped expansion is a serious threat to yaara existance. This is why one of the main points of negotiation between altas and yaara keepers is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ warped containment|Warped-Containment ]].
+Yaara keepers consider altas a threat because altas try to utilize and "invade" ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]], sometimes saturating them with "blue fire" - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]].  
+  
+Obviously, yaara keepers are also hostile towards warped, since warped expansion is a serious threat to yaara existance.  
+This is why one of the main points of negotiation between altas and yaara keepers is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]].
 
 ### Crafting
 

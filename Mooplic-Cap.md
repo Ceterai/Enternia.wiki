@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) **Mooplic Cap** is a [[ foliage|plants ]].  
-Those small white spots on these simple-looking ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps are poisonous regiments that cover the spores hidden underneath them.  
+Those small white spots on these simple-looking ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] caps are poisonous regiments that cover the spores hidden underneath them.  
 Shape: `mushroompatch`  
 
 ### Loot

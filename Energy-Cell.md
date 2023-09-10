@@ -1,8 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) **Energy Cell** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This medium-capacity energy cell was developed by [[ Tserera|Tserera ]] scientists and is designed to power various [[ alta|Alta ]] devices.  
-It's the main source of energy for most casual small to medium sized technology, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ alta laptops|Alta-Laptop ]], [[ alta visors|alta-visors ]] and even different [[ alta robotics|alta#robotics ]].  
-For more powerful, energy-expensive or otherwise big tech, altas use more advanced energy sources, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ phosicores|Phosicore ]], energy spheres or even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ alta pyramids|Alta-Pyramid ]].
+It's the main source of energy for most casual small to medium sized technology, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ Alta Laptop|Alta-Laptop ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ Omniblue Visor|Omniblue-Visor ]] and even different [[ alta robotics|alta#robotics ]].  
+For more powerful, energy-expensive or otherwise big tech, altas use more advanced energy sources, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]], energy spheres or even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta Pyramid|Alta-Pyramid ]].
 
 
 ### Crafting
@@ -49,7 +49,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Unknown Device|Unknown-Device ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Door|Alta-Ship-Door ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Gateway|Alta-Ship-Gateway ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch|Alta-Ship-Hatch ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) [[ Alta Ship Light|Alta-Ship-Light ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) [[ Alta Ship Monitor|Alta-Ship-Monitor ]]
@@ -72,7 +72,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) [[ Calin Gateway|Calin-Gateway ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) [[ Calin Hatch|Calin-Hatch ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) [[ Calin Terminal|Calin-Terminal ]]
-  - <img src="https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png" width="6" height="9"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png" width="8" height="12"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container|EDS-Container ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers|EDS-Containers ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) [[ EDS Lamppost|EDS-Lamppost ]]

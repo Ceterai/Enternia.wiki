@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) **Alternia Shard** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal shard full of pure ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] energy. ...Somehow it feels important.  
-These shards are overflowing with energy. A too high concentration of these can even lead to environments with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ overcharged air|Overcharged-Air ]], with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] being the most prominent example, as well as the entirety of [[ esetera depths|esetera-depths ]] and [[ esetera caves|esetera-caves ]].
+These shards are overflowing with energy. A too high concentration of these can even lead to environments with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]], with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] being the most prominent example, as well as the entirety of [[ esetera depths|Alterash-Prime#esetera-depths ]] and [[ esetera caves|Alterash-Prime#esetera-caves ]].
 
 
 ### Crafting
@@ -35,11 +35,11 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) [[ Calin Table|Calin-Table ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) [[ Calin Club Decks|Calin-Club-Decks ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/icon.png) [[ Calin Shelf|Calin-Shelf ]]
-  - `crystalbed`
-  - `crystalchair`
-  - `crystalchest`
-  - <img src="https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png" width="6" height="9"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
-  - `crystaltable`
+  - <img src="https://starbounder.org/mediawiki/images/a/a6/Crystal_Bed.png" width="18" height="9"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/1/10/Crystal_Chair.png" width="6" height="9"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png" width="12" height="10.5"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png" width="8" height="12"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
+  - <img src="https://starbounder.org/mediawiki/images/4/48/CrystalTable.png" width="15" height="6"/> [Crystal Lamp](https://starbounder.org/Crystal_Lamp)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) [[ Hevika Bed|Hevika-Bed ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) [[ Hevika Chair|Hevika-Chair ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) [[ Hevika Chest|Hevika-Chest ]]

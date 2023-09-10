@@ -17,7 +17,7 @@ This style is often used in certain alta labs.
 
 #### [[ Energy|World#energy ]]
 
-Altas use gheatsyn as liquid energy accumulators for various small devices
+Altas use gheatsyn as liquid energy accumulators for various small devices, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_minifridge/icon.png) [[ minifridges|Gheatsyn Minifridge ]].
 
 ### Ghearun
 
@@ -31,7 +31,7 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 #### Guardians
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
 
 ## Related Resources
 
@@ -42,7 +42,7 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 ### [[ Monsters ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]]
 
 ### [[ Objects ]]
 
@@ -86,10 +86,10 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 #### Armor
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_helmet/icon.png) [[Ghearun M1 Helm]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_chest/icon.png) [[Ghearun M1 Chest]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_legwear/icon.png) [[Ghearun M1 Greaves]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun_back/icon.png) [[Ghearun M1 Forcefield]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) [[Ghearun M1 Helm]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/chest/icon.png) [[Ghearun M1 Chest]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/legwear/icon.png) [[Ghearun M1 Greaves]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png) [[Ghearun M1 Forcefield]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 

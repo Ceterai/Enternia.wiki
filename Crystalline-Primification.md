@@ -1,10 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) **Crystalline Primification** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A compact [[ ebook|ebook ]] that contains several pages describing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ crystalline prime|Crystalline Prime ]] and the "prime" phenomenon as a whole.  
+A compact [[ ebook|ebook ]] that contains several pages describing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime|Crystalline-Prime ]] and the "prime" phenomenon as a whole.  
 
 Contains following information:
 
 Primification is the process of amplifying the energy or power within an entity by releasing its capabilities.  
+  
   
   
   
@@ -14,9 +15,11 @@ Altas call certain things "Prime" whenever they enter their true or enhanced for
   
   
   
-Thus, [[ Cristalline Prime|Cristalline-Prime ]] is an energy-enhanced <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline) environment, full of charged crystalline bushes.
+  
+Thus, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime|Crystalline-Prime ]] is an energy-enhanced <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline) environment, full of charged crystalline bushes.
 
 This phenomenon can occur naturally on terraformed moonlike planets, or on similar Io structs like alterash prime planets.  
+  
   
   
   

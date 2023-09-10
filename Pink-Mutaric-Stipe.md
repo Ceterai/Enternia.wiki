@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) **Pink Mutaric Stipe** is a [[ stem|plants ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) [[ Mutant Aric Stipe|Mutant-Aric-Stipe ]] has developed small pink glowing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] shrooms all over its body.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) [[ Mutant Aric Stipe|Mutant-Aric-Stipe ]] has developed small pink glowing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] shrooms all over its body.  
 Health: 25  
 Shape: `mushroompatch`  
 Middle min size: 6  

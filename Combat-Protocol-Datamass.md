@@ -5,7 +5,9 @@ A list of short descriptions of some kind of regulations. Parts of data are corr
 Contains following information:
 
 COMBAT PROTOCOL DOCUMENTATION  
+  
 The goal of this document is to describe present combat protocols as well as weaponized conflict and special operations related guidelines.  
+  
 Note, that starting with discovery of stardust energy capabilities and the Enternia phenomenon, all Enternia-related technology should be marked Enter-technology.
 
 ### Crafting

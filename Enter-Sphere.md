@@ -59,7 +59,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_ion_reaper.png) [[ Ion Reaper ★|Ion-Reaper-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_dreamer_augment.png) [[ Dreamer's Augment ★★|Dreamer's-Augment-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★|Enternia-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Anroid Head ★|Dreamer-Anroid-Head-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) [[ Ionic Drone ★★|Ionic-Drone-★★ ]]
 
 ### Loot

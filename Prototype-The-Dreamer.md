@@ -5,7 +5,9 @@ A description of some advanced technology. Most of the data seems to be corrupte
 Contains following information:
 
 H i, 3h th i s y0Our gift. Sleep well, dreamer.  
+  
 !-20-ae-/I_+-11-8o-AM THE=LORD OF THE FALLEN. thE EdGe OF TOmMORoW IS COMMING.  
+  
 - the rest of the data is seemingly corrupted -
 
 ### Crafting
@@ -23,7 +25,7 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_dreamer_augment.png) [[ Dreamer's Augment ★★|Dreamer's-Augment-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★|Enternia-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Anroid Head ★|Dreamer-Anroid-Head-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]]
 
 ### Loot
 

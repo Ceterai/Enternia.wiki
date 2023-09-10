@@ -7,7 +7,7 @@ In the most extreme cases this kind of energy can break the boundaries of usual 
 ### [Damage](https://starbounder.org/Damage)
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) **Ionic** is the main damage type produced by enternia. It's a subtype of <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) damage and is affected by <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Resistance](https://starbounder.org/Electric_Resistance), but unlike its base type, it doesn't apply <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
-Instead, it applies different [[ ionic effects|Status Effects#Ionic-Effects ]], like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock/ct_ionic_shock.png) [[ Ionic Shock ]].
+Instead, it applies different [[ ionic effects|Status Effects#Ionic-Effects ]], like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock ]].
 
 Plasma projectiles often have **high speed** and can **ricoshet** off of surfaces.
 
@@ -18,8 +18,8 @@ Additionally, negative aspects of most ionic effects can be reduced or blocked w
 Can be accquired via the use of items, for example:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★ ]]
 
 ### Visual Style
 
@@ -27,7 +27,7 @@ The color of enternia is called **ionic**. There are special ![ ](https://raw.gi
 
 #### Meaning
 
-Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dreams, fantazy and ambitions. This is why [[ altas|Alta ]] who saturate themselves in that energy are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_enternia_set.png) [[ dreamers|Tech-Docs-Dreamer-Set ]].
+Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dreams, fantazy and ambitions. This is why [[ altas|Alta ]] who saturate themselves in that energy are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ dreamers|Tech-Docs-Dreamer-Set ]].
 
 ## Related Resources
 
@@ -45,7 +45,7 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 
 #### Clothing
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
 
 #### [[ Weapons ]]
 
@@ -59,8 +59,8 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 #### [[ Throwable Items ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_ion_nade.png) [[ Ion Nade ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_hevika_javelin.png) [[ Ion Javelin ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ★ ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 
@@ -69,4 +69,4 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 
 #### [[ Enhancement Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★ ]]

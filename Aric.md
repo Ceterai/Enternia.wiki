@@ -1,5 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) **Aric** is a [[ minibiome|biomes ]].  
 A very toxic place full of glowing mushrooms. That is all. Watch out for spores.  
+Check out this codex to know more: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ Aric Sporelings|Aric-Sporelings ]]
+
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 Secondary block options: `waste`, <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 

@@ -5,7 +5,7 @@ A mechanical minitank that can stick to surfaces.
 
 ### Primary Ability
 
-**Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.
+**Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsing|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.
 
 ### Passive Ability
 
@@ -34,9 +34,9 @@ Contains following **default** loot:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Anroid Head ★|Elite-Anroid-Head-★ ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]] x*1* (weight: 0.002)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Anroid Head ★|Dreamer-Anroid-Head-★ ]] x*1* (weight: 0.002)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]] x*1* (weight: 0.002)
 
 Contains following **bow** loot:
 

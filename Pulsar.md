@@ -4,7 +4,7 @@ An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impuls
 
 ### Primary Ability
 
-**Pulsar Charge**: Creates semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charges|Impulse-Charge ]] using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy.
+**Pulsar Charge**: Creates semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charge|Impulse-Charge ]] using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy.
 
 ### Alt Ability
 

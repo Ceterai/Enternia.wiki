@@ -1,10 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) **CEN-7 Reapplication Request** is a legendary [[ codex item|codexes#codex-items ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains some sort of appeal.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] contains some sort of appeal.  
 
 Contains following information:
 
 ...To put it simply - it seems like ET14 just doesn't hold enough energy under CEN-7.  
+  
 As if even the power of Enternia is not enough to make this work!  
+  
 Maybe if we could pass it under CEN-6, or even... no protocol? - C.M.
 
 ### Loot

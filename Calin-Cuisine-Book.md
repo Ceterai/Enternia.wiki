@@ -7,11 +7,14 @@ An ebook containing various crystal-based [[ alta|Alta ]] recipes and their hist
 Contains following information:
 
 [[ Calin cuisine|Alta#calin ]], as the name suggests, is based on edible <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) and [[ crystallic|World#crystallic ]] ingredients.  
-Most common produce like [[ carels|carels ]] figure in almost every calin dish out there.  
+  
+Most common produce like <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Carel](Altas-&-Crystals) figure in almost every calin dish out there.  
+  
 But due to the sheer variety of crystals in [[ Io|Io ]], some dishes can use very rare finds in their recipes.
 
-As an example, [[ Jinighat|Jinighat ]] is an advanced alta dish that uses very rare crystals in its recipe, called [[ cojils|cojils ]].  
-[[ Cojil|Cojil ]] is a soury-hot crystal that can be found in volcanic underwater environments.
+As an example, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Jinighat|Calin-Cuisine-Book ]] is an advanced alta dish that uses very rare crystals in its recipe, called <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Cojil](Calin-Cuisine-Book).  
+  
+<img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Cojil](Calin-Cuisine-Book) is a soury-hot crystal that can be found in volcanic underwater environments.
 
 ### Crafting
 

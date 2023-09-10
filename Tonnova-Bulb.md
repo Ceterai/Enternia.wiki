@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) **Tonnova Bulb** is a [[ foliage|plants ]].  
-A more structured variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ tonnova blob|Tonnova-Blob ]]. Can be found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ wide tonnovas|Wide-Tonnova ]].  
+A more structured variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]. Can be found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]].  
 Shape: `desert`  
 
 ### Loot

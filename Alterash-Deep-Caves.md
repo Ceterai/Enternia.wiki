@@ -2,6 +2,7 @@
 Mostly hollow caves full of <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [moonrock](https://starbounder.org/Moonrock) and sparse <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal).
 
 *"So, do you suppose that now you descended deep enough to get your minerals? I don't want to upset anyone, but I hasten to inform you that... Oh, forget it, go get these damn minerals already!!"* - Lenn  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock), <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 
@@ -24,7 +25,6 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

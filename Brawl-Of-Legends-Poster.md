@@ -5,11 +5,14 @@ The bottom line says "![ ](https://raw.githubusercontent.com/Ceterai/Enternia/ma
 
 Contains following information:
 
-Are you brave enough to face the best Faradea Legends around? Come to this season's Brawl of Legends - Intrepid Stars!  
+Are you brave enough to face the best Faradea Legends around?  
+Come to this season's Brawl of Legends - Intrepid Stars!  
+  
 In this season, [[ alta|Alta ]] mercs from all around can compete in a series of battles against each other to determine a new [[ Faradea Legend|Faradea#legends ]].  
+  
 Engage in *regulated combat with other [[ altas|Alta ]] and opponents of crowd's choice and prove that you are the true Legend!
 
-This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ F.D. Scavenger|FD-Scavenger-★ ]]!
+This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]]!
 
 ### Crafting
 

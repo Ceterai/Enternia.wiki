@@ -13,7 +13,7 @@ Pure bion is not as luminescent, but is very bendable and adaptable.
 
 Popular bion compounds, or **bionics**, and variations include materials like **bionium**, **dianid** or **bionix**.
 
-Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bionid.png) [[ Bionics ]]
+Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics ]]
 
 #### Bulbonid
 
@@ -61,7 +61,7 @@ Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia
 
 #### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bionid.png) [[ Bionics ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics ]]
 
 #### [[ Loot Items ]]
 

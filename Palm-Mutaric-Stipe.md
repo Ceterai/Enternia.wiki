@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) **Palm Mutaric Stipe** is a [[ stem|plants ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) [[ Mutant Aric Stipe|Mutant-Aric-Stipe ]] has developed sloped ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] base that makes it look slightly like a palm.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) [[ Mutant Aric Stipe|Mutant-Aric-Stipe ]] has developed sloped ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] base that makes it look slightly like a palm.  
 Health: 15  
 Shape: `mushroompatch`  
 Middle min size: 3  

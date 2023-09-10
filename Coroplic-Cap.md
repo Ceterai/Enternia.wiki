@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) **Coroplic Cap** is a [[ foliage|plants ]].  
-These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps store their spores in big appendages ringht under the cap curve to protect them until they're ready to spread.  
+These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] caps store their spores in big appendages ringht under the cap curve to protect them until they're ready to spread.  
 Shape: `mushroompatch`  
 
 ### Loot

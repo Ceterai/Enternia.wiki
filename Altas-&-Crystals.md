@@ -6,14 +6,29 @@ This classification also explains the terms and alternative names of certain cry
 
 Contains following information:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] [[ planets|Planets ]] and cosmic bodies, or [[ Io Structs|Io-Structs ]], thrive with a variety of crystals and semi-crystal matters. Even the integral part of [[ Io|Io ]] - stardust itself - can be found here in form of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ stardust crystals|Stardust-Crystal ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] [[ planets|Planets ]] and cosmic bodies, or [[ Io Structs|Io-Structs ]], thrive with a variety of crystals and semi-crystal matters. Even the integral part of [[ Io|Io ]] - stardust itself - can be found here in form of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Stardust Crystal|Stardust-Crystal ]].  
+  
 This [[ Crystal Rapture|Crystal-Rapture ]] can be explained by the <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) nature of Io Structs, since these [[ crystallic environments|World#crystallic ]] tend to interact with electricity in different ways.  
- Currently, alta researchers have discovered a pretty long list of species and subspecies of crystals.
+  
+Currently, alta researchers have discovered a pretty long list of species and subspecies of crystals.
 
 The list below contains the main superspecies discovered so far:  
-- [[ Cal|Calin ]] (Crystals, Common) - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ Calin|Calin ]] (Crystal Caves or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]]) - [[ Calline Prime|Crystalline Prime ]] (Crystalline, Prime) - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn|Gheatsyn ]] (Liquid Crystals) - <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Calotorn](https://starbounder.org/Geode) (General <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Geodes](https://starbounder.org/Geode)) - [[ Soneva|Soneva ]] ([[ Ice Crystals|Ice-Crystals ]]) - [[ Statsyn|Stardust Crystal ]] (![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Stardust Crystals|Stardust-Crystal ]]) - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] (Poison Crystals) - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Hevika|Hevika ]] (Overcharged Crystals) - [[ Mical|Mical ]] (Pink Crystals) - [[ Carel|Carel ]] (<img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plants](https://starbounder.org/Crystal_Plant))
+  
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Cal](Calin) (Crystals, Common)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ Calin|Calin ]] (Crystal Caves or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]])  
+- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Calline Prime](Crystalline-Prime) (Crystalline, Prime)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn|Gheatsyn ]] (Liquid Crystals)  
+- <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Calotorn](https://starbounder.org/Geode) (General <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" width="12" height="11"/> [Geodes](https://starbounder.org/Geode))  
+- <img src="https://starbounder.org/mediawiki/images/c/ca/Ice_Crystal.png" width="10" height="16"/> [Soneva](Altas-&-Crystals) (<img src="https://starbounder.org/mediawiki/images/c/ca/Ice_Crystal.png" width="10" height="16"/> [Ice Crystals](https://starbounder.org/Ice_Crystal))  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Statsyn|Stardust Crystal ]] (![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Stardust Crystal|Stardust-Crystal ]])  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] (Poison Crystals)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Hevika|Hevika ]] (Overcharged Crystals)  
+- [[ Mical|Mical ]] (Pink Crystals)  
+- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Carel](Altas-&-Crystals) (<img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plants](https://starbounder.org/Crystal_Plant))
 
-Altas use these in a variety of ways - from energy managing and building to decorating and even cooking. Even regular cal is used as glass, energy containers, light sources and more.  
+Altas use these in a variety of ways - from energy managing and building to decorating and even cooking.  
+Even regular cal is used as glass, energy containers, light sources and more.  
+  
 Read more on individual crystal species to learn more about them and how they are used by altas.
 
 ### Crafting

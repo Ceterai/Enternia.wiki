@@ -7,6 +7,7 @@ This [[ ebook|ebook ]] describes different yava recipes and the culture around t
 Contains following information:
 
 [[ Yava cuisine|Alta#yava ]] is not as common among altas, used to crystals and pulps, compared to other cuisines.  
+  
 As the name suggests, this is a herb-based cuisine filled with various vitamins and natural textures.
 
 ### Crafting

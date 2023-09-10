@@ -1,13 +1,16 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) **Elin's Invite** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] containing some sort of invitation.  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] containing some sort of invitation.  
 
 Contains following information:
 
-Hi! Welcome to your life, dear [[ alta|Alta ]]. It's a shame I can't meet you directly, my little, but don't worry - all energy inside my gardens contains my presence, it runs through every fibre you see around you.  
+Hi! Welcome to your life, dear [[ alta|Alta ]].  
+It's a shame I can't meet you directly, my little, but don't worry - all energy inside my gardens contains my presence, it runs through every fibre you see around you.  
+  
 Soon you'll find your way to a happy little corfal, where my caretakers will nurture you until you're ready to venture outside and face the world in all its beauty and wonder!
 
 I'm very excited for you, my little, and I hope you're excited too.  
+  
 With love, [[ Elin|Elin ]]. ❤
 
 ### Crafting

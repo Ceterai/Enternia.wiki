@@ -8,18 +8,30 @@ It's worth noting, that altas themselves are classified as **bionical** creature
 
 Contains following information:
 
-Bionics, or [[ bion|bion ]]-based materials, including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], are a family of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]-related variations used mainly by [[ altas|Alta ]] as armor plating and protective clothing.  
-Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid ore|Bionid-Ore ]]. Refining it into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ pure bion|Bionics ]] and further reinforcing it into a compound makes it a perfect armoring resource.
+Bionics, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bion|Bionics ]]-based materials, including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]], are a family of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]-related variations used mainly by [[ altas|Alta ]] as armor plating and protective clothing.  
+  
+Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]]. Refining it into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ pure bion|Bionics ]] and further reinforcing it into a compound makes it a perfect armoring resource.
 
 Different bion compounds behave differently as well. Listed below are popular formulas and their distincting features.  
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Pure Bion|Bionics ]] - while not as luminescent as the bionid ore it comes from, it is very bendable and adaptable with no shape memory. Often used for protective clothing, like in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]] of alta equipment. Considered a light tier armor.
+  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Pure Bion|Bionics ]] - while not as luminescent as the bionid ore it comes from, it is very bendable and adaptable with no shape memory.  
+Often used for protective clothing, like in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]] of alta equipment.  
+Considered a light tier armor.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionium|Bionics ]] - similar to pure bion in its bending capabilities, it retains strong shape memory to an extent controlled by electricity. Often used for robotics armor plating, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drones|Watcher-Drone ]] or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droids|Spider-Droid ]]. Considered a medium tier armor.  
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionix|Bionics ]] - a sturdy, less bendable variant, that makes it up in hardness and slight shape memory capabilities. Often used for in-place objects, like alta lab decorations, and combat tools, for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]]. Considered a heavy tier armor.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionium|Bion Compound ]] - similar to pure bion in its bending capabilities, it retains strong shape memory to an extent controlled by electricity.  
+Often used for robotics armor plating, like on [[ Watcher Drone|Watcher-Drone ]] or [[ Spider Droid|Spider-Droid ]]. Considered a medium tier armor.  
+  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionix|Bion Compound ]] - a sturdy, less bendable variant, that makes it up in hardness and slight shape memory capabilities.  
+Often used for in-place objects, like alta lab decorations, and combat tools, for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]].  
+Considered a heavy tier armor.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Dianid|Bionics ]] - a light-colored armor variant that utilizes diamonds as a secret ingridient. This is the hardest bendable compound yet, but is also quite expensive to make. Considered a medium tier armor.  
-Other useful compounds include: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bion-2A1|Bionics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bion-4|Bionics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Calonid|Bionics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Ionic Bion|Bionics ]].  
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bionid.png) [[ Biocaloid|Bionics ]], though not a compound, is another bionic worth mentioning, since this is a type of bionic commonly found in alta bodies.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Dianid|Bion Compound ]] - a light-colored armor variant that utilizes diamonds as a secret ingridient. This is the hardest bendable compound yet, but is also quite expensive to make.  
+Considered a medium tier armor.  
+  
+Other useful compounds include:  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bion-2A1|Bion Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bion-4|Bion Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Calonid|Bion Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Ionic Bion|Bion Compound ]].  
+  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook//bionid.png) [[ Biocaloid|Bionics ]], though not a compound, is another bionic worth mentioning, since this is a type of bionic commonly found in alta bodies.
 
 ### Crafting
 

@@ -41,7 +41,7 @@ def build_list_link(name: str, icon: str = None) -> str:
     return list_item(build_item(name, icon))
 
 def mini(s: str) -> str:
-    return safe(s).replace('★', '').replace('❤', '').lower().replace('\'', '').replace(' ', '').replace('-', '').replace('.', '').replace('_', '')
+    return safe(s).replace('★', '').replace('❤', '').lower().replace('\'', '').replace(' ', '').replace('-', '').replace('.', '').replace('_', '').replace('"', '')
 
 def compare(s1: str, s2: str) -> str:
     return mini(s1) == mini(s2)
@@ -59,14 +59,14 @@ def camel_to_name(s: str) -> str:
 def clean(s: str, l: str = '', r: str = '') -> str:
     return safe(re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', l + r'\2' + r, s))
 
-def enrich(s: str, obj_lib: list) -> str:
+def enrich(s: str, link_lib: dict) -> str:
     segments = re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'^!sep;\2^!end;^!sep;', s).split('^!sep;')
     for i in range(len(segments)):
         if '^!end;' in segments[i]:
-            segments[i] = replace(segments[i][:-6], obj_lib)
+            segments[i] = replace(segments[i][:-6], link_lib)
     return star(''.join(segments))
 
-def replace(s: str, obj_lib: list, uid=False) -> str:
+def replace(s: str, link_lib: dict, uid=False) -> str:
     l = lambda s1, s2: s1.title() if uid else s2
     old_s = s
     if s == old_s:
@@ -90,9 +90,9 @@ def replace(s: str, obj_lib: list, uid=False) -> str:
                 s = item(l(r, s), db.ALIASES[r], icon(db.ICONS.get(r)))
                 break
     if s == old_s:
-        for obj in obj_lib:
-            if (full_compare(obj.name, old_s) and not uid) or (compare(obj.uid, old_s) and uid):
-                s = item((obj.name if uid else s), obj.name_wiki, obj.icon)
+        for obj in link_lib:
+            if (full_compare(obj, old_s) and not uid) or (compare(obj, old_s) and uid):
+                s = link_lib[obj]
                 break
     if s == old_s:
         for r in db.WIKI_LINKS:

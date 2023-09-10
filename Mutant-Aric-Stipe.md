@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) **Mutant Aric Stipe** is a [[ stem|plants ]].  
-A highly mutated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] stipe type. Due to it's cell structure, it's highly susceptible to different mutations.  
+A highly mutated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] stipe type. Due to it's cell structure, it's highly susceptible to different mutations.  
 Health: 25  
 Shape: `mushroompatch`  
 Middle min size: 5  

@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) **Shady Aric Stipe** is a [[ stem|plants ]].  
-This thick ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] stipe looks like it's been here for ages.  
+This thick ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] stipe looks like it's been here for ages.  
 Health: 30  
 Shape: `mushroompatch`  
 

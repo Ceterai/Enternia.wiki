@@ -14,10 +14,10 @@ class WikiObject:
     def __init__(self, file_path: str, obj: dict = None):
         self.obj = obj if obj else load.get_obj(file_path)
         self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
-        self.wiki: dict = get_attr((self.obj, self.obj_extra,), ('wiki',), {})
+        self.wiki: dict[str] = dict(get_attr((self.obj, self.obj_extra,), ('wiki',), {}) or {})
 
         self.uid = get_uid((self.obj,)) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
-        self.cat = get_cat(file_path, self.obj.get('category'), self.obj)
+        self.cat = self.wiki.get('category') or get_cat(file_path, self.obj.get('category'), self.obj)
         self.rarity = get_attr((self.obj, self.obj.get('itemConfig', {}),), ('rarity',))
         self.level = self.obj.get('level')
         self.price = get_price((self.obj, self.obj.get('itemConfig', {}),), self.level or 1)
@@ -49,6 +49,16 @@ class WikiObject:
         for variant in self.obj.get('variants', []):
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant))
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
+        self.aliases = {self.name: self.link, **{obj.name: obj.link for obj in self.obj_upgrades}}
+        for a in (als := self.wiki.get('aliases', {})):
+            icon = als[a].get('icon')
+            anchor = (('#' + als[a].get('anchor')) if als[a].get('anchor') else '')
+            if icon == 'none':
+                self.aliases.update({a: md.item(a, self.name_wiki + anchor)})
+            if (size := als[a].get('icon_size')):
+                self.aliases.update({a: db.link(a, self.name_wiki + anchor, icon, size[0], size[1])})
+            else:
+                self.aliases.update({a: md.item(a, self.name_wiki + anchor, (md.icon(icon) if icon else self.icon))})
 
     def get_loot_uids(self):
         loot_uids: dict = (self.obj_extra.get('dropPools') or [{}])[0]
@@ -59,88 +69,92 @@ class WikiObject:
 
 
 
-    def get_body(self, loot_lib: resources.LootLib, obj_lib: list, recipe_lib: resources.RecipeLib, cat: str) -> str:
-        self.body = self.get_headline(cat, obj_lib)
+    def get_body(self, lib: resources.Library, cat: str) -> str:
+        self.body = self.get_headline(cat, lib)
+        if banner := self.wiki.get('banner'):
+            self.body = f'![ ]({banner})\n\n' + self.body
+        if parents := self.wiki.get('parents', []):
+            self.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + self.body
         # Racial descriptions
         if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), self.obj[key]) for key in self.obj if 'Description' in key] if k1 in db.RACES]:
             self.body = self.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), db.RACES[k1])}: {k2}' for k1, k2 in races) + '\n\n'
         # Object params
         if get_attr((self.obj,), ('smashable', 'smashOnBreak', 'breakDropOptions')) != None: self.body = self.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'slotCount')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'slotCount')
         # Shield params
         shield = [self.obj.get('baseShieldHealth', 0), self.obj.get('minActiveTime', 0.0), self.obj.get('cooldownTime', 0.0), self.obj.get('knockback', 0)]
         if shield[0]:
             self.body = self.body + f'\nShield parameters:\n\n- health: {shield[0]}\n- min time: {shield[1]}\n- cooldown: {shield[2]}\n- knockback: {shield[3]}\n'
         # Weather params
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'threat', 'Threat level')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'threat', 'Threat level')
         # Effect params
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'blockingStat')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'defaultDuration', metric='s')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'effectConfig', 'Effect parameters')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'blockingStat')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'defaultDuration', metric='s')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'effectConfig', 'Effect parameters')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'statusEffects')
         # Plant params
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'health')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'shape')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'middleMinSize')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'middleMaxSize')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'health')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'shape')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'middleMinSize')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'middleMaxSize')
         # Sapling params
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'fixedStem', 'Stem/Stipe')
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'fixedFoliage', 'Foliage/Cap')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'fixedStem', 'Stem/Stipe')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'fixedFoliage', 'Foliage/Cap')
         # Biome params
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'mainBlock')
+        self.body = self.body + get_stat_desc(self.obj, lib, 'mainBlock')
         if self.obj.get('subBlocks'):
-            self.body = self.body + get_stat_desc(self.obj, obj_lib, 'subBlocks', 'Secondary block options')
+            self.body = self.body + get_stat_desc(self.obj, lib, 'subBlocks', 'Secondary block options')
         if self.surface.get('all'):
-            self.body = self.body + '\n### Surface\n' + get_placeable_desc(self.surface, obj_lib)
+            self.body = self.body + '\n### Surface\n' + get_placeable_desc(self.surface, lib)
         if self.caves.get('all'):
-            self.body = self.body + '\n### Underground\n' + get_placeable_desc(self.caves, obj_lib)
-        self.body = self.body + get_stat_desc(self.obj, obj_lib, 'statusEffects')
+            self.body = self.body + '\n### Underground\n' + get_placeable_desc(self.caves, lib)
         # Abilities
-        self.body = self.body + self.get_abils_desc(obj_lib, '### ')
+        self.body = self.body + self.get_abils_desc(lib, '### ')
         # Codex
         if pages := self.obj.get('contentPages', []):
             if self.wiki.get('preserveContents'):
                 codex = md.clean('\n\n'.join(['\n'.join(page.split('  ')) for page in pages]))
                 self.body = self.body + f'\nContains following information:  \n```\n{codex}\n```\n'
             else:
-                codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), obj_lib)
+                codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), lib.names)
                 self.body = self.body + f'\nContains following information:\n\n{codex}\n'
         # Upgrades
         if self.obj_upgrades:
-            self.body = self.body + '\n### Item Upgrades\n\n' + '\n'.join([obj.get_headline(cat, obj_lib) + obj.get_abils_desc(obj_lib, '#### Upgraded ') for obj in self.obj_upgrades])
+            self.body = self.body + '\n### Item Upgrades\n\n' + '\n'.join([obj.get_headline(cat, lib) + obj.get_abils_desc(lib, '#### Upgraded ') for obj in self.obj_upgrades])
         if self.file_path_full[-12:] != '.monstertype' and self.file_path_full[-11:] != '.projectile':
             # Crafting
-            self.bps = recipe_lib.find_recipes_of_obj(self.uid)
-            self.uses = recipe_lib.find_recipes_that_use_obj(self.uid)
+            self.bps = lib.bps.find_recipes_of_obj(self.uid)
+            self.uses = lib.bps.find_recipes_that_use_obj(self.uid)
             if self.bps or self.uses:
                 self.body = self.body + f'\n### Crafting\n'
             if self.bps:
                 self.body = self.body + f'\nCan be crafted:\n\n'
                 for bp in self.bps:
-                    sources = ', '.join(recipe_lib.get_crafting_tables(bp))
-                    self.body = self.body + f'  - {sources} (duration {recipe_lib.get_duration(bp)}, outputs {self.icon} {self.name} x*{recipe_lib.get_output_amount(bp)}*):\n'
-                    input_objs = recipe_lib.get_inputs(bp)
+                    sources = ', '.join(lib.bps.get_crafting_tables(bp))
+                    self.body = self.body + f'  - {sources} (duration {lib.bps.get_duration(bp)}, outputs {self.icon} {self.name} x*{lib.bps.get_output_amount(bp)}*):\n'
+                    input_objs = lib.bps.get_inputs(bp)
                     for input_obj in input_objs:
                         item_uid = input_obj.get('item', '')
-                        self.body = self.body + get_body_list_item(item_uid, resources.find_obj(item_uid, obj_lib), recipe_lib.get_amount(input_obj), prefix='    ')
+                        self.body = self.body + get_body_list_item(item_uid, resources.find_obj(item_uid, lib.obj), lib.bps.get_amount(input_obj), prefix='    ')
             if self.uses:
                 self.body = self.body + f'\nCan be used to craft:\n\n'
                 for use in self.uses:
-                    item_uid = recipe_lib.get_output_uid(use)
-                    self.body = self.body + get_body_list_item(item_uid, resources.find_obj(item_uid, obj_lib))
+                    item_uid = lib.bps.get_output_uid(use)
+                    self.body = self.body + get_body_list_item(item_uid, resources.find_obj(item_uid, lib.obj))
             if learned := self.obj.get('learnBlueprintsOnPickup', []):
                 self.body = self.body + f'\nUnlocks following blueprints/recipes on pickup:\n\n'
                 for bp in learned:
-                    self.body = self.body + get_body_list_item(bp, resources.find_obj(bp, obj_lib))
+                    self.body = self.body + get_body_list_item(bp, resources.find_obj(bp, lib.obj))
             # Loot
-            self.loot_tables = {**loot_lib.find_loot_of_obj(self.loot_uids), **loot_lib.find_obj_loot_of_obj(self.obj)}
-            self.loot_sources = loot_lib.find_loot_that_drops_obj(self.uid)
-            self.loot_sources_objects = loot_lib.find_objs_that_drop_obj(self.uid, obj_lib)
+            self.loot_tables = {**lib.loot.find_loot_of_obj(self.loot_uids), **lib.loot.find_obj_loot_of_obj(self.obj)}
+            self.loot_sources = lib.loot.find_loot_that_drops_obj(self.uid)
+            self.loot_sources_objects = lib.loot.find_objs_that_drop_obj(self.uid, lib.obj)
             if self.loot_tables or self.loot_sources or self.loot_sources_objects or self.chest:
                 self.body = self.body + f'\n### Loot\n'
             if self.loot_tables:
                 for loot_table_name in self.loot_tables:
                     self.body = self.body + f'\nContains following **{loot_table_name}** loot:\n\n'
-                    self.body = self.body + get_loot_list(loot_lib, obj_lib, self.loot_tables[loot_table_name])
+                    self.body = self.body + get_loot_list(lib.loot, lib.obj, self.loot_tables[loot_table_name])
             if self.chest:
                 for chest in self.chest:
                     self.body = self.body + f'\nContains following `{chest}` treasure:\n'
@@ -148,24 +162,24 @@ class WikiObject:
                         self.body = self.body + f'- for planet level **{l}+**:\n'
                         for pool in self.chest[chest][l]:
                             self.body = self.body + f'  - loot pool `{pool}`:\n'
-                            self.body = self.body + get_loot_list(loot_lib, obj_lib, loot_lib.find_loot_of_obj({l: pool})[l], '    ')
+                            self.body = self.body + get_loot_list(lib.loot, lib.obj, lib.loot.find_loot_of_obj({l: pool})[l], '    ')
             if self.loot_sources or self.loot_sources_objects:
                 self.body = self.body + f'\nCan be found as loot in:\n\n'
                 all_objs = []
                 for item_uid in list(set(self.loot_sources + self.loot_sources_objects)):
                     item_objs = []
                     if item_uid in self.loot_sources:
-                        item_objs.extend(resources.find_objs(item_uid, obj_lib, loot_lib, is_pool=True))
+                        item_objs.extend(resources.find_objs(item_uid, lib.obj, lib.loot, is_pool=True))
                     if item_uid in self.loot_sources_objects:
-                        item_objs.extend(resources.find_objs(item_uid, obj_lib))
+                        item_objs.extend(resources.find_objs(item_uid, lib.obj))
                     if not item_objs:
                         self.body = self.body + get_body_list_item(item_uid)
                     else:
                         all_objs.extend(item_objs)
                 for item_obj in resources.get_sorted_objs(resources.get_unique_objs(all_objs)):
                     self.body = self.body + get_body_list_item('', item_obj)
-        if found := get_biomes(self.uid, obj_lib):
-            self.body = self.body + '\n### Found In Biomes\n\n- ' + '\n- '.join([md.replace(f, obj_lib, True) for f in found]) + '\n'
+        if found := get_biomes(self.uid, lib.obj):
+            self.body = self.body + '\n### Found In Biomes\n\n- ' + '\n- '.join([md.replace(f, lib.uids, True) for f in found]) + '\n'
         # Other
         self.body = self.body + f'\n### Technical Information\n\n'
         if self.tags: self.body = self.body + f'Tags: `{"` `".join(self.tags)}`  \n'
@@ -174,9 +188,30 @@ class WikiObject:
         if self.loot_uids: self.body = self.body + f'Loot table ID(s): `{"` `".join(self.loot_uids.values())}`  \n'
         self.body = self.body + f'In-game ID: `{self.uid}`  \n'
         self.body = self.body + f'File path (GitHub link): [/{self.file_path}]({self.file_link})  \n'
+        if rel := self.wiki.get('related', {}):
+            self.body = self.body + '\n---\n\n## Related Resources\n'
+            for item in rel:
+                self.body = self.body + f'\n{item}\n'
+                if type(rel[item]) == list:
+                    self.body = self.body + '\n'
+                    for i in rel[item]:
+                        if type(i) == str:
+                            self.body = self.body + md.list_item(md.replace(i, lib.full)) + '\n'
+                        else:
+                            for j in i:
+                                self.body = self.body + '  ' + md.list_item(md.replace(j, lib.full)) + '\n'
+                else:
+                    for item2 in rel[item]:
+                        self.body = self.body + f'\n{item2}\n\n'
+                        for i in rel[item][item2]:
+                            if type(i) == str:
+                                self.body = self.body + md.list_item(md.replace(i, lib.full)) + '\n'
+                            else:
+                                for j in i:
+                                    self.body = self.body + '  ' + md.list_item(md.replace(j, lib.full)) + '\n'
         return self.body
 
-    def get_headline(self, cat: str, obj_lib: list) -> str:
+    def get_headline(self, cat: str, lib: resources.Library) -> str:
         pixels = '<img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel)'
         element = db.ELEMENTS[e] + ' ' if (e := get_element(self.obj)) else ''
         hand = '' if (h := self.obj.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
@@ -184,14 +219,14 @@ class WikiObject:
         level = f' lvl.{self.level}' if self.level else ''
         headline = f'{self.icon} **{self.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
         price = f'Can be sold for *{int(self.price/5)}* {pixels}.  \n' if self.price else ''
-        long_desc = (md.enrich(l, obj_lib) + '\n\n') if (l := self.obj.get('longdescription')) else ''
-        return f'{headline}{price}{md.enrich(self.desc, obj_lib)}  \n{long_desc}'
+        long_desc = (md.enrich(l, lib.names) + '\n\n') if (l := self.obj.get('longdescription')) else ''
+        return f'{headline}{price}{md.enrich(self.desc, lib.names)}  \n{long_desc}'
 
-    def get_abils_desc(self, obj_lib: list, prefix: str = '##### ', def_desc: str = 'This ability has no description.'):
+    def get_abils_desc(self, lib: resources.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.'):
         body = ''
         for abil in self.abils:
             name = f'**{name}**: ' if (name := self.abils[abil].get('name')) else ''
-            body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(get_desc([self.abils[abil]]), obj_lib) or def_desc}\n'
+            body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(get_desc([self.abils[abil]]), lib.names) or def_desc}\n'
         return body
 
 # CREATE OBJ
@@ -294,19 +329,19 @@ def get_loot_list(loot_lib: resources.LootLib, obj_lib: list, loot_tables: list,
                 result = result + prefix + get_body_list_item(item_uid, item_obj, amount, f.get('weight', 0.0), '')
     return result
 
-def get_stat_val(stat, obj_lib: list, metric: str = ''):
+def get_stat_val(stat, lib: resources.Library, metric: str = ''):
     if type(stat) in (int, float):
         return str(stat) + ((metric) if metric.replace(' ', '') else '')
     if type(stat) == dict:
-        return '\n\n' + ''.join([get_stat_desc(stat, obj_lib, stat_name, metric='  ', prefix=metric+'- ') for stat_name in stat])
+        return '\n\n' + ''.join([get_stat_desc(stat, lib, stat_name, metric='  ', prefix=metric+'- ') for stat_name in stat])
     if type(stat) == str:
-        return md.replace(stat, obj_lib, True)
+        return md.replace(stat, lib.uids, True)
     if type(stat) == list:
-        return ', '.join([get_stat_val(s, obj_lib) for s in stat])
+        return ', '.join([get_stat_val(s, lib) for s in stat])
     return md.qs(str(stat))
 
-def get_stat_desc(obj: dict, obj_lib: list, stat_name: str, name: str = None, metric: str = '', prefix: str = ''):
-    return f'{prefix}{name or md.camel_to_name(stat_name)}: {get_stat_val(stat, obj_lib, metric)}  \n' if (stat := obj.get(stat_name)) != None else ''
+def get_stat_desc(obj: dict, lib: resources.Library, stat_name: str, name: str = None, metric: str = '', prefix: str = ''):
+    return f'{prefix}{name or md.camel_to_name(stat_name)}: {get_stat_val(stat, lib, metric)}  \n' if (stat := obj.get(stat_name)) != None else ''
 
 def get_placeables(obj: dict):
     items: list[dict[str]] = obj.get('items', [])
@@ -347,22 +382,22 @@ def get_placeables(obj: dict):
         'all': objects + bushes + grasses + treetops + treestems + treasure,
     }
 
-def get_placeable_desc(items: dict, obj_lib: list):
+def get_placeable_desc(items: dict, lib: resources.Library):
     body = ''
     if items.get('objects'):
-        body = body + '\n#### [[ Objects ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('objects')))]) + '\n'
+        body = body + '\n#### [[ Objects ]]\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('objects')))]) + '\n'
     if items.get('treasure'):
-        body = body + '\n#### Treasure\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treasure')))]) + '\n'
+        body = body + '\n#### Treasure\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treasure')))]) + '\n'
     if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
         body = body + '\n#### [[ Plants ]]\n'
         if items.get('bushes'):
-            body = body + '\n##### [[ Bushes|Plants#bushes ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
+            body = body + '\n##### [[ Bushes|Plants#bushes ]]\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
         if items.get('grasses'):
-            body = body + '\n##### [[ Grasses|Plants#grasses ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
+            body = body + '\n##### [[ Grasses|Plants#grasses ]]\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
         if items.get('treetops'):
-            body = body + '\n##### [[ Foliage|Plants#foliages ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
+            body = body + '\n##### [[ Foliage|Plants#foliages ]]\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
         if items.get('treestems'):
-            body = body + '\n##### [[ Stems|Plants#stems ]]\n\n- ' + '\n- '.join([md.replace(obj, obj_lib, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
+            body = body + '\n##### [[ Stems|Plants#stems ]]\n\n- ' + '\n- '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
     return body
 
 def get_biomes(uid: str, obj_lib: list):

@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika Tunnels** is a [[ cave minibiome|biomes ]].  
 These narrow caves are full of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] crystals and highly ionized air. Staying in such environment for too long can lead to an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]  
 Main block: <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage), <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 
@@ -28,7 +29,6 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/3/35
 ##### [[ Bushes|Plants#bushes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]  
 
 ### Technical Information
 

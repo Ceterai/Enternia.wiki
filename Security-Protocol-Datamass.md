@@ -1,17 +1,25 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) **Security Protocol Datamass** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A list of short descriptions of some kind of regulations. Parts of data are corrupted. Code on the back reads 'CEN-411'.  
-**CEN-411** is a set of security-related regulations in [[ alta cities|alta-cities ]] and other semi-protected facilities, like [[ alta|Alta ]] parks and general ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]] spaces. Places like these are usually guarded by [[ security guards|security-guards ]].
+**CEN-411** is a set of security-related regulations in [[ alta cities|alta-cities ]] and other semi-protected facilities, like [[ alta|Alta ]] parks and general ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]] spaces. Places like these are usually guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guard|Security-Set ]].
 
 
 Contains following information:
 
 SECURITY PROTOCOL DOCUMENTATION  
-The goal of this document is to describe present security protocols as well as lockdown and quarantine related scenarios. This should also be referenced as a security guard guide for general purposes.  
+  
+The goal of this document is to describe present security protocols as well as lockdown and quarantine related scenarios.  
+This should also be referenced as a security guard guide for general purposes.  
+  
 The data includes a full blueprint list for all necessary equipment.
 
 All mentioned guidelines were approved by all 4 alta mothers:  
-Alderon Commander Mira; Alta-1 Empress Alliana; Staris Mother Celestia; Garden Mother Elin.  
+  
+Alderon Commander Mira;  
+Alta-1 Empress Alliana;  
+Staris Mother Celestia;  
+Garden Mother Elin.  
+  
 As well as by the majority of creators.
 
 ### Crafting

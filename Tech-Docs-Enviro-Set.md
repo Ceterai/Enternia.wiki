@@ -5,12 +5,17 @@ A brief description of tier 5 alta equipment worn by [[ alta|Alta ]] A.R.C.O. re
 Contains following information:
 
 Just like any other sciance-and-research alta company, A.R.C.O. is giving special attention to the protection of its researchers.  
+  
 Unlike other companies, A.R.C.O. were able to design a number of exceptional protective equipment that became popular outside of it.  
+  
 Now, A.R.C.O. enviro suits are just as popular in interplanetary use as Tserera energy cells.
 
 Envirosuit Helmet - An enclosed bionid helm with breathing filters. Has an integrated Energiser - a light energy regen system.  
+  
 Envirosuit Chestpiece - An enclosed hybrid suit made out of filtered bionid strands and an Electroblockade layer to protect from most electric burns.  
+  
 Enviroleggings - Protective legwear providing additional defence against <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) and <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage).  
+  
 Enviroprotector - Provides Life Support and emergency Force Shield.
 
 > Note: be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.

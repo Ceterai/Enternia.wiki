@@ -45,7 +45,7 @@ Altas use crystals as energy containers in production of different technology, m
 
 #### Main Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves ]]
 
 #### Additional Biomes
 
@@ -75,7 +75,7 @@ These aren't added by the mod and cannot be found on alterash planets, but can b
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/base7.png" width="16" height="16"/> [[ Crystal Ayaka ]]
 
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Roots ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Vines ]]
 
 #### Bushes & Grass
 
@@ -90,10 +90,10 @@ These aren't added by the mod and cannot be found on alterash planets, but can b
 
 #### Natural
 
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 1 ]]
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 2 ]]
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 3 ]]
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="16" height="16"/> [[ Crystal Deposit 4 ]]
+- <img src="https://starbounder.org/mediawiki/images/archive/0/0e/20151127192824%21Crystalline_Bush.png" width="18" height="12"/> [Crystal Deposit 1](https://starbounder.org/Crystalline_Bush)
+- <img src="https://starbounder.org/mediawiki/images/archive/8/8d/20151127192816%21Crystalline_Bush2.png" width="18" height="12"/> [Crystal Deposit 2](https://starbounder.org/Crystalline_Bush_(2))
+- <img src="https://starbounder.org/mediawiki/images/archive/6/65/20151127192810%21Crystalline_Bush3.png" width="12" height="12"/> [Crystal Deposit 3](https://starbounder.org/Crystalline_Bush_(3))
+- <img src="https://starbounder.org/mediawiki/images/archive/6/65/20151127192803%21Crystalline_Bush4.png" width="12" height="12"/> [Crystal Deposit 4](https://starbounder.org/Crystalline_Bush_(4))
 
 #### Decorative
 

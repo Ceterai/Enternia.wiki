@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png) **Mind Field** is a [[ status effect|status-effects ]].  
-Repeatedly damages enemies around you with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]], slowing them down. Damage is dependant on your max energy.  
+Repeatedly damages enemies around you with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ion|Ion ]], slowing them down. Damage is dependant on your max energy.  
 Blocking stat: `emiJam`  
 Default duration: 0s  
 Effect parameters: 

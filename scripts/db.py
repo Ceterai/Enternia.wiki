@@ -9,11 +9,17 @@ def link(name: str, url: str, i: str, w: int = 16, h: int = 16):
 
 RECIPE_SOURCES = {
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]': [
-        'alta_constructor1', 'alta_constructor2', 'alta_constructor3', 'alta_constructor4', 'alta_constructor5', 'alta_constructor6',
+        'alta_constructor1', 'alta_constructor2', 'alta_constructor3', 'alta_constructor4', 'alta_constructor5',
+    ],
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]': [
+        'alta_constructor6',
     ],
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]': [
         "alta_t1", "alta_t1+", "alta_t2", "alta_t2+", "alta_t2m", "alta_t3", "alta_t3+", "alta_t3m", "alta_t3mm",
-        "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm", "alta_max",
+        "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm",
+    ],
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]': [
+        "alta_max",
     ],
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]': [
         'alta_codex',
@@ -95,7 +101,7 @@ PAGES = {
     'Alternia': ROOT + '/damage/ct_plasma.png',
     'Enternia': ROOT + '/damage/ct_ionic.png',
 
-    'Aric': ROOT + '/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png',
+    # 'Aric': ROOT + '/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png',
     'Ayaka': ROOT + '/objects/biome/alterash/ayaka/ct_aya_pile/icon.png',
     'Isoslime': ROOT + '/items/throwables/ct_isoslime_ball.png',
     'Koywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
@@ -109,7 +115,7 @@ PAGES = {
 
     'Bishyn': ROOT + '/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png',
     'Calin': ROOT + '/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png',
-    'Crystalline Prime': ROOT + '/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png',
+    # 'Crystalline Prime': ROOT + '/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png',
     'Gheatsyn': ROOT + '/items/throwables/ct_gheatsyn_shard.png',
     'Hevika': ROOT + '/items/generic/crafting/ct_alternia_shard.png',
 }
@@ -126,6 +132,8 @@ ALIASES = {
     'antorash': 'Alterash#antorash',
     'evarus': 'Alterash#evarus',
     'esetera': 'Alterash-Prime#esetera',
+    'esetera caves': 'Alterash-Prime#esetera-caves',
+    'esetera depths': 'Alterash-Prime#esetera-depths',
     'evarus prime': 'Alterash-Prime#evarus-prime',
     'ion core': 'Alterash-Prime#ion-core',
     'izoslime': 'Isoslime',
@@ -158,25 +166,25 @@ ALIASES = {
     'vionia': 'Enchanted Datamass',
     'viona': 'Enchanted Datamass',
     'vionostera': 'Enchanted Meadows',
+    'yonnur': 'Warped#yonnur',
 
-    'Cal': 'Calin',
-    'Calline Prime': 'Crystalline Prime',
     'Statsyn': 'Stardust Crystal',
 
-    'bionic compounds': 'Bionics',
+    'bionic compounds': 'Bion Compound',
     'bionic materials': 'Bionics',
     'bionical': 'Bionics',
     'bionica': 'Bionics',
     'biocaloid': 'Bionics',
     'biotsyn': 'Bionid Ore',
     'pure bion': 'Bionics',
-    'bionium': 'Bionics',
-    'bionix': 'Bionics',
-    'dianid': 'Bionics',
-    'bion-2A1': 'Bionics',
-    'bion-4': 'Bionics',
-    'calonid': 'Bionics',
-    'ionic bion': 'Bionics',
+    'bion': 'Bionics',
+    'bionium': 'Bion Compound',
+    'bionix': 'Bion Compound',
+    'dianid': 'Bion Compound',
+    'bion-2A1': 'Bion Compound',
+    'bion-4': 'Bion Compound',
+    'calonid': 'Bion Compound',
+    'ionic bion': 'Bion Compound',
 
     'alta bionics': 'Bionics',
     'alta eco chamber': 'Alta Sapling',
@@ -210,6 +218,9 @@ ALIASES = {
     'Arcolar': 'Alta',
     'Ectolar': 'EDS#visual-style',
     'Seturna': 'Bishyn#visual-style',
+
+    'Hevikai Incident': 'Hevika#hevikai',
+    'Gheatsyn Guardians': 'Gheatsyn#guardians',
 
     'Elerune CDR': 'EDS Claymore',
     'Litera-7': 'EDS Claymore',
@@ -266,11 +277,14 @@ ICONS = {
 
     'Ghearun': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png',
     'Hevika Ordis': ROOT + '/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png',
-    'Envirosuit': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png',
-    'Arco': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png',
-    'A.R.C.O.': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_alta_enviro_set.png',
+    'Envirosuit': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png',
+    'Arco': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png',
+    'A.R.C.O.': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png',
 
-    'impulse status immunity': ROOT + '/stats/effects/ct_pulse_block.png',
+    'Hevikai Incident': ROOT + '/codex/alta/datamass/hevika.png',
+    'Gheatsyn Guardians': ROOT + '/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png',
+
+    'impulse status immunity': ROOT + '/stats/effects/ct_impulse_block.png',
     'plasma status immunity': ROOT + '/stats/effects/ct_plasma_block.png',
     'ionic status immunity': ROOT + '/stats/effects/ct_ionicblockade.png',
     'hevikai status immunity': ROOT + '/stats/effects/ct_hevikai_block.png',
@@ -285,13 +299,16 @@ ICONS = {
     'viona': ROOT + '/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png',
     'vionostera': ROOT + '/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png',
 
-    'bionic compounds': ROOT + '/codex/alta/datamass/bionid.png',
-    'bionic materials': ROOT + '/codex/alta/datamass/bionid.png',
-    'bionical': ROOT + '/codex/alta/datamass/bionid.png',
-    'bionica': ROOT + '/codex/alta/datamass/bionid.png',
-    'biocaloid': ROOT + '/codex/alta/datamass/bionid.png',
+    'Statsyn': ROOT + '/objects/biome/stardust/ct_stardust_crystal/icon.png',
+
+    'bionic compounds': ROOT + '/codex/alta/ebook/bionid.png',
+    'bionic materials': ROOT + '/codex/alta/ebook//bionid.png',
+    'bionical': ROOT + '/codex/alta/ebook//bionid.png',
+    'bionica': ROOT + '/codex/alta/ebook//bionid.png',
+    'biocaloid': ROOT + '/codex/alta/ebook//bionid.png',
     'biotsyn': ROOT + '/items/generic/crafting/ct_bionid.png',
     'pure bion': ROOT + '/items/generic/crafting/ct_bionid.png',
+    'bion': ROOT + '/items/generic/crafting/ct_bionid.png',
     'bionium': ROOT + '/items/generic/crafting/ct_bion.png',
     'bionix': ROOT + '/items/generic/crafting/ct_bion.png',
     'dianid': ROOT + '/items/generic/crafting/ct_bion.png',
@@ -321,6 +338,8 @@ WIKI_LINKS = {
     'ct_impulse': ('Impulse', 'Ceternia#damage', ROOT + '/damage/ct_impulse.png', 16, 16),
     'ct_plasma': ('Plasma', 'Alternia#damage', ROOT + '/damage/ct_plasma.png', 16, 16),
     'ct_ionic': ('Ionic', 'Enternia#damage', ROOT + '/damage/ct_ionic.png', 16, 16),
+    'cal': ('Ionic', 'Calin', "https://starbounder.org/mediawiki/images/3/31/Crystal.png", 12, 16),
+    'icecrystal': ("Ice Crystal", "https://starbounder.org/Ice_Crystal", "https://starbounder.org/mediawiki/images/c/ca/Ice_Crystal.png", 10, 16),
 
     # Items
     'prisiliteore': ("Prism Shard", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
@@ -396,7 +415,12 @@ WIKI_LINKS = {
     'hivedoor': ('Hive Door', 'https://starbounder.org/Hive_Door', 'https://starbounder.org/mediawiki/images/f/f0/Hive_Door.png', 4.5, 15),
     'hivelamp': ('Hive Lamp', 'https://starbounder.org/Hive_Lamp', 'https://starbounder.org/mediawiki/images/e/e0/Hive_Lamp.png', 5.25, 10.5),
     'hivetable': ('Hive Table', 'https://starbounder.org/Hive_Table', 'https://starbounder.org/mediawiki/images/1/14/Hive_Table.png', 15, 6),
-    'crystallamp': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png', 6, 9),
+
+    'crystalbed': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/a/a6/Crystal_Bed.png', 18, 9),
+    'crystalchair': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/1/10/Crystal_Chair.png', 6, 9),
+    'crystalchest': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png', 12, 10.5),
+    'crystallamp': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/0/0b/Crystal_Lamp.png', 8, 12),
+    'crystaltable': ('Crystal Lamp', 'https://starbounder.org/Crystal_Lamp', 'https://starbounder.org/mediawiki/images/4/48/CrystalTable.png', 15, 6),
 
     'largecooler1': ('Large Cooler', 'https://starbounder.org/Large_Cooler', 'https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png', 12, 6),
     'tier3chair': ('Titanium Chair', 'https://starbounder.org/Titanium_Chair', 'https://starbounder.org/mediawiki/images/9/9e/Titanium_Chair.png', 9, 8),

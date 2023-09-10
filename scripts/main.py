@@ -18,13 +18,13 @@ def gen_pages_raw(path: str) -> list[WikiObject]:
     return [WikiObject(fp) for fp in load.get_files(path) if fp[-6:] != '.patch']
 
 
-def write_objs(cat_objs: list, path: str, cat: str, loot_lib, obj_lib, recipe_lib):
+def write_objs(cat_objs: list, path: str, cat: str, lib: resources.Library):
     item_list = []
     for obj in cat_objs:
         item_list.append(md.list_item(obj.link) + '\n')
         item_list.extend([f'  {link}' for link in obj.list_item_upgrades])
         with load.open_page(path, md.filename(obj.name_wiki)) as save:
-            save.writelines(obj.get_body(loot_lib, obj_lib, recipe_lib, cat))
+            save.writelines(obj.get_body(lib, cat))
     return item_list
 
 
@@ -37,8 +37,6 @@ def get_subtotal(cats_objs: dict):
 
 
 def generate():
-    loot_lib = resources.LootLib()
-    recipe_lib = resources.RecipeLib()
     obj_lib: list[WikiObject] = []
     for path in load.get_paths(config.PATHS):
         obj_lib.extend(gen_pages_raw(path))
@@ -53,6 +51,12 @@ def generate():
             objs[main_cat][super_cat] = objs[main_cat].get(super_cat, {})
             for cat in config.CATEGORIES[main_cat][super_cat]:
                 objs[main_cat][super_cat][cat] = [obj for obj in obj_lib if obj.cat == cat and obj.name]
+
+    lib = resources.Library(obj_lib)
+    for obj in obj_lib:
+        lib.names.update(obj.aliases)
+        lib.uids.update({obj.uid: obj.link})
+    lib.full = {**lib.names, **lib.uids}
 
     print(f'Creating pages...')
     for main_cat in objs:
@@ -78,7 +82,7 @@ def generate():
                                 all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                 cat_link = md.safe(config.flat_cats[cat])
                                 cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(md.many(cat_link)))
-                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
+                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
                         print(f'- Created all {super_cat}...')
                 else:
                     for super_cat in objs[main_cat]:
@@ -99,7 +103,7 @@ def generate():
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.urlf(super_cat) + "#" + md.urlf(md.many(cat_link)))
-                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
+                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
                         print(f'- Created all {super_cat}...')
             else:
                 for super_cat in objs[main_cat]:
@@ -116,7 +120,7 @@ def generate():
                                     all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
                                 cat_link = md.safe(config.flat_cats[cat])
                                 cat_link = md.item(cat_link, md.urlf(main_cat))
-                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
+                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
                     else:
                         all_save.write(f'The mod adds a total of {total} {main_cat}.\n\n## Navigation\n\n')
                         for cat in cats_objs:
@@ -129,7 +133,7 @@ def generate():
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {cat_link}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
-                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, loot_lib, obj_lib, recipe_lib))
+                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
         print(f'Created all {main_cat}...')
 
     print(f'Creating homepage...')

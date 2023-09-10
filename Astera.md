@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) **Astera** is a [[ minibiome|biomes ]].  
-A cluster of various-sized asteroids. Some of them are so convenient, that [[ altas|Alta ]] have built their space stations on them, all around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] planets.  
+A cluster of various-sized asteroids. Some of them are so convenient, that [[ altas|Alta ]] have built their space stations on them, all around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] planets.  
+Status effects: `biomeairless`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 
 ### Surface
@@ -37,7 +38,6 @@ Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png
 
 - `alienchest`
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-Status effects: `biomeairless`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
 
 ### Technical Information
 

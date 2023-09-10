@@ -4,7 +4,7 @@ This wrist blaster can manipulate orbs of plasma.
 
 ### Primary Ability
 
-**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orbs|Plasmic-Orb ]].
+**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orb|Plasmic-Orb ]].
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orb|Plasmic-Orb ]];
 Hold - create a Plasma Shield.
 

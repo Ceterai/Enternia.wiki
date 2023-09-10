@@ -27,7 +27,7 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 #### Trees & Roots
 
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/icon.png" width="16" height="16"/> [[ Yaara Node ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png" width="16" height="16"/> [[ Yaara Node ]]
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid3.png" width="16" height="16"/> [[ Yaara Vines ]]
 
 #### Bushes & Grass
@@ -75,7 +75,7 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 #### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/yaara.png) [[ About Yaara Keepers ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ About Yaara Keepers ]]
 
 #### [[ Loot Items ]]
 

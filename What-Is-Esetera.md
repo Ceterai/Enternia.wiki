@@ -7,17 +7,22 @@ This space spans across multiple geological layers of the planet, and thus shoul
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ Esetera|Alterash-Prime#esetera ]], or The Empty Place, is an underground abyss on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets. A gargantuan space, formed by the unstable ionized nature of [[ Io Structs|Io-Structs ]].  
+  
 [[ Altas|Alta ]] generally use this space to hide their laboratories and facilities from kaiter scouting groups and military squads.
 
 Most of these structures can be found nearly halfway down to the bottom, almost engraved into the massive natural pillars that literally "hold" the surface of the planet.  
+  
 This is due to the fact that Esetera Depths posseses even more danger due to its instability and numerous hazards.
 
-The bottom of Esetera, or its actual "surface", is called [[ Esetera Depths|Esetera-Depths ]]. Apart from ubiquitous dangers, the surface is strewn with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]], as well as numerous deep caves that sometimes can lead right to the core of the planet.  
- These caves, also known as Esetera Caves, act as a natural shield, protecting the core of the planet from high ionization.
+The bottom of Esetera, or its actual "surface", is called [[ Esetera Depths|Alterash-Prime#esetera-depths ]]. Apart from ubiquitous dangers, the surface is strewn with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]], as well as numerous deep caves that sometimes can lead right to the core of the planet.  
+  
+These caves, also known as Esetera Caves, act as a natural shield, protecting the core of the planet from high ionization.
 
-[[ Esetera Caves|Esetera-Caves ]] are regular deep caves with mostly hard-to-break materials. Contains the largest amount of ionic crystals.  
+[[ Esetera Caves|Alterash-Prime#esetera-caves ]] are regular deep caves with mostly hard-to-break materials. Contains the largest amount of ionic crystals.  
+  
 The air in Esetera Depths and Esetera Caves is overcharged, meaning that without special protection, the player will constantly experience negative effects.  
- This effect is absent near the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core|Alterash-Prime#ion-core ]] of the planet.
+  
+This effect is absent near the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core|Alterash-Prime#ion-core ]] of the planet.
 
 ### Crafting
 

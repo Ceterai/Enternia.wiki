@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) **Hyolic Cap** is a [[ foliage|plants ]].  
-Similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ akollic caps|Akollic-Cap ]], these ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps have bright colors on them, this time in a nice soft pink shade.  
+Similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Akollic Cap|Akollic-Cap ]], these ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] caps have bright colors on them, this time in a nice soft pink shade.  
 Shape: `mushroompatch`  
 
 ### Loot

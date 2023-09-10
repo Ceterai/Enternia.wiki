@@ -4,7 +4,7 @@
 
 #### Visual Style
 
-Despite the poisonous nature of bishyn crystals, they are often used for decoration. As an example, [[ altas ]] tend to use them to decorate offices and penthouses.
+Despite the poisonous nature of bishyn crystals, they are often used for decoration. As an example, [[ altas|Alta ]] tend to use them to decorate offices and penthouses.
 
 A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative ]]
 
@@ -54,7 +54,7 @@ A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubuser
 
 #### [[ Throwable Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_bishyn_nade.png) [[ Bishyn Nade ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) [[ Bishyn Nade ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 

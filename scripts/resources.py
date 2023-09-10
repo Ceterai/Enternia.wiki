@@ -270,3 +270,15 @@ class ChestLib:
 
     def get_pools_by_obj(self, uid: str):
         return self.get_pools_per_obj().get(uid, {})
+
+
+
+class Library:
+
+    def __init__(self, obj_lib: list):
+        self.bps = RecipeLib()
+        self.loot = LootLib()
+        self.obj = obj_lib
+        self.names = {}
+        self.uids = {}
+        self.full = {}

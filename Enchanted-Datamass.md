@@ -1,12 +1,13 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) **Enchanted Datamass** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This encrypted data has partially corrupted due to outside factors.  
-Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] has spent quite a long time in an anomalous zone.
+Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] has spent quite a long time in an anomalous zone.
 
 
 Contains following information:
 
 Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visist Vionostera without special equipment.  
+  
 The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the are, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
 
 If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia energy.

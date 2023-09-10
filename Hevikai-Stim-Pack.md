@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) **Hevikai Stim Pack** is a legendary lvl.6 [[ medicine item|consumable-items#medicine-items ]].  
 Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Develops ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]] inside of you. Why would you do that? Who knows. Make sure to have a complimenting ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote|Hevikai-Antidote-★★ ]] with you.  
+Develops ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]] inside of you. Why would you do that? Who knows. Make sure to have a complimenting ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote ★★|Hevikai-Antidote-★★ ]] with you.  
 Because of the energy-draining void atmosphere on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] planets, these enhancers have found a good use protecting [[ altas|Alta ]] while there.
 
 

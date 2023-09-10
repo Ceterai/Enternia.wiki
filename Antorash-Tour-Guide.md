@@ -1,16 +1,19 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) **Antorash Tour Guide** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small tour ebook that guides you through the hollow areas deep underneath ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
-There's an encrypted note at the end with exact coordinates that don't work, and a signature that says [[ "C.T."|"C.T." ]].
+There's an encrypted note at the end with exact coordinates that don't work, and a signature that says [[ "C.T."|Project-Ceterai ]].
 
 
 Contains following information:
 
-Welcome to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Antorash|Alterash#antorash ]]! Also called The Underworld, this is a surface-like place, located in the depths of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, lighted up mostly by crystals and other natural underground light sources.  
-Enjoy your time traversing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ antorash plains|Antorash-Plains ]], or relaxing among the crystals of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ starforests|Starforest ]].  
-If you stumble upon an [[ alta city|alta-city ]], be sure to check in with a [[ security guard|security-guard ]] to register your visit.
+Welcome to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ Antorash|Alterash#antorash ]]!  
+Also called The Underworld, this is a surface-like place, located in the depths of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, lighted up mostly by crystals and other natural underground light sources.  
+  
+Enjoy your time traversing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]], or relaxing among the crystals of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]].  
+  
+If you stumble upon an [[ alta city|alta-city ]], be sure to check in with a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guard|Security-Set ]] to register your visit.
 
-Also, stay away from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ warped forests|Warped-Forest ]]. These places have been proven to be somewhat dangerous to [[ altas|Alta ]].
+Also, stay away from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]. These places have been proven to be somewhat dangerous to [[ altas|Alta ]].
 
 ### Crafting
 

@@ -5,6 +5,7 @@ A printed invitation to a... planet? Planets? Huh.
 Contains following information:
 
 Ashal!  
+  
 Have a nice stay!
 
 ### Crafting

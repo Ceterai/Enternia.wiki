@@ -5,13 +5,13 @@ A true dreamer's weapon, a creation of chaos. A powerful electric blaster that l
 ### Primary Ability
 
 **Ionic Barrage**: Covers the target in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) strikes.
-Press - a shotgun burst of Paired ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charges|Ionic-Charge ]];
+Press - a shotgun burst of Paired ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charge|Ionic-Charge ]];
 Hold - charges an electric Ion Rocket.
 
 ### Alt Ability
 
 **Ion Discharge**: Has an inbuilt ion discharger.
-Press - energy discarge in form of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ion Blasts|Ion-Blast ]];
+Press - energy discarge in form of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ion Blast|Ion-Blast ]];
 Hold - launch an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]].
 
 ### Crafting
