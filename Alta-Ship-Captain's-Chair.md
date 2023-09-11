@@ -19,10 +19,10 @@ Health: 2.5
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) Alta Ship Captain's Chair x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) Alta Ship Captain's Chair x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2*
 
 ### Technical Information
 

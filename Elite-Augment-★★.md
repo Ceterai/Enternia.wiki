@@ -6,11 +6,11 @@ An EPP module that adds ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_elite_augment.png) Elite Augment ★★ x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2*
-    - `refinedaegisalt` x*2*
-    - <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> [Diamond](https://starbounder.org/Diamond) x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*2*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_elite_augment.png) Elite Augment ★★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2*
+  - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" width="13" height="13"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*2*
+  - <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> [Diamond](https://starbounder.org/Diamond) x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*2*
 
 ### Technical Information
 

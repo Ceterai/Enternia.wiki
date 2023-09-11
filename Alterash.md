@@ -108,7 +108,6 @@ The **Atmosphere layer** of the planet. Contains slightly ionized air with dense
 The **Surface layer** of the planet. Contains following biomes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens ]] (primary)
-
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]]
@@ -147,7 +146,7 @@ A **Mid Underground layer** that acts as a ceiling for the layer below. Contains
 
 #### Antorash
 
-Antorash (eng. **Underworld**) is a surface-like place, located in the depths of the planet (at the **Deep Underground layer**).
+Antorash (eng. **Underworld**) is a surface-like place, located in the depths of the planet (at the **Deep Underground layer**). Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Antorash Tour Guide ]]  
 Contains following biomes:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] (primary)

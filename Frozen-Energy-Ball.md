@@ -19,9 +19,9 @@ Health: 4
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) Frozen Energy Ball x*1*):
-    - `frozenwater` x*4*
-    - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) Frozen Energy Ball x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
 Can be used to craft:
 

@@ -17,7 +17,7 @@ Hold - change firemodes.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle_2.png) **Impulse Rifle NG4X ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An NG4 with added laser pointer and scope, as well as increased firerate and precision due to the use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] energy.  
+An NG4 with added laser pointer and scope, as well as increased firerate and precision due to the use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
 
 #### Upgraded Primary Ability
 
@@ -34,10 +34,10 @@ Hold - change firemodes.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) Impulse Rifle NG4 x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*6*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*4*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) Impulse Rifle NG4 x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*6*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*4*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
 
 ### Loot
 

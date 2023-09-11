@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) **Ayaka Tree** is a common lvl.1 [[ tree|Trees ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) **Ayaka Tree** is a common lvl.1 [[ sapling|Saplings ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A regular ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] tree, as you will find it in most alterash gardens and forests. It's stem cosists of soft yet very useful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]].  
+A regular ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] tree, as you will find it in most alterash gardens and forests. It's stem cosists of soft yet very useful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayaka wood|Ayaka-Wood ]].  
 
 Race descriptions:
 
@@ -21,9 +21,9 @@ Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) Ayaka Tree x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*4*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) Ayaka Tree x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*4*
 
 ### Loot
 

@@ -27,8 +27,8 @@ Continuing autopilot mode until successful connection is established.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) EDS Server Connector Log x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) EDS Server Connector Log x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1*
 
 ### Loot
 

@@ -21,9 +21,9 @@ Health: 18
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) Sharp Phospholion Deposit x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*3*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) Sharp Phospholion Deposit x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*3*
 
 ### Loot
 
@@ -53,8 +53,8 @@ Contains following **drop option 4** loot:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
 
 ### Technical Information
 

@@ -12,12 +12,12 @@ Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 
 Can be crafted:
 
-  - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) Warped Cocktail x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) [[ Crystal Jam|Crystal-Jam ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*1*
+- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) Warped Cocktail x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) [[ Crystal Jam|Crystal-Jam ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*1*
 
 ### Technical Information
 

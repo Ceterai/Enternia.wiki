@@ -1,5 +1,5 @@
  **Stardust Poptop** is a [[ organic monster|monsters ]].  
-Its ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] claws will send you flying across the land.  
+Its ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] claws will send you flying across the land.  
 
 ### Technical Information
 

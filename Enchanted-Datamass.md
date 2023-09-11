@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) **Enchanted Datamass** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This encrypted data has partially corrupted due to outside factors.  
-Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] has spent quite a long time in an anomalous zone.
+Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] has spent quite a long time in an anomalous zone.
 
 
 Contains following information:
@@ -16,8 +16,8 @@ If you see anything strange in a viona territory, that is likely an enchanted an
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) Enchanted Datamass x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) Enchanted Datamass x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
 
 ### Loot
 

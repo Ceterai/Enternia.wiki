@@ -1,6 +1,6 @@
 > Main page: [[ Objects|objects ]]
 
-The mod adds a total of 29 trees:
+The mod adds a total of 29 saplings:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]]

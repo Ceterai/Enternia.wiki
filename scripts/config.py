@@ -9,6 +9,27 @@ def lnk(name: str, img: str, w: int = 16, h: int = 16):
 MOD_NAME = 'My Enternia'
 
 CATEGORIES = {
+    'monsters': {
+        'monster list': {
+            'organicmonster': 'organic monster',
+            'roboticmonster': 'robotic monster',
+            'othermonster': 'persistent creature',
+        },
+    },
+    'projectiles': {
+        'projectile list': {
+            'projectile': 'projectile',
+        },
+    },
+    'plants': {
+        'plant list': {
+            'bush': 'bush',
+            'grass': 'grass',
+            'sapling': 'tree',
+            'treetop': 'foliage',
+            'treestem': 'stem',
+        },
+    },
     'items': {
         'generic items': {
             'craftingMaterial': 'crafting material',
@@ -94,13 +115,6 @@ CATEGORIES = {
             'statuseffect': 'status effect',
         },
     },
-    'monsters': {
-        'monster list': {
-            'organicmonster': 'organic monster',
-            'roboticmonster': 'robotic monster',
-            'othermonster': 'persistent creature',
-        },
-    },
     'biomes': {
         'biome list': {
             'planetarybiome': 'planetary biome',
@@ -113,20 +127,6 @@ CATEGORIES = {
             'weather': 'weather type',
         },
     },
-    'projectiles': {
-        'projectile list': {
-            'projectile': 'projectile',
-        },
-    },
-    'plants': {
-        'plant list': {
-            'bush': 'bush',
-            'grass': 'grass',
-            'sapling': 'tree',
-            'treetop': 'foliage',
-            'treestem': 'stem',
-        },
-    },
 }
 flat_cats: dict[str, str] = {}
 for m in CATEGORIES:
@@ -134,15 +134,15 @@ for m in CATEGORIES:
         flat_cats.update(CATEGORIES[m][s])
 
 PATHS = [
+    'monsters',
+    'projectiles',
+    'plants',
     'stats',
     'objects',
     'items',
     'codex',
     'biomes',
-    'monsters',
     'weather',
-    'projectiles',
-    'plants',
 ]
 
 LOOT_PATHS = [

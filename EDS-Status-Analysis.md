@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) **EDS Status Analysis** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] contains some conclusive notes.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains some conclusive notes.  
 
 Contains following information:
 
@@ -14,8 +14,8 @@ Hopefully this reaches Alliana soon, the situation in already dangerous regions 
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) EDS Status Analysis x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) EDS Status Analysis x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1*
 
 ### Loot
 

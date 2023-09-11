@@ -15,10 +15,10 @@ The pulp has a soft, slightly sweet taste that turns into a porrige-like taste d
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) Tonna x*4*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]] x*1*
-    - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk) x*1*
-    - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 0.5, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) Tonna x*4*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]] x*1*
+  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*1*
 
 Can be used to craft:
 

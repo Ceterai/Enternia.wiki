@@ -187,6 +187,7 @@ class CockpitLib:
     def __init__(self):
         self.patches = load.get_obj(config.COCKPIT_CONFIG)
         self.tables = self.get_all_tables()
+        self.weather = self.get_weather()
 
     def get_path(self, patch: dict):
         return patch.get('path', '')
@@ -272,13 +273,16 @@ class ChestLib:
         return self.get_pools_per_obj().get(uid, {})
 
 
-
 class Library:
 
     def __init__(self, obj_lib: list):
         self.bps = RecipeLib()
         self.loot = LootLib()
-        self.obj = obj_lib
         self.names = {}
         self.uids = {}
-        self.full = {}
+        for obj in obj_lib:
+            self.names.update(obj.aliases)
+            self.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
+        self.full = {**self.names, **self.uids}
+        self.obj = obj_lib.copy()
+        self.obj.reverse()

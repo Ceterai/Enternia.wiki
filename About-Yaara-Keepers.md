@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) **About Yaara Keepers** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An encoded ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] that smells like plants.  
+An encoded ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that smells like plants.  
 Seems like this datamass was written by an unknown elin gardener, or an elin scout, since the visual patterns match Elin's signature visual style.
 
 
@@ -12,17 +12,17 @@ This way, some yaara groves tend to get inhabitated by what altas call Yaara Kee
   
 The two biggest threats here being [[ altas|Alta ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]].
 
-Yaara keepers consider altas a threat because altas try to utilize and "invade" ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]], sometimes saturating them with "blue fire" - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]].  
+Yaara keepers consider altas a threat because altas try to utilize and "invade" ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]], sometimes saturating them with "blue fire" - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]].  
   
 Obviously, yaara keepers are also hostile towards warped, since warped expansion is a serious threat to yaara existance.  
-This is why one of the main points of negotiation between altas and yaara keepers is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]].
+This is why one of the main points of negotiation between altas and yaara keepers is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ warped containment|Warped-Containment ]].
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) About Yaara Keepers x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) About Yaara Keepers x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
 
 ### Loot
 

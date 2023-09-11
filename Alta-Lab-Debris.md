@@ -6,32 +6,12 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 ### Surface
 
-#### [[ Objects ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod|EDS-Status-Pod ]]
-- <img src="https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png" width="12" height="12"/> [Tesla Spike](https://starbounder.org/Tesla_Spike)
-
-#### Treasure
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-
+**Objects**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod|EDS-Status-Pod ]], <img src="https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png" width="12" height="12"/> [Tesla Spike](https://starbounder.org/Tesla_Spike)  
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]  
 ### Underground
 
-#### [[ Objects ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod|EDS-Status-Pod ]]
-- <img src="https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png" width="12" height="12"/> [Tesla Spike](https://starbounder.org/Tesla_Spike)
-
-#### Treasure
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-
+**Objects**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber|EDS-Lifechamber ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod|EDS-Status-Pod ]], <img src="https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png" width="12" height="12"/> [Tesla Spike](https://starbounder.org/Tesla_Spike)  
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]  
 ### Technical Information
 
 In-game ID: `ct_alta_lab_debris`  

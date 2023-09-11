@@ -69,7 +69,7 @@ Any affected-beyond-return altas are considered a danger and are referred to by 
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick ]]
 

@@ -6,10 +6,10 @@ Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) Phospholion Loot Crate x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*2*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*4*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) Phospholion Loot Crate x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*4*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
 
 ### Loot
 
@@ -21,18 +21,18 @@ Contains following **treasure** loot:
 - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 0.15)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]] x*1* (weight: 0.03)
-- `industrialbed` x*1* (weight: 0.03)
-- `industrialcanister` x*1* (weight: 0.03)
-- `industrialchair` x*1* (weight: 0.045)
-- `industrialcomputer` x*1* (weight: 0.03)
-- `industrialcrate` x*1* (weight: 0.03)
-- `industrialdoor` x*1* (weight: 0.035)
-- `industriallight` x*1* (weight: 0.045)
-- `industrialdisplay` x*1* (weight: 0.035)
-- `industrialstoragelocker` x*1* (weight: 0.01)
-- `industrialtable` x*1* (weight: 0.03)
-- `minerhead` x*1* (weight: 0.02)
-- `minerchest` x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/8/82/Industrial_Bed.png" width="28" height="10"/> [Industrial Bed](https://starbounder.org/Industrial_Bed) x*1* (weight: 0.03)
+- <img src="https://starbounder.org/mediawiki/images/1/1a/Industrial_Canister.png" width="6" height="12"/> [Industrial Canister](https://starbounder.org/Industrial_Canister) x*1* (weight: 0.03)
+- <img src="https://starbounder.org/mediawiki/images/c/c4/Industrial_Chair.png" width="6" height="10"/> [Industrial Chair](https://starbounder.org/Industrial_Chair) x*1* (weight: 0.045)
+- <img src="https://starbounder.org/mediawiki/images/d/d6/Industrial_Computer.gif" width="12" height="12"/> [Industrial Computer](https://starbounder.org/Industrial_Computer) x*1* (weight: 0.03)
+- <img src="https://starbounder.org/mediawiki/images/0/07/Industrial_Crate.png" width="15" height="12"/> [Industrial Crate](https://starbounder.org/Industrial_Crate) x*1* (weight: 0.03)
+- <img src="https://starbounder.org/mediawiki/images/a/ac/Industrial_Door.png" width="6" height="15"/> [Industrial Door](https://starbounder.org/Industrial_Door) x*1* (weight: 0.035)
+- <img src="https://starbounder.org/mediawiki/images/e/ec/Industrial_Light.png" width="12" height="6"/> [Industrial Light](https://starbounder.org/Industrial_Light) x*1* (weight: 0.045)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Industrial_Display.gif" width="21" height="12"/> [Industrial Display](https://starbounder.org/Industrial_Display) x*1* (weight: 0.035)
+- <img src="https://starbounder.org/mediawiki/images/6/61/Industrial_Storage_Locker.png" width="12" height="9"/> [Industrial Storage Locker](https://starbounder.org/Industrial_Storage_Locker) x*1* (weight: 0.01)
+- <img src="https://starbounder.org/mediawiki/images/b/b6/Industrial_Table.png" width="24" height="12"/> [Industrial Table](https://starbounder.org/Industrial_Table) x*1* (weight: 0.03)
+- <img src="https://starbounder.org/mediawiki/images/3/3b/Miner%27s_Helmet_Icon.png" width="16" height="16"/> [Miner's Helmet](https://starbounder.org/Miner%27s_Helmet) x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/3/32/High-Vis_Jacket_Icon.png" width="16" height="16"/> [High-Vis Jacket](https://starbounder.org/High-Vis_Jacket) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]] x*1* (weight: 0.04)
 - <img src="https://starbounder.org/mediawiki/images/6/67/Platinum_Drill.png" width="24" height="11.25"/> [Platinum Drill](https://starbounder.org/Platinum_Drill) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]] x*2* (weight: 0.08)

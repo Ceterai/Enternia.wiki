@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) **Old Mooplic Shroom** is an uncommon lvl.3 [[ tree|Trees ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) **Old Mooplic Shroom** is an uncommon lvl.3 [[ sapling|Saplings ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A very weary ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ Mooplic Shroom|Mooplic-Shroom ]] with a lot of holes in its stipe.  
+A very weary ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ mooplic shroom|Mooplic-Shroom ]] with a lot of holes in its stipe.  
 
 Race descriptions:
 
@@ -21,11 +21,11 @@ Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) Old Mooplic Shroom x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]] x*1*
-    - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*8*
-    - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*8*
-    - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) Old Mooplic Shroom x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]] x*1*
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*8*
+  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*8*
+  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
 
 ### Loot
 

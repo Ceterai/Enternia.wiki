@@ -1,10 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) **Ghearun Excavation Protocol** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] containing encrypted data. It describes a geological protocol.  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] containing encrypted data. It describes a geological protocol.  
 
 Contains following information:
 
-The following protocol is designed to help with and regulate any excavation processes in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] areas, but is also applicable to some extent for areas with similar ground density and [[ crystallic|World#crystallic ]] climate, like [[ gheaprism|gheaprism ]] surfaces and certain [[ mical|mical ]] areas.  
+The following protocol is designed to help with and regulate any excavation processes in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ gheatorn|Gheatorn ]] areas, but is also applicable to some extent for areas with similar ground density and [[ crystallic|World#crystallic ]] climate, like [[ gheaprism|gheaprism ]] surfaces and certain [[ mical|mical ]] areas.  
   
 For the sake of navigation, the protocol is divided into cautional, informational and directive articles.  
 Please refer to an according coordinator in case of any questions.
@@ -31,7 +31,7 @@ DIRECTIVE SECTION
   
 Be sure to follow all on-site guidelines and act on a coordinator's demand. Do not use work-related equipment without or against designation.  
   
-For purposes of any large excavation, use a [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]], provided by the site or according lab.  
+For purposes of any large excavation, use a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid|Gheatsyn-Droid-★★★ ]], provided by the site or according lab.  
   
 All excavations should only be permitted after appropriate planning and geo-scanning.
 
@@ -39,8 +39,8 @@ All excavations should only be permitted after appropriate planning and geo-scan
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) Ghearun Excavation Protocol x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) Ghearun Excavation Protocol x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
 
 ### Loot
 

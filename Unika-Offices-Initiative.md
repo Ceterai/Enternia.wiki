@@ -6,7 +6,7 @@ Contains following information:
 
 < UNIKA ORD. >  
 Any busy office environment should stay clean, simple, effective and professional.  
-All of those styling requirements can be achieved with Unika Office Furniture - made from robust, easy to maintain materials, including beautiful refined ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn crystals|Shiny Bishyn Crystal ]]!
+All of those styling requirements can be achieved with Unika Office Furniture - made from robust, easy to maintain materials, including beautiful refined ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn crystals|Shiny-Bishyn-Crystal ]]!
 
 If you're worried about getting any amount of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ crystal poisoning|Crystal-Poisoned ]] - don't!  
 The crystals are properly refined and desaturated, and contain safe levels of energy.  
@@ -20,8 +20,8 @@ If you're interested or have any questions - contact us at ---undecodable code s
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) Unika Offices Initiative x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) Unika Offices Initiative x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
 
 ### Loot
 

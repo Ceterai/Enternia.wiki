@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) **Ayaka Wood** is a common lvl.1 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A piece of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] wood. Can be converted into regular wood or used as a crafting material due to good energy isolation.  
-This wood type is pretty soft and is full of ions and other useful materials, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]], which acts as sap for this wood.  
+This wood type is pretty soft and is full of ions and other useful materials, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]], which acts as sap for this wood.  
 Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
 
 

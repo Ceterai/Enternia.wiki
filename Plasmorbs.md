@@ -4,7 +4,7 @@ This wrist blaster can manipulate orbs of plasma.
 
 ### Primary Ability
 
-**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orb|Plasmic-Orb ]].
+**Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orbs|Plasmic-Orb ]].
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_plasmorb.png) [[ Plasmic Orb|Plasmic-Orb ]];
 Hold - create a Plasma Shield.
 
@@ -12,11 +12,11 @@ Hold - create a Plasma Shield.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_plasmorbs.png) Plasmorbs x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*3*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_plasmorbs.png) Plasmorbs x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*3*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
 
 ### Loot
 

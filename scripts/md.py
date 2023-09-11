@@ -66,7 +66,7 @@ def enrich(s: str, link_lib: dict) -> str:
             segments[i] = replace(segments[i][:-6], link_lib)
     return star(''.join(segments))
 
-def replace(s: str, link_lib: dict, uid=False) -> str:
+def replace(s: str, link_lib: dict, uid=False, no_dmg=False) -> str:
     l = lambda s1, s2: s1.title() if uid else s2
     old_s = s
     if s == old_s:
@@ -74,7 +74,7 @@ def replace(s: str, link_lib: dict, uid=False) -> str:
             if full_compare(r, old_s):
                 s = item(l(r, s), db.RACES[r])
                 break
-    if s == old_s:
+    if s == old_s and not no_dmg:
         for r in db.ELEMENTS:
             if full_compare(r, old_s):
                 s = db.ELEMENTS[r]
@@ -92,7 +92,7 @@ def replace(s: str, link_lib: dict, uid=False) -> str:
     if s == old_s:
         for obj in link_lib:
             if (full_compare(obj, old_s) and not uid) or (compare(obj, old_s) and uid):
-                s = link_lib[obj]
+                s = item((link_lib[obj][2] if uid else s), link_lib[obj][0], link_lib[obj][1])
                 break
     if s == old_s:
         for r in db.WIKI_LINKS:

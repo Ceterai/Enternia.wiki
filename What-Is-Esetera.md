@@ -14,7 +14,7 @@ Most of these structures can be found nearly halfway down to the bottom, almost 
   
 This is due to the fact that Esetera Depths posseses even more danger due to its instability and numerous hazards.
 
-The bottom of Esetera, or its actual "surface", is called [[ Esetera Depths|Alterash-Prime#esetera-depths ]]. Apart from ubiquitous dangers, the surface is strewn with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]], as well as numerous deep caves that sometimes can lead right to the core of the planet.  
+The bottom of Esetera, or its actual "surface", is called [[ Esetera Depths|Alterash-Prime#esetera-depths ]]. Apart from ubiquitous dangers, the surface is strewn with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]], as well as numerous deep caves that sometimes can lead right to the core of the planet.  
   
 These caves, also known as Esetera Caves, act as a natural shield, protecting the core of the planet from high ionization.
 
@@ -28,8 +28,8 @@ This effect is absent near the ![ ](https://raw.githubusercontent.com/Ceterai/En
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) What Is Esetera x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) What Is Esetera x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot
 

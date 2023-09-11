@@ -6,9 +6,9 @@ Contains random loot from alterash eva chests.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) Eva Loot Crate x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*16*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) Eva Loot Crate x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*16*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
 
 ### Loot
 
@@ -21,7 +21,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]] x*2* (weight: 0.05)
 - `rainbowbed` x*1* (weight: 0.06)
 - `rainbowchair` x*1* (weight: 0.07)
-- `rainbowchest` x*1* (weight: 0.05)
+- <img src="https://starbounder.org/mediawiki/images/a/a9/Rainbowchest.png" width="12" height="12"/> [Rainbow Chest](https://starbounder.org/Rainbow_Chest) x*1* (weight: 0.05)
 - `rainbowdoor` x*1* (weight: 0.06)
 - `rainbowunicornstatue` x*1* (weight: 0.02)
 - `rainbowtable` x*1* (weight: 0.06)

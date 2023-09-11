@@ -20,9 +20,9 @@ Health: 1.5
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) Enchanted Chest x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) Enchanted Chest x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
 
 ### Loot
 
@@ -36,11 +36,11 @@ Contains following `ct_enchanted_chest` treasure:
     - `alienglowplant1` x*1* (weight: 0.04)
     - `alienbed` x*1* (weight: 0.06)
     - `alienchair` x*1* (weight: 0.08)
-    - `alienchest` x*1* (weight: 0.05)
+    - <img src="https://starbounder.org/mediawiki/images/3/35/Alien_Chest.png" width="12" height="9.75"/> [Alien Chest](https://starbounder.org/Alien_Chest) x*1* (weight: 0.05)
     - `aliendoor` x*1* (weight: 0.06)
     - `alientable` x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]] x*1* (weight: 0.01)
-    - `badgooplush` x*1* (weight: 0.04)
+    - <img src="https://starbounder.org/mediawiki/images/3/38/Bad_Goo_Plushie.png" width="12" height="8"/> [Bad Goo Plushie](https://starbounder.org/Bad_Goo_Plushie) x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.png) [[ Enchanted Blaster|Enchanted-Blaster ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ Vionos Twins WIP|Vionos-Twins-WIP ]] x*1* (weight: 0.02)
     - `alienfruit` x*1* (weight: 0.08)

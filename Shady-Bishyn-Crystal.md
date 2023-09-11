@@ -21,9 +21,9 @@ Health: 6
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) Shady Bishyn Crystal x*4*):
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*12*
-    - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) Shady Bishyn Crystal x*4*):
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*12*
+  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
 
 ### Loot
 

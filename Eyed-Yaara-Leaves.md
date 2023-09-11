@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) **Eyed Yaara Leaves** is a [[ foliage|plants ]].  
-A variation of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ Yaara Leaves|Yaara-Leaves ]] that was able to produce some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye|Yaara-Eye ]].  
-Most commonly found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ Eyed Yaara Node|Eyed-Yaara-Node ]].  
+A variation of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ yaara leaves|Yaara-Leaves ]] that was able to produce some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ yaara eyes|Yaara-Eye ]].  
+Most commonly found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ eyed yaara nodes|Eyed-Yaara-Node ]].  
 Shape: `savannah2`  
 
 ### Loot

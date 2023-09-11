@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) **Akollic Cap** is a [[ foliage|plants ]].  
-Akollic caps are colorful bowl-shaped ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] tops covered in different flowing patterns.  
+Akollic caps are colorful bowl-shaped ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] tops covered in different flowing patterns.  
 Shape: `mushroompatch`  
 
 ### Loot

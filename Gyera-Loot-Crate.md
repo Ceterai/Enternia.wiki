@@ -6,9 +6,9 @@ Contains random loot from [[ alta|Alta ]] park pods.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) Gyera Loot Crate x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*8*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) Gyera Loot Crate x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*8*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
 
 ### Loot
 
@@ -23,17 +23,17 @@ Contains following **treasure** loot:
 - <img src="https://starbounder.org/mediawiki/images/9/9e/Titanium_Chair.png" width="9" height="8"/> [Titanium Chair](https://starbounder.org/Titanium_Chair) x*1* (weight: 0.06)
 - <img src="https://starbounder.org/mediawiki/images/4/47/Titanium_Console.gif" width="8.5" height="6"/> [Titanium Console](https://starbounder.org/Titanium_Console) x*1* (weight: 0.05)
 - <img src="https://starbounder.org/mediawiki/images/1/1c/Titanium_Door.png" width="5" height="10"/> [Titanium Door](https://starbounder.org/Titanium_Door) x*1* (weight: 0.05)
-- `tier3light` x*1* (weight: 0.06)
+- <img src="https://starbounder.org/mediawiki/images/f/f0/Titanium_Light.png" width="6" height="10.5"/> [Titanium Light](https://starbounder.org/Titanium_Light) x*1* (weight: 0.06)
 - <img src="https://starbounder.org/mediawiki/images/2/22/Titanium_Table.png" width="15" height="6"/> [Titanium Table](https://starbounder.org/Titanium_Table) x*1* (weight: 0.05)
-- `poptopplush` x*1* (weight: 0.02)
-- `bearplush` x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/b/bd/Poptop_Plushie.png" width="12" height="11"/> [Poptop Plushie](https://starbounder.org/Poptop_Plushie) x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/f/f5/Bear_Plushie.png" width="10.5" height="11.5"/> [Bear Plushie](https://starbounder.org/Bear_Plushie) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]] x*2* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) [[ Gillikada|Gillikada ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.02)
 - <img src="https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png" width="12" height="6"/> [Large Cooler](https://starbounder.org/Large_Cooler) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]] x*1* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]] x*1* (weight: 0.01)
-- `outdoorbench` x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/5/5d/Outdoor_Bench.png" width="24" height="6"/> [Outdoor Bench](https://starbounder.org/Outdoor_Bench) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gyera Park Guide|Gyera-Park-Guide ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]] x*1* (weight: 0.02)
 

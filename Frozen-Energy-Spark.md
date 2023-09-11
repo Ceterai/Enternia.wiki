@@ -21,33 +21,33 @@ Health: 8
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) Frozen Energy Spark x*4*):
-    - `frozenwater` x*4*
-    - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) Frozen Energy Spark x*4*):
+  - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
 
 ### Loot
 
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `frozenwater` x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `ice` x*1* (weight: 1.0)
-- `frozenwater` x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 3** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `frozenwater` x*2* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*2* (weight: 1.0)
 
 Contains following **drop option 4** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `frozenwater` x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 5** loot:
 

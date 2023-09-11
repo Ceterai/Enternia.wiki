@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_stardust_fall.png) **Stardust Fall** is a [[ weather type|weather ]].  
-A happy colorful snowfall! Except instead of snow it's tiny specs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]]. Watching them drift and slowly land on your face fills you with determination.  
+A happy colorful snowfall! Except instead of snow it's tiny specs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Watching them drift and slowly land on your face fills you with determination.  
 Threat level: 0.0  
 Status effects: `slowlove`  
 

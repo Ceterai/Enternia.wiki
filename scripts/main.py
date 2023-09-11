@@ -55,7 +55,7 @@ def generate():
     lib = resources.Library(obj_lib)
     for obj in obj_lib:
         lib.names.update(obj.aliases)
-        lib.uids.update({obj.uid: obj.link})
+        lib.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
     lib.full = {**lib.names, **lib.uids}
 
     print(f'Creating pages...')

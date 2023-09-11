@@ -6,7 +6,7 @@ Most aric shrooms are constantly exposed to extreme mutation, to the point where
 
 Contains following information:
 
-This doc describes ways to distinguish edible, safe, toxic and poisonous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]].  
+This doc describes ways to distinguish edible, safe, toxic and poisonous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ arics|Aric ]].  
   
 As aric shrooms don't have a standardized genome due to extensive rate and size of mutations, it can be hard to know whether or not a particular aric is safe to eat or even be around.
 
@@ -15,14 +15,14 @@ However, if you're able to determine that they're coming from capsule-like appen
 
 If an aric's presense looks very unappealing and defensive, chances are it's entirely edible. Dangerous types of aric generally have glowing parts and/or defensive patterns like spikes or false crystals.  
   
-As an example, small ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic5.png) [[ agaranics|Giant Agaranic Shroom ]] are mostly edible, while most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) [[ kodorrics|Kodorric Shroom ]] are not.
+As an example, small ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic5.png) [[ agaranics|Giant-Agaranic-Shroom ]] are mostly edible, while most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) [[ kodorrics|Kodorric-Shroom ]] are not.
 
 ### Crafting
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) Aric Sporelings x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) Aric Sporelings x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
 
 ### Loot
 

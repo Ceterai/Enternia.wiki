@@ -10,11 +10,11 @@ Hi again, fellow [[ alta|Alta ]]! My name is Miara and I am a grand chef at one 
   
 In this ebook, I want to go in-depth on more advanced recipes that you can learn to become a great cook!  
   
-[[ Food|Food ]] is an important part of [[ alta culture|alta#culture ]] and often represents similar concepts and reflects its peculiarities.  
+[[ Food|Food ]] is an important part of [[ alta culture|Alta#culture ]] and often represents similar concepts and reflects its peculiarities.  
   
 Thus, the ingredients you can find in different cuisines, and even cuisines themself, might remind you of certain basic alta concepts.
 
-For example, the [[ runeva cuisine|Alta#runeva ]] represents the Runeva triangle concept, found in many corners of alta civilization as a whole, and things like the [[ Gyera Ordis|Gyera-Ordis ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]], or the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] energy components, the fundamental part of [[ Io|Io ]] herself.  
+For example, the [[ runeva cuisine|Alta#runeva ]] represents the Runeva triangle concept, found in many corners of alta civilization as a whole, and things like the [[ Gyera Ordis|Gyera-Ordis ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Parks|Iora-Gyera-Park ]], or the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy components, the fundamental part of [[ Io|Io ]] herself.  
   
 Similarly, most ingredients of the [[ calin cuisine|Alta#calin ]] are representative of another fundamental part of alta existance - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal).
 
@@ -36,8 +36,8 @@ Related resources:
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) Alta Chef's Guide x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) Alta Chef's Guide x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot
 

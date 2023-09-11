@@ -6,9 +6,9 @@ Contains random loot from alterash snowy chests.
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) Sona Loot Crate x*1*):
-    - `ice` x*16*
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) Sona Loot Crate x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*16*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
 
 ### Loot
 
@@ -16,7 +16,7 @@ Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
 - `snowflake` x*4* (weight: 0.1)
-- `ice` x*2* (weight: 0.1)
+- <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*2* (weight: 0.1)
 - `snowball` x*4* (weight: 0.1)
 - `mediumsnowball` x*2* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 0.04)

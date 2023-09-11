@@ -198,9 +198,9 @@ Checkout full item list here: [[ Items: Active Items|Active-Items ]]
 
 This section is here only to showcase upgradeable armor.
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protomask|Protomask ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_mask/icon.png) [[ Protea's Mask ★|Protomask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout_velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protea's Mask ★|Protomask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]

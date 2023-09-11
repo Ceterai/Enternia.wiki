@@ -44,7 +44,7 @@ CRAFT YOURSELF T6 ARMOR!
   
 [ ] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] fills Elite Set with protective energy! [[ Can be found in Yaara Groves on alterash planets.|Can-be-found-in-Yaara-Groves-on-alterash-planets. ]]  
   
-[ ] Those Alternia Set parts require some potent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]]! [[ Can be found in Hevika Caves on alterash prime planets.|Can-be-found-in-Hevika-Caves-on-alterash-prime-planets. ]]  
+[ ] Those Alternia Set parts require some potent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shards|Alternia-Shard ]]! [[ Can be found in Hevika Caves on alterash prime planets.|Can-be-found-in-Hevika-Caves-on-alterash-prime-planets. ]]  
   
 [ ] Let all that ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] send you to sleep, Dreamer! [[ Can be found on asteroids of alterash prime planets.|Can-be-found-on-asteroids-of-alterash-prime-planets. ]]
 
@@ -52,9 +52,9 @@ CRAFT YOURSELF T6 ARMOR!
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]], <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/), <img src="https://starbounder.org/mediawiki/images/2/2b/Treasured_Trophies.gif" width="17" height="9"/> [Treasured Trophies](https://starbounder.org/Treasured_Trophies) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) Guide to My Enternia x*1*):
-    - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
-    - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]], <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/), <img src="https://starbounder.org/mediawiki/images/2/2b/Treasured_Trophies.gif" width="17" height="9"/> [Treasured Trophies](https://starbounder.org/Treasured_Trophies) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) Guide to My Enternia x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
 
 Can be used to craft:
 

@@ -15,84 +15,29 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 ### Surface
 
-#### [[ Objects ]]
+**Objects**: <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule), <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule), <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Small Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Rigid Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Fragile Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod), <img src="https://starbounder.org/mediawiki/images/c/c6/Beakseed_Crop.png" width="6" height="12.25"/> [Beakseed Seed](https://starbounder.org/Beakseed_Seed)  
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]  
+**Plants**:
 
-- <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Small Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Rigid Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Fragile Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)
-- `wildbeakseedseed`
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) [[ Valley Bush|Valley-Bush ]]
 
-#### Treasure
+- **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]
+- **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
 
-#### [[ Plants ]]
-
-##### [[ Bushes|Plants#bushes ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) [[ Valley Bush|Valley-Bush ]]
-
-##### [[ Grasses|Plants#grasses ]]
-
-- `grass`
-- `testflower`
-- `testflower2`
-- `testflower3`
-- `testflower4`
-- `testflower5`
-- `testflower6`
-- `testflower7`
-
-##### [[ Foliage|Plants#foliages ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
-
-##### [[ Stems|Plants#stems ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Short Ayaka Stem|Short-Ayaka-Stem ]]
+- **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Short Ayaka Stem|Short-Ayaka-Stem ]]
 
 ### Underground
 
-#### [[ Objects ]]
+**Objects**: <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule), <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule), <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Small Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Rigid Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Fragile Prism Crystal](https://starbounder.org/Prism_Shard), <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod), <img src="https://starbounder.org/mediawiki/images/c/c6/Beakseed_Crop.png" width="6" height="12.25"/> [Beakseed Seed](https://starbounder.org/Beakseed_Seed)  
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]  
+**Plants**:
 
-- <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Small Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Rigid Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Fragile Prism Crystal](https://starbounder.org/Prism_Shard)
-- <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)
-- `wildbeakseedseed`
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
 
-#### Treasure
+- **[[ Grasses|Plants#grasses ]]**: `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]
-
-#### [[ Plants ]]
-
-##### [[ Bushes|Plants#bushes ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
-
-##### [[ Grasses|Plants#grasses ]]
-
-- `testflower`
-- `testflower2`
-- `testflower3`
-- `testflower4`
-- `testflower5`
-- `testflower6`
-- `testflower7`
-
-##### [[ Stems|Plants#stems ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
+- **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
 
 ### Technical Information
 

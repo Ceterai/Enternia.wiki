@@ -8,42 +8,12 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/2/23
 
 ### Surface
 
-#### [[ Objects ]]
-
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 2](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 3](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 4](https://starbounder.org/Bone_Spike)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]]
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 2](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 3](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 4](https://starbounder.org/Bone_Spike)
-
-#### Treasure
-
-- `alienchest`
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-
+**Objects**: <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 2](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 3](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 4](https://starbounder.org/Bone_Spike), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]], <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 2](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 3](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 4](https://starbounder.org/Bone_Spike)  
+**Treasure**: <img src="https://starbounder.org/mediawiki/images/3/35/Alien_Chest.png" width="12" height="9.75"/> [Alien Chest](https://starbounder.org/Alien_Chest), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]  
 ### Underground
 
-#### [[ Objects ]]
-
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 2](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 3](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 4](https://starbounder.org/Bone_Spike)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]]
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 2](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 3](https://starbounder.org/Bone_Spike)
-- <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 4](https://starbounder.org/Bone_Spike)
-
-#### Treasure
-
-- `alienchest`
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-
+**Objects**: <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 2](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 3](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike 4](https://starbounder.org/Bone_Spike), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock|Enhanced-Moonrock ]], <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 2](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 3](https://starbounder.org/Bone_Spike), <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike 4](https://starbounder.org/Bone_Spike)  
+**Treasure**: <img src="https://starbounder.org/mediawiki/images/3/35/Alien_Chest.png" width="12" height="9.75"/> [Alien Chest](https://starbounder.org/Alien_Chest), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]  
 ### Technical Information
 
 In-game ID: `ct_enternia_asteroids`  

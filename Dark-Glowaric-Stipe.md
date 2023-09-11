@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_glow/saplingicon.png) **Dark Glowaric Stipe** is a [[ stem|plants ]].  
-A variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_glow/saplingicon.png) [[ Glowing Aric Stipe|Glowing-Aric-Stipe ]] that shows little to no ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] sap.  
+A variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_glow/saplingicon.png) [[ Glowing Aric Stipe|Glowing-Aric-Stipe ]] that shows little to no ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] sap.  
 Health: 15  
 Shape: `mushroompatch`  
 Middle min size: 1  

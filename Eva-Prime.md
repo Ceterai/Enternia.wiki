@@ -5,18 +5,10 @@ Main block: <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" w
 
 ### Surface
 
-#### Treasure
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- `rainbowchest`
-
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]], <img src="https://starbounder.org/mediawiki/images/a/a9/Rainbowchest.png" width="12" height="12"/> [Rainbow Chest](https://starbounder.org/Rainbow_Chest)  
 ### Underground
 
-#### Treasure
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- `rainbowchest`
-
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]], <img src="https://starbounder.org/mediawiki/images/a/a9/Rainbowchest.png" width="12" height="12"/> [Rainbow Chest](https://starbounder.org/Rainbow_Chest)  
 ### Technical Information
 
 In-game ID: `ct_eva_prime`  

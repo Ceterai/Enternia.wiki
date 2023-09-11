@@ -6,11 +6,11 @@ This [[ ebook|ebook ]] describes different nia recipes and the culture around th
 
 Contains following information:
 
-[[ Nia cuisine|Alta#nia ]], or energy cuisine, is popular among sporty altas and makes up a big part of the ![ ](none) [[ Enia Diet|Nia-Cuisine-Book ]].  
+[[ Nia cuisine|Alta#nia ]], or energy cuisine, is popular among sporty altas and makes up a big part of the [[ Enia Diet|Nia-Cuisine-Book ]].  
   
-Some nia dishes, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ Ometonna|Ometonna ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ Zandarm Tart|Zandarm-Tart ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) [[ Tonna Shake|Tonna-Shake ]], don't fall under that category.
+Some nia dishes, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ ometonnas|Ometonna ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ zandarm tarts|Zandarm-Tart ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) [[ tonna shakes|Tonna-Shake ]], don't fall under that category.
 
-A great example of that would be ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Shokka|Nia-Cuisine-Book ]]. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Shokka|Nia-Cuisine-Book ]] is a sweet meaty satisfying nia stew that is similar in texture to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Blue Boil|Blue-Boil ]].  
+A great example of that would be ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ shokkas|Nia-Cuisine-Book ]]. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Shokka|Nia-Cuisine-Book ]] is a sweet meaty satisfying nia stew that is similar in texture to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ blue boil|Boiled-Ayas ]].  
 It takes time to process, mostly leaving poor altas full to the brim, only willing to lie on the bed until the effect wears off.  
   
 [[ Corfal caretakers|Corfal-caretakers ]] use this as a pacifier method for very energetic unbehaving altas.
@@ -19,8 +19,8 @@ It takes time to process, mostly leaving poor altas full to the brim, only willi
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Nia Cuisine Book x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Nia Cuisine Book x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot
 

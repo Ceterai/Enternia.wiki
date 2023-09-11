@@ -8,11 +8,11 @@ Contains following information:
 
 This season we're hosting a special event at our party camp!  
   
-Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]], one biggest thing to have is... swimming attire! Especially now that an official beach resort "Auroza" is finally open!!!  
+Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]], one biggest thing to have is... swimming attire! Especially now that an official beach resort "Auroza" is finally open!!!  
   
 Come to the grand opening and recieve gifts for participating in the party events!
 
-Grab your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]], your floatie and your [[ snorkel|snorkel ]], and don't forget your [[ bikini top|bikini-top ]]! ..And [[ bikini bottom|bikini-bottom ]] too, obviously. Your choice.  
+Grab your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ waterblaster|Waterblaster ]], your floatie and your [[ snorkel|snorkel ]], and don't forget your [[ bikini top|bikini-top ]]! ..And [[ bikini bottom|bikini-bottom ]] too, obviously. Your choice.  
   
 The fun starts now!
 
@@ -20,8 +20,8 @@ The fun starts now!
 
 Can be crafted:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) River Camping Brochure x*1*):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) River Camping Brochure x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
 
 ### Loot
 
