@@ -17,7 +17,7 @@ The mod adds a total of 280 objects.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Breakables|breakables ]] (51 objects)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ Traps|traps ]] (17 objects)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Farmables|farmables ]] (6 objects)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Trees|trees ]] (29 objects)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Saplings|saplings ]] (29 objects)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) [[ Others|others ]] (8 objects)
 - [[ By Species|Objects#By-Species ]]:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ Alta|Objects#Alta ]]
@@ -44,7 +44,7 @@ All objects and decorations that belong to altas can be found here: [[ Alta Obje
 [[ Ayaka ]]
 </th> <th>
 
-[[ Enchanted ]]
+[[ Enchanted|enchanted-meadows ]]
 </th> <th>
 
 [[ Koywa ]]
