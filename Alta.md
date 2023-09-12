@@ -106,7 +106,8 @@ Altas are a relatively peaceful species, so most militaristic factions and comba
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Alta#hevika-ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Gardens ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Neiteru-1|Alta#neiteru-1 ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Tserera|Alta#tserera ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Yava Gyera Ordis ]]
@@ -115,18 +116,6 @@ Altas are a relatively peaceful species, so most militaristic factions and comba
 Most alta laboratories are located underground, often hidden in [[ esetera|Alterash Prime#esetera ]] spaces.  
 The equipment is mostly made from bion compounds and powered by energy cells.  
 Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Decorations|Alta#objects ]]
-
-##### Hevika Ordis
-
-Special Research facilities focused on studying [[ alternia ]] energy.
-These labs became the source of the [[ hevikai ]] epidemic due to a failed experiment.
-
-The visual style of hevika labs is represented by titanium furniture on reinforced stands, utilizing ionic energy pulled directly from overcharged hevika crystals.  
-Related resources:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message ]]
-
-Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) [[ Hevika Decorations|Hevika#decorative ]]
 
 ##### Tserera
 
@@ -167,16 +156,6 @@ Just like Alliana citadel, Al'deron is guarded by ![ ](https://raw.githubusercon
 Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Decorations|Alta#objects ]]
 
 #### Other Factions
-
-##### Elin's Gardens
-
-These gardens, also known as Birth Gardens, are yaara-based literal gardens, often located underground. These are places where altas get dorn, or rather synthesized.
-
-As the name suggests, the governing entity of these places is considered alta by the name of Elin, also known as "Mother of Altas", and is one of the four main governing entities for altas, together with Alliana, Mira and Celestia.
-
-Elin gardens are often heavily guarded by - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drones ★|Elin Drone ★ ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guards ★|Elin Guard Helmet ★ ]].
-
-Full list of decor: [[ Elin Decorations|Alta#objects ]]
 
 ##### Perizhad
 
@@ -374,28 +353,8 @@ Crafting
 </th> </tr>
 <tr><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_status_pod/icon.png) [[ EDS Status Pod ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) [[ EDS Drone Spawner ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png)  [[ EDS Haulter ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png)  [[ EDS Haulterfence ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png)  [[ EDS Marker ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png)  [[ EDS Haulter Wires ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Haulter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/lifechamber/icon.png) [[ EDS Lifechamber ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) [[ EDS Turret ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png) [[ EDS Teleporter ]]
-
-**Decorative**
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) [[ EDS Gateway ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png) [[ EDS Hatch ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/lamppost/icon.png) [[ EDS Lamppost ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/table/icon.png) [[ EDS Table ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal ]]
+See according section:
+[[ EDS Objects|EDS#objects ]]
 
 </td><td>
 
@@ -416,16 +375,16 @@ Crafting
 </td></tr>
 <tr valign="middle"><th>
 
-[[ Calin ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Parties|Calin ]] (Tier 3)
 </th> <th>
 
-[[ Bishyn ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Offices|Bishyn ]] (Tier 3)
 </th> <th>
 
-[[ Hevika ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] (Tier 3)
 </th> <th>
 
-[[ Gheatsyn ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Ghearun|Gheatsyn#ghearun ]] (Tier 3)
 </th> </tr>
 <tr><td>
 

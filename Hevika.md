@@ -9,7 +9,7 @@ Used by [[ altas|Alta ]] as a powerful energy source or as decoration.
 
 #### Visual Style
 
-The energy hevika crystals produce is used everywhere, but can be primarily seen in certain alta [[ labs|Alta#Alta Labs ]], like [[ Hevika Ordis|Alta#Hevika Ordis ]] facilities. Thus, hevika decorations are mostly lab equipment with hevika crystals attached to it, made mostly from titanium with reinforced stands.
+The energy hevika crystals produce is used everywhere, but can be primarily seen in certain alta [[ labs|Alta#science-&-research-foundations ]], like [[ Hevika Ordis|Hevika#hevika-ordis ]] facilities. Thus, hevika decorations are mostly lab equipment with hevika crystals attached to it, made mostly from titanium with reinforced stands.
 
 #### [[ Energy|World#energy ]]
 
@@ -21,9 +21,21 @@ Altas use alternia shards of hevika crystal as relatively powerful energy source
 
 An alta disease that stems from exposure to overcharged ionic crystals. The energy imbalance causes them to "malfunction", lose their mind and even start developing crystals all over their bodies under extreme exposure.
 
-The deseace was first discovered because of a failed experiment by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Alta#hevika-ordis ]], which resulted in a local outbrake and a consecutive tragedy.
+The deseace was first discovered because of a failed experiment by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]], which resulted in a local outbrake and a consecutive tragedy.
 
 Any affected-beyond-return altas are considered a danger and are referred to by the name of the disease - as the hevikai or the hevikai altas.
+
+#### Hevika Ordis
+
+Special Research facilities focused on studying [[ alternia ]] energy.
+These labs became the source of the [[ hevikai ]] epidemic due to a failed experiment.
+
+The visual style of hevika labs is represented by titanium furniture on reinforced stands, utilizing ionic energy pulled directly from overcharged hevika crystals.  
+Related resources:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message ]]
+
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) [[ Hevika Decorations|Hevika#decorative ]]
 
 ## Related Resources
 

@@ -168,7 +168,7 @@ ALIASES = {
 
     'C.T.': 'Project-Ceterai',
     'Ghearun': 'Gheatsyn#ghearun',
-    'Hevika Ordis': 'Alta#hevika-ordis',
+    'Hevika Ordis': 'Hevika#hevika-ordis',
     'Arco': 'A.R.C.O. Research',
     'A.R.C.O.': 'A.R.C.O. Research',
     'Unika': 'Alta#unika',
