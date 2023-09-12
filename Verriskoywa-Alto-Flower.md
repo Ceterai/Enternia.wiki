@@ -4,8 +4,7 @@ Tall, blue reed flower.
 
 #### Veraltai
 
-Veraltai is a spice extracted from the petals of this flower. It is often used in various [[ alta foods|Alta#food ]].
-
+Veraltai is a spice extracted from the petals of this flower. It is often used in various [[ alta foods|Alta#food ]].  
 
 Race descriptions:
 
@@ -18,19 +17,19 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
 Can be crafted:
 
-- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) Verriskoywa Alto Flower x*2*):
+- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) Verriskoywa Alto Flower x*2*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]] x*1*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) Verriskoywa Alto Flower x*2*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) Verriskoywa Alto Flower x*2*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]] x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) [[ Onitti Cake|Onitti-Cake ]]
@@ -48,7 +47,13 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed|Alta-Flower-Bed ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]]
 
+</details>
+
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **drop option 1** loot:
 
@@ -64,6 +69,9 @@ Contains following **drop option 3** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]] x*1* (weight: 1.0)
+
+</details>
+
 
 Can be found as loot in:
 

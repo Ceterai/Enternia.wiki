@@ -14,18 +14,21 @@ H i, 3h th i s y0Our gift. Sleep well, dreamer.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) Prototype The Dreamer x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) Prototype The Dreamer x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/7/7d/Refined_Violium.png" width="11" height="11"/> [Refined Violium](https://starbounder.org/Refined_Violium) x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) [[ Dreamer's Enhancer|Dreamer's-Enhancer ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_dreamer_augment.png) [[ Dreamer's Augment ★★|Dreamer's-Augment-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★|Enternia-Augment-★★ ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]]
+
+</details>
 
 ### Loot
 

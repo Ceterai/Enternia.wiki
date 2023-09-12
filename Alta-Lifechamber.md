@@ -13,15 +13,15 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): An inclosed tall capsule with semi-transparent glass. Fancy.
 - [Novakid](https://starbounder.org/Novakid): Ain't afraid of no booth I tell ya. Let's try it!
 
-
 This object **doesn't drop itself** when broken.  
+
 Health: 20  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) Alta Lifechamber x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) Alta Lifechamber x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
@@ -29,36 +29,43 @@ Can be crafted:
 
 ### Loot
 
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds: x*0* (weight: 0.3), x*1* (weight: 0.3), x*2* (weight: 0.4)):
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
 
+</details>
+
+
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime|Crystalline-Prime ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime|Crystalline-Prime ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Caves|Alterash-Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]]
 
 ### Technical Information

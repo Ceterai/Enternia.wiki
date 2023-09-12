@@ -14,19 +14,24 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
 
 Slot count: 16  
+
 Health: 4.0  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) Alta Ship Container x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) Alta Ship Container x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following `ct_alta_pod_tier5` treasure:
 - for planet level **0+**:
@@ -99,6 +104,9 @@ Contains following `ct_alta_pod_tier5` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.14)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]] x*1* (weight: 0.02)
+
+</details>
+
 
 Can be found as loot in:
 

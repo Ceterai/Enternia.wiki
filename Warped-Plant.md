@@ -7,7 +7,6 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Thisss is a warped plant.
 - [Glitch](https://starbounder.org/Glitch): Statement. These look like vines, but they're not.
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]

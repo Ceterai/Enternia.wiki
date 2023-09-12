@@ -13,10 +13,13 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Tsays can be sweet, but mostly they just taste bitter and sour. Great spice for a meal.
 - [Novakid](https://starbounder.org/Novakid): Heard this one's a doozy!
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **harvest** loot:
 
@@ -29,6 +32,9 @@ Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 1.0)
+
+</details>
+
 
 ### Found In Biomes
 

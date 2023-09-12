@@ -1,8 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) **Arknight's Handbook** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ebook containing brief notes about duty and responsibilities.  
-This was written by a beginner arknight alta as part of her learning experience.
-
+This was written by a beginner arknight alta as part of her learning experience.  
 
 Contains following information:
 
@@ -26,7 +25,7 @@ Every [[ alta|Alta ]] matters.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) Arknight's Handbook x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) Arknight's Handbook x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot

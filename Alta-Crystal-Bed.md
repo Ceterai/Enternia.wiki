@@ -19,7 +19,7 @@ Health: 1.5
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) Alta Crystal Bed x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) Alta Crystal Bed x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*4*
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*8*

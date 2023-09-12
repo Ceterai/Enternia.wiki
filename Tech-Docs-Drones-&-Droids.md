@@ -26,7 +26,7 @@ ADMU-MA340, Engineer Drone - An upgrade of MD181 with full EDS armor, repurposed
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) Tech Docs Drones & Droids x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) Tech Docs Drones & Droids x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
 
 ### Loot

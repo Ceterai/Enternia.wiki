@@ -3,8 +3,7 @@ Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An ebook containing various fruit-based [[ alta|Alta ]] recipes and their history. (Unlocks some runeva recipes)  
 This [[ ebook|ebook ]] describes different runeva recipes and the [[ alta culture|Alta#culture ]] around them. Good to have one if you're stuck on an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planet.
 
-Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.
-
+Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.  
 
 Contains following information:
 
@@ -38,7 +37,7 @@ More complicated examples, like ![ ](https://raw.githubusercontent.com/Ceterai/E
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Runeva Cuisine Book x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Runeva Cuisine Book x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot

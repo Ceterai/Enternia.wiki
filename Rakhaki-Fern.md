@@ -7,7 +7,6 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Rakhaki. Floran hide and big leafss and wait for prey.
 - [Glitch](https://starbounder.org/Glitch): Statement. A greenish fern.
 
-
 ### Technical Information
 
 In-game ID: `ct_rakhaki_bush`  

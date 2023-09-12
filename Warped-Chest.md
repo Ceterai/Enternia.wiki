@@ -14,17 +14,22 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): Two-in-one. Floran can grow a chest and don't even bother to decorate it for any celebration, cuz it's already lookin' cool.
 
 Slot count: 16  
+
 Health: 1.5  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) Warped Chest x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) Warped Chest x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped-Hive ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*12*
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following `ct_warpedChest` treasure:
 - for planet level **0+**:
@@ -58,6 +63,9 @@ Contains following `ct_warpedChest` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped-Hive ]] x*3* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]] x*1* (weight: 0.02)
+
+</details>
+
 
 Can be found as loot in:
 

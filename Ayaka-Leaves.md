@@ -1,37 +1,16 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) **Ayaka Leaves** is a [[ foliage|plants ]].  
 A bunch of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] foliage. Usually found on top of different ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka trees|Ayaka-Tree ]].  
+
 Shape: `ct_ayaka`  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-
-Contains following **drop option 2** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
-
-Contains following **drop option 3** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
-
-Contains following **drop option 4** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
 
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]

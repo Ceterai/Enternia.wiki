@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_rocket_aimbot.png) **EDS Rocket Aimbot** is a [[ status effect|status-effects ]].  
 Attacks nearby enemies with self-correcting rockets every 4 seconds.  
+
 Default duration: 0s  
 Effect parameters: 
 

@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) **Starfields** is a [[ cave minibiome|biomes ]].  
 These caves are literally dotted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals and prisms. Also you can find some fuel over here, which is really convenient.  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb/Granite_Rock.png" width="12" height="12"/> [Granite Rock](https://starbounder.org/Granite_Rock)  
 

@@ -2,12 +2,12 @@
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A piece of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] wood. Can be converted into regular wood or used as a crafting material due to good energy isolation.  
 This wood type is pretty soft and is full of ions and other useful materials, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]], which acts as sap for this wood.  
-Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
-
+Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  
 
 ### Crafting
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed|Alta-Bed ]]
@@ -80,13 +80,15 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
   - <img src="https://starbounder.org/mediawiki/images/d/d8/Wooden_Log.png" width="16" height="9"/> [Wooden Log](https://starbounder.org/Wooden_Log)
 
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]]

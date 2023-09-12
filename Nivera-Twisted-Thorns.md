@@ -13,23 +13,30 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): These look deadly.
 - [Novakid](https://starbounder.org/Novakid): These sure look sharp, I'm ready to hightail it outta here!
 
-
 This object **doesn't drop itself** when broken.  
+
 Health: 4.0  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) Nivera Twisted Thorns x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) Nivera Twisted Thorns x*1*):
   - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*8*
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*1* (weight: 1.0)
+
+</details>
+
 
 Can be found as loot in:
 

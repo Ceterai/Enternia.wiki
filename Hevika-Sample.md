@@ -13,12 +13,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): An interesting sample that, seemingly, can power its stand by itself.
 - [Novakid](https://starbounder.org/Novakid): Two-in-one, a fine exhibit and a mirror.
 
-
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) Hevika Sample x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) Hevika Sample x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
 

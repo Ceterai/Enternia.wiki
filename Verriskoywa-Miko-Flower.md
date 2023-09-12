@@ -12,17 +12,17 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) Verriskoywa Miko Flower x*2*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) Verriskoywa Miko Flower x*2*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]] x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed|Alta-Flower-Bed ]]
@@ -30,7 +30,13 @@ Can be used to craft:
   - `pinkdye`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★|Companion-Drone-★★ ]]
 
+</details>
+
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **drop option 1** loot:
 
@@ -46,6 +52,9 @@ Contains following **drop option 3** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]] x*1* (weight: 1.0)
+
+</details>
+
 
 Can be found as loot in:
 

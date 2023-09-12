@@ -2,12 +2,12 @@
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A very sour, slightly bitter, sometimes sweet fruit. What a mix.  
 A well-balanced flavor great for soury products. For example, altas often substitute lemons with tsays in their lemonades and sodas as a more common and thus more affordable alterative.  
-As a unique sideffect, when properly cooked, tsay can acquire a savory, almost meaty taste, making it a great multipurpose ingredient in cooking.
-
+As a unique sideffect, when properly cooked, tsay can acquire a savory, almost meaty taste, making it a great multipurpose ingredient in cooking.  
 
 ### Crafting
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) [[ Assorti|Assorti ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
@@ -16,6 +16,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]]
   - <img src="https://starbounder.org/mediawiki/images/b/be/Green_Dye.png" width="8" height="12"/> [Green Dye](https://starbounder.org/Green_Dye)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]]
+
+</details>
 
 Unlocks following blueprints/recipes on pickup:
 

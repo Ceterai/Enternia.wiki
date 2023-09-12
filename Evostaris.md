@@ -1,8 +1,9 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) **Evostaris** is a [[ minibiome|biomes ]].  
-A cloudy area mostly filled with air - althought due to a specific atmospheric pressure and ionization, the clouds here are (mostly) dense enough to stand on. This place is a home of arknights - brave [[ alta|Alta ]] fighters protecting the planet from threats from above, as well as helping to keep the order on the surface.
-
+A cloudy area mostly filled with air - althought due to a specific atmospheric pressure and ionization, the clouds here are (mostly) dense enough to stand on. This place is a home of arknights - brave [[ alta|Alta ]] fighters protecting the planet from threats from above, as well as helping to keep the order on the surface.  
 The dense ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [clouds](https://starbounder.org/Cloud) mentioned earlier are small formations of dense cloud-like matter that stardust can get stuck in on its way to the ground.  
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud)  
 
 ### Surface

@@ -1,20 +1,20 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) **Yaara Root** is an uncommon lvl.3 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A living thriving piece of evolved plant matter called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]]. Can be used for cooking and crafting.  
-Its fibres are filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy, but not enough to extract a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ ceternia core|Ceternia-Core ]] from it.
-
+Its fibres are filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy, but not enough to extract a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ ceternia core|Ceternia-Core ]] from it.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) Yaara Root x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) Yaara Root x*1*):
   - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*16*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) Yaara Root x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) Yaara Root x*1*):
   - `ct_yaararoot` x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) [[ Yaara Tea|Yaara-Tea ]]
@@ -52,6 +52,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4|Impulse-Rifle-NG4 ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]]
   - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre)
+
+</details>
 
 Unlocks following blueprints/recipes on pickup:
 

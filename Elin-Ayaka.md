@@ -14,6 +14,7 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
 
 Health: 1.5  
+
 Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]  
 
@@ -21,7 +22,7 @@ Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) Elin Ayaka x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) Elin Ayaka x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2*
 

@@ -1,39 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) **Aya Sprouts** is a [[ stem|plants ]].  
 These root-like dangling stacks are made entirely out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ ayas|Aya ]].  
+
 Health: 8  
 Shape: `forestceiling`  
 Middle min size: 0  
 Middle max size: 2  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
-
-Contains following **drop option 2** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
-
-Contains following **drop option 3** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
-
-Contains following **drop option 4** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
-
-Contains following **drop option 5** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-
-Contains following **drop option 6** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
 
 ### Found In Biomes
 

@@ -3,8 +3,7 @@ Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A brief description of various sturdy ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]] combinations that can be used as clothing or protective materials.  
 This ebook explains what bionics are and provides examples of popular compounds.
 
-It's worth noting, that altas themselves are classified as **bionical** creatures, or simply **bionicas**.
-
+It's worth noting, that altas themselves are classified as **bionical** creatures, or simply **bionicas**.  
 
 Contains following information:
 
@@ -37,7 +36,7 @@ Other useful compounds include:
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) Bionics x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) Bionics x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Technical Information

@@ -13,19 +13,22 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Slime isn't so bad when your skin is already slimy.
 - [Novakid](https://starbounder.org/Novakid): Oozing slime.
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime2/icon.png) Isoslime Pile x*8*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime2/icon.png) Isoslime Pile x*8*):
   - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob) x*8*
   - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*4*
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **smash** loot:
 
@@ -34,10 +37,13 @@ Contains following **smash** loot:
 - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.15)
 - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.05)
 
+</details>
+
+
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
 
 ### Technical Information
 

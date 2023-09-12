@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) **Warped Forest** is a [[ minibiome|biomes ]].  
 This land is covered in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] growth. Numerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ nivera|Nivera ]] plants can be found here, as well as luminous bushes full of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [glow fibre](https://starbounder.org/Glow_Fibre). Be careful though - this area is full of poison and wicked monsters!  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb/Granite_Rock.png" width="12" height="12"/> [Granite Rock](https://starbounder.org/Granite_Rock), <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian)  
 
@@ -10,7 +11,6 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
-
 - **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
 ### Underground
@@ -20,9 +20,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
-
 - **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
-
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
 ### Technical Information

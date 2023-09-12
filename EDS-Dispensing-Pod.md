@@ -11,8 +11,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This is like a gashapon machine, but useful!
 - [Hylotl](https://starbounder.org/Hylotl): A pod that supplies basic materials.
 
-
 This object **doesn't drop itself** when broken.  
+
 Health: 24  
 
 ### Technical Information

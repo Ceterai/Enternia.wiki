@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) **Autoanalyzer** is a [[ status effect|status-effects ]].  
 Analyzes enemies around you, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_analyzed.png) [[ Analyzed|Analyzed ]] to them.  
+
 Default duration: 0s  
 Effect parameters: 
 

@@ -14,17 +14,22 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): A heavy chest. Does it have some valuable goods inside?
 
 Slot count: 24  
+
 Health: 1.5  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) Calin Chest x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) Calin Chest x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*6*
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following `ct_calinChest` treasure:
 - for planet level **0+**:
@@ -53,6 +58,9 @@ Contains following `ct_calinChest` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) [[ Alta Clubhouse Brochure|Alta-Clubhouse-Brochure ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]] x*1* (weight: 0.02)
+
+</details>
+
 
 Can be found as loot in:
 

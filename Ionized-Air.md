@@ -1,6 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) **Ionized Air** is a [[ status effect|status-effects ]].  
 Slowly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) strikes.  
 While in water, damages you regardless and twice as fast.  
+
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]]  
 Default duration: 5s  
 Effect parameters: 

@@ -1,8 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) **Alta Chef's Guide** is a rare [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An extensive culinary [[ ebook|ebook ]] that goes in-depth into alta cooking culture and its meaning to altas in general, as well as provides advanced recipes as examples. (Unlocks tier 3 recipes)  
-This ebook was written by a grand alta chef named Miara, a very caring alta looking forward to educate less experienced altas how to cook!
-
+This ebook was written by a grand alta chef named Miara, a very caring alta looking forward to educate less experienced altas how to cook!  
 
 Contains following information:
 
@@ -36,7 +35,7 @@ Related resources:
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) Alta Chef's Guide x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) Alta Chef's Guide x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot

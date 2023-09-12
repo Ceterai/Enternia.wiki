@@ -13,14 +13,13 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Tsays can be sweet, but mostly they just taste bitter and sour. Great spice for a meal.
 - [Novakid](https://starbounder.org/Novakid): Heard this one's a doozy!
 
-
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*4*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
   - `cttsayseed` x*1*
 
 Can be used to craft:
@@ -29,12 +28,19 @@ Can be used to craft:
 
 ### Loot
 
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
 Contains following **harvest** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.89)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 0.1)
+
+</details>
+
 
 Can be found as loot in:
 

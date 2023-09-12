@@ -2,12 +2,12 @@
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These biocrystals are a complex combination of cells and crystal molecules called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]. Can be refined into different ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]].  
 This organic material is a natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]], and its bioluminescent glow comes from its ability to effectively turn energy into light-producing chemical reactions.  
-Even if not really crystallic, alta commonly call its more structured variations an organic crystal, or **biotsyn**. These variations are often found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnovas|Tonnova ]], as opposed to a more "pure" variant that can be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ bulbonid|Bulbonid ]] stems.
-
+Even if not really crystallic, alta commonly call its more structured variations an organic crystal, or **biotsyn**. These variations are often found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnovas|Tonnova ]], as opposed to a more "pure" variant that can be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ bulbonid|Bulbonid ]] stems.  
 
 ### Crafting
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - `outpostcargocrate`
   - `outpostshippingcontainer`
@@ -20,6 +20,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]]
+
+</details>
 
 ### Loot
 

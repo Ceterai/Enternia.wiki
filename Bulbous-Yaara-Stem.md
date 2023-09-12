@@ -1,16 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_baobab_stem/saplingicon.png) **Bulbous Yaara Stem** is a [[ stem|plants ]].  
 A seemingly inflated variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) [[ yaara node stem|Yaara-Node-Stem ]], that can give a node a baobab-like appearance, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ eyed yaara nodes|Eyed-Yaara-Node ]].  
+
 Health: 10  
 Shape: `savannah2`  
 Middle min size: 0  
 Middle max size: 0  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2* (weight: 1.0)
 
 ### Found In Biomes
 

@@ -2,19 +2,19 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Dark metal compound plate made out of multiple layers of deffirent materials. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]-approved.  
 Unlike ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], the EDS Armor Unit is a composite compound mostly made from different metals. It has a similar shine to it, but is much harder then any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]].  
-Due to its excellent armor capabilities, this compound is used outside of just EDS technology.
-
+Due to its excellent armor capabilities, this compound is used outside of just EDS technology.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) EDS Armor Unit x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) EDS Armor Unit x*1*):
   - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*1*
   - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*8*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
@@ -123,6 +123,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/legwear/icon.png) [[ Dreamer's Footwear|Dreamer's-Footwear ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ Dreamer Set|Dreamer-Set ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_ion_reaper.png) [[ Ion Reaper ★|Ion-Reaper-★ ]]
+
+</details>
 
 ### Loot
 

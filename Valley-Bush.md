@@ -1,7 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) **Valley Bush** is a [[ bush|plants ]].  
 A bright pink bush.  
-These types of bushes are believed to be blossoming springs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] trees.
-
+These types of bushes are believed to be blossoming springs of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] trees.  
 
 Race descriptions:
 
@@ -9,11 +8,10 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Pink busssh.
 - [Glitch](https://starbounder.org/Glitch): Statement. A beautiful, pink bush.
 
-
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
 
 ### Technical Information
 

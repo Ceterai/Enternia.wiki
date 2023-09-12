@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png) **Poison Clouds** is a [[ status effect|status-effects ]].  
 Periodically burst with poisonous clouds.  
+
 Default duration: 60s  
 Effect parameters: 
 

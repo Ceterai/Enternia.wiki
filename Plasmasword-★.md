@@ -5,8 +5,7 @@ A combat tool used by [[ alta|Alta ]] soldiers in melee fights. The energy power
 
 This **energy tool** is considered a visit card of **alta gladiators**, and is often used by many [[ Faradea legends|Faradea#legends ]].
 
-**Arcanas**, or alta gladiators, are berserk-type combat units, enhanced with a powerful **arcana exoskeleton**, allowing them to move at great speeds and jump much higher that usual, as well as put significatnly more power into each hit of their weapon.
-
+**Arcanas**, or alta gladiators, are berserk-type combat units, enhanced with a powerful **arcana exoskeleton**, allowing them to move at great speeds and jump much higher that usual, as well as put significatnly more power into each hit of their weapon.  
 
 ### Primary Ability
 
@@ -23,8 +22,7 @@ Can be sold for *616* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 The blade of this sword is pure plasma, entirely made out of concentrated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] and enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
 This modification significantly increases the amount of plasma impact on evergy hit and allows this energy tool to gather alternia from all around it to increase its power.
 
-These rare devices were secretly developed specifically as part of the [[ project Ceterai|project-Ceterai ]] as means of withstanding the consequences of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ hevikai incident|Hevika#hevikai-incident ]].
-
+These rare devices were secretly developed specifically as part of the [[ project Ceterai|project-Ceterai ]] as means of withstanding the consequences of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ hevikai incident|Hevika#hevikai-incident ]].  
 
 #### Upgraded Primary Ability
 
@@ -38,7 +36,7 @@ These rare devices were secretly developed specifically as part of the [[ projec
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png) Plasmasword ★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png) Plasmasword ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*

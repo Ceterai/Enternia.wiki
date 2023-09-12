@@ -1,18 +1,18 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) **Phospholion Ore** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] is a sturdy metallic material that turns into a sufficient energy source in reaction to radiation.  
-The material is popular with kaiters, since it can act both as a building/armor material (in calm state, after refining) and as an energy source and engine.
-
+The material is popular with kaiters, since it can act both as a building/armor material (in calm state, after refining) and as an energy source and engine.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 0.25, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) Phospholion Ore x*16*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) Phospholion Ore x*16*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - <img src="https://starbounder.org/mediawiki/images/3/35/Hive_Bed.png" width="18.5" height="5.5"/> [Hive Bed](https://starbounder.org/Hive_Bed)
   - <img src="https://starbounder.org/mediawiki/images/2/2d/Hive_Chair.png" width="11.25" height="7.5"/> [Hive Chair](https://starbounder.org/Hive_Chair)
@@ -35,6 +35,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
   - <img src="https://starbounder.org/mediawiki/images/6/6f/Tungsten_Ore.png" width="10" height="9"/> [Tungsten Ore](https://starbounder.org/Tungsten_Ore)
+
+</details>
 
 ### Loot
 

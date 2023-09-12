@@ -3,8 +3,7 @@ Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A set of notes about ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] growth maintenance made by an [[ alta|Alta ]] gardener.  
 It seems to be caovered in dried up blue stains. The notes were carefully written by a professional with a passion for gardening, a tiny signature at the back says "Naya".
 
-**Naya** is a beautiful plant that growth in wet conditions with slight ionization, with some altas ending up choosing it as their name. Though, **Naya The Gardener** usually says that in her case it's a pure coinsidence.
-
+**Naya** is a beautiful plant that growth in wet conditions with slight ionization, with some altas ending up choosing it as their name. Though, **Naya The Gardener** usually says that in her case it's a pure coinsidence.  
 
 Contains following information:
 
@@ -39,7 +38,7 @@ Common cooking recipes from ayaka biproducts include: ![ ](https://raw.githubuse
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) Ayaka Gardener's Notes x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) Ayaka Gardener's Notes x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
 
 ### Loot

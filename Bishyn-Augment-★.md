@@ -6,7 +6,7 @@ An EPP module infused with charged poisonous crystals. Increases swimming speed 
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (duration 2, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) Bishyn Augment ★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 2s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) Bishyn Augment ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*16*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
   - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*16*

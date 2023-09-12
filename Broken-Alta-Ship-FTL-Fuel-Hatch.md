@@ -13,7 +13,6 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Fuel is the lifeblood of exploration.
 - [Novakid](https://starbounder.org/Novakid): FTL fuel goes in here! When it's fixed...
 
-
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin`  

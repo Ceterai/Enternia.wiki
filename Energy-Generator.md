@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energy_generator.png) **Energy Generator** is a [[ status effect|status-effects ]].  
 Constantly replenishes your energy you by 2% each second.  
+
 Blocking stat: `emiJam`  
 Default duration: 1s  
 Effect parameters: 

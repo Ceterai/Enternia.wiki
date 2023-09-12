@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_warped_gas/icon.png) **Warped Gas** is a [[ projectile|projectiles ]].  
   
+
 Status effects: `glow`  
 
 ### Technical Information

@@ -7,7 +7,6 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Looksss warpy.
 - [Glitch](https://starbounder.org/Glitch): Bemusement. A growth of warped forests.
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]

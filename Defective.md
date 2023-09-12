@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_defective.png) **Defective** is a [[ status effect|status-effects ]].  
 Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.  
+
 Default duration: 0s  
 Effect parameters: 
 

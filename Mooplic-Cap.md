@@ -1,13 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) **Mooplic Cap** is a [[ foliage|plants ]].  
 Those small white spots on these simple-looking ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps are poisonous regiments that cover the spores hidden underneath them.  
+
 Shape: `mushroompatch`  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
 
 ### Found In Biomes
 

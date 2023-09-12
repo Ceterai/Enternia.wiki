@@ -8,7 +8,7 @@ At its core, this place is an anomaly, caused by high concentration of conflicti
 
 A much rarer variation of this biome is called [[ Invertia|Invertia ]].  
 
-More information about the Enchantment phenomenon can be discovered with the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Enchanted Datamass|Enchanted-Datamass ]].
+More information about the Enchantment phenomenon can be discovered with the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Enchanted Datamass|Enchanted-Datamass ]].  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock), <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud)  
@@ -20,11 +20,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) [[ Valley Bush|Valley-Bush ]]
-
 - **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
-
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
-
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Short Ayaka Stem|Short-Ayaka-Stem ]]
 
 ### Underground
@@ -34,9 +31,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
-
 - **[[ Grasses|Plants#grasses ]]**: `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
-
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
 
 ### Technical Information

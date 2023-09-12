@@ -1,6 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn Halls** is a [[ minibiome|biomes ]].  
 A place full of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals and poison. Both are dangerous.  
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone), <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 

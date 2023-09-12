@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) **EDS Protection Module** is a [[ status effect|status-effects ]].  
 Adds 10% electric resistance and 2 defense.  
+
 Default duration: 5s  
 Effect parameters: 
 

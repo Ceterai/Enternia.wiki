@@ -14,6 +14,7 @@ Race descriptions:
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
 
 Health: 2.5  
+
 Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_mutant/saplingicon.png) [[ Giant Mutaric Stipe|Giant-Mutaric-Stipe ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Coroplic Cap|Coroplic-Cap ]]  
 
@@ -21,7 +22,7 @@ Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) Giant Coroplic Shroom x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) Giant Coroplic Shroom x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*8*
   - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*8*

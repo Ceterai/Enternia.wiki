@@ -1,13 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) **Yaara Leaves** is a [[ foliage|plants ]].  
 The leaf part of most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ yaara nodes|Yaara-Node ]]. You can see these a lot on any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] growth in general.  
+
 Shape: `savannah2`  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
 
 ### Found In Biomes
 

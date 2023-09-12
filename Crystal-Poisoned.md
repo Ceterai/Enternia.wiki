@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) **Crystal-Poisoned** is a [[ status effect|status-effects ]].  
 Decreases your electric and poison resistance by 15%.  
+
 Default duration: 30s  
 Effect parameters: 
 

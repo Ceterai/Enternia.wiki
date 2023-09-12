@@ -12,14 +12,13 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Grass swaying in the wind, is there anything more peaceful?
 - [Novakid](https://starbounder.org/Novakid): This grass is awful tall, no time for gardenin'.
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (duration 0.0, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/lush/icon.png) Verriskoywa Lush Grass x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/lush/icon.png) Verriskoywa Lush Grass x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] x*1*
 
 Can be used to craft:
@@ -27,6 +26,10 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]]
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **drop option 1** loot:
 
@@ -36,6 +39,9 @@ Contains following **drop option 1** loot:
 Contains following **drop option 2** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
+
+</details>
+
 
 ### Found In Biomes
 

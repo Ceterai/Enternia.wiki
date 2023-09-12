@@ -174,7 +174,7 @@ ALIASES = {
     'Unika': 'Alta#unika',
     'Perizhad': 'Alta#perizhad',
 
-    'Arcolar': 'Alta',
+    'Arcolar': 'Alta#culture',
     'Ectolar': 'EDS#visual-style',
     'Seturna': 'Bishyn#visual-style',
 

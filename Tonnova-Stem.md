@@ -1,28 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) **Tonnova Stem** is a [[ stem|plants ]].  
 A regular ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]] stem containing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]. Can be found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ tonnova trees|Tonnova-Tree ]].  
+
 Health: 40  
 Shape: `desert`  
 Middle min size: 4  
 Middle max size: 6  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]] x*1* (weight: 1.0)
-
-Contains following **drop option 2** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-
-Contains following **drop option 3** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-
-Contains following **drop option 4** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
 
 ### Found In Biomes
 

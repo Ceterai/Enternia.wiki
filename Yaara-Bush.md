@@ -7,7 +7,6 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Very blue and cryssstaly.
 - [Glitch](https://starbounder.org/Glitch): Statement. A colorful bush.
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]

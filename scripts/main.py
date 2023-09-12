@@ -135,7 +135,7 @@ def generate():
                                     cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
         print(f'Created all {main_cat}...')
-
+    """
     print(f'Creating homepage...')
     with load.open_page('', 'Home.md') as home:
         home.write(f'# {config.MOD_NAME}\n\nWelcome to the mod wiki! Here you can find all information and lore related to it.\n\n## Navigation\n\n<table> <tbody valign="top">\n<tr valign="middle">')
@@ -170,6 +170,7 @@ def generate():
                             else:
                                 home.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)}\n')
             home.write(f'\n</td>')
+    """
 
 def compile():
     pages = load.os.path.join(config.ROOT_TARGET, 'pages')

@@ -1,5 +1,6 @@
 <img src="https://starbounder.org/mediawiki/images/6/65/Status_Nova.png" width="16" height="16"/> **Thorn Burst** is a [[ status effect|status-effects ]].  
   
+
 Default duration: 60s  
 Effect parameters: 
 

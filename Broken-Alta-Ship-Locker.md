@@ -13,7 +13,6 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Storage. It's not currently powered.
 - [Novakid](https://starbounder.org/Novakid): A locker. Ain't much use 'til it's fixed.
 
-
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin` `storage`  

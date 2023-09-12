@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) **Isosquirt** is a [[ projectile|projectiles ]].  
   
+
 Status effects: `slimeslow`  
 
 ### Technical Information

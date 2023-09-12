@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) **Alterash Haven** is a [[ minibiome|biomes ]].  
 A colourful flowery biome inhabitated by different critters and other peaceful creatures. However, this place also contains higher levels of toxins, that cause the growth of this many flowers and as a result, is considered a threat to iora climate.  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud)  
 
@@ -10,11 +11,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
-
 - **[[ Grasses|Plants#grasses ]]**: `colourfulflower`, `grass`, `lillies`, `pods`, `r`, `sflower`, `spikes`, `spin`, `springy`, `sticky`, `thickpetals`, `viney`
-
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
-
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka Stem|Garden-Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 
 ### Underground
@@ -24,9 +22,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
-
 - **[[ Grasses|Plants#grasses ]]**: `colourfulflower`, `grass`, `lillies`, `pods`, `r`, `sflower`, `spikes`, `spin`, `springy`, `sticky`, `thickpetals`, `viney`
-
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 
 ### Technical Information

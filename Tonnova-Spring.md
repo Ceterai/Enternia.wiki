@@ -7,7 +7,6 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Thissss plant lookss special. It iss tough like a crysstal! And glows... Floran likesss this plant.
 - [Glitch](https://starbounder.org/Glitch): Statement. A glowing plant.
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]

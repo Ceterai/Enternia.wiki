@@ -13,8 +13,8 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): There's a big slot on the back. What for?..
 - [Novakid](https://starbounder.org/Novakid): Is this an elevator? I feel not.
 
-
 This object **doesn't drop itself** when broken.  
+
 Health: 12  
 
 ### Technical Information

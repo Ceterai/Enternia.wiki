@@ -1,16 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) **Yaara Node Stem** is a [[ stem|plants ]].  
 A bunch of intertwined ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] vines commonly found as a part of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ yaara nodes|Yaara-Node ]], for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/saplingicon.png) [[ crystal yaara nodes|Crystal-Yaara-Node ]].  
+
 Health: 10  
 Shape: `savannah2`  
 Middle min size: 0  
 Middle max size: 1  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2* (weight: 1.0)
 
 ### Found In Biomes
 

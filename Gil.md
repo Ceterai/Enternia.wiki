@@ -5,12 +5,12 @@ If you peel off it's tasty coat you'll reveal sweet insides filled with small nu
 Together this fruit makes a pretty unique sweet and salty combination with a slight hint of a nut, making it hard to forget and pretty easy to distinquish.  
 The easily separated flavors of this fruit make it very convenient for cooking.
 
-Some varieties of gil can have slight taste differences, with some tasting somewhat similar to a [rambutan](https://en.wikipedia.org/wiki/Rambutan) (pulp only).
-
+Some varieties of gil can have slight taste differences, with some tasting somewhat similar to a [rambutan](https://en.wikipedia.org/wiki/Rambutan) (pulp only).  
 
 ### Crafting
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
@@ -21,6 +21,8 @@ Can be used to craft:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
   - <img src="https://starbounder.org/mediawiki/images/c/c1/Red_Dye.png" width="8" height="12"/> [Red Dye](https://starbounder.org/Red_Dye)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]]
+
+</details>
 
 Unlocks following blueprints/recipes on pickup:
 

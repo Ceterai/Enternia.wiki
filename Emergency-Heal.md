@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) **Emergency Heal** is a [[ status effect|status-effects ]].  
 Heals you up almost immediately.  
+
 Blocking stat: `emiJam`  
 Default duration: 2s  
 Effect parameters: 

@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_bursts.png) **Plasma Bursts** is a [[ status effect|status-effects ]].  
 Periodically burst with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ pure plasma|Pure-Plasma ]].  
+
 Default duration: 60s  
 Effect parameters: 
 

@@ -11,7 +11,7 @@ Important notes:
 - hevikai strips you of <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) (if you have it) and decreases your <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance) by 20%.
 
 This effect might come in use to be able to survive on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ Enterash Prime|Enterash Prime ]].  
-This effect can be artificially induced using a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]].
+This effect can be artificially induced using a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]].  
 
 Blocking stat: `hevikaiStatusImmunity`  
 Default duration: 600s  

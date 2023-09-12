@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) **Catalized** is a [[ status effect|status-effects ]].  
 Completely removes all effects from an entity. Useful for debugging.  
+
 Default duration: 1s  
 Effect parameters: 
 

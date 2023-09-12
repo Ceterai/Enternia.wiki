@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) **EDS Autoshielder** is a [[ status effect|status-effects ]].  
 Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Energy Shield|EDS-Energy-Shield ]] to you when your health is lower than 20%.  
+
 Blocking stat: `emiJam`  
 Default duration: 10s  
 Effect parameters: 

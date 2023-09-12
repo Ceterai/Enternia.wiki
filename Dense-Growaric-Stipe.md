@@ -1,16 +1,10 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_growth/saplingicon.png) **Dense Growaric Stipe** is a [[ stem|plants ]].  
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_growth/saplingicon.png) [[ Overgrown Aric Stipe|Overgrown-Aric-Stipe ]] is very dense. Whatever that means for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] shrooms.  
+
 Health: 35  
 Shape: `mushroompatch`  
 Middle min size: 8  
 Middle max size: 14  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 1.0)
 
 ### Found In Biomes
 

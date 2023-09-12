@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) **Life Support** is a [[ status effect|status-effects ]].  
 Constantly heals you by 2% each second.  
+
 Blocking stat: `emiJam`  
 Default duration: 1s  
 Effect parameters: 

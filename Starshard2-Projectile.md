@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_shards/icon.png) **Starshard2 Projectile** is a [[ projectile|projectiles ]].  
   
+
 Status effects: <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified)  
 
 ### Technical Information

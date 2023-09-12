@@ -13,10 +13,13 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
 - [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
 
-
 This object **doesn't drop itself** when broken.  
 
 ### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
 
 Contains following **harvest** loot:
 
@@ -30,6 +33,9 @@ Contains following **drop option 1** loot:
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]] x*1* (weight: 1.0)
+
+</details>
+
 
 ### Found In Biomes
 

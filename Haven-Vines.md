@@ -1,14 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) **Haven Vines** is a [[ stem|plants ]].  
 Beautiful flowery [[ haven|haven ]] vines.  
+
 Health: 2  
 Shape: `floweryvine`  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*3* (weight: 1.0)
 
 ### Found In Biomes
 

@@ -13,7 +13,6 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This teleporter is off.
 - [Novakid](https://starbounder.org/Novakid): Ship's teleporter. I need to power her up!
 
-
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ruin`  

@@ -1,13 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) **Vyralic Cap** is a [[ foliage|plants ]].  
 Crimson-colored, willow-like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps, dangling to the ground. Each "leaf" is a separate segment holding the spores.  
+
 Shape: `mushroompatch`  
-
-### Loot
-
-Contains following **drop option 1** loot:
-
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- `sapling` x*1* (weight: 1.0)
 
 ### Found In Biomes
 

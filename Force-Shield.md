@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_force_shield.png) **Force Shield** is a [[ status effect|status-effects ]].  
 An energy shield that will expire once broken or overtime.  
+
 Blocking stat: `emiJam`  
 Default duration: 20s  
 Effect parameters: 

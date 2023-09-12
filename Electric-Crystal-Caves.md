@@ -2,7 +2,9 @@
 Well-lit crystallic caves full of hidden <img src="https://starbounder.org/mediawiki/images/b/bf/Tesla_Spike.png" width="12" height="12"/> [tesla spikes](https://starbounder.org/Tesla_Spike) and other hidden <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ traps|traps ]].
 
 *"Yeah, yeah, you can be proud of yourself. Because true big <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystal](https://starbounder.org/Crystal) deposits lie here. You fully deserve your reward, so, what are you waiting for? These crystals won't mine themselves."* - Lenn  
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air|Ionized-Air ]]  
+
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Block.png" width="14" height="13"/> [Crystal Block](https://starbounder.org/Crystal_Block), <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 

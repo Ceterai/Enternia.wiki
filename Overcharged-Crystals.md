@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_crystals.png) **Overcharged Crystals** is a [[ status effect|status-effects ]].  
 Repeatedly damages enemies around you with rapid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]].  
+
 Default duration: 0s  
 Effect parameters: 
 

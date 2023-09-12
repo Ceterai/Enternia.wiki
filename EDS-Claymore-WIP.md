@@ -4,8 +4,7 @@ Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
 This bastion of EDS defence is a basic combat tool usually carried by EDS mechs or by EDS [[ arcanas|Plasmasword-★ ]].
 
-**Elerune CDR** is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.
-
+**Elerune CDR** is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.  
 
 ### Primary Ability
 
@@ -22,8 +21,7 @@ Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 This weapon is now a powerful device that can hold any threat back, no matter how far away it is.  
 The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at the targets. Packed with the **Litera-7** homing system, it's able to find it target after a charge.
 
-**Centar Thruster** is what causing the weapon to propell forward, with the use of mentioned rockets as push charges.
-
+**Centar Thruster** is what causing the weapon to propell forward, with the use of mentioned rockets as push charges.  
 
 #### Upgraded Primary Ability
 
@@ -37,7 +35,7 @@ The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (duration 4, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) EDS Claymore WIP x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) EDS Claymore WIP x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*

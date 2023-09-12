@@ -1,5 +1,6 @@
 <img src="https://starbounder.org/mediawiki/images/b/b6/Status_Swim_Boost.png" width="16" height="16"/> **Swim Boosters** is a [[ status effect|status-effects ]].  
 Increases mobility when submerged in a liquid.  
+
 Default duration: 5s  
 Effect parameters: 
 

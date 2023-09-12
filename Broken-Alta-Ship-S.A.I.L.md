@@ -13,7 +13,6 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This console will allow me to communicate with SAIL. I need to reboot it first.
 - [Novakid](https://starbounder.org/Novakid): Time to reboot this station so I can talk to SAIL.
 
-
 ### Technical Information
 
 Tags: `alta` `alta_ship` `alta_ai` `alta_citadel` `alta_ruin`  
