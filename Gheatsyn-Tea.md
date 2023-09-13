@@ -17,15 +17,15 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped-Cocktail ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) [[ Minto Soup|Minto-Soup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) [[ Minto Soup|Minto-Soup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped-Cocktail ]]
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) [[ Rimar Motsu Soup|Rimar-Motsu-Soup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) [[ Natal Punch|Natal-Punch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) [[ Rimar Motsu Soup|Rimar-Motsu-Soup ]]
 
 ### Technical Information
 

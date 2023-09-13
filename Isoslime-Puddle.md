@@ -31,7 +31,7 @@ Can be crafted:
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) [[ Isoslime Ball|Isoslime-Ball ]] x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 
@@ -46,8 +46,8 @@ Can be found as loot in:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 
 ### Technical Information
 

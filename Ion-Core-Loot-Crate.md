@@ -32,7 +32,7 @@ Contains following **treasure** loot:
 - `scalpionhead` x*1* (weight: 0.02)
 - `causticstaghead` x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]] x*1* (weight: 0.014)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram|Plasma-Chakram ]] x*1* (weight: 0.014)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.014)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]] x*1* (weight: 0.004)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ion_launcher.png) [[ Ion Launcher WIP|Ion-Launcher-WIP ]] x*1* (weight: 0.004)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]] x*1* (weight: 0.004)

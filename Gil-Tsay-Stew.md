@@ -19,10 +19,10 @@ Can be crafted:
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) [[ Haruplavu Venetto|Haruplavu-Venetto ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) [[ Special Mimosa|Special-Mimosa ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) [[ Haruplavu Venetto|Haruplavu-Venetto ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) [[ Special Mimosa|Special-Mimosa ]]
 
 ### Technical Information
 

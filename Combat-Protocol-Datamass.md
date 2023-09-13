@@ -21,14 +21,14 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_augment.png) [[ Combat Augment|Combat-Augment ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png) [[ Combat Mask|Combat-Mask ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/helmet/icon.png) [[ Combat Helmet ★|Combat-Helmet-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_plasma_augment.png) [[ Plasma Augment ★|Plasma-Augment-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_power_augment.png) [[ Combat Power Augment ★★|Combat-Power-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android Head ★|Combat-Android-Head-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ Combat MKII Mask ★★|Combat-MKII-Mask-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android Head ★|Combat-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_augment.png) [[ Combat Augment|Combat-Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/helmet/icon.png) [[ Combat Helmet ★|Combat-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ Combat MKII Mask ★★|Combat-MKII-Mask-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png) [[ Combat Mask|Combat-Mask ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_power_augment.png) [[ Combat Power Augment ★★|Combat-Power-Augment-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_plasma_augment.png) [[ Plasma Augment ★|Plasma-Augment-★ ]]
 
 </details>
 

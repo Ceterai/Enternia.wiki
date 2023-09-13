@@ -6,6 +6,20 @@ Shape: `glitteringroot`
 Middle min size: 0  
 Middle max size: 5  
 
+### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
+
+</details>
+
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]]

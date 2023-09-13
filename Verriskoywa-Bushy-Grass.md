@@ -23,7 +23,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]]
 
 ### Loot
 

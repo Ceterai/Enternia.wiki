@@ -18,9 +18,9 @@ Can be crafted:
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) [[ Ion Cake|Ion-Cake ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) [[ Nia Cocktail|Nia-Cocktail ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) [[ Tonna Split|Tonna-Split ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) [[ Ion Cake|Ion-Cake ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) [[ Nia Cocktail|Nia-Cocktail ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) [[ Tonna Split|Tonna-Split ]]
 
 ### Technical Information
 

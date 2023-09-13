@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) **Elin Ayaka** is a rare lvl.5 [[ sapling|Saplings ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A special variation of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka trees|Ayaka-Tree ]] that grows in [[ elin gardens|Elin-Gardens ]]. It's precious, tender ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] leaves are filled with the softest <img src="https://starbounder.org/mediawiki/images/9/9f/Silk_Fibre.png" width="15" height="14"/> [silk fibres](https://starbounder.org/Silk_Fibre) out there.  
+A special variation of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka trees|Ayaka-Tree ]] that grows in [[ elin gardens|elin-gardens ]]. It's precious, tender ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] leaves are filled with the softest <img src="https://starbounder.org/mediawiki/images/9/9f/Silk_Fibre.png" width="15" height="14"/> [silk fibres](https://starbounder.org/Silk_Fibre) out there.  
 
 Race descriptions:
 

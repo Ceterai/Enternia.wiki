@@ -23,7 +23,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]]
 
 ### Loot
 

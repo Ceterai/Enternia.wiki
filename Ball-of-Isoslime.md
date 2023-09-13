@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) **Ball of Isoslime** is a common [[ throwable item|throwable-items#throwable-items ]].  
 A chunk of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]] (a.k.a. izoslime) that you can maliciously throw at someone to cover them in cryonic goo. Or make jam out of it.  
-The cooking capabilities are described in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) [[ Isoslime in Cooking|Isoslime-In-Cooking ]] and the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ nia cuisine book|Nia-Cuisine-Book ]].
+The cooking capabilities are described in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) [[ Isoslime in Cooking|Isoslime-In-Cooking ]] and the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ nia cuisine book|Nia-Cuisine-Book ]].
 
 **Izon**, the cryogen that makes the cryolayer of izopoi, is also often used as a cooling material in things like refrigerators, as well as a method for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ warped containment|Warped-Containment ]].  
 
@@ -19,12 +19,12 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
-  - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
-  - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
+- <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob)
+- <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell)
 
 </details>
 

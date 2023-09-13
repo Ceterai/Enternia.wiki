@@ -26,21 +26,21 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Akollic Shroom|Akollic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Spotful Akollic Shroom|Spotful-Akollic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Coroplic Shroom|Coroplic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Giant Coroplic Shroom|Giant-Coroplic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) [[ Hyolic Shroom|Hyolic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) [[ Crystal Hyolic Shroom|Crystal-Hyolic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ Mooplic Shroom|Mooplic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ Old Mooplic Shroom|Old-Mooplic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Perolic Shroom|Perolic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Eyed Perolic Shroom|Eyed-Perolic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Vyralic Shroom|Vyralic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Undone Vyralic Shroom|Undone-Vyralic-Shroom ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Tonnova Spiral|Tonnova-Spiral ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Tree|Tonnova-Tree ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Akollic Shroom|Akollic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Coroplic Shroom|Coroplic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) [[ Crystal Hyolic Shroom|Crystal-Hyolic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Eyed Perolic Shroom|Eyed-Perolic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) [[ Giant Coroplic Shroom|Giant-Coroplic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) [[ Hyolic Shroom|Hyolic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ Mooplic Shroom|Mooplic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ Old Mooplic Shroom|Old-Mooplic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ Perolic Shroom|Perolic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ Spotful Akollic Shroom|Spotful-Akollic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Tonnova Spiral|Tonnova-Spiral ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Tree|Tonnova-Tree ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Undone Vyralic Shroom|Undone-Vyralic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ Vyralic Shroom|Vyralic-Shroom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]]
 
 </details>
 

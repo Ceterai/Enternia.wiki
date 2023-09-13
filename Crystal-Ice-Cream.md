@@ -19,7 +19,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) [[ Pavolda Cake|Pavolda-Cake ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) [[ Pavolda Cake|Pavolda-Cake ]]
 
 ### Technical Information
 

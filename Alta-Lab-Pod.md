@@ -60,10 +60,10 @@ Contains following `ct_alta_pod_tier3` treasure:
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]] x*1* (weight: 0.08)
-            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]] x*1* (weight: 0.08)
-            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]] x*1* (weight: 0.08)
-            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]] x*1* (weight: 0.08)
-            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]] x*1* (weight: 0.08)
+            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]] x*1* (weight: 0.08)
+            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]] x*1* (weight: 0.08)
+            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]] x*1* (weight: 0.08)
+            - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Enviro Set|Tech-Docs-Enviro-Set ]] x*1* (weight: 0.04)
@@ -77,7 +77,7 @@ Contains following `ct_alta_pod_tier3` treasure:
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ CEN-7 Reapplication Request|CEN-7-Reapplication-Request ]] x*1* (weight: 0.06)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Evacuation Notes|Evacuation-Notes ]] x*1* (weight: 0.06)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_pet_ball.png) [[ Little Pet Toy Ball|Little-Pet-Toy-Ball ]] x*1* (weight: 0.01)
+        - [[ Pet Ball|Pet-Ball ]] x*1* (weight: 0.01)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.01)
         - <img src="https://starbounder.org/mediawiki/images/5/5c/Space_Synth.png" width="18" height="15"/> [Space Synth](https://starbounder.org/Space_Synth) x*1* (weight: 0.005)
         - <img src="https://starbounder.org/mediawiki/images/1/1b/Square_Wave.png" width="18" height="15"/> [Square Wave](https://starbounder.org/Square_Wave) x*1* (weight: 0.005)
@@ -89,9 +89,9 @@ Contains following `ct_alta_pod_tier3` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack|Impulse-Stim-Pack ]] x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]] x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png) [[ Plasma Stim Pack|Plasma-Stim-Pack ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_impulse_nade.png) [[ Impulse Nade|Impulse-Nade ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_impulse_nade.png) [[ Impulse Nade Projectile|Impulse-Nade-Projectile ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ionic Nade Projectile|Ionic-Nade-Projectile ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade Projectile|Plasma-Nade-Projectile ]] x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote ★★|Hevikai-Antidote-★★ ]] x*1* (weight: 0.1)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Bed|Alta-Lab-Bed ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) [[ Alta Lab Chair|Alta-Lab-Chair ]] x*1* (weight: 0.04)
@@ -112,7 +112,7 @@ Contains following `ct_alta_pod_tier3` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]] x*1* (weight: 0.005)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.005)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram|Plasma-Chakram ]] x*1* (weight: 0.005)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.005)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1* (weight: 0.03)
@@ -129,16 +129,16 @@ Contains following `ct_alta_pod_tier3` treasure:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
 
 ### Technical Information
 

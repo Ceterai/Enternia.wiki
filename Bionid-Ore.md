@@ -9,17 +9,17 @@ Even if not really crystallic, alta commonly call its more structured variations
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - `outpostcargocrate`
-  - `outpostshippingcontainer`
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Tonnova Spiral|Tonnova-Spiral ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Tree|Tonnova-Tree ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) [[ Tonna Projectile|Tonna-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Tonnova Spiral|Tonnova-Spiral ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Tree|Tonnova-Tree ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]]
+- `outpostcargocrate`
+- `outpostshippingcontainer`
 
 </details>
 

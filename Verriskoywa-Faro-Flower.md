@@ -23,8 +23,8 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]]
-  - `yellowdye`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]]
+- `yellowdye`
 
 ### Loot
 

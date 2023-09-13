@@ -15,7 +15,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
 
 ### Loot
 

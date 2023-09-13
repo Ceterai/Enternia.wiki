@@ -19,22 +19,22 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) [[ Pavolda Cake|Pavolda-Cake ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped-Cocktail ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ Crunchy Pie|Crunchy-Pie ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) [[ Staris Soup|Staris-Soup ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ Crunchy Pie|Crunchy-Pie ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) [[ Pavolda Cake|Pavolda-Cake ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) [[ Staris Soup|Staris-Soup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) [[ Warped Cocktail|Warped-Cocktail ]]
 
 </details>
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]]
 
 ### Loot
 

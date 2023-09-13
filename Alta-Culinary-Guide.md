@@ -20,32 +20,32 @@ Alta tea has a multitude of recipes, variations and mixes, so this book will onl
 Here's a short Tier 2 alta recipes listing:  
   
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) [[ Assorti|Assorti ]] (Aya-Tsay Salad)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayacandy.png) [[ Aya Candy|Aya-Candy ]] (Aya Pop)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]] (Iced Aya Desert)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]] (Iced Tsay Desert)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]] (Biomix Desert)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]] (Candy Cookies)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]] (Iced Crystal Desert)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ Ometonna|Ometonna ]] (Caretaker's Ometonna)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ Zandarm Tart|Zandarm-Tart ]] (Zandarm Prime)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayacandy.png) [[ Aya Candy|Aya-Candy ]] (Aya Pop)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]] (Iced Aya Desert)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]] (Iced Tsay Desert)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]] (Biomix Desert)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ Crystal Cookies|Crystal-Cookies ]] (Candy Cookies)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]] (Iced Crystal Desert)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ Ometonna|Ometonna ]] (Caretaker's Ometonna)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ Zandarm Tart|Zandarm-Tart ]] (Zandarm Prime)
 
 Popular alta tea recipes:  
   
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]] (Thick Calio Tea)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]] (Gheamont)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) [[ Koywa Tea|Koywa-Tea ]] (Riverside Surprise)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) [[ Maito Tea|Maito-Tea ]] (Calming Tea)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]] (Yae Tea)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]] (Exotic Tea)  
- - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) [[ Yaara Tea|Yaara-Tea ]] (Ceternia Tea)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]] (Gheamont)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) [[ Koywa Tea|Koywa-Tea ]] (Riverside Surprise)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) [[ Maito Tea|Maito-Tea ]] (Calming Tea)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]] (Yae Tea)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]] (Exotic Tea)  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) [[ Yaara Tea|Yaara-Tea ]] (Ceternia Tea)
 
 Related resources:  
   
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide|Alta-Chef's-Guide ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]]
 
 ### Crafting
 

@@ -18,7 +18,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ★|Ion-Javelin-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ★|Ion-Javelin-★ ]]
 
 ### Loot
 

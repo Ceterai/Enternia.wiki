@@ -23,7 +23,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]]
 
 ### Loot
 

@@ -43,15 +43,15 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Alter-EPP|Alter-EPP ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/core/icon.png) [[ C.T. Energy Core|C.T.-Energy-Core ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_mindframe_collar.png) [[ Mindframe Collar|Mindframe-Collar ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ Alternia Augment ★★|Alternia-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceterai_augment.png) [[ C.T. Augment ★★|C.T.-Augment-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Alter-EPP|Alter-EPP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ Alternia Augment ★★|Alternia-Augment-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceterai_augment.png) [[ C.T. Augment ★★|C.T.-Augment-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/core/icon.png) [[ C.T. Energy Core|C.T.-Energy-Core ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_mindframe_collar.png) [[ Mindframe Collar|Mindframe-Collar ]]
 
 </details>
 

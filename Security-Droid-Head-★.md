@@ -23,7 +23,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]]
 
 ### Loot
 

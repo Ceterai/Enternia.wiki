@@ -15,7 +15,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
 
 ### Loot
 

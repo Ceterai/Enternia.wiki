@@ -138,11 +138,11 @@ PATHS = [
     'projectiles',
     'plants',
     'stats',
-    'objects',
-    'items',
     'codex',
     'biomes',
     'weather',
+    'objects',
+    'items',
 ]
 
 LOOT_PATHS = [

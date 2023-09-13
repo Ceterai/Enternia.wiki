@@ -18,11 +18,11 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) [[ Tonna Split|Tonna-Split ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) [[ Tonna Split|Tonna-Split ]]
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) [[ Niatto Motsu Soup|Niatto-Motsu-Soup ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) [[ Niatto Motsu Soup|Niatto-Motsu-Soup ]]
 
 ### Technical Information
 

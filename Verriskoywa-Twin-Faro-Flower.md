@@ -23,7 +23,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]]
 
 ### Loot
 

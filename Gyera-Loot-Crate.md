@@ -20,7 +20,7 @@ Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
 - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.2)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowstick|Ceterteal-Glowstick ]] x*2* (weight: 0.2)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*2* (weight: 0.2)
 - `fireflowerpot` x*1* (weight: 0.02)
 - `flowerlamp` x*1* (weight: 0.02)
 - <img src="https://starbounder.org/mediawiki/images/3/3f/Titanium_Bed.png" width="18" height="5.25"/> [Titanium Bed](https://starbounder.org/Titanium_Bed) x*1* (weight: 0.05)

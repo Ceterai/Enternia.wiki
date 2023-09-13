@@ -1,27 +1,8 @@
 import config
 import load
+import wiki
 import db
 
-
-def find_objs(uid, obj_lib, loot_lib=None, is_pool=False, first=False) -> list:
-    objs = []
-    for obj in obj_lib:
-        if (not is_pool and obj.uid == uid) or (is_pool and uid in loot_lib.find_pool_uids_of_obj(list(obj.loot_uids.values()))):
-            objs.append(obj)
-            if first:
-                break
-    return get_sorted_objs(get_unique_objs(objs))
-
-def find_obj(uid, obj_lib, loot_lib=None, is_pool=False):
-    objs = find_objs(uid, obj_lib, loot_lib, is_pool=is_pool, first=True)
-    return objs[0] if objs else None
-
-def get_unique_objs(objs: list):
-    return list(set(objs))
-
-def get_sorted_objs(objs: list):
-    objs.sort(key=lambda x: x.name)
-    return objs
 
 class RecipeLib:
 
@@ -61,19 +42,19 @@ class RecipeLib:
                     break
         return sources or ['Other Crafting Tables']
 
-    def get_duration(self, recipe: dict):
+    def get_duration(self, recipe: dict) -> float:
         return recipe.get('duration', 0.0)
 
     def get_output_amount(self, recipe: dict):
         return self.get_amount(recipe.get('output', {}))
 
-    def get_output_uid(self, recipe: dict):
+    def get_output_uid(self, recipe: dict) -> str:
         return recipe.get('output', {}).get('item', '')
 
     def get_inputs(self, recipe: dict) -> list[dict]:
         return recipe.get('input', [])
 
-    def get_amount(self, input: dict):
+    def get_amount(self, input: dict) -> int:
         return input.get('count', 1)
 
 
@@ -181,98 +162,6 @@ class LootLib:
         return bool(loot_item.get('pool'))
 
 
-
-class CockpitLib:
-
-    def __init__(self):
-        self.patches = load.get_obj(config.COCKPIT_CONFIG)
-        self.tables = self.get_all_tables()
-        self.weather = self.get_weather()
-
-    def get_path(self, patch: dict):
-        return patch.get('path', '')
-
-    def get_value(self, patch: dict):
-        return patch.get('value', {})
-
-    def is_weather(self, path: str):
-        if path[:17] == '/displayWeathers/':
-            return True
-        return False
-
-    def get_all_tables(self):
-        tables = {}
-        for patch in self.patches:
-            tables.update({self.get_path(patch): self.get_value(patch)})
-        return tables
-
-    def get_weather(self):
-        return { k.replace('/displayWeathers/', ''): self.tables[k] for k in self.tables if self.is_weather(k)}
-
-
-
-class ChestLib:
-
-    def __init__(self):
-        self.patches = load.get_obj(config.CHESTS_CONFIG)
-        self.tables = self.get_all_tables()
-
-    def get_path(self, patch: dict):
-        return patch.get('path', '')
-
-    def get_value(self, patch: dict):
-        return patch.get('value', {})
-
-    def get_all_tables(self):
-        tables = {}
-        for patch in self.patches:
-            tables.update({self.get_path(patch).replace('/', ''): self.get_value(patch)})
-        return tables
-
-    def get_loot(self):
-        return { k: { { r.get('minimumLevel'): r.get('treasurePool') } for r in self.tables[k] } for k in self.tables }
-
-    def get_objs_per_chest(self):
-        result = {}
-        for k in self.tables:
-            chests = []
-            for r in self.tables[k]:
-                chests.extend(r.get('containers'))
-            result.update({k: chests})
-        return result
-
-    def get_objs_flat(self):
-        chests = []
-        for r in (k := self.get_objs_per_chest()):
-            chests.extend(k[r])
-        return chests
-
-    def get_chests_per_obj(self):
-        result = {}
-        for k in self.tables:
-            for r in self.tables[k]:
-                for c in r.get('containers'):
-                    result[c] = result.get(c, []) + [k]
-        return result
-
-    def get_pools_per_obj(self):
-        result = {}
-        for k in self.tables:
-            for r in self.tables[k]:
-                for c in r.get('containers'):
-                    result[c] = result.get(c, {})
-                    result[c][k] = result[c].get(k, {})
-                    result[c][k][r.get('minimumLevel')] = result[c][k].get(r.get('minimumLevel'), [])
-                    result[c][k][r.get('minimumLevel')] = result[c][k][r.get('minimumLevel')] + [r.get('treasurePool')]
-        return result
-
-    def get_objs_by_chest(self, chest_uid: str):
-        return self.get_objs_per_chest().get(chest_uid, [])
-
-    def get_pools_by_obj(self, uid: str):
-        return self.get_pools_per_obj().get(uid, {})
-
-
 class Library:
 
     def __init__(self, obj_lib: list):
@@ -283,6 +172,28 @@ class Library:
         for obj in obj_lib:
             self.names.update(obj.aliases)
             self.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
+        self.names = dict(sorted(self.names.items()))
+        self.uids = dict(sorted(self.uids.items()))
         self.full = {**self.names, **self.uids}
         self.obj = obj_lib.copy()
         self.obj.reverse()
+
+
+def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False, first=False):
+    objs = []
+    for obj in obj_lib:
+        if (not is_pool and obj.uid == uid) or (is_pool and uid in loot_lib.find_pool_uids_of_obj(list(obj.loot_uids.values()))):
+            objs.append(obj)
+            if first:
+                break
+    return get_sorted_objs(get_unique_objs(objs))
+
+def find_obj(uid, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False):
+    objs = find_objs(uid, obj_lib, loot_lib, is_pool=is_pool, first=True)
+    return objs[0] if objs else None
+
+def get_unique_objs(objs: list[wiki.Page]):
+    return list(set(objs))
+
+def get_sorted_objs(objs: list[wiki.Page]):
+    return sorted(objs, key=lambda x: x.name_wiki)

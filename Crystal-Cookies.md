@@ -20,9 +20,9 @@ Can be crafted:
 
 Unlocks following blueprints/recipes on pickup:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_alta_dinner.png) [[ Proper Alta Dinner|Proper-Alta-Dinner ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) [[ Caliopa Slice|Caliopa-Slice ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ Crunchy Pie|Crunchy-Pie ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) [[ Caliopa Slice|Caliopa-Slice ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ Crunchy Pie|Crunchy-Pie ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_alta_dinner.png) [[ Proper Alta Dinner|Proper-Alta-Dinner ]]
 
 ### Technical Information
 

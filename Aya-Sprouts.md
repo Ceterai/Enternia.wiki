@@ -6,6 +6,43 @@ Shape: `forestceiling`
 Middle min size: 0  
 Middle max size: 2  
 
+### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
+
+Contains following **drop option 2** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
+
+Contains following **drop option 3** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
+
+Contains following **drop option 4** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
+
+Contains following **drop option 5** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+
+Contains following **drop option 6** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+
+</details>
+
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]

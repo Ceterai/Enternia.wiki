@@ -6,6 +6,20 @@ Shape: `savannah2`
 Middle min size: 4  
 Middle max size: 9  
 
+### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
+
+</details>
+
+
 ### Technical Information
 
 In-game ID: `ct_warped_yaara_stem`  

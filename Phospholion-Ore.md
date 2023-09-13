@@ -3,6 +3,10 @@ Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] is a sturdy metallic material that turns into a sufficient energy source in reaction to radiation.  
 The material is popular with kaiters, since it can act both as a building/armor material (in calm state, after refining) and as an energy source and engine.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: An unstable material with a lengthy name. Why are we using it again?
+
 ### Crafting
 
 Can be crafted:
@@ -14,27 +18,27 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand)</summary>
 
-  - <img src="https://starbounder.org/mediawiki/images/3/35/Hive_Bed.png" width="18.5" height="5.5"/> [Hive Bed](https://starbounder.org/Hive_Bed)
-  - <img src="https://starbounder.org/mediawiki/images/2/2d/Hive_Chair.png" width="11.25" height="7.5"/> [Hive Chair](https://starbounder.org/Hive_Chair)
-  - `hivechest`
-  - <img src="https://starbounder.org/mediawiki/images/f/f0/Hive_Door.png" width="4.5" height="15"/> [Hive Door](https://starbounder.org/Hive_Door)
-  - <img src="https://starbounder.org/mediawiki/images/e/e0/Hive_Lamp.png" width="5.25" height="10.5"/> [Hive Lamp](https://starbounder.org/Hive_Lamp)
-  - <img src="https://starbounder.org/mediawiki/images/1/14/Hive_Table.png" width="15" height="6"/> [Hive Table](https://starbounder.org/Hive_Table)
-  - <img src="https://starbounder.org/mediawiki/images/f/fd/Green_Lamp_Pod.png" width="8" height="8"/> [Green Lamp Pod](https://starbounder.org/Green_Lamp_Pod)
-  - <img src="https://starbounder.org/mediawiki/images/c/cf/Cheap_Light.png" width="6" height="9"/> [Cheap Light](https://starbounder.org/Cheap_Light)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Small Phosphobulb|Irradiated-Small-Phosphobulb ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_phospholion_augment.png) [[ Phospholion Augment|Phospholion-Augment ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
-  - <img src="https://starbounder.org/mediawiki/images/6/6f/Tungsten_Ore.png" width="10" height="9"/> [Tungsten Ore](https://starbounder.org/Tungsten_Ore)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Small Phosphobulb|Irradiated-Small-Phosphobulb ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_phospholion_augment.png) [[ Phospholion Augment|Phospholion-Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade Projectile|Phosphonade-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
+- <img src="https://starbounder.org/mediawiki/images/f/fd/Green_Lamp_Pod.png" width="8" height="8"/> [Green Lamp Pod](https://starbounder.org/Green_Lamp_Pod)
+- <img src="https://starbounder.org/mediawiki/images/c/cf/Cheap_Light.png" width="6" height="9"/> [Cheap Light](https://starbounder.org/Cheap_Light)
+- <img src="https://starbounder.org/mediawiki/images/3/35/Hive_Bed.png" width="18.5" height="5.5"/> [Hive Bed](https://starbounder.org/Hive_Bed)
+- <img src="https://starbounder.org/mediawiki/images/2/2d/Hive_Chair.png" width="11.25" height="7.5"/> [Hive Chair](https://starbounder.org/Hive_Chair)
+- `hivechest`
+- <img src="https://starbounder.org/mediawiki/images/f/f0/Hive_Door.png" width="4.5" height="15"/> [Hive Door](https://starbounder.org/Hive_Door)
+- <img src="https://starbounder.org/mediawiki/images/e/e0/Hive_Lamp.png" width="5.25" height="10.5"/> [Hive Lamp](https://starbounder.org/Hive_Lamp)
+- <img src="https://starbounder.org/mediawiki/images/1/14/Hive_Table.png" width="15" height="6"/> [Hive Table](https://starbounder.org/Hive_Table)
+- <img src="https://starbounder.org/mediawiki/images/6/6f/Tungsten_Ore.png" width="10" height="9"/> [Tungsten Ore](https://starbounder.org/Tungsten_Ore)
 
 </details>
 

@@ -2,7 +2,8 @@ import config
 import load
 import resources
 import md
-from items import WikiObject
+from wiki import Page
+from body import get_body
 
 import shutil
 
@@ -14,17 +15,17 @@ import shutil
 
 # INFRASTRUCTURE
 
-def gen_pages_raw(path: str) -> list[WikiObject]:
-    return [WikiObject(fp) for fp in load.get_files(path) if fp[-6:] != '.patch']
+def gen_pages_raw(path: str) -> list[Page]:
+    return [Page(fp) for fp in load.get_files(path) if fp[-6:] != '.patch']
 
 
-def write_objs(cat_objs: list, path: str, cat: str, lib: resources.Library):
+def write_objs(cat_objs: list[Page], path: str, cat: str, lib: resources.Library):
     item_list = []
     for obj in cat_objs:
         item_list.append(md.list_item(obj.link) + '\n')
         item_list.extend([f'  {link}' for link in obj.list_item_upgrades])
         with load.open_page(path, md.filename(obj.name_wiki)) as save:
-            save.writelines(obj.get_body(lib, cat))
+            save.writelines(get_body(obj, lib, cat))
     return item_list
 
 
@@ -36,12 +37,13 @@ def get_subtotal(cats_objs: dict):
     return sum([len(cats_objs[cat]) for cat in cats_objs])
 
 
-def generate():
-    obj_lib: list[WikiObject] = []
+def generate(subdirs=False):
+    obj_lib: list[Page] = []
     for path in load.get_paths(config.PATHS):
         obj_lib.extend(gen_pages_raw(path))
+    obj_lib.sort(key=lambda x: x.name_wiki)
 
-    objs: dict[str, dict[str, dict[str, list[WikiObject]]]] = {}
+    objs: dict[str, dict[str, dict[str, list[Page]]]] = {}
     for main_cat in config.CATEGORIES:
         path = load.os.path.join(config.ROOT_TARGET, main_cat)
         if not load.os.path.exists(path):
@@ -53,15 +55,11 @@ def generate():
                 objs[main_cat][super_cat][cat] = [obj for obj in obj_lib if obj.cat == cat and obj.name]
 
     lib = resources.Library(obj_lib)
-    for obj in obj_lib:
-        lib.names.update(obj.aliases)
-        lib.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
-    lib.full = {**lib.names, **lib.uids}
 
     print(f'Creating pages...')
     for main_cat in objs:
         total = get_total(main_cat, objs)
-        with load.open_page(main_cat, md.filename(md.up(main_cat))) as all_save:
+        with load.open_page(main_cat if subdirs else None, md.filename(md.up(main_cat))) as all_save:
             if len(objs[main_cat]) > 1:
                 all_save.write(f'The mod adds a total of {total} {main_cat}.\n\n## Navigation\n\n')
                 if total < 200:
@@ -82,7 +80,7 @@ def generate():
                                 all_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                 cat_link = md.safe(config.flat_cats[cat])
                                 cat_link = md.item(cat_link, md.urlf(main_cat) + "#" + md.urlf(md.many(cat_link)))
-                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
+                                all_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
                         print(f'- Created all {super_cat}...')
                 else:
                     for super_cat in objs[main_cat]:
@@ -94,7 +92,7 @@ def generate():
                                 all_save.write(f'  {md.list_link(md.up(cat_link), md.urlf(super_cat) + "#" + md.urlf(cat_link), cat_icon)} ({len(objs[main_cat][super_cat][cat])} {main_cat})\n')
                     for super_cat in objs[main_cat]:
                         cats_objs = objs[main_cat][super_cat]
-                        with load.open_page(main_cat, md.filename(md.up(super_cat))) as cat_save:
+                        with load.open_page(main_cat if subdirs else None, md.filename(md.up(super_cat))) as cat_save:
                             cat_save.write(f'> Main page: {md.build_item(main_cat)}\n\n')
                             cat_save.write(f'The mod adds a total of {get_subtotal(cats_objs)} {super_cat}.\n')
                             for cat in cats_objs:
@@ -103,7 +101,7 @@ def generate():
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {md.many(config.flat_cats[cat])}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.urlf(super_cat) + "#" + md.urlf(md.many(cat_link)))
-                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
+                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
                         print(f'- Created all {super_cat}...')
             else:
                 for super_cat in objs[main_cat]:
@@ -120,7 +118,7 @@ def generate():
                                     all_save.write(f'The mod adds a total of {total} {main_cat}.\n')
                                 cat_link = md.safe(config.flat_cats[cat])
                                 cat_link = md.item(cat_link, md.urlf(main_cat))
-                                all_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
+                                all_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
                     else:
                         all_save.write(f'The mod adds a total of {total} {main_cat}.\n\n## Navigation\n\n')
                         for cat in cats_objs:
@@ -128,12 +126,12 @@ def generate():
                                 cat_link = md.safe(f'{md.many(config.flat_cats[cat])}')
                                 cat_icon = objs[main_cat][super_cat][cat][0].icon
                                 all_save.write(f'{md.list_link(md.up(cat_link), md.urlf(cat_link), cat_icon)} ({len(cats_objs[cat])} {main_cat})\n')
-                                with load.open_page(main_cat, md.filename(md.up(cat_link))) as cat_save:
+                                with load.open_page(main_cat if subdirs else None, md.filename(md.up(cat_link))) as cat_save:
                                     cat_save.write(f'> Main page: {md.build_item(main_cat)}\n\n')
                                     cat_save.write(f'The mod adds a total of {len(cats_objs[cat])} {cat_link}:\n\n')
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
-                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat, cat_link, lib))
+                                    cat_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
         print(f'Created all {main_cat}...')
     """
     print(f'Creating homepage...')

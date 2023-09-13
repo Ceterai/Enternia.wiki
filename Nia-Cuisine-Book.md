@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) **Nia Cuisine Book** is an uncommon [[ codex item|codexes#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **Nia Cuisine Book** is an uncommon [[ codex item|codexes#codex-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ebook containing various energy-based [[ alta|Alta ]] recipes and their history. (Unlocks some nia recipes)  
 This [[ ebook|ebook ]] describes different nia recipes and the culture around them.  
@@ -9,7 +9,7 @@ Contains following information:
   
 Some nia dishes, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ ometonnas|Ometonna ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ zandarm tarts|Zandarm-Tart ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) [[ tonna shakes|Tonna-Shake ]], don't fall under that category.
 
-A great example of that would be ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ shokkas|Nia-Cuisine-Book ]]. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Shokka|Nia-Cuisine-Book ]] is a sweet meaty satisfying nia stew that is similar in texture to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ blue boil|Boiled-Ayas ]].  
+A great example of that would be ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ shokkas|Nia-Cuisine-Book ]]. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Shokka|Nia-Cuisine-Book ]] is a sweet meaty satisfying nia stew that is similar in texture to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ blue boil|Boiled-Ayas ]].  
 It takes time to process, mostly leaving poor altas full to the brim, only willing to lie on the bed until the effect wears off.  
   
 [[ Corfal caretakers|Corfal-caretakers ]] use this as a pacifier method for very energetic unbehaving altas.
@@ -18,7 +18,7 @@ It takes time to process, mostly leaving poor altas full to the brim, only willi
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) Nia Cuisine Book x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) Nia Cuisine Book x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
 ### Loot

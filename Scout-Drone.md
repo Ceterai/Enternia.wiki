@@ -23,7 +23,7 @@ Can be crafted:
 
 Can be used to craft:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Alta Drone Station|Alta-Drone-Station ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Alta Drone Station|Alta-Drone-Station ]]
 
 ### Loot
 

@@ -6,6 +6,20 @@ Shape: `mushroompatch`
 Middle min size: 10  
 Middle max size: 20  
 
+### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 1.0)
+
+</details>
+
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]

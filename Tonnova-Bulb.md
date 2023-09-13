@@ -3,6 +3,41 @@ A more structured variation of a ![ ](https://raw.githubusercontent.com/Ceterai/
 
 Shape: `desert`  
 
+### Loot
+
+<details>
+<summary>Full list of possible loot: (Expand)</summary>
+
+
+Contains following **drop option 1** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- `sapling` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) [[ Tonna Projectile|Tonna-Projectile ]] x*3* (weight: 1.0)
+
+Contains following **drop option 2** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- `sapling` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) [[ Tonna Projectile|Tonna-Projectile ]] x*2* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]] x*1* (weight: 1.0)
+
+Contains following **drop option 3** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- `sapling` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) [[ Tonna Projectile|Tonna-Projectile ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid Ore|Bionid-Ore ]] x*2* (weight: 1.0)
+
+Contains following **drop option 4** loot:
+
+- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- `sapling` x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) [[ Tonna Projectile|Tonna-Projectile ]] x*2* (weight: 1.0)
+
+</details>
+
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]

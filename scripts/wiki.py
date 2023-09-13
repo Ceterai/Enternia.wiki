@@ -1,0 +1,182 @@
+import config
+import load
+import md
+import db
+
+
+COCKPIT_LIB = load.CockpitLib()
+CHEST_LIB = load.ChestLib()
+
+
+class Page:
+
+    def __init__(self, file_path: str, obj: dict = None):
+        self.obj = obj if obj else load.get_obj(file_path)
+        self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
+        self.wiki: dict[str] = dict(get_attr((self.obj, self.obj_extra,), ('wiki',), {}) or {})
+        self.ext = file_path.split('.')[-1]
+
+        self.uid = get_uid((self.obj,)) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
+        self.cat = self.wiki.get('category') or get_cat(self.ext, self.obj.get('category'), self.obj)
+        self.rarity = get_attr((self.obj, self.obj.get('itemConfig', {}),), ('rarity',))
+        self.level = self.obj.get('level')
+        self.price = get_price((self.obj, self.obj.get('itemConfig', {}),), self.level or 1)
+        self.element = get_element(self.obj)
+        self.tags = self.obj.get('itemTags', []) or self.obj.get('colonyTags', [])
+        self.loot_uids = self.get_loot_uids()
+        self.pit = COCKPIT_LIB.weather.get(self.uid, {}) if file_path[-8:] == '.weather' else {}
+        self.chest = CHEST_LIB.get_pools_by_obj(self.uid)
+
+        self.name = get_name((self.obj_extra, self.obj,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
+        self.desc = get_desc((self.obj_extra, self.obj,))
+        self.name_wiki = md.urlf(self.name)
+
+        self.file_path_full = file_path
+        self.file_path = file_path.replace((config.ROOT_SOURCE + '/'), '').replace('\\', '/')
+        self.dir_path = '/'.join(self.file_path.split('/')[:-1])
+        self.icon = md.icon(get_obj_icon_link(self.obj, self.uid, self.dir_path, self.pit))
+        self.link = md.item(self.name, self.name_wiki, self.icon)
+        self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '_')
+
+        self.surface = get_placeables(self.obj.get('surfacePlaceables', {}))
+        self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}))
+        self.abils: dict[str, dict] = {}
+        for abil in ('primary', 'alt', 'passive',):
+            if abil_obj := get_attr((self.obj, self.obj_extra,), (abil + 'Ability',)):
+                self.abils[abil] = abil_obj.copy()
+        self.obj_upgrades: list[Page] = []
+        if upgrade := self.obj.get('upgradeParameters'):
+            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade))
+        for variant in self.obj.get('variants', []):
+            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant))
+        self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
+        self.aliases = {self.name: (self.name_wiki, self.icon), **{obj.name: (self.name_wiki, obj.icon) for obj in self.obj_upgrades}}
+        for a in (als := self.wiki.get('aliases', {})):
+            icon = als[a].get('icon')
+            anchor = (('#' + als[a].get('anchor')) if als[a].get('anchor') else '')
+            if icon == 'none':
+                self.aliases.update({a: (self.name_wiki + anchor, None)})
+            elif (size := als[a].get('icon_size')):
+                self.aliases.update({a: (self.name_wiki + anchor, md.icon((icon, size[0], size[1]),))})
+            else:
+                self.aliases.update({a: (self.name_wiki + anchor, (md.icon(get_icon_link(icon, self.dir_path)) if icon else self.icon))})
+        self.body = ''
+
+    def get_loot_uids(self):
+        loot_uids: dict = (self.obj_extra.get('dropPools') or [{}])[0]
+        loot_uids.update({'treasure': self.obj.get('treasure', {}).get('pool', '')})
+        loot_uids.update({'harvest': [stage.get('harvestPool', '') for stage in (self.obj.get('stages') or [{}])][-1]})
+        loot_uids.update({'smash': self.obj.get('smashDropPool'), 'break': self.obj.get('breakDropPool')})
+        return {uid: loot_uids[uid] for uid in loot_uids if loot_uids[uid]}
+
+# CREATE OBJ
+
+def get_attr(objs: list[dict], attr_names: list[str], default = None):
+    for obj in [obj for obj in objs if obj]:
+        for name in attr_names:
+            if obj.get(name):
+                return obj[name]
+    return default
+
+def get_uid(objs: list[dict]) -> str:
+    return get_attr(objs, ('itemName', 'objectName', 'name', 'type', 'projectileName',), '')
+
+def get_name(objs: list[dict]) -> str:
+    return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
+
+def get_desc(objs: list[dict]) -> str:
+    return get_attr(objs, ('description',), '')
+
+def get_cat(ext: str, cat: str, obj: dict) -> str:
+    tags = obj.get('itemTags', [])
+    if cat == 'throwableItem' and 'spawner' in tags: return 'monsterspawner'
+    if cat == 'mysteriousReward' and 'loot' in tags: return 'lootcrate'
+    if cat == 'mysteriousReward' and 'gsr' in tags: return 'gsrpod'
+    if cat == 'mysteriousReward' and 'set' in tags: return 'set'
+    if ext == 'codex': return 'codex'
+    if ext == 'biome': return 'planetarybiome' if obj.get('weather') else 'minibiome' if obj.get('surfacePlaceables') else 'cavebiome'
+    if ext == 'statuseffect': return 'statuseffect'
+    if ext == 'monstertype' and obj.get('baseParameters', {}).get('persistent'): return 'othermonster'
+    if ext == 'monstertype': return obj.get('baseParameters', {}).get('statusSettings', {}).get('statusProperties', {}).get('targetMaterialKind', 'organic') + 'monster'
+    if ext == 'weather': return 'weather'
+    if ext == 'projectile': return 'projectile'
+    if ext == 'modularstem': return 'treestem'
+    if ext == 'modularfoliage': return 'treetop'
+    if ext == 'bush': return 'bush'
+    if ext == 'grass': return 'grass'
+    else: return cat
+
+def get_price(objs: list[dict], level: int):
+    price = get_attr(objs, ('price',))
+    return int(price * ((level / 2) + 0.5)) if price is not None else price
+
+def get_element(obj: dict):
+    if element := obj.get('elementalType'): return element
+    if kind := obj.get('damageKind'):
+        for el in db.ELEMENTS:
+            if el in kind: return el
+    return None
+
+def get_obj_icon_link(obj: dict, uid: str, file_path_relative: str, pit: dict = {}) -> str:
+    icon = (obj.get('icon') or obj.get('inventoryIcon') or obj.get('damageKindImage') or pit.get('icon') or '').split(':')[0]
+    if not icon:
+        if obj.get('shape'): icon = f'/{file_path_relative}/saplingicon.png'
+        elif not obj.get('category'): return icon
+        else: icon = uid + '.png'
+    return get_icon_link(icon, file_path_relative)
+
+def get_icon_link(icon: str, file_path_relative: str) -> str:
+    if icon in db.WIKI_ICONS: return db.WIKI_ICONS[icon]
+    icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
+    return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
+
+def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict):
+    new_obj = {**(obj.copy())}
+    for key in child_params_obj:
+        if new_obj.get(key) and type(new_obj[key]) == dict:
+            new_obj[key].update(child_params_obj[key])
+        else:
+            new_obj[key] = child_params_obj[key]
+    new_obj.pop(child_params)
+    if child_params == 'upgradeParameters':
+        new_obj['level'] = 6
+    return Page(file_path, new_obj)
+
+def get_placeables(obj: dict):
+    items: list[dict[str]] = obj.get('items', [])
+    objects = []
+    bushes = []
+    grasses = []
+    treetops = []
+    treestems = []
+    treasure = []
+    for item in items:
+        if 'objectSets' in item:
+            for obj_set in item['objectSets']:
+                for obj in obj_set.get('pool', []):
+                    objects.append(obj[1])
+        if 'bushes' in item:
+            for bush in item['bushes']:
+                if bush: bushes.append(bush.get('name'))
+        if 'grasses' in item:
+            for grass in item['grasses']:
+                if grass: grasses.append(grass)
+        if 'treeFoliageList' in item:
+            for grass in item['treeFoliageList']:
+                if grass: treetops.append(grass)
+        if 'treeStemList' in item:
+            for grass in item['treeStemList']:
+                if grass: treestems.append(grass)
+        if 'treasureBoxSets' in item:
+            for grass in item['treasureBoxSets']:
+                for chest in CHEST_LIB.get_objs_by_chest(grass):
+                    treasure.append(chest)
+    return {
+        'objects': objects,
+        'bushes': bushes,
+        'grasses': grasses,
+        'treetops': treetops,
+        'treestems': treestems,
+        'treasure': treasure,
+        'all': objects + bushes + grasses + treetops + treestems + treasure,
+    }

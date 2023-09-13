@@ -50,4 +50,94 @@ def get_objects_flat(paths: list[str]) -> list[dict]:
     return obj_list
 
 def open_page(path: str, filename: str):
-    return open(os.path.join(config.ROOT_TARGET, path, filename), 'w', encoding="utf-8")
+    return open(os.path.join(config.ROOT_TARGET, path or '', filename), 'w', encoding="utf-8")
+
+
+class CockpitLib:
+
+    def __init__(self):
+        self.patches = get_obj(config.COCKPIT_CONFIG)
+        self.tables = self.get_all_tables()
+        self.weather = self.get_weather()
+
+    def get_path(self, patch: dict):
+        return patch.get('path', '')
+
+    def get_value(self, patch: dict):
+        return patch.get('value', {})
+
+    def is_weather(self, path: str):
+        if path[:17] == '/displayWeathers/':
+            return True
+        return False
+
+    def get_all_tables(self):
+        tables: dict[str] = {}
+        for patch in self.patches:
+            tables.update({self.get_path(patch): self.get_value(patch)})
+        return tables
+
+    def get_weather(self):
+        return { k.replace('/displayWeathers/', ''): self.tables[k] for k in self.tables if self.is_weather(k)}
+
+
+class ChestLib:
+
+    def __init__(self):
+        self.patches = get_obj(config.CHESTS_CONFIG)
+        self.tables = self.get_all_tables()
+
+    def get_path(self, patch: dict) -> str:
+        return patch.get('path', '')
+
+    def get_value(self, patch: dict) -> dict:
+        return patch.get('value', {})
+
+    def get_all_tables(self):
+        tables: dict[str, list[dict]] = {}
+        for patch in self.patches:
+            tables.update({self.get_path(patch).replace('/', ''): self.get_value(patch)})
+        return tables
+
+    def get_loot(self):
+        return { k: { { r.get('minimumLevel'): r.get('treasurePool') } for r in self.tables[k] } for k in self.tables }
+
+    def get_objs_per_chest(self):
+        result = {}
+        for k in self.tables:
+            chests = []
+            for r in self.tables[k]:
+                chests.extend(r.get('containers'))
+            result.update({k: chests})
+        return result
+
+    def get_objs_flat(self):
+        chests = []
+        for r in (k := self.get_objs_per_chest()):
+            chests.extend(k[r])
+        return chests
+
+    def get_chests_per_obj(self):
+        result = {}
+        for k in self.tables:
+            for r in self.tables[k]:
+                for c in r.get('containers'):
+                    result[c] = result.get(c, []) + [k]
+        return result
+
+    def get_pools_per_obj(self):
+        result = {}
+        for k in self.tables:
+            for r in self.tables[k]:
+                for c in r.get('containers'):
+                    result[c] = result.get(c, {})
+                    result[c][k] = result[c].get(k, {})
+                    result[c][k][r.get('minimumLevel')] = result[c][k].get(r.get('minimumLevel'), [])
+                    result[c][k][r.get('minimumLevel')] = result[c][k][r.get('minimumLevel')] + [r.get('treasurePool')]
+        return result
+
+    def get_objs_by_chest(self, chest_uid: str):
+        return self.get_objs_per_chest().get(chest_uid, [])
+
+    def get_pools_by_obj(self, uid: str):
+        return self.get_pools_per_obj().get(uid, {})

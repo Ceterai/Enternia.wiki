@@ -23,7 +23,7 @@ This object **doesn't drop itself** when broken.
 Contains following **harvest** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 0.9), x*2* (weight: 0.1)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped-Hive ]] x*1* (weight: 0.9)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive Projectile|Warped-Hive-Projectile ]] x*1* (weight: 0.9)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]] x*1* (weight: 0.1)
 
 Contains following **drop option 1** loot:

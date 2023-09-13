@@ -20,7 +20,7 @@ Can be crafted:
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- `luminousCaveTreasure` x*1* (weight: 0.14)
+- <img src="https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png" width="12" height="10.5"/> [Luminous Cave Treasure](https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure) x*1* (weight: 0.14)
 - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1* (weight: 0.08)
 - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.08)
 - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 0.08)
@@ -48,10 +48,10 @@ Contains following **treasure** loot:
 - `hazmatchest` x*1* (weight: 0.005)
 - `hazmatlegs` x*1* (weight: 0.005)
 - `hazmatback` x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang|Ararang ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_aric_collar.png) [[ Toxic Spores Collar ★★|Toxic-Spores-Collar-★★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.04)
-- `luminousCaveTreasure` x*1* (weight: 0.06)
+- <img src="https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png" width="12" height="10.5"/> [Luminous Cave Treasure](https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure) x*1* (weight: 0.06)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ Aric Sporelings|Aric-Sporelings ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]] x*1* (weight: 0.02)
 

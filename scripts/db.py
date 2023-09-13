@@ -131,6 +131,8 @@ ALIASES = {
 
     'antorash': 'Alterash#antorash',
     'underworld': 'Alterash#antorash',
+    'alterash planet': 'Alterash',
+    'alterash prime planet': 'Alterash-Prime',
     'alterash underworld': 'Alterash#antorash',
     'evarus': 'Alterash#evarus',
     'esetera': 'Alterash-Prime#esetera',
@@ -141,6 +143,7 @@ ALIASES = {
     'izoslime': 'Isoslime',
     'izopoi': 'Isoslime',
     'verriskoywa': 'Koywa',
+    'io ceterai': 'io',
 
     'impulse status immunity': 'Ceternia#immunity',
     'plasma status immunity': 'Alternia#immunity',
@@ -173,6 +176,7 @@ ALIASES = {
     'A.R.C.O.': 'A.R.C.O. Research',
     'Unika': 'Alta#unika',
     'Perizhad': 'Alta#perizhad',
+    'Elin': 'Elin-Gardens',
 
     'Arcolar': 'Alta#culture',
     'Ectolar': 'EDS#visual-style',
@@ -193,6 +197,8 @@ ICONS = {
     'izoslime': ROOT + '/items/throwables/ct_isoslime_ball.png',
     'izopoi': ROOT + '/items/throwables/ct_isoslime_ball.png',
     'verriskoywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
+    'alterash planet': ROOT + '/interface/bookmarks/icons/ct_alterash_planet.png',
+    'alterash prime planet': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
 
     'Ghearun': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png',
     'Hevika Ordis': ROOT + '/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png',
@@ -420,6 +426,8 @@ WIKI_LINKS = {
     # Loot tables
     'luminousCaveChestTreasure': ("Luminous Cave Chest Treasure", "https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure", "https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png", 12, 10.5),
     'crystalChestTreasure': ("Crystal Chest Treasure", "https://starbounder.org/Crystal_Chest", "https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png", 12, 10.5),
+    'luminousCaveTreasure': ("Luminous Cave Treasure", "https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure", "https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png", 12, 10.5),
+    'crystalTreasure': ("Crystal Treasure", "https://starbounder.org/Crystal_Chest", "https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png", 12, 10.5),
 
     'weapon': ('Weapon Treasure', 'https://starbounder.org/Treasure#Weapon', 'https://starbounder.org/mediawiki/images/2/20/Weapon_Chest.png', 18, 10.5),
     'costume': ('Costume Treasure', 'https://starbounder.org/Treasure#Costume', 'https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png', 16, 16),
