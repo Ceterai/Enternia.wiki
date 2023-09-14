@@ -12,7 +12,7 @@ Unlike other [[ alta|Alta ]] spheres, these can be quite chaotic in their nature
 Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) Enter-Sphere x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ionic Nade Projectile|Ionic-Nade-Projectile ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] x*4*
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) Enter-Sphere x*1*):

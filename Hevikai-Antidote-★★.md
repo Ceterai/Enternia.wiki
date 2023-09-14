@@ -5,6 +5,10 @@ To prevent ever needing this, try acquiring some ![ ](https://raw.githubusercont
 One of the proudest achievements of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]. The work on a cure started shortly after discovering ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]]-related overcharges and the disease.  
 After developing it, [[ alta|Alta ]] researchers realized that these levels of overcharges can be useful in certain environments, which led to the development of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]].  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A cure from a very horrifying disease. I can't believe some dreamers and adventurers are actually seeking it. Is there a risk too high for those altas?
+
 ### Crafting
 
 Can be crafted:

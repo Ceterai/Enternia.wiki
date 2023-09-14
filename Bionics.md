@@ -9,7 +9,7 @@ Contains following information:
 
 Bionics, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ bion|Bionics ]]-based materials, including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], are a family of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]-related variations used mainly by [[ altas|Alta ]] as armor plating and protective clothing.  
   
-Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid ore|Bionid-Ore ]]. Refining it into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ pure bion|Bionics ]] and further reinforcing it into a compound makes it a perfect armoring resource.
+Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring [[ bionid ore|bionid-ore ]]. Refining it into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ pure bion|Bionics ]] and further reinforcing it into a compound makes it a perfect armoring resource.
 
 Different bion compounds behave differently as well. Listed below are popular formulas and their distincting features.  
   
@@ -28,7 +28,7 @@ Considered a heavy tier armor.
 Considered a medium tier armor.  
   
 Other useful compounds include:  
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion-2A1|Bion-Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion-4|Bion-Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Calonid|Bionid-Ore ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Ionic Bion|Bion-Compound ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion-2A1|Bion-Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion-4|Bion-Compound ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Calonid|Bionid ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Ionic Bion|Bion-Compound ]].  
   
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Biocaloid|Bionics ]], though not a compound, is another bionic worth mentioning, since this is a type of bionic commonly found in alta bodies.
 

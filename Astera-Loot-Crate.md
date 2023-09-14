@@ -20,7 +20,7 @@ Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
 - <img src="https://starbounder.org/mediawiki/images/d/d5/Durasteel_Ore.png" width="16" height="16"/> [Durasteel](https://starbounder.org/Durasteel_Ore) x*2* (weight: 0.2)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera Spear|Astera-Spear ]] x*1* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]] x*1* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*2* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick|Ionic-Glowstick ]] x*2* (weight: 0.05)
 - `astrostoragelocker` x*1* (weight: 0.02)

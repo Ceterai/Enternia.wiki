@@ -30,8 +30,8 @@ File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline
 
 ### [[ Monsters ]]
 
-- [[ ct_crystalpoptop|Crystal-Poptop ]]
-- [[ ct_rarecrystalpoptop|Rare-Crystal-Poptop ]]
+- [[ Crystal Poptop|Crystal-Poptop ]]
+- [[ Rare Crystal Poptop|Rare-Crystal-Poptop ]]
 
 ### [[ Objects ]]
 

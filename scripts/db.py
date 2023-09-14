@@ -176,6 +176,7 @@ ALIASES = {
     'A.R.C.O.': 'A.R.C.O. Research',
     'Unika': 'Alta#unika',
     'Perizhad': 'Alta#perizhad',
+    'Tserera': 'Alta#tserera',
     'Elin': 'Elin-Gardens',
 
     'Arcolar': 'Alta#culture',

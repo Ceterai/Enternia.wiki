@@ -1,68 +1,100 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) **Bionid** is a dense organic crystallic material that is often used to produce bulletproof cloth.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) **Bionid** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
+Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+These biocrystals are a complex combination of cells and crystal molecules called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]. Can be refined into different ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]].  
+This organic material is often obtained from biocrystal growth, like tonnovas, bulbonid stems, and rarely in form of simple deposits. It's natural luminescent abilities make it easy to detect, but it's complex bion connectios require special tools break apart. For this reason, materials made from bion compounds are very sturdy and agile, making it perfect for producing things like bulletproof cloth.
 
-This material is often obtained from biocrystal growth, like tonnovas, bulbonid stems, and rarely in form of simple deposits.
-It's natural luminescent abilities make it easy to detect, but it's complex bion connectios require special tools break apart.
-For this reason, materials made from bion compounds are very sturdy and agile.
+Bionid is a natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]], and its bioluminescent glow comes from its ability to effectively turn energy into light-producing chemical reactions.  
+Even if not really crystallic, alta commonly call its more structured variations an organic crystal, or **biotsyn**. These variations are often found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnovas|Tonnova ]], as opposed to a more "pure" variant that can be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ bulbonid|Bulbonid ]] stems.
 
-Most natural bionid objects, like tonnova trees or bulbonid, drop ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|bionid ore ]] when destroyed.
+Most natural bionid objects, like tonnova trees or bulbonid, drop bionid when destroyed.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's so pretty!! That hypnotizing glow, those soft colors are amazing! I can't stop looking at it... although nothing can compare to the magical glow of staris ❤
 
 #### Bionics
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion|Bion Compound ]] is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring bionid. Refining it into pure bion and further reinforcing it into a compound makes it a perfect armoring material.
-Pure bion is not as luminescent, but is very bendable and adaptable.
-
-Popular bion compounds, or **bionics**, and variations include materials like **bionium**, **dianid** or **bionix**.
-
-Read more about it here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics ]]
+Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring bionid. Refining it into pure bion and further reinforcing it into a compound makes it a perfect armoring material. Pure bion is not as luminescent, but is very bendable and adaptable.  
+Popular bion compounds and variations include materials like **bionium**, **dianid** or **bionix**.  
+Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
 
 #### Bulbonid
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) Very tall bionid growth covered in luminescent bulbs. occures naturally in undergrounds with ionized atmosphere and rich crystal deposits.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]] is a very tall bionid growth covered in luminescent bulbs. occures naturally in undergrounds with ionized atmosphere and rich crystal deposits.
+
+### Crafting
+
+<details>
+<summary>Can be used to craft: (Expand)</summary>
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Tonnova Spiral|Tonnova-Spiral ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Tree|Tonnova-Tree ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova|Wide-Tonnova ]]
+- `outpostcargocrate`
+- `outpostshippingcontainer`
+
+</details>
+
+### Loot
+
+Can be found as loot in:
+
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Stem|Tonnova-Stem ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova Stem|Wide-Tonnova-Stem ]]
+
+### Technical Information
+
+Tags: `reagent` `armor` `bionid`  
+Level: 4  
+In-game ID: `ct_bionid`  
+File path (GitHub link): [/items/generic/crafting/ct_bionid.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_bionid.item)  
+
+---
 
 ## Related Resources
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove ]]
-<!--
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]]
+
 ### [[ Monsters ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Bionfly ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Bionid Pteropod ]]
--->
+- [[ Bionfly|Bionfly ]]
+- [[ Bionid Pteropod|Bionid-Pteropod ]]
+
 ### [[ Objects ]]
 
 #### Natural
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid ]]
-<!--
-#### Decorative
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_bed/icon.png) [[ Bionid Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_couch/icon.png) [[ Bionid Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) [[ Bionid Door ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_icon.png) [[ Bionid Lamp ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) [[ Bionid Light ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Bionid Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_table/icon.png) [[ Bionid Table ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) [[ Bionid ... ]]
--->
 ### [[ Items ]]
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower_2.png) [[ Sonia's Breath ★|Soniathrower ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
 
 #### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]

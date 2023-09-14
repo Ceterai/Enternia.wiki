@@ -3,6 +3,10 @@ Can be sold for *252* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Removes all effects from you. All of them.  
 A very powerful enhancer developed in an unknown [[ alta|Alta ]] lab. It can basically "reset" the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]] body of any alta, clearing many processes and stopping non-essential chemical reactions.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: An incredibly powerful enhancer called situria, or "the catalyst". It can completely wipe through your body, as if resetting it to factory settings. I've heard others say you feel almost completely numb for a couple of seconds after taking it... Sounds scary.
+
 ### Crafting
 
 Can be crafted:

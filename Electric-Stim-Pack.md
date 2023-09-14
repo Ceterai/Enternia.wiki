@@ -5,6 +5,10 @@ Technically this is not a true stim pack. This is what altas call an enhancer. S
 
 **Enhancers** are often applied to other medicine, but can be ingested directly through the thin, needle-like straw.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Enhancers feel nice and convient to drink. This one is a bit bland, but then again I assume it wasn't meant for altas, since we already have this level of immunity.
+
 ### Crafting
 
 Can be crafted:

@@ -3,6 +3,10 @@ Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Develops ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]] inside of you. Why would you do that? Who knows. Make sure to have a complimenting ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote|Hevikai-Antidote-★★ ]] with you.  
 Because of the energy-draining void atmosphere on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] planets, these enhancers have found a good use protecting [[ altas|Alta ]] while there.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: I can't believe someone would take this on purpose. But, thanks to it, we're able to travel to enterash prime... I guess it's true that there's medicine in every poison.
+
 ### Crafting
 
 Can be crafted:

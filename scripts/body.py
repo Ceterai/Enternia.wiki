@@ -13,6 +13,8 @@ def get_body(wp: wiki.Page, lib: resources.Library, cat: str) -> str:
     # Racial descriptions
     if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
         wp.body = wp.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}' for k1, k2 in races) + '\n'
+    if custom := wp.wiki.get('md'):
+        wp.body = wp.body + ''.join(tuple('\n' + section + '\n\n' + md.enrich(custom[section], lib.names) + '\n' for section in custom))
     # Object params
     if wiki.get_attr((wp.obj,), ('smashable', 'smashOnBreak', 'breakDropOptions')) != None: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
     # Shield params

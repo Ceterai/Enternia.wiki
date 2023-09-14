@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) **Energy Cell** is an uncommon lvl.4 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This medium-capacity energy cell was developed by [[ Tserera|Tserera ]] scientists and is designed to power various [[ alta|Alta ]] devices.  
+This medium-capacity energy cell was developed by [[ Tserera|Alta#tserera ]] scientists and is designed to power various [[ alta|Alta ]] devices.  
 Also known as G2 (size-2) **Nia Yon**, or **Nion** for short, these handy creations are the main source of energy for most casual small to medium sized technology, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ alta laptops|Alta-Laptop ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ omniblue visors|Omniblue-Visor ]] and even different [[ alta robotics|Alta#robotics ]].  
 For more powerful, energy-expensive or otherwise big tech, altas use more advanced energy sources, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ phosicores|Phosicore ]], energy spheres or even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ alta pyramids|Alta-Pyramid ]].  
 
