@@ -57,7 +57,8 @@ Contains following **drop option 2** loot:
 </details>
 
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]]
@@ -70,6 +71,8 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]]
+
+</details>
 
 ### Found In Biomes
 

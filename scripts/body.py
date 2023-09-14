@@ -84,21 +84,22 @@ def get_body(wp: wiki.Page, lib: resources.Library, cat: str) -> str:
                         wp.body = wp.body + get_loot_list(lib.loot, lib.obj, lib.loot.find_loot_of_obj({l: pool})[l], '    ')
         if loot_tables or wp.chest:
             wp.body = wp.body + f'\n</details>\n\n'
-        if loot_sources or loot_sources_objects:
-            wp.body = wp.body + f'\nCan be found as loot in:\n\n'
+        if all_uids := list(set(loot_sources + loot_sources_objects)):
+            body = ''
             all_objs = []
-            for item_uid in list(set(loot_sources + loot_sources_objects)):
+            for item_uid in all_uids:
                 item_objs = []
                 if item_uid in loot_sources:
                     item_objs.extend(resources.find_objs(item_uid, lib.obj, lib.loot, is_pool=True))
                 if item_uid in loot_sources_objects:
                     item_objs.extend(resources.find_objs(item_uid, lib.obj))
                 if not item_objs:
-                    wp.body = wp.body + get_list_item(item_uid)
+                    body = body + get_list_item(item_uid)
                 else:
                     all_objs.extend(item_objs)
             for item_obj in resources.get_sorted_objs(resources.get_unique_objs(all_objs)):
-                wp.body = wp.body + get_list_item('', item_obj)
+                body = body + get_list_item('', item_obj)
+            wp.body = wp.body + get_expand(body, 'Can be found as loot in:', len(all_uids))
     if found := get_biomes(wp.uid, lib.obj):
         wp.body = wp.body + '\n### Found In Biomes\n\n- ' + '\n- '.join(found) + '\n'
     # Other

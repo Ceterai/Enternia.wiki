@@ -61,7 +61,8 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Loot
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_baobab_stem/saplingicon.png) [[ Bulbous Yaara Stem|Bulbous-Yaara-Stem ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]]
@@ -76,6 +77,8 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
+
+</details>
 
 ### Technical Information
 

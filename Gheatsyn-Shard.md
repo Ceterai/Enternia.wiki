@@ -65,7 +65,8 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Loot
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand)</summary>
 
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_arc/icon.png) [[ Gheatorn Arc|Gheatorn-Arc ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_eye/icon.png) [[ Gheatorn Eye|Gheatorn-Eye ]]
@@ -76,6 +77,8 @@ Can be found as loot in:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop2/icon.png) [[ Gheatsyn Dripping Formation|Gheatsyn-Dripping-Formation ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_drop1/icon.png) [[ Gheatsyn Dripping Source|Gheatsyn-Dripping-Source ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+
+</details>
 
 ### Technical Information
 

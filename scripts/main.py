@@ -5,6 +5,10 @@ import md
 from wiki import Page
 from body import get_body
 
+
+COCKPIT_LIB = load.CockpitLib()
+CHEST_LIB = load.ChestLib()
+
 import shutil
 
 
@@ -16,7 +20,7 @@ import shutil
 # INFRASTRUCTURE
 
 def gen_pages_raw(path: str) -> list[Page]:
-    return [Page(fp) for fp in load.get_files(path) if fp[-6:] != '.patch']
+    return [Page(fp, COCKPIT_LIB, CHEST_LIB) for fp in load.get_files(path) if fp[-6:] != '.patch']
 
 
 def write_objs(cat_objs: list[Page], path: str, cat: str, lib: resources.Library):

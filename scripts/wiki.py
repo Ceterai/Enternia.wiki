@@ -4,13 +4,9 @@ import md
 import db
 
 
-COCKPIT_LIB = load.CockpitLib()
-CHEST_LIB = load.ChestLib()
-
-
 class Page:
 
-    def __init__(self, file_path: str, obj: dict = None):
+    def __init__(self, file_path: str, lib_cp: load.CockpitLib, lib_cl: load.ChestLib, obj: dict = None):
         self.obj = obj if obj else load.get_obj(file_path)
         self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
         self.wiki: dict[str] = dict(get_attr((self.obj, self.obj_extra,), ('wiki',), {}) or {})
@@ -24,8 +20,8 @@ class Page:
         self.element = get_element(self.obj)
         self.tags = self.obj.get('itemTags', []) or self.obj.get('colonyTags', [])
         self.loot_uids = self.get_loot_uids()
-        self.pit = COCKPIT_LIB.weather.get(self.uid, {}) if file_path[-8:] == '.weather' else {}
-        self.chest = CHEST_LIB.get_pools_by_obj(self.uid)
+        self.pit = lib_cp.weather.get(self.uid, {}) if file_path[-8:] == '.weather' else {}
+        self.chest = lib_cl.get_pools_by_obj(self.uid)
 
         self.name = get_name((self.obj_extra, self.obj,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
         self.desc = get_desc((self.obj_extra, self.obj,))
@@ -38,17 +34,17 @@ class Page:
         self.link = md.item(self.name, self.name_wiki, self.icon)
         self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '_')
 
-        self.surface = get_placeables(self.obj.get('surfacePlaceables', {}))
-        self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}))
+        self.surface = get_placeables(self.obj.get('surfacePlaceables', {}), lib_cl)
+        self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}), lib_cl)
         self.abils: dict[str, dict] = {}
         for abil in ('primary', 'alt', 'passive',):
             if abil_obj := get_attr((self.obj, self.obj_extra,), (abil + 'Ability',)):
                 self.abils[abil] = abil_obj.copy()
         self.obj_upgrades: list[Page] = []
         if upgrade := self.obj.get('upgradeParameters'):
-            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade))
+            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade, lib_cp, lib_cl))
         for variant in self.obj.get('variants', []):
-            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant))
+            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant, lib_cp, lib_cl))
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
         self.aliases = {self.name: (self.name_wiki, self.icon), **{obj.name: (self.name_wiki, obj.icon) for obj in self.obj_upgrades}}
         for a in (als := self.wiki.get('aliases', {})):
@@ -130,7 +126,7 @@ def get_icon_link(icon: str, file_path_relative: str) -> str:
     icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
     return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
 
-def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict):
+def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict, lib_cp: load.CockpitLib, lib_cl: load.ChestLib):
     new_obj = {**(obj.copy())}
     for key in child_params_obj:
         if new_obj.get(key) and type(new_obj[key]) == dict:
@@ -140,9 +136,9 @@ def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: di
     new_obj.pop(child_params)
     if child_params == 'upgradeParameters':
         new_obj['level'] = 6
-    return Page(file_path, new_obj)
+    return Page(file_path, lib_cp, lib_cl, new_obj)
 
-def get_placeables(obj: dict):
+def get_placeables(obj: dict, lib_cl: load.ChestLib):
     items: list[dict[str]] = obj.get('items', [])
     objects = []
     bushes = []
@@ -169,7 +165,7 @@ def get_placeables(obj: dict):
                 if grass: treestems.append(grass)
         if 'treasureBoxSets' in item:
             for grass in item['treasureBoxSets']:
-                for chest in CHEST_LIB.get_objs_by_chest(grass):
+                for chest in lib_cl.get_objs_by_chest(grass):
                     treasure.append(chest)
     return {
         'objects': objects,
