@@ -37,7 +37,7 @@ Contains following **treasure** loot:
 - `causticstaghead` x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) [[ Tonnakada|Tonnakada ]] x*1* (weight: 0.1)
-- `ct_bionid-codex` x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>

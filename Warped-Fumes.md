@@ -3,6 +3,10 @@ Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 For when you need a quick light source.  
 These fumes are made with aired ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped honey|Warped-Hive ]] for a thich texture and fresh [[ yonnur|Warped#yonnur ]] for a bright glowing effect.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A special yonnur mixture that's supposed to illuminate the space around it. Not sure how effective it is.
+
 ### Crafting
 
 Can be crafted:

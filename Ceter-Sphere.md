@@ -3,6 +3,10 @@ Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Source of natural energy, safe to use for generating low levels of pure electricity.  
 Spheres of any type are one of the most powerful energy sources invented by [[ altas|Alta ]]. They're able to provide a steady stream of energy, and even have special flow settings. Although, unlike ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ phosicores|Phosicore ]], spheres are unable to convert energy types.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A precious ceterfaa, I better be careful not to drop it. Wonderful how something so smal can actually generate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]].
+
 ### Crafting
 
 Can be crafted:
@@ -57,8 +61,8 @@ Can be crafted:
 
 Can be found as loot in:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) **SSR Crate** is a legendary lvl.6 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) **Alta Prime Loot Crate** is a legendary lvl.6 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from [[ alta|Alta ]] tier 5 pods.  
 
@@ -77,14 +77,14 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.14)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>
 
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 
 ### Technical Information
 

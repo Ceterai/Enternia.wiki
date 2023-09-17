@@ -7,6 +7,10 @@ The easily separated flavors of this fruit make it very convenient for cooking.
 
 Some varieties of gil can have slight taste differences, with some tasting somewhat similar to a [rambutan](https://en.wikipedia.org/wiki/Rambutan) (pulp only).  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Gils are pretty versatile, but ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) [[ gillikadas|Gillikada ]] are my favourite things to make out of them. Good thing some alta gardeners have their personal minigardens.
+
 ### Crafting
 
 <details>

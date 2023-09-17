@@ -4,6 +4,10 @@ A very sour, slightly bitter, sometimes sweet fruit. What a mix.
 A well-balanced flavor great for soury products. For example, altas often substitute lemons with tsays in their lemonades and sodas as a more common and thus more affordable alterative.  
 As a unique sideffect, when properly cooked, tsay can acquire a savory, almost meaty taste, making it a great multipurpose ingredient in cooking.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: This adds a good accent to any tea I've tried so far, and isn't as bad in punches either, too bad most recipes don't include it by default.
+
 ### Crafting
 
 <details>

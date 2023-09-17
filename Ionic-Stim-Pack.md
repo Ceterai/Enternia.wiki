@@ -3,6 +3,10 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Provides 60s of 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]].  
 This enhancer gives you a tingling rush throughout your body, carefully ionizing it to safe levels. Those dangerous ionic hazards will choose a path with much less resistance than your body.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Some ennia in a glass. Better be careful with it.
+
 ### Crafting
 
 Can be crafted:

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) **Ghearun M1 Helm** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A full helmet with additional visors. Ghearun suits are often worn by certain [[ alta|Alta ]] research groups. Runs on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
+A full helmet with additional visors. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]] suits are often worn by certain [[ alta|Alta ]] research groups. Runs on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
+The helmet itself provides enhanced vision in dimly lit and highly toxic and foggy environments, and has an in-built emergency protection system in case of depressurization.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Those three glowing circles are the multi-state visor of the helmet. I heard it can change polarities and types of vision and even blends them together. Neat.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]]  
 

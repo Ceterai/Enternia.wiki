@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) **Alta Tier 1 Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Basic alta items often found in pods. Includes produce, meds, as well as basic [[ alta|Alta ]] decor, clothes and tier 3 resources and equipment.  
+Basic alta items often found in pods. Includes produce, meds, as well as basic [[ alta|Alta ]] decor, clothes and level 3 resources and equipment.  
+These standardized crates a packed with goodies, seemingly with general decor and scout equipment. They are much more compact than ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]], but the items inside are heavily packed and compressed to be able to fit in. This, opening this crate is often a one-way ticket.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Once I open this T1 pad, I won't be able to put the stuff inside back in, so better be resourceful. You know, usually there's a content label on these to tell you what's inside, but I can't seem to find one.
 
 ### Crafting
 

@@ -4,6 +4,10 @@ This ferment acts as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/mai
 [[ Altas|Alta ]] use the ferment in many different ways, from a connective component when mixing materials or for outright glue mixtures, to a cooking ingredient, in cosmetics, gardening, medicine and energy filters.  
 Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Useful in basically enerything. Also, things like boiled ayas stuffed with eniar jam are the reason why I enjoy runeva stuff so much.
+
 ### Crafting
 
 <details>

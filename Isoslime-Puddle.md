@@ -31,7 +31,7 @@ Can be crafted:
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Ball of Isoslime|Ball-of-Isoslime ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Isoslime|Isoslime ]] x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 

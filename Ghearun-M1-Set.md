@@ -2,6 +2,11 @@
 Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] researcher from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] labs, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+**Ghearun Researchers** are generally geologists, operating mostly around gheatsyn environments. This set is meant to provide relative poison protection, while increasing wearer's strength.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This looks quite safe and reliable. Although I'm not entirely sure how to operate it - apparently ghearun equipment comes with custom geology-related system, and I'm not really a ghearun geologist, unfortunately.
 
 ### Crafting
 

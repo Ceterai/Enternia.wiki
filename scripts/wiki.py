@@ -47,6 +47,7 @@ class Page:
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant, lib_cp, lib_cl))
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
         self.aliases = {self.name: (self.name_wiki, self.icon), **{obj.name: (self.name_wiki, obj.icon) for obj in self.obj_upgrades}}
+        if alkey := self.obj.get('alkey'): self.aliases.update({alkey: (self.name_wiki, self.icon)})
         for a in (als := self.wiki.get('aliases', {})):
             icon = als[a].get('icon')
             anchor = (('#' + als[a].get('anchor')) if als[a].get('anchor') else '')

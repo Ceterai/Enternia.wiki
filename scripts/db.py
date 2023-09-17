@@ -230,6 +230,7 @@ WIKI_LINKS = {
     'ct_ionic': ('Ionic', 'Enternia#damage', ROOT + '/damage/ct_ionic.png', 16, 16),
     'cal': ('Ionic', 'Calin', "https://starbounder.org/mediawiki/images/3/31/Crystal.png", 12, 16),
     'icecrystal': ("Ice Crystal", "https://starbounder.org/Ice_Crystal", "https://starbounder.org/mediawiki/images/c/ca/Ice_Crystal.png", 10, 16),
+    'slime': ("Slime Blob", "https://starbounder.org/Slime_Blob", "https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png", 10, 14),
 
     # Items
     'prisiliteore': ("Prism Shard", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),

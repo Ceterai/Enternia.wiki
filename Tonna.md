@@ -10,6 +10,10 @@ The pulp has a soft, slightly sweet taste that turns into a porrige-like taste d
 
 **Tonna Fresh** can be prepared by cutting and grinding some parts of the pulp, and mixing them together with milk until a thick layer of foam appears at the surface.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Tonna freshes are quite refreshing. Also, they go well with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ ometonnas|Ometonna ]] and tarts, especially ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ zandarm tart|Zandarm-Tart ]] ones.
+
 ### Crafting
 
 Can be crafted:

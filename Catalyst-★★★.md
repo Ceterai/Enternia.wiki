@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) **Catalyst ★★★** is a legendary lvl.6 [[ medicine item|consumable-items#medicine-items ]].  
 Can be sold for *252* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Removes all effects from you. All of them.  
-A very powerful enhancer developed in an unknown [[ alta|Alta ]] lab. It can basically "reset" the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]] body of any alta, clearing many processes and stopping non-essential chemical reactions.  
+A very powerful enhancer developed in an unknown [[ alta|Alta ]] lab. It can basically "reset" the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionic|Bion-Compound ]] body of any alta, clearing many processes and stopping non-essential chemical reactions.  
 
 Race descriptions:
 

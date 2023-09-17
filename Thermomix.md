@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) **Thermomix** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A highly flammable substance made with volatile powder contained in a blast device.  
+This nade is classified as harmful by the blast equipment alta CEN, and yet it's made specifically to not be immediately lethal to altas. There are limits to everything, obviously.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A gaush frag that can light things it touches up. Fire is dangerous, so this shouldn't be used unless necessary and authorized for a certain process.
 
 ### Crafting
 

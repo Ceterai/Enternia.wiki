@@ -3,6 +3,10 @@ Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A powerful essence of living matter, full of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]]. ...Somehow it feels important.  
 This ephemeral material can only exist for a limited period of time. As soon as chains of impulses in the air wear off, the only thing left will be a bunch of tiny crystal specs.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: If I put my hand in it, it almost feels like someone is holding it. Not just touching, but holding, with intent, as if this is someone alive.
+
 ### Crafting
 
 Can be crafted:

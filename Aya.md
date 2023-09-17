@@ -8,6 +8,10 @@ Ayas grow on trees called ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 Known by non-alta species as an **Alta Peach** due to its taste and resemblance. Unlike [peaches](https://en.wikipedia.org/wiki/Peach), ayas have no seed, since ayakas have a different method of reproduction.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Makes you feel like home as soon as you feel the taste.
+
 ### Crafting
 
 <details>

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) **Alta Tier 4 Loot Crate** is a legendary lvl.6 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from [[ alta|Alta ]] tier 4 pods.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ alta ship pods|Alta-Ship-Pod ]].  
+A compact blast-protected container with spaceship equipment and life packs. Its airtight construction allows it to safely store any things in a very cramped environment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Ooh! I wonder if there's anything from spacedrifters in there! I love spacedrifters! Maybe a souvenir or something? Please?
 
 ### Crafting
 

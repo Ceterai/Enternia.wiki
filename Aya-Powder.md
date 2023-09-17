@@ -3,6 +3,10 @@ Can be sold for *3* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 Some finely grinded dehydrated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ ayas|Aya ]].  
 Often used either in cooking, or in energy filters, depending on the type of grind and different mixes or aya variations, it also makes for a good edible dye. Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Eating raw aya powder isn't very healthy, because it doesn't have any moisture in it. So, to counter that, you can roll it up in some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ izo jam|Izo-Jam ]] into a small tasty ball of goodness. My friend calls them **maris**. And yeah, you can thank me later.
+
 ### Crafting
 
 Can be crafted:

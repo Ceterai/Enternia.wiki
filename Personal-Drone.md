@@ -5,7 +5,7 @@ While it doesn't have a model reference, it comes in different shapes and sizes 
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: A custom devir in pretty colors. I heard one alta got hers colored in faradea palettes just to confuse local metrocops and EDS squads. I wish I could do something like that, hehe.
+- [[ Alta|Alta ]]: A custom devir in pretty colors. I heard one alta got hers colored in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ faradea|Faradea ]] palettes just to confuse local [[ metrocops|metrocops ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] squads. I wish I could do something like that, hehe.
 
 ### Primary Ability
 

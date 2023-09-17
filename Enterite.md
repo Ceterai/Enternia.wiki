@@ -3,6 +3,10 @@ Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A piece of contained ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] energy. You can almost... hear it? ...Somehow it feels important.  
 These minerals are able to gather enternia from the air around them, saturating themselves with it. A rock full of dreams and ambitions, waiting for the rest of the puzzle to come in place.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: It smells of dreams... To be honest... I wouldn't mind to... Take a nap... Too... ...
+
 ### Crafting
 
 Can be crafted:

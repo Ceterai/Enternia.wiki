@@ -1,12 +1,12 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) **EDS Armor Unit** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Dark metal compound plate made out of multiple layers of deffirent materials. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]-approved.  
-Unlike ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], the EDS Armor Unit is a composite compound mostly made from different metals. It has a similar shine to it, but is much harder then any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]].  
+Unlike ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], the EDS Armor Unit is a composite compound mostly made from different metals. It has a similar shine to it, but is much harder then any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionic|Bion-Compound ]].  
 Due to its excellent armor capabilities, this compound is used outside of just EDS technology.  
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: This compound reeks of protection. One of the better things that came from EDS...
+- [[ Alta|Alta ]]: This compound guarantees protection. One of the better things that came from EDS...
 
 ### Crafting
 

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) **Alta Tier 3 Loot Crate** is a rare lvl.5 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from [[ alta|Alta ]] tier 3 pods.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ alta lab pods|Alta-Lab-Pod ]].  
+A lab crate like this one usually contains lab-related equipment, sanitizers, cleaning supplies, experimental top secret combat gear prototypes, etc. The usual stuff.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This tek pad is probably packed with goodies. Hopefully no useless capsules this time.
 
 ### Crafting
 

@@ -5,7 +5,7 @@ Thankfully, the data inside wasn't particularly affected, but it seems like this
 
 Contains following information:
 
-Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visist Vionostera without special equipment.  
+Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionostera|Enchanted-Meadows ]] without special equipment.  
   
 The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the are, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
 

@@ -3,6 +3,10 @@ Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A crystal shard full of pure ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] energy. ...Somehow it feels important.  
 These shards are overflowing with energy. A too high concentration of these can even lead to environments with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ overcharged air|Overcharged-Air ]], with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] being the most prominent example, as well as the entirety of [[ esetera depths|Alterash-Prime#esetera-depths ]] and [[ esetera caves|Alterash-Prime#esetera-caves ]].  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: There's so much energy in it, it's glowing with tiny, tingling sparks! What if I chip a tiny bit and use it as a pretty glowy pin?!
+
 ### Crafting
 
 Can be crafted:

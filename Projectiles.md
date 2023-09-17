@@ -45,7 +45,7 @@ The mod adds a total of 88 projectiles.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charge|Ionic-Charge ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ionic Nade Charge|Ionic-Nade-Charge ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Stun Zone Projectile|Ionic-Stun-Zone-Projectile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) [[ Isoslime Ball|Isoslime-Ball ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) [[ Isoslime Charge|Isoslime-Charge ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) [[ Isosquirt|Isosquirt ]]
 - [[ Lunar Chakram|Lunar-Chakram ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorb|Magmorb ]]

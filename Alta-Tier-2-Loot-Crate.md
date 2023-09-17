@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) **Alta Tier 2 Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from [[ alta|Alta ]] tier 2 pods.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ alta security pods|Alta-Security-Pod ]].  
+Similar to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ T1 crate|Alta-Tier-1-Loot-Crate ]], this one contains a compact arrangement of equipment, this time mainly security-related devices and information.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: If I'm lucky enough, I could become a full-on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ varda|Security-Set ]] with this. At least visually.
 
 ### Crafting
 

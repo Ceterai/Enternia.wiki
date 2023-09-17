@@ -17,9 +17,9 @@ Can be crafted:
 
 Can be found as loot in:
 
+  - `ct_eds_op_set`
   - `ct_eds_android_set`
   - `ct_eds_officer_set`
-  - `ct_eds_op_set`
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
 
 ### Technical Information

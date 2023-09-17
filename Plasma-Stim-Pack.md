@@ -3,6 +3,10 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Provides 60s of 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]].  
 It makes it so your body reacts less when coming in contact with plasma. As a side effects, it feels like you are slightly wet.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A drinkable alnia mixture. I hope I'm not just getting a bunch of plasma in my system.
+
 ### Crafting
 
 Can be crafted:

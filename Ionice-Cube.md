@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) **Ionice Cube** is a common lvl.2 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *3* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A cube of ionized water found on alterash planets.  
+A cube of ionized water found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
 Saturated with energy, this water feels a bit fizzy, giving it a slight, pleasantly-bitter taste.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: They can add fizzy freshness to almost any drink. And even some dishes. Come to think of it, the only think I'm missing is an ionfire cube, to counter that.
 
 ### Crafting
 

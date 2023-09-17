@@ -3,6 +3,10 @@ Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 A living thriving piece of evolved plant matter called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]]. Can be used for cooking and crafting.  
 Its fibres are filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy, but not enough to extract a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ ceternia core|Ceternia-Core ]] from it.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A piece of yaarut. Wouldn't want to leave it out like this, without proper life supporting conditions.
+
 ### Crafting
 
 Can be crafted:

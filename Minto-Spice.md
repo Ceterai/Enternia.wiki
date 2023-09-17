@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) **Minto Spice** is an uncommon lvl.3 [[ cooking ingredient|generic-items#cooking-ingredients ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A mix of spices commonly used in calin cuisine, like the famous [[ alta|Alta ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) [[ minto soup|Minto-Soup ]].  
+This spice adds a refreshing aftertaste to the food, and tends to react slightly differently to different ingredients, giving variative results from dish to dish.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It doesn't smell like much, but you do feel it once it gets there, sometimes it might not even be that obvious. I know that there are special "taste-clearing" variations of this, called maito spice, or **maitorish**.
 
 ### Crafting
 

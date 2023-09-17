@@ -1,11 +1,15 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) **Enter-Sphere** is a legendary lvl.6 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Provides powerful discarges of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Enternia|Enternia ]] energy.  
+Provides powerful discarges of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] energy.  
 Unlike other [[ alta|Alta ]] spheres, these can be quite chaotic in their nature and are often used for proto-overloads, rechargers and overlocks.
 
 **Proto-Overloads** are special alta fuze systems that are often used in alta combat tools and high-capacity facilities.
 
 **Overlocks** are power limiters and find most uses in some alta mechs.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: One of a few enternia-filled things that isn't trying to get into your head. Still, better be cautious. I wonder how ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ dreamers|Dreamer-Set ]] can have so many of these on them and stay conscious.
 
 ### Crafting
 
@@ -68,8 +72,8 @@ Can be crafted:
 
 Can be found as loot in:
 
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ SSR Crate|SSR-Crate ]]
 
 ### Technical Information
 

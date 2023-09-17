@@ -5,6 +5,10 @@ These hives can be grown like plants. Sometimes they can grow to enormous sizes,
 
 The hive seems is filled with delicious **warped honey**, often used by [[ altas|Alta ]] for cooking.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's full of poisonous insects. If'll throw it, I better make sure it lands somewhere far away from me.
+
 ### Crafting
 
 Can be crafted:

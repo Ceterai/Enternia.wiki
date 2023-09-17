@@ -17,7 +17,7 @@ The mod adds a total of 453 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Throwable Items|throwable-items#throwable-items ]] (26 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Monster Spawners|throwable-items#monster-spawners ]] (25 items)
 - [[ Loot Items|loot-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Loot Crate Items|loot-items#loot-crate-items ]] (28 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Loot Crate Items|loot-items#loot-crate-items ]] (28 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ Special Loot Pods|loot-items#special-loot-pods ]] (1 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Equipment Sets|loot-items#equipment-sets ]] (13 items)
 - [[ Active Items|active-items ]]

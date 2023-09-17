@@ -3,6 +3,10 @@ Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 This juicy fruit-like sphere is actually part of a flower. Can be used for cooking, but is fermenting very quickly.  
 The texture is a bit similar to the pulp of a [lychee](https://en.wikipedia.org/wiki/Lychee) fruit.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: These are delicious! Especially as yaarings, very good and exciting!
+
 ### Crafting
 
 <details>
