@@ -24,7 +24,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `door`  
+Tags: `alta` `common` `door`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_door`  

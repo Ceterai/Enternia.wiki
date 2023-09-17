@@ -16,16 +16,20 @@ EDS Armored Greaves - Defensive legwear with added EDS Protection Module providi
 
 ### Loot
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand 6 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
+
+</details>
 
 ### Technical Information
 
+Tags: `alta` `codex` `common` `data_source` `docs`  
 In-game ID: `ct_docs_units_eds-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_units_eds.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_eds.codex)  

@@ -26,7 +26,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `electronic`  
+Tags: `alta` `alta_ship` `decorative` `electronic` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_monitor`  

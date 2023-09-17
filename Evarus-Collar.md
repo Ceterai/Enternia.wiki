@@ -15,10 +15,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `petcollar` `rare`  
 Level: 5  
 In-game ID: `ct_eva_collar`  
 File path (GitHub link): [/items/augments/pet/ct_eva_collar.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_eva_collar.augment)  

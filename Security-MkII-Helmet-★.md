@@ -20,12 +20,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Set ★|Advanced-Security-Set-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Set ★|Advanced-Security-Set-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `tier4armour`  
+Tags: `alta` `headarmour` `tier4armour` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_helmet_mk2`  

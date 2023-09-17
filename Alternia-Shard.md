@@ -17,7 +17,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Water](https://starbounder.org/Water) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 53 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue|Alta-Lenn-Statue ]]
@@ -79,13 +79,13 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ Alternia Crystal|Alternia-Crystal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `reagent` `energy_source` `crystal` `shard` `alternia`  
+Tags: `alternia` `craftingmaterial` `crystal` `energy_source` `rare` `reagent` `shard`  
 Level: 5  
 In-game ID: `ct_alternia_shard`  
 File path (GitHub link): [/items/generic/crafting/ct_alternia_shard.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_alternia_shard.item)  

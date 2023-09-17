@@ -26,7 +26,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `crafting` `hevika`  
+Tags: `alta` `crafting` `hevika` `legendary`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_datacenter`  

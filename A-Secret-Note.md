@@ -18,9 +18,10 @@ Find the generator, charge the backdoor and find us. I'll try to hold her back a
 
 Can be found as loot in:
 
-  - `ct_alterashEndNoteTreasure`
+- `ct_alterashEndNoteTreasure`
 
 ### Technical Information
 
+Tags: `codex` `legendary`  
 In-game ID: `ct_notes_maya_backdoor-codex`  
 File path (GitHub link): [/codex/alta/ct_notes_maya_backdoor.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_maya_backdoor.codex)  

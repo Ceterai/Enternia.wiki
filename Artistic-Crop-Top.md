@@ -13,6 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `alta` `chestwear` `common`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_artist_croptop`  

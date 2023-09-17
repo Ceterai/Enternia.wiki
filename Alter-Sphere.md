@@ -21,7 +21,7 @@ Can be crafted:
   - `ctsphere` x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 35 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue|Alta-Lenn-Statue ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Alta Ship Locker|Alta-Ship-Locker ]]
@@ -63,19 +63,22 @@ Can be crafted:
 
 ### Loot
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand 7 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+
+</details>
 
 ### Technical Information
 
-Tags: `reagent` `energy_source` `alta` `alternia`  
+Tags: `alta` `alternia` `craftingmaterial` `energy_source` `legendary` `reagent`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_altersphere`  

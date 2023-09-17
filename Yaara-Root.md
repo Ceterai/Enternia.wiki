@@ -18,7 +18,7 @@ Can be crafted:
   - `ct_yaararoot` x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 36 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) [[ Alta Decorative Plant|Alta-Decorative-Plant ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]]
@@ -66,26 +66,27 @@ Unlocks following blueprints/recipes on pickup:
 ### Loot
 
 <details>
-<summary>Can be found as loot in: (Expand)</summary>
+<summary>Can be found as loot in: (Expand 13 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_baobab_stem/saplingicon.png) [[ Bulbous Yaara Stem|Bulbous-Yaara-Stem ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png) [[ Yaara Bush|Yaara-Bush ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_yaara/3.png) [[ Yaara Dangling Thorns|Yaara-Dangling-Thorns ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_baobab_stem/saplingicon.png) [[ Bulbous Yaara Stem|Bulbous-Yaara-Stem ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_yaara/3.png) [[ Yaara Bush|Yaara-Bush ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_yaara/3.png) [[ Yaara Dangling Thorns|Yaara-Dangling-Thorns ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
 
 </details>
 
 ### Technical Information
 
+Tags: `cookingingredient` `uncommon`  
 Level: 3  
 In-game ID: `ct_yaara_root`  
 File path (GitHub link): [/items/generic/produce/ct_yaara_root.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_root.item)  

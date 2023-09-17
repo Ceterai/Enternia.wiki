@@ -19,10 +19,11 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `bishyn` `nade` `throwableitem` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_nade`  

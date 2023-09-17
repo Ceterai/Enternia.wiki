@@ -11,7 +11,7 @@ Race descriptions:
 ### Crafting
 
 <details>
-<summary>Can be crafted: (Expand)</summary>
+<summary>Can be crafted: (Expand 3 items)</summary>
 
 - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) Ionic Ferment x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*3*
@@ -24,7 +24,7 @@ Race descriptions:
 </details>
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 28 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayajam.png) [[ Aya Jam|Aya-Jam ]]
@@ -67,26 +67,27 @@ Unlocks following blueprints/recipes on pickup:
 ### Loot
 
 <details>
-<summary>Can be found as loot in: (Expand)</summary>
+<summary>Can be found as loot in: (Expand 14 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) [[ Ayaka Sap Blob|Ayaka-Sap-Blob ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) [[ Ayaka Sap Pile|Ayaka-Sap-Pile ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling2/icon.png) [[ Dripping Ayaka Sap Blob|Dripping-Ayaka-Sap-Blob ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling3/icon.png) [[ Hanging Ayaka Sap Blob|Hanging-Ayaka-Sap-Blob ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) [[ Overgrown Ayaka Sap Blob|Overgrown-Ayaka-Sap-Blob ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Wild Gil Seeds|Wild-Gil-Seeds ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Wild Tsay Seed|Wild-Tsay-Seed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) [[ Ayaka Sap Blob|Ayaka-Sap-Blob ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) [[ Ayaka Sap Pile|Ayaka-Sap-Pile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling2/icon.png) [[ Dripping Ayaka Sap Blob|Dripping-Ayaka-Sap-Blob ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling3/icon.png) [[ Hanging Ayaka Sap Blob|Hanging-Ayaka-Sap-Blob ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) [[ Overgrown Ayaka Sap Blob|Overgrown-Ayaka-Sap-Blob ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Wild Gil Seeds|Wild-Gil-Seeds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Wild Tsay Seed|Wild-Tsay-Seed ]]
 
 </details>
 
 ### Technical Information
 
+Tags: `common` `cookingingredient`  
 In-game ID: `ctwoodsap`  
 File path (GitHub link): [/items/generic/produce/ctwoodsap.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ctwoodsap.item)  

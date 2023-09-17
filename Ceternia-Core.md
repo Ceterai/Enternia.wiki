@@ -17,7 +17,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 6 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]]
@@ -32,13 +32,13 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `reagent` `energy_source` `essence` `core` `remnant` `living` `ceternia`  
+Tags: `ceternia` `core` `craftingmaterial` `energy_source` `essence` `living` `rare` `reagent` `remnant`  
 Level: 5  
 In-game ID: `ct_ceternia_core`  
 File path (GitHub link): [/items/generic/crafting/ct_ceternia_core.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_ceternia_core.item)  

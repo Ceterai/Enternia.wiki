@@ -9,7 +9,7 @@ Middle max size: 24
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -28,7 +28,6 @@ Contains following **drop option 3** loot:
 - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 

@@ -140,8 +140,6 @@ ALIASES = {
     'esetera depths': 'Alterash-Prime#esetera-depths',
     'evarus prime': 'Alterash-Prime#evarus-prime',
     'ion core': 'Alterash-Prime#ion-core',
-    'izoslime': 'Isoslime',
-    'izopoi': 'Isoslime',
     'verriskoywa': 'Koywa',
     'io ceterai': 'io',
 
@@ -195,8 +193,6 @@ ICONS = {
     'esetera': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
     'evarus prime': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
     'ion core': ROOT + '/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png',
-    'izoslime': ROOT + '/items/throwables/ct_isoslime_ball.png',
-    'izopoi': ROOT + '/items/throwables/ct_isoslime_ball.png',
     'verriskoywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
     'alterash planet': ROOT + '/interface/bookmarks/icons/ct_alterash_planet.png',
     'alterash prime planet': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',

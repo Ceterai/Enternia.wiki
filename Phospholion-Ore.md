@@ -16,7 +16,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 21 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
@@ -45,23 +45,23 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Can be found as loot in: (Expand)</summary>
+<summary>Can be found as loot in: (Expand 9 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
 
 </details>
 
 ### Technical Information
 
-Tags: `reagent` `armor` `phospholion` `radiation`  
+Tags: `armor` `craftingmaterial` `phospholion` `radiation` `reagent` `uncommon`  
 Level: 4  
 In-game ID: `ct_phospholion`  
 File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_phospholion.item)  

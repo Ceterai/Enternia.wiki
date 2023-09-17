@@ -7,7 +7,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Crafting
 
 <details>
-<summary>Can be crafted: (Expand)</summary>
+<summary>Can be crafted: (Expand 3 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_back/icon.png) Security Droid Powermod ★ x*1*):
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
@@ -26,20 +26,24 @@ Can be used to craft:
 
 ### Loot
 
-Can be found as loot in:
+<details>
+<summary>Can be found as loot in: (Expand 9 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★|Companion-Drone-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Droid Set ★|Security-Droid-Set-★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★|Sentry-Drone-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★|Shieldrone-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★|Companion-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Droid Set ★|Security-Droid-Set-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★|Sentry-Drone-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★|Shieldrone-★★★ ]]
+
+</details>
 
 ### Technical Information
 
+Tags: `alta` `backwear` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_droid_back`  

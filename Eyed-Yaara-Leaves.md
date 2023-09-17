@@ -7,7 +7,7 @@ Shape: `savannah2`
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -23,7 +23,6 @@ Contains following **drop option 2** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye|Yaara-Eye ]] x*1* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 

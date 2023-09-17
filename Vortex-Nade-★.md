@@ -20,10 +20,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `nade` `rare` `throwableitem` `viona` `vortex`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_vortex_nade`  

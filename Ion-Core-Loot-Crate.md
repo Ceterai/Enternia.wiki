@@ -13,7 +13,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **treasure** loot:
@@ -42,14 +42,13 @@ Contains following **treasure** loot:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `loot`  
+Tags: `loot` `lootcrate` `rare`  
 Level: 5  
 Loot table ID(s): `ct_ion_core_loot`  
 In-game ID: `ct_ion_core_loot`  

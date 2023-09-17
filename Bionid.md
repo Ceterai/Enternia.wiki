@@ -25,7 +25,7 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 ### Crafting
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 11 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
@@ -44,21 +44,21 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 ### Loot
 
 <details>
-<summary>Can be found as loot in: (Expand)</summary>
+<summary>Can be found as loot in: (Expand 7 items)</summary>
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Stem|Tonnova-Stem ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova Stem|Wide-Tonnova-Stem ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ Tonnova Stem|Tonnova-Stem ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_wide_stem/icon.png) [[ Wide Tonnova Stem|Wide-Tonnova-Stem ]]
 
 </details>
 
 ### Technical Information
 
-Tags: `reagent` `armor` `bionid`  
+Tags: `armor` `bionid` `craftingmaterial` `reagent` `uncommon`  
 Level: 4  
 In-game ID: `ct_bionid`  
 File path (GitHub link): [/items/generic/crafting/ct_bionid.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_bionid.item)  

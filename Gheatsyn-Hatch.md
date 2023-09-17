@@ -26,11 +26,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `crystal` `gheatsyn` `door`  
+Tags: `alta` `crystal` `door` `gheatsyn` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_hatch`  

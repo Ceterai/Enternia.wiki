@@ -29,7 +29,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -37,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `eds` `combat` `misc`  
+Tags: `alta` `combat` `eds` `misc` `other` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter_marker`  

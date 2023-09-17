@@ -29,11 +29,11 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
 
 ### Technical Information
 
-Tags: `tier6armour`  
+Tags: `alta` `headarmour` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_helmet`  

@@ -30,7 +30,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -40,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `light`  
+Tags: `alta` `alta_city` `common` `light`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lamppost`  

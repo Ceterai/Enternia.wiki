@@ -10,7 +10,7 @@ Race descriptions:
 ### Crafting
 
 <details>
-<summary>Can be crafted: (Expand)</summary>
+<summary>Can be crafted: (Expand 4 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) Stardust x*1*):
   - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*4*
@@ -27,7 +27,7 @@ Race descriptions:
 </details>
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 46 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_alistraza.png) [[ Alistraza Projectile|Alistraza-Projectile ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
@@ -82,11 +82,11 @@ Race descriptions:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) [[ Stardust Prism|Stardust-Prism ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) [[ Stardust Prism|Stardust-Prism ]]
 
 ### Technical Information
 
-Tags: `reagent` `stardust` `energy_source` `life_source` `io` `ceterai`  
+Tags: `ceterai` `craftingmaterial` `energy_source` `io` `legendary` `life_source` `reagent` `stardust`  
 Level: 8  
 In-game ID: `ct_stardust`  
 File path (GitHub link): [/items/generic/crafting/ct_stardust.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_stardust.item)  

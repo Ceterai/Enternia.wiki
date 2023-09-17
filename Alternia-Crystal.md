@@ -28,7 +28,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -53,7 +53,6 @@ Contains following **drop option 3** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
@@ -61,7 +60,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `crystal` `alternia`  
+Tags: `alterash_prime` `alternia` `breakable` `crystal` `generic` `rare`  
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_alternia_crystal`  

@@ -9,7 +9,7 @@ Middle max size: 5
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -18,7 +18,6 @@ Contains following **drop option 1** loot:
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 

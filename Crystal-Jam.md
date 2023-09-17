@@ -17,7 +17,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) [[ Calio Tea|Calio-Tea ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ Crunchy Pie|Crunchy-Pie ]]
@@ -40,10 +40,11 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `common` `preparedfood`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_crystal_jam`  

@@ -20,11 +20,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `toy`  
+Tags: `legendary` `toy`  
 Level: 3  
 In-game ID: `ct_waterblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.activeitem)  

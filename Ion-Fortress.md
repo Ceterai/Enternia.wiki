@@ -37,12 +37,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `shield` `ionic` `upgradeableWeapon`  
+Tags: `ionic` `rare` `shield` `upgradeableweapon`  
 Level: 5  
 In-game ID: `ct_ioncore_shield`  
 File path (GitHub link): [/items/active/shields/ct_ioncore_shield.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_ioncore_shield.activeitem)  

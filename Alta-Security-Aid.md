@@ -30,7 +30,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **harvest** loot:
@@ -43,10 +43,9 @@ Contains following **harvest** loot:
 
 </details>
 
-
 ### Technical Information
 
-Tags: `alta` `alta_city`  
+Tags: `alta` `alta_city` `other` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_aid`  

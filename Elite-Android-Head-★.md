@@ -18,14 +18,14 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
 
 ### Technical Information
 
-Tags: `tier6armour`  
+Tags: `alta` `headarmour` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_android_head`  

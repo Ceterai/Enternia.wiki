@@ -24,11 +24,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `yaara` `door`  
+Tags: `common` `door` `floran` `yaara`  
 Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_door`  

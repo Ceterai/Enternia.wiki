@@ -47,12 +47,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 
-Tags: `shield` `crystal` `crystalline` `upgradeableWeapon`  
+Tags: `crystal` `crystalline` `shield` `uncommon` `upgradeableweapon`  
 Level: 4  
 In-game ID: `ct_crystalline_shield`  
 File path (GitHub link): [/items/active/shields/ct_crystalline_shield.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_crystalline_shield.activeitem)  

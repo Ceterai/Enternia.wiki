@@ -29,7 +29,7 @@ Can be used to craft:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **harvest** loot:
@@ -41,16 +41,15 @@ Contains following **harvest** loot:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Wild Gil Seeds|Wild-Gil-Seeds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Wild Gil Seeds|Wild-Gil-Seeds ]]
 
 ### Technical Information
 
-Tags: `alterash` `nature`  
+Tags: `alterash` `common` `nature` `seed`  
 Loot table ID(s): `ctgilHarvest`  
 In-game ID: `ct_gil_seed`  
 File path (GitHub link): [/objects/farmables/gil/ct_gil_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_gil_seed.object)  

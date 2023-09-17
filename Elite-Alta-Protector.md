@@ -22,10 +22,11 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ Elite Set|Elite-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ Elite Set|Elite-Set ]]
 
 ### Technical Information
 
+Tags: `alta` `enviroprotectionpack` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_protector`  

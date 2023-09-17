@@ -20,6 +20,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `alta` `legendary` `preparedfood`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ion_risotto`  

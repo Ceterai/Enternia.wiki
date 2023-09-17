@@ -20,11 +20,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `pistol` `blaster` `neo` `peacekeepers`  
+Tags: `blaster` `legendary` `neo` `peacekeepers` `pistol` `ranged` `weapon`  
 Level: 6  
 In-game ID: `ct_neoblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.activeitem)  

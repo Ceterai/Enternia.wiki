@@ -9,7 +9,7 @@ Middle max size: 2
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -26,7 +26,6 @@ Contains following **drop option 3** loot:
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):
 
 </details>
-
 
 ### Found In Biomes
 

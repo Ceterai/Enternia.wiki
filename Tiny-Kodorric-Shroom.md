@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alterash_prime` `nature` `kodorric` `shroom`  
+Tags: `alterash_prime` `common` `generic` `kodorric` `light` `nature` `shroom`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_kodorric3`  
 File path (GitHub link): [/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric3.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric3.object)  

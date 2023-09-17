@@ -2,7 +2,7 @@
 Slowly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) strikes.  
 While in water, damages you regardless and twice as fast.  
 
-Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]]  
+Blocking stat: `ionicStatusImmunity`  
 Default duration: 5s  
 Effect parameters: 
 

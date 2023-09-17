@@ -17,7 +17,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 6 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_risotto.png) [[ Ion Risotto|Ion-Risotto ]]
@@ -38,10 +38,11 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `common` `preparedfood`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_iso_jam`  

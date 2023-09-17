@@ -186,14 +186,14 @@ def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_poo
             objs.append(obj)
             if first:
                 break
-    return get_sorted_objs(get_unique_objs(objs))
+    return sort(unique(objs))
 
 def find_obj(uid, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False):
     objs = find_objs(uid, obj_lib, loot_lib, is_pool=is_pool, first=True)
     return objs[0] if objs else None
 
-def get_unique_objs(objs: list[wiki.Page]):
+def unique(objs: list[wiki.Page]):
     return list(set(objs))
 
-def get_sorted_objs(objs: list[wiki.Page]):
+def sort(objs: list[wiki.Page]):
     return sorted(objs, key=lambda x: x.name_wiki)

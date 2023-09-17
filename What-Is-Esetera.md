@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) **What Is Esetera** is a rare [[ codex item|codexes#codex-items ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) **What Is Esetera** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small ebook that explains the gigantic empty space inside of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.  
 This space spans across multiple geological layers of the planet, and thus should be traversed with extreme caution.  
 
@@ -34,9 +34,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `rare`  
+Level: 5  
 In-game ID: `ct_esetera-codex`  
 File path (GitHub link): [/codex/alta/ct_esetera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_esetera.codex)  

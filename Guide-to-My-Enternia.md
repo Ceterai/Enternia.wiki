@@ -57,7 +57,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 19 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide|Alta-Chef's-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Culinary Guide|Alta-Culinary-Guide ]]
@@ -83,5 +83,6 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `rare`  
 In-game ID: `ct_my_enternia_guide-codex`  
 File path (GitHub link): [/codex/alta/ct_my_enternia_guide.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_my_enternia_guide.codex)  

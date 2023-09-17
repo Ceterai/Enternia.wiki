@@ -19,11 +19,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `wand` `yaara`  
+Tags: `legendary` `ranged` `tool` `wand` `weapon` `yaara`  
 Level: 3  
 In-game ID: `ct_yaara_wand`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.activeitem)  

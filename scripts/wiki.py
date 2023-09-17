@@ -8,23 +8,24 @@ class Page:
 
     def __init__(self, file_path: str, lib_cp: load.CockpitLib, lib_cl: load.ChestLib, obj: dict = None):
         self.obj = obj if obj else load.get_obj(file_path)
-        self.obj_extra = load.get_obj(config.ROOT_SOURCE + '/' + self.obj.get('asset')[1:]) if self.obj.get('asset') else {}
-        self.wiki: dict[str] = dict(get_attr((self.obj, self.obj_extra,), ('wiki',), {}) or {})
+        self.objs = ((load.get_obj(config.ROOT_SOURCE + ast) if (ast := self.obj.get('asset')) else {}), self.obj, self.obj.get('itemConfig', {}),)
+        self.wiki: dict[str] = dict(get_attr(self.objs, ('wiki',), {}) or {})
         self.ext = file_path.split('.')[-1]
 
-        self.uid = get_uid((self.obj,)) if file_path[-6:] != '.codex' else self.obj['id'] + '-codex'
+        self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
         self.cat = self.wiki.get('category') or get_cat(self.ext, self.obj.get('category'), self.obj)
-        self.rarity = get_attr((self.obj, self.obj.get('itemConfig', {}),), ('rarity',))
-        self.level = self.obj.get('level')
-        self.price = get_price((self.obj, self.obj.get('itemConfig', {}),), self.level or 1)
+        self.rarity = get_attr(self.objs, ('rarity',))
+        self.level = get_attr(self.objs, ('level',))
+        self.price = get_price(self.objs, self.level or 1)
         self.element = get_element(self.obj)
-        self.tags = self.obj.get('itemTags', []) or self.obj.get('colonyTags', [])
+        self.tags = get_attr(self.objs, ('itemTags', 'colonyTags',), [])
         self.loot_uids = self.get_loot_uids()
-        self.pit = lib_cp.weather.get(self.uid, {}) if file_path[-8:] == '.weather' else {}
+        self.pit = lib_cp.weather.get(self.uid, {}) if self.ext == 'weather' else {}
         self.chest = lib_cl.get_pools_by_obj(self.uid)
+        self.smashable = get_attr(self.objs, ('smashable', 'smashOnBreak', 'breakDropOptions'))
 
-        self.name = get_name((self.obj_extra, self.obj,)) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
-        self.desc = get_desc((self.obj_extra, self.obj,))
+        self.name = get_name(self.objs) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
+        self.desc = get_desc(self.objs)
         self.name_wiki = md.urlf(self.name)
 
         self.file_path_full = file_path
@@ -38,7 +39,7 @@ class Page:
         self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}), lib_cl)
         self.abils: dict[str, dict] = {}
         for abil in ('primary', 'alt', 'passive',):
-            if abil_obj := get_attr((self.obj, self.obj_extra,), (abil + 'Ability',)):
+            if abil_obj := get_attr(self.objs, (abil + 'Ability',)):
                 self.abils[abil] = abil_obj.copy()
         self.obj_upgrades: list[Page] = []
         if upgrade := self.obj.get('upgradeParameters'):
@@ -50,7 +51,7 @@ class Page:
         if alkey := self.obj.get('alkey'): self.aliases.update({alkey: (self.name_wiki, self.icon)})
         for a in (als := self.wiki.get('aliases', {})):
             icon = als[a].get('icon')
-            anchor = (('#' + als[a].get('anchor')) if als[a].get('anchor') else '')
+            anchor = (('#' + anc) if (anc := als[a].get('anchor')) else '')
             if icon == 'none':
                 self.aliases.update({a: (self.name_wiki + anchor, None)})
             elif (size := als[a].get('icon_size')):
@@ -60,7 +61,7 @@ class Page:
         self.body = ''
 
     def get_loot_uids(self):
-        loot_uids: dict = (self.obj_extra.get('dropPools') or [{}])[0]
+        loot_uids: dict = (self.objs[0].get('dropPools') or [{}])[0]
         loot_uids.update({'treasure': self.obj.get('treasure', {}).get('pool', '')})
         loot_uids.update({'harvest': [stage.get('harvestPool', '') for stage in (self.obj.get('stages') or [{}])][-1]})
         loot_uids.update({'smash': self.obj.get('smashDropPool'), 'break': self.obj.get('breakDropPool')})
@@ -112,7 +113,6 @@ def get_element(obj: dict):
     if kind := obj.get('damageKind'):
         for el in db.ELEMENTS:
             if el in kind: return el
-    return None
 
 def get_obj_icon_link(obj: dict, uid: str, file_path_relative: str, pit: dict = {}) -> str:
     icon = (obj.get('icon') or obj.get('inventoryIcon') or obj.get('damageKindImage') or pit.get('icon') or '').split(':')[0]

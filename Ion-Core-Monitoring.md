@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) **Ion Core Monitoring** is a rare [[ codex item|codexes#codex-items ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) **Ion Core Monitoring** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains gathered metrics from monitoring an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] environment.  
 Seems like this is an [[ alta|Alta ]] report on the state of the core of one of the ionic planets.  
 
@@ -37,9 +37,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `docs` `rare`  
+Level: 5  
 In-game ID: `ct_ion_core-codex`  
 File path (GitHub link): [/codex/alta/ct_ion_core.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ion_core.codex)  

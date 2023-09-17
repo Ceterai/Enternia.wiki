@@ -28,6 +28,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
+Tags: `alta` `common` `preparedfood`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ctvelcrojello`  

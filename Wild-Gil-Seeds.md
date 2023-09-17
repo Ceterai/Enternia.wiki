@@ -18,7 +18,7 @@ This object **doesn't drop itself** when broken.
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **harvest** loot:
@@ -36,7 +36,6 @@ Contains following **drop option 1** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]]
@@ -44,7 +43,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `alterash` `nature`  
+Tags: `alterash` `common` `nature` `seed`  
 Loot table ID(s): `ctgilHarvest`  
 In-game ID: `ct_wild_gil_seed`  
 File path (GitHub link): [/objects/farmables/gil/ct_wild_gil_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_wild_gil_seed.object)  

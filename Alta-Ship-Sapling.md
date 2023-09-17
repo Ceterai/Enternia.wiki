@@ -28,11 +28,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `alta_garden`  
+Tags: `alta` `alta_garden` `alta_ship` `legendary` `sapling`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_sapling`  

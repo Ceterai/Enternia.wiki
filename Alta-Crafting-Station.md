@@ -17,7 +17,7 @@ Race descriptions:
 ### Crafting
 
 <details>
-<summary>Can be crafted: (Expand)</summary>
+<summary>Can be crafted: (Expand 3 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) Alta Crafting Station x*1*):
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*16*
@@ -32,7 +32,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `alta` `crafting`  
+Tags: `alta` `crafting` `uncommon`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_crafting_station`  

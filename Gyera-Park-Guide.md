@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **Gyera Park Guide** is an uncommon [[ codex item|codexes#codex-items ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **Gyera Park Guide** is an uncommon lvl.3 [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small ebook going over sights and contents of a park.  
 
 Contains following information:
@@ -24,9 +24,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Gyera Loot Crate|Gyera-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `uncommon`  
+Level: 3  
 In-game ID: `ct_gyera-codex`  
 File path (GitHub link): [/codex/alta/ct_gyera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_gyera.codex)  

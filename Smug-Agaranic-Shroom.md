@@ -28,7 +28,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -38,14 +38,13 @@ Contains following **drop option 1** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]
 
 ### Technical Information
 
-Tags: `alterash_prime` `nature` `agaranic` `shroom`  
+Tags: `agaranic` `alterash_prime` `common` `decorative` `generic` `nature` `shroom`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_agaranic2`  

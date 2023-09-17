@@ -29,12 +29,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `pistol` `blaster` `isoslime` `izoslime` `izopoi` `slime` `upgradeableWeapon`  
+Tags: `blaster` `isoslime` `izopoi` `izoslime` `pistol` `ranged` `rare` `slime` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_isoblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem)  

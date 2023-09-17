@@ -28,7 +28,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alterash` `nature` `ayaka` `stardust`  
+Tags: `alterash` `ayaka` `generic` `nature` `sapling` `stardust` `uncommon`  
 Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_ayaka_stardust_tree`  

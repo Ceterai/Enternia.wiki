@@ -28,7 +28,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -40,10 +40,9 @@ Contains following **drop option 1** loot:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -51,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `crystal` `bishyn`  
+Tags: `alterash_prime` `bishyn` `breakable` `common` `crystal` `generic`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_poison_crystal4`  

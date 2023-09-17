@@ -45,12 +45,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `grenadelauncher` `cannon` `minelauncher` `phospholion` `radiation` `upgradeableWeapon`  
+Tags: `cannon` `grenadelauncher` `grenadelauncher` `minelauncher` `phospholion` `radiation` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_phospholiator`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.activeitem)  

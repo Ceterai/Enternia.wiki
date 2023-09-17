@@ -32,10 +32,10 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -43,7 +43,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `frozen_energy` `energy` `alternia`  
+Tags: `alterash_prime` `alternia` `breakable` `energy` `frozen_energy` `generic` `uncommon`  
 Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy_ball`  

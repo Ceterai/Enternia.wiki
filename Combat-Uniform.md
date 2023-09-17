@@ -17,11 +17,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]]
 
 ### Technical Information
 
-Tags: `tier5armour`  
+Tags: `alta` `chestarmour` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_combat_chest`  

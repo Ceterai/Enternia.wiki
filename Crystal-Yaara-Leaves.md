@@ -7,7 +7,7 @@ Shape: `savannah2`
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -35,7 +35,6 @@ Contains following **drop option 4** loot:
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 

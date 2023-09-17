@@ -28,7 +28,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -39,7 +39,6 @@ Contains following **drop option 1** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Starfields|Starfields ]]
@@ -47,7 +46,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `stardust` `light`  
+Tags: `breakable` `generic` `legendary` `light` `stardust`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_stardust_prism`  

@@ -41,12 +41,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `melee` `broadsword` `sword` `sea` `fish` `fin` `undead` `predatory` `barracuda` `staris ghura` `koywa` `flooded` `upgradeableWeapon`  
+Tags: `barracuda` `broadsword` `fin` `fish` `flooded` `koywa` `melee` `predatory` `sea` `staris ghura` `sword` `uncommon` `undead` `upgradeableweapon` `weapon`  
 Level: 3  
 In-game ID: `ct_barracuda_fin`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.activeitem)  

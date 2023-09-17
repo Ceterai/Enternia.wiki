@@ -27,9 +27,10 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `common` `data_source` `docs`  
 In-game ID: `ct_docs_mining_desc-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_mining_desc.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_mining_desc.codex)  

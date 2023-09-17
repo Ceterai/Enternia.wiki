@@ -27,7 +27,7 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -35,7 +35,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `nature` `yaara` `light`  
+Tags: `alterash` `generic` `light` `nature` `rare` `yaara`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_lamp_crystal`  

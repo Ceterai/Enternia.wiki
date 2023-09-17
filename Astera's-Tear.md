@@ -18,10 +18,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `astera` `hunting` `legendary` `throwableitem`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_astera_tear`  

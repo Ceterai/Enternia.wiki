@@ -32,7 +32,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alterash_prime` `nature` `phospholion`  
+Tags: `alterash_prime` `common` `generic` `nature` `phospholion` `trap`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_phosphobulb2`  
 File path (GitHub link): [/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb2.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb2.object)  

@@ -16,7 +16,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Water](https://starbounder.org/Water) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand)</summary>
+<summary>Can be used to craft: (Expand 17 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Alliana Cake|Alliana-Cake ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
@@ -46,10 +46,11 @@ Unlocks following blueprints/recipes on pickup:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `common` `cookingingredient`  
 Level: 2  
 In-game ID: `ct_ionice_cube`  
 File path (GitHub link): [/items/generic/food/other/ct_ionice_cube.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_ionice_cube.item)  

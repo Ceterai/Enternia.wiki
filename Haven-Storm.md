@@ -42,12 +42,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `rocketlauncher` `cannon` `gasthrower` `haven` `upgradeableWeapon`  
+Tags: `cannon` `gasthrower` `haven` `ranged` `rare` `rocketlauncher` `rocketlauncher` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_haven_storm`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.activeitem)  

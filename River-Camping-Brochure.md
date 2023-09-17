@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) **River Camping Brochure** is a rare [[ codex item|codexes#codex-items ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) **River Camping Brochure** is a rare lvl.3 [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A presentable invitation to an [[ alta|Alta ]] party, styled after the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ koywa|Koywa ]] plants.  
 This invitation is to a riverside resort called **Auroza**. Seems like it's the grand opening and they're throwing a party! The paper is covered in heart and bikini stickers, with refreshing cocktails and other beach party attire drawn on the card.  
 
@@ -26,9 +26,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `rare`  
+Level: 3  
 In-game ID: `ct_koywa-codex`  
 File path (GitHub link): [/codex/alta/ct_koywa.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_koywa.codex)  

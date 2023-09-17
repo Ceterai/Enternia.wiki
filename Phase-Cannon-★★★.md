@@ -25,11 +25,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `beam` `staris`  
+Tags: `beam` `legendary` `ranged` `staris` `uniqueweapon` `weapon`  
 Level: 6  
 In-game ID: `ct_phase_cannon`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.activeitem)  

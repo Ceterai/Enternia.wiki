@@ -13,7 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_special` `pretty`  
+Tags: `actionfigure` `alta` `alta_special` `legendary` `pretty`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_figure_time_drifter`  

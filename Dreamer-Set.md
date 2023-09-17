@@ -16,7 +16,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **treasure** loot:
@@ -30,10 +30,9 @@ Contains following **treasure** loot:
 
 </details>
 
-
 ### Technical Information
 
-Tags: `set`  
+Tags: `alta` `legendary` `set`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_dreamer_set`  

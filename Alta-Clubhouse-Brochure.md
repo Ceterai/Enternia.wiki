@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) **Alta Clubhouse Brochure** is a rare [[ codex item|codexes#codex-items ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) **Alta Clubhouse Brochure** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple piece of sturdy paper with bright pictures. It's a visit card of a city clubhouse.  
 
 Contains following information:
@@ -41,9 +41,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `docs` `rare`  
+Level: 5  
 In-game ID: `ct_calin-codex`  
 File path (GitHub link): [/codex/alta/ct_calin.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_calin.codex)  

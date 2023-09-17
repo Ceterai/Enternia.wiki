@@ -15,7 +15,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `alta_ai` `alta_citadel` `alta_ruin`  
+Tags: `alta` `alta_ai` `alta_citadel` `alta_ruin` `alta_ship` `decorative` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_ai_broken`  

@@ -13,6 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `eppaugment` `legendary`  
 Level: 6  
 In-game ID: `ct_astera_augment`  
 File path (GitHub link): [/items/augments/back/ct_astera_augment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_astera_augment.augment)  

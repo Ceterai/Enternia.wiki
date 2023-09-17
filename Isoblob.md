@@ -29,7 +29,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **smash** loot:
@@ -37,17 +37,16 @@ Contains following **smash** loot:
 - for level **1+** (pool rounds: x*3* (weight: 0.3), x*4* (weight: 0.6), x*5* (weight: 0.1)):
 - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: always present)
 - loot pool `ct_smashable_isoslime` x*1* (weight: 1.0):
-    - for level **1+** (pool rounds: x*0* (weight: 0.3), x*1* (weight: 0.6), x*2* (weight: 0.1)):
+    - for level **1+** (pool rounds:  (weight: 0.3), x*1* (weight: 0.6), x*2* (weight: 0.1)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Isoslime|Isoslime ]] x*1* (weight: 0.8)
     - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 0.15)
     - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.05)
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Loot Crate|Isoslime-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -55,7 +54,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `isoslime`  
+Tags: `alterash_prime` `breakable` `common` `generic` `isoslime`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_isoslime_blob`  

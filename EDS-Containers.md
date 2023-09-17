@@ -29,11 +29,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `alta` `eds` `storage` `commerce`  
+Tags: `alta` `commerce` `eds` `rare` `storage`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_containers`  

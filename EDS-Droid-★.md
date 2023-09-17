@@ -24,39 +24,38 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **default** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: 0.995):
-    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]] x*1* (weight: 0.005)
 
 Contains following **bow** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: always present):
-    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - loot pool `ct_alta_eds` x*1* (weight: always present):
-    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.995)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png) [[ EDS Android Defensystem ★|EDS-Android-Defensystem-★ ]] x*1* (weight: 0.005)
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `spawner`  
+Tags: `alta` `monsterspawner` `ranged` `rare` `spawner` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_class1` `ct_alta_eds_class2`  

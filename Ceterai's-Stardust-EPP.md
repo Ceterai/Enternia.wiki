@@ -22,6 +22,7 @@ Status effects:
 
 ### Technical Information
 
+Tags: `alta` `enviroprotectionpack` `legendary`  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_stardust_epp`  
 File path (GitHub link): [/items/armors/alta/tier6/stardust_epp/ct_alta_stardust_epp.back](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/stardust_epp/ct_alta_stardust_epp.back)  

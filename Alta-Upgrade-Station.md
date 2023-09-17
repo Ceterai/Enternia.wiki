@@ -24,7 +24,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `crafting` `gheatsyn`  
+Tags: `alta` `crafting` `gheatsyn` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_upgrade_station`  

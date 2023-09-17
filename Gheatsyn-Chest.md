@@ -27,10 +27,11 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following `ct_gheatsynChest` treasure:
+
 - for planet level **0+**:
   - loot pool `ct_gheatsyn_loot`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
@@ -71,10 +72,9 @@ Contains following `ct_gheatsynChest` treasure:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -82,7 +82,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `crystal` `gheatsyn` `storage`  
+Tags: `alta` `crystal` `gheatsyn` `storage` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_chest`  

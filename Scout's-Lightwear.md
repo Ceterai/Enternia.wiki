@@ -24,12 +24,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocop Set|Metrocop-Set ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_scout_set.png) [[ Scout Set|Scout-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocop Set|Metrocop-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_scout_set.png) [[ Scout Set|Scout-Set ]]
 
 ### Technical Information
 
-Tags: `tier3armour` `upgradeableWeapon`  
+Tags: `alta` `chestarmour` `tier3armour` `uncommon` `upgradeableweapon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_lightwear`  

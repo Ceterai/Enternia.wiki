@@ -20,12 +20,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `melee` `axe` `gheatsyn` `ghearun`  
+Tags: `axe` `ghearun` `gheatsyn` `melee` `rare` `weapon`  
 Level: 5  
 In-game ID: `ct_gheablade`  
 File path (GitHub link): [/items/active/weapons/melee/alta/light/ct_gheablade.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_gheablade.activeitem)  

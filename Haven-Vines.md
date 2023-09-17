@@ -7,7 +7,7 @@ Shape: `floweryvine`
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -16,7 +16,6 @@ Contains following **drop option 1** loot:
 - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*3* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 

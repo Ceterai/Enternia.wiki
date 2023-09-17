@@ -26,7 +26,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **smash** loot:
@@ -39,14 +39,13 @@ Contains following **smash** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
 
 ### Technical Information
 
-Tags: `alterash` `nature` `ayaka`  
+Tags: `alterash` `ayaka` `breakable` `common` `generic` `nature`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_sap_blob_big`  
 In-game ID: `ct_ayaka_sap_blob_ceiling1`  

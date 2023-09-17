@@ -79,12 +79,12 @@ def replace(s: str, link_lib: dict, uid=False, no_dmg=False) -> str:
             if full_compare(r, old_s):
                 s = db.ELEMENTS[r]
                 break
-    if s == old_s:
+    if s == old_s and not uid:
         for r in db.PAGES:
             if full_compare(r, old_s):
                 s = item(l(r, s), r, icon(db.PAGES[r]))
                 break
-    if s == old_s:
+    if s == old_s and not uid:
         for r in db.ALIASES:
             if full_compare(r, old_s):
                 s = item(l(r, s), db.ALIASES[r], icon(db.ICONS.get(r)))

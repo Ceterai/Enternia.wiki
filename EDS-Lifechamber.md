@@ -31,16 +31,15 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **smash** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.3), x*1* (weight: 0.3), x*2* (weight: 0.4)):
+- for level **1+** (pool rounds:  (weight: 0.3), x*1* (weight: 0.3), x*2* (weight: 0.4)):
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
 
 </details>
-
 
 ### Found In Biomes
 
@@ -56,7 +55,7 @@ Contains following **smash** loot:
 
 ### Technical Information
 
-Tags: `alta` `eds` `light` `misc` `electronic`  
+Tags: `alta` `eds` `electronic` `legendary` `light` `misc` `other`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

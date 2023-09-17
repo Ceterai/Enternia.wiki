@@ -24,20 +24,19 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **smash** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.5), x*1* (weight: 0.5)):
+- for level **1+** (pool rounds:  (weight: 0.5), x*1* (weight: 0.5)):
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -45,7 +44,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `nature` `ayaka`  
+Tags: `alterash` `ayaka` `breakable` `common` `generic` `nature`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_sap_blob_small`  
 In-game ID: `ct_ayaka_sap_blob2`  

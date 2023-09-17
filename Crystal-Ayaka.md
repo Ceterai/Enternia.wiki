@@ -28,7 +28,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alterash` `nature` `ayaka`  
+Tags: `alterash` `ayaka` `generic` `nature` `sapling` `uncommon`  
 Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_ayaka_crystal_tree`  

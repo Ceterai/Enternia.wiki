@@ -13,5 +13,6 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `backwear` `legendary`  
 In-game ID: `ct_misc_deprecation_device`  
 File path (GitHub link): [/items/armors/misc/ct_misc_deprecation_device/ct_misc_deprecation_device.back](https://github.com/Ceterai/Enternia/blob/main/items/armors/misc/ct_misc_deprecation_device/ct_misc_deprecation_device.back)  

@@ -15,6 +15,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `alta` `hunting` `ionic` `legendary` `throwableitem`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ion_javelin`  

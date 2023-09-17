@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `eds` `misc`  
+Tags: `alta` `eds` `legendary` `misc` `teleporter`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `remoteteleporter`  

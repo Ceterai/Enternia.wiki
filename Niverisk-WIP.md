@@ -32,12 +32,12 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `weapon` `melee` `spear` `crystal` `bishyn` `poison`  
+Tags: `bishyn` `crystal` `melee` `poison` `rare` `spear` `weapon`  
 Level: 5  
 In-game ID: `ct_niverisk`  
 File path (GitHub link): [/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem)  

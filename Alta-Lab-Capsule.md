@@ -33,7 +33,7 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -61,7 +61,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `misc`  
+Tags: `alta` `alta_lab` `breakable` `misc` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `capsule`  

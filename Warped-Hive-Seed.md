@@ -23,7 +23,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **harvest** loot:
@@ -34,16 +34,15 @@ Contains following **harvest** loot:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Wild Warped Hive Seed|Wild-Warped-Hive-Seed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Wild Warped Hive Seed|Wild-Warped-Hive-Seed ]]
 
 ### Technical Information
 
-Tags: `alterash` `nature` `warped`  
+Tags: `alterash` `common` `nature` `seed` `warped`  
 Loot table ID(s): `ct_warped_hive_harvest`  
 In-game ID: `ct_warped_hive_seed`  
 File path (GitHub link): [/objects/farmables/ct_warped_hive_seed/ct_warped_hive_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/ct_warped_hive_seed/ct_warped_hive_seed.object)  

@@ -20,11 +20,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 
-Tags: `weapon` `melee` `mace` `enternia` `enterash`  
+Tags: `axe` `enterash` `enternia` `legendary` `mace` `melee` `weapon`  
 Level: 6  
 In-game ID: `ct_entermace`  
 File path (GitHub link): [/items/active/weapons/melee/alta/light/ct_entermace.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_entermace.activeitem)  

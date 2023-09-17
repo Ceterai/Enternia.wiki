@@ -33,7 +33,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `electronic`  
+Tags: `alta` `alta_city` `electronic` `furniture` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pyramid`  

@@ -11,6 +11,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `alta` `common` `legwear`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_service_pants`  

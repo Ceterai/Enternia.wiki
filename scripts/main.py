@@ -42,11 +42,15 @@ def get_subtotal(cats_objs: dict):
 
 
 def generate(subdirs=False):
+    print(f'Creating page objects...')
     obj_lib: list[Page] = []
     for path in load.get_paths(config.PATHS):
         obj_lib.extend(gen_pages_raw(path))
+
+    print(f'Sorting page objects...')
     obj_lib.sort(key=lambda x: x.name_wiki)
 
+    print(f'Categorizing page objects...')
     objs: dict[str, dict[str, dict[str, list[Page]]]] = {}
     for main_cat in config.CATEGORIES:
         path = load.os.path.join(config.ROOT_TARGET, main_cat)
@@ -58,6 +62,7 @@ def generate(subdirs=False):
             for cat in config.CATEGORIES[main_cat][super_cat]:
                 objs[main_cat][super_cat][cat] = [obj for obj in obj_lib if obj.cat == cat and obj.name]
 
+    print(f'Initializing library...')
     lib = resources.Library(obj_lib)
 
     print(f'Creating pages...')

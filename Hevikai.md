@@ -21,7 +21,7 @@ Effect parameters:
 
   - Particles: `ember`  
   
-- Semi immunity: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
+- Semi immunity: `plasmaStatusImmunity`  
 - Radio message: `ct_hevikai_msg`  
 - Electric resistance: -0.2  
 - Remove electric status immunity: `True`  

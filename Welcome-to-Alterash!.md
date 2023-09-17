@@ -25,5 +25,6 @@ Can be used to craft:
 
 ### Technical Information
 
+Tags: `codex` `common`  
 In-game ID: `ct_cards_welcome-codex`  
 File path (GitHub link): [/codex/alta/ct_cards_welcome.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_cards_welcome.codex)  

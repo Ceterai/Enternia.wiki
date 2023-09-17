@@ -26,19 +26,19 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **default** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: always present):
-    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - loot pool `ct_alta_tier4` x*1* (weight: always present):
     - for level **1+** (pool rounds: x*1* (weight: 1.0)):
     - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-        - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+        - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
@@ -47,14 +47,14 @@ Contains following **default** loot:
 
 Contains following **bow** loot:
 
-- for level **1+** (pool rounds: x*0* (weight: 0.1), x*1* (weight: 0.9)):
+- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: always present):
-    - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - loot pool `ct_alta_tier4` x*1* (weight: always present):
     - for level **1+** (pool rounds: x*1* (weight: 1.0)):
     - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-        - for level **1+** (pool rounds: x*0* (weight: 0.75), x*1* (weight: 0.25)):
+        - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
@@ -63,10 +63,9 @@ Contains following **bow** loot:
 
 </details>
 
-
 ### Technical Information
 
-Tags: `weapon` `ranged` `spawner`  
+Tags: `alta` `legendary` `monsterspawner` `ranged` `spawner` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier4_class2` `ct_alta_tier4_class2`  

@@ -15,10 +15,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `petcollar` `rare`  
 Level: 5  
 In-game ID: `ct_aric_collar`  
 File path (GitHub link): [/items/augments/pet/ct_aric_collar.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_aric_collar.augment)  

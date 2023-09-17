@@ -23,7 +23,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `enterash` `pretty` `enternia`  
+Tags: `decorative` `enterash` `enternia` `generic` `legendary` `pretty`  
 Level: 6  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enterite_sample`  

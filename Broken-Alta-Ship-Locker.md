@@ -15,7 +15,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `alta_ruin` `storage`  
+Tags: `alta` `alta_ruin` `alta_ship` `decorative` `rare` `storage`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_locker_broken`  

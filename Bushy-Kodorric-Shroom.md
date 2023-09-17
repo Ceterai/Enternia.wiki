@@ -26,7 +26,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -36,14 +36,13 @@ Contains following **drop option 1** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]]
 
 ### Technical Information
 
-Tags: `alterash_prime` `nature` `kodorric` `shroom`  
+Tags: `alterash_prime` `common` `generic` `kodorric` `light` `nature` `shroom`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_kodorric5`  
 File path (GitHub link): [/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric5.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric5.object)  

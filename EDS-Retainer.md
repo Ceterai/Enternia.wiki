@@ -19,7 +19,7 @@ Health: 12
 
 ### Technical Information
 
-Tags: `alta` `eds` `misc` `electronic`  
+Tags: `alta` `eds` `electronic` `misc` `other` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_retainer`  

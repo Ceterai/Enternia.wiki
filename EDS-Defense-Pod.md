@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `eds` `combat` `misc` `electronic`  
+Tags: `alta` `combat` `eds` `electronic` `legendary` `misc` `trap`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_defense_pod`  

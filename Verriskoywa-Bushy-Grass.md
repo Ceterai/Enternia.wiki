@@ -28,7 +28,7 @@ Can be used to craft:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -42,14 +42,13 @@ Contains following **drop option 2** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]]
 
 ### Technical Information
 
-Tags: `alterash` `nature` `verriskoywa`  
+Tags: `alterash` `breakable` `common` `generic` `nature` `verriskoywa`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_grass3`  

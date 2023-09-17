@@ -25,7 +25,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `pretty`  
+Tags: `alta` `alta_city` `decorative` `pretty` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_statue`  

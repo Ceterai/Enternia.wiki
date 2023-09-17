@@ -20,11 +20,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - `ct_arco_mk2_set`
+- `ct_arco_mk2_set`
 
 ### Technical Information
 
-Tags: `tier5armour`  
+Tags: `alta` `headarmour` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_arco_helmet_mk2`  

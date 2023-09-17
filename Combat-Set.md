@@ -15,7 +15,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **treasure** loot:
@@ -28,10 +28,9 @@ Contains following **treasure** loot:
 
 </details>
 
-
 ### Technical Information
 
-Tags: `set`  
+Tags: `alta` `rare` `set`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_combat_set`  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) **Astera Industries** is a legendary [[ codex item|codexes#codex-items ]].  
-Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) **Astera Industries** is a legendary lvl.6 [[ codex item|codexes#codex-items ]].  
+Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that contains information about [[ alta labs|alta-labs ]] and mines on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] asteroids.  
 There are relatively big asteroids floating around astera perfectly fit for big industrial compounds like these. Altas call them ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ moonrock space islands|Astera ]].  
 
@@ -25,9 +25,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `datamass` `legendary`  
+Level: 6  
 In-game ID: `ct_astera-codex`  
 File path (GitHub link): [/codex/alta/ct_astera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_astera.codex)  

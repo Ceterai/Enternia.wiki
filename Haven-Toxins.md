@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) **Haven Toxins** is an uncommon [[ codex item|codexes#codex-items ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) **Haven Toxins** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
+Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The information in this [[ ebook|ebook ]] contains descriptions of [[ haven|haven ]] plants and their toxic nature.  
 According to this data, the nature on stardust planets appears to be on a toxicity spectrum, with regular nature being at the lowest, and haven nature being somewhere in the middle.  
 
@@ -22,9 +22,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `uncommon`  
+Level: 4  
 In-game ID: `ct_haven-codex`  
 File path (GitHub link): [/codex/alta/ct_haven.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_haven.codex)  

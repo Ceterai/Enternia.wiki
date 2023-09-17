@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) **Alta History - What We Are** is a legendary [[ codex item|codexes#codex-items ]].  
-Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) **Alta History - What We Are** is a legendary lvl.6 [[ codex item|codexes#codex-items ]].  
+Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An important part of alta history. For some reason, it reads like... a fairytale?  
 Seems like this is Part 4.  
 
@@ -28,9 +28,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
 
 ### Technical Information
 
+Tags: `alta` `codex` `data_source` `ebook` `legendary`  
+Level: 6  
 In-game ID: `ct_alta_lore_4-codex`  
 File path (GitHub link): [/codex/alta/ct_alta_lore_4.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_lore_4.codex)  

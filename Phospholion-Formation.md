@@ -28,7 +28,7 @@ Can be used to craft:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `nature` `phospholion`  
+Tags: `alterash_prime` `common` `decorative` `nature` `phospholion`  
 Level: 1  
 In-game ID: `ct_phospholion_formation`  
 File path (GitHub link): [/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/ct_phospholion_formation.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/ct_phospholion_formation.object)  

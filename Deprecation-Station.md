@@ -22,7 +22,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `crafting` `electronic`  
+Tags: `crafting` `electronic` `generic` `legendary`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_deprecation_station`  

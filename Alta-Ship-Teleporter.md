@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `misc`  
+Tags: `alta` `alta_ship` `legendary` `misc` `teleporter`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_teleporter`  

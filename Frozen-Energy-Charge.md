@@ -29,7 +29,7 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following **drop option 1** loot:
@@ -66,14 +66,13 @@ Contains following **drop option 6** loot:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 
 ### Technical Information
 
-Tags: `alterash_prime` `frozen_energy` `energy` `alternia`  
+Tags: `alterash_prime` `alternia` `breakable` `common` `energy` `frozen_energy` `generic`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy1`  

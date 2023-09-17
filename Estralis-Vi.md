@@ -32,11 +32,11 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information
 
-Tags: `weapon` `ranged` `wrist` `plasma` `upgradeableWeapon`  
+Tags: `plasma` `ranged` `rare` `uniqueweapon` `upgradeableweapon` `weapon` `wrist`  
 Level: 5  
 In-game ID: `ct_estralis_vi`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_wrist/ct_estralis_vi.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_wrist/ct_estralis_vi.activeitem)  

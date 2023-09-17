@@ -25,7 +25,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `alta_capital` `alta_special` `electronic` `pretty` `lenn` `time_drifter`  
+Tags: `alta` `alta_capital` `alta_city` `alta_special` `decorative` `electronic` `legendary` `lenn` `pretty` `time_drifter`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_statue_lenn`  

@@ -28,10 +28,11 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following `ct_calinChest` treasure:
+
 - for planet level **0+**:
   - loot pool `ct_calin_loot`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
@@ -61,10 +62,9 @@ Contains following `ct_calinChest` treasure:
 
 </details>
 
-
 Can be found as loot in:
 
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
 
 ### Found In Biomes
 
@@ -72,7 +72,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `crystal` `calin` `storage`  
+Tags: `alta` `calin` `crystal` `storage` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_chest`  

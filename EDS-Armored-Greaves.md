@@ -17,14 +17,14 @@ Can be crafted:
 
 Can be found as loot in:
 
-  - `ct_eds_op_set`
-  - `ct_eds_android_set`
-  - `ct_eds_officer_set`
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
+- `ct_eds_android_set`
+- `ct_eds_officer_set`
+- `ct_eds_op_set`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
 
 ### Technical Information
 
-Tags: `tier5armour`  
+Tags: `alta` `legarmour` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_legwear`  

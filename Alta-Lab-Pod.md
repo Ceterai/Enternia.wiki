@@ -30,10 +30,11 @@ Can be crafted:
 ### Loot
 
 <details>
-<summary>Full list of possible loot: (Expand)</summary>
+<summary>Full list of possible loot: (Expand many items)</summary>
 
 
 Contains following `ct_alta_pod_tier3` treasure:
+
 - for planet level **0+**:
   - loot pool `ct_alta_pod_loot_tier3`:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.3), x*5* (weight: 0.4), x*6* (weight: 0.2)):
@@ -126,7 +127,6 @@ Contains following `ct_alta_pod_tier3` treasure:
 
 </details>
 
-
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]]
@@ -142,7 +142,7 @@ Contains following `ct_alta_pod_tier3` treasure:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `storage` `mechanical` `wired`  
+Tags: `alta` `alta_lab` `mechanical` `rare` `storage` `wired`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_pod`  

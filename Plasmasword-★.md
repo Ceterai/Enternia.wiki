@@ -43,7 +43,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `weapon` `melee` `broadsword` `sword` `alta` `plasma` `combat` `ceterai` `upgradeableWeapon`  
+Tags: `alta` `broadsword` `ceterai` `combat` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_plasmasword`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem)  

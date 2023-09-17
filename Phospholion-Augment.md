@@ -13,6 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
+Tags: `eppaugment` `rare`  
 Level: 5  
 In-game ID: `ct_phospholion_augment`  
 File path (GitHub link): [/items/augments/back/ct_phospholion_augment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_phospholion_augment.augment)  

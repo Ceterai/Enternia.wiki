@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `door` `electronic` `hazard` `trap` `wired`  
+Tags: `alta` `alta_lab` `door` `electronic` `hazard` `trap` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_barrier`  

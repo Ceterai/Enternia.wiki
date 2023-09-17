@@ -31,7 +31,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `eds` `combat` `electronic`  
+Tags: `alta` `combat` `eds` `electronic` `rare` `wire`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_turret`  
