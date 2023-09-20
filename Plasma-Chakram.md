@@ -4,7 +4,7 @@ It's very rare to find a chakram used as a weapon nowadays. This one is a little
 
 ### Primary Ability
 
-**Plasma Wheeler**: This ability makes chakram's owner able to manipulate its trajectory.
+**Plasma Wheeler**: This ability makes chakram's owner able to manipulate its trajectory.  
 
 ### Item Upgrades
 
@@ -15,7 +15,7 @@ Fusing this chakram with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia
 #### Upgraded Primary Ability
 
 **Staris Chakram**: This ability makes chakram's owner able to manipulate its trajectory.
-Now has more distance and spin time.
+Now has more distance and spin time.  
 
 ### Crafting
 

@@ -3,6 +3,10 @@ Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 A liquid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal shard that can be used as a throwable poisonous charge or as a crafting material.  
 It can also be used in cooking after proper preparation, according to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ calin cuisine book|Calin-Cuisine-Book ]].  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: This tiny shard is full of mysteries! It can be a liqud, or a crystal, or a crystal liquid, or a jam. I think I'm hungry.
+
 ### Crafting
 
 Can be crafted:
@@ -49,7 +53,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) [[ Warped Fumes|Warped-Fumes ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive Projectile|Warped-Hive-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive|Warped-Hive ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]]
 - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre)

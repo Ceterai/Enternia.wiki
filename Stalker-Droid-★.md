@@ -5,22 +5,20 @@ This hightech droid has an integrated invisibility tech prototype. Can teleport,
 
 ### Primary Ability
 
-**Silent Hunter**: Will launch <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) charges at targets from the distance. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.
+**Silent Hunter**: Will launch <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) charges at targets from the distance. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
 
 ### Passive Ability
 
 **Camouflager**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Camouflage 50%.
-Deals physical damage on touch.
+Deals physical damage on touch.  
 
 ### Crafting
 
 Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) Stalker Droid ★ x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]] x*1*
+  - <img src="https://starbounder.org/mediawiki/images/5/51/Phase_Matter.png" width="13" height="13"/> [Phase Matter](https://starbounder.org/Phase_Matter) x*2*
 
 ### Loot
 

@@ -4,11 +4,11 @@ Its core was constructed from enternia-enhanced moonrock meteorites of ![ ](http
 
 ### Primary Ability
 
-**Meteoblast**: Launches powerful meteorite shards called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]'s Shards.
+**Meteoblast**: Launches powerful meteorite shards called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]'s Shards.  
 
 ### Alt Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Item Upgrades
 
@@ -18,11 +18,11 @@ This meteoblaster was enhanced with ![ ](https://raw.githubusercontent.com/Ceter
 
 #### Upgraded Primary Ability
 
-**Meteoblast**: Launches powerful meteorite shards called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]'s Shards.
+**Meteoblast**: Launches powerful meteorite shards called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]'s Shards.  
 
 #### Upgraded Alt Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

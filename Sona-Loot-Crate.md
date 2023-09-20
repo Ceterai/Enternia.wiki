@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) **Sona Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from alterash snowy chests.  
+An alta pad with heat-preserving casing for usage in below-zero environments. Usually contains warm materials and thermo-clothing.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These pads preserve heat and contain warm clothes inside. I think they're usually used by [[ sona soldiers|sona-soldiers ]] in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].
 
 ### Crafting
 

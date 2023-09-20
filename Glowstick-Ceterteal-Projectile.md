@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) **Glowstick Ceterteal Projectile** is a lvl.10 [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

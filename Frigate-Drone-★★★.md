@@ -5,12 +5,12 @@ This huge combat machine is able to construct new drones on the fly.
 
 ### Primary Ability
 
-**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrones|Minidrone ]] when aggroed. Will turn into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]] on low health by releasing a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]].
+**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrones|Minidrone ]] when aggroed. Will turn into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]] on low health by releasing a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]].  
 
 ### Passive Ability
 
 **EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_rocket_aimbot.png) [[ EDS Rocket Aimbot|EDS-Rocket-Aimbot ]].
-Deals physical damage on touch.
+Deals physical damage on touch.  
 
 ### Crafting
 

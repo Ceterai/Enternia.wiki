@@ -6,7 +6,7 @@ Be careful - the blade of this spear is made out of poisonous crystals.
 ### Primary Ability
 
 **Estria's Wrath**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
 
 ### Item Upgrades
 
@@ -17,7 +17,7 @@ A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alt
 #### Upgraded Primary Ability
 
 **Estria's Love**: A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
 
 ### Crafting
 

@@ -5,7 +5,7 @@ A strange weapon covered in rough, dark ![ ](https://raw.githubusercontent.com/C
 
 ### Primary Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

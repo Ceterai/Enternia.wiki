@@ -6,7 +6,7 @@ Each strike of this tool replenishes your energy. Use it to quickly recharge its
 ### Primary Ability
 
 **Dream Siphon**: WIP. A sequence of 4 light physical strikes. Hold to perform a Super Heavy Slash.  
-Every strike recharges energy slightly.
+Every strike recharges energy slightly.  
 
 ### Crafting
 

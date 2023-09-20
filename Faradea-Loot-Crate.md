@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) **Faradea Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] pods.  
+Bits of mercenary life in a tiny box. It's full of freedom, anarchy, adventures and determination. A wonderful gift to a rebellious friend.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I'm going on a true merc adventure with this! Anywhere, anytime! "To Our Own Path"!
 
 ### Crafting
 

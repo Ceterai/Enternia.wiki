@@ -23,10 +23,20 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*4*
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
-Can be used to craft:
+<details>
+<summary>Can be used to craft: (Expand 9 items)</summary>
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]]
 - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
 - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell)
+
+</details>
 
 ### Loot
 

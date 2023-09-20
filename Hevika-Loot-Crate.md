@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] biome chests.  
+Often used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] for energy transportation, as well as containment of especially overcharged specimens.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I hope I can't get ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ hevikai|Hevikai ]] just from touching this. Probably not, but still a little scary.
 
 ### Crafting
 

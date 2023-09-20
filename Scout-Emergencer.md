@@ -4,7 +4,7 @@ An emergency tool used for self defence. LMB stuns enemies in front of you, hold
 
 ### Primary Ability
 
-**Emergency**: A set of emergency tools to save a scout's life. Press the button to create a discharge that will stun a monster, or hold it to launch an Emergencer Signal.
+**Emergency**: A set of emergency tools to save a scout's life. Press the button to create a discharge that will stun a monster, or hold it to launch an Emergencer Signal.  
 
 ### Item Upgrades
 
@@ -16,7 +16,7 @@ This special tool with advanced mechanisms uses ![ ](https://raw.githubuserconte
 
 **Extra Emergency**: An improved set of emergency tools. Now includes a flashlight.
 Press - the discharge now dissipates 4x longer.
-Hold - 2x Emergencer Signals, now also charges 30% faster.
+Hold - 2x Emergencer Signals, now also charges 30% faster.  
 
 ### Crafting
 

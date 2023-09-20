@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) **Alta Prime Loot Crate** is a legendary lvl.6 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from [[ alta|Alta ]] tier 5 pods.  
+Seems like these are similar contents to the special SSR pods scattered around Io - they are regular protected ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ alta ship pods|Alta-Ship-Pod ]] with unknown markings on them, often containing legendary items and equipment that can save an alta's life.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It says "MECA" on the side, similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR pods|GSR-Pod-★★★ ]]. I wonder what this means.
 
 ### Loot
 

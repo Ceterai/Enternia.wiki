@@ -15,7 +15,7 @@ Race descriptions:
 
 Health: 1.5  
 
-Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]  
+Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant Stem|Ayaka-Giant-Stem ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]  
 
 ### Crafting

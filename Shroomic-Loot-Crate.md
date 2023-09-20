@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) **Shroomic Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from shroomic depths biome chests.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] depth biome chests.  
+High levels of toxicity are a common case with this category of crates, thus the High Toxicity markings all over the casing.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I better watch out spores. I'm sure these pads are designed by professional altas, but additional safety is always advised by them too.
 
 ### Crafting
 

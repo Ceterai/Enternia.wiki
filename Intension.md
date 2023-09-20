@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_intension/ct_intension.png) **Intension** is a [[ status effect|status-effects ]].  
-  
 
 Blocking stat: `ionicStatusImmunity`  
 Default duration: 4s  

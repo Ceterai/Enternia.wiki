@@ -5,13 +5,13 @@ Made from an advanced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/ma
 ### Primary Ability
 
 **Nia Blast**: Generates powerful blasts of plasma with accelerated ions.
-Firemodes: burst, semiauto.
+Firemodes: burst, semiauto.  
 
 ### Alt Ability
 
 **Nia Erea Desit**: Enhance the spread of energy flowing through this blaster.
 Press - change attachments: none, laser, flashlight;
-Hold - launch Electro-Cloud Nade.
+Hold - launch Electro-Cloud Nade.  
 
 ### Crafting
 

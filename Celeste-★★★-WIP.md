@@ -5,11 +5,11 @@ The blade of this sword is made out of ![ ](https://raw.githubusercontent.com/Ce
 
 ### Primary Ability
 
-**Celestial Strike**: WIP. A sequence of 5 heavy strikes. Hold to create an Astral Tear.
+**Celestial Strike**: WIP. A sequence of 5 heavy strikes. Hold to create an Astral Tear.  
 
 ### Alt Ability
 
-**Celestia's Nova**: WIP. Creates a charged nova sphere that strikes nearby enemies.
+**Celestia's Nova**: WIP. Creates a charged nova sphere that strikes nearby enemies.  
 
 ### Crafting
 

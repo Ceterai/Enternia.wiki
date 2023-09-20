@@ -4,7 +4,7 @@ A plasma blaster that can produce physical bullets from its own energy. Hold LMB
 
 ### Primary Ability
 
-**Neoload**: A standard neo arsenal feature - press the button for short semiauto bursts of plasma, hold for a charged shotgun shot.
+**Neoload**: A standard neo arsenal feature - press the button for short semiauto bursts of plasma, hold for a charged shotgun shot.  
 
 ### Crafting
 

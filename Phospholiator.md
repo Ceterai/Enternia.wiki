@@ -6,13 +6,13 @@ A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/cra
 
 **Phosiblast**: Creates bursts of Phosic Blasts.
 Press - burst with irradiated fireballs;
-Hold - burst with Phosic Blasts.
+Hold - burst with Phosic Blasts.  
 
 ### Alt Ability
 
 **Phosic Patronage**: This weapon is packed with nades.
 Press - launch a Sticky Firenade;
-Hold - burst with Fire Mines.
+Hold - burst with Fire Mines.  
 
 ### Item Upgrades
 
@@ -24,13 +24,13 @@ The ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/c
 
 **Phosiblast**: Creates bursts of Phosic Blasts.
 Press - burst with irradiated fireballs;
-Hold - burst with Phosic Blasts.
+Hold - burst with Phosic Blasts.  
 
 #### Upgraded Alt Ability
 
 **Phosic Patronage**: This weapon is packed with nades.
 Press - launch a Sticky Firenade;
-Hold - burst with Fire Mines.
+Hold - burst with Fire Mines.  
 
 ### Crafting
 

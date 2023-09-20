@@ -4,11 +4,11 @@ The eternal heat produced by this mysterious artefact can cause small phase stat
 
 ### Primary Ability
 
-**Phasebeam**: A powerful beam of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy, able to polarize everything in its path.
+**Phasebeam**: A powerful beam of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy, able to polarize everything in its path.  
 
 ### Alt Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

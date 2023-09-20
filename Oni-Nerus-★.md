@@ -4,7 +4,7 @@ Legacy of the night under ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 ### Primary Ability
 
-**Lunar Guardian**: An ability that launches a controllable chakram using integrated mechanisms.
+**Lunar Guardian**: An ability that launches a controllable chakram using integrated mechanisms.  
 
 ### Crafting
 

@@ -53,9 +53,9 @@ def generate(subdirs=False):
     print(f'Categorizing page objects...')
     objs: dict[str, dict[str, dict[str, list[Page]]]] = {}
     for main_cat in config.CATEGORIES:
-        path = load.os.path.join(config.ROOT_TARGET, main_cat)
-        if not load.os.path.exists(path):
-            load.os.makedirs(path)
+        if subdirs:
+            path = load.os.path.join(config.ROOT_TARGET, main_cat)
+            if not load.os.path.exists(path): load.os.makedirs(path)
         objs[main_cat] = objs.get(main_cat, {})
         for super_cat in config.CATEGORIES[main_cat]:
             objs[main_cat][super_cat] = objs[main_cat].get(super_cat, {})

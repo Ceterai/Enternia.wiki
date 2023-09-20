@@ -9,7 +9,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
     if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body
     if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
-        wp.body = wp.body + f'\nRace descriptions:\n\n' + '\n'.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}' for k1, k2 in races) + '\n'
+        wp.body = wp.body + f'\nRace descriptions:\n\n' + ''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races)
     if custom := wp.wiki.get('md'):
         wp.body = wp.body + ''.join(tuple('\n' + section + '\n\n' + md.enrich(custom[section], lib.names) + '\n' for section in custom))
     if wp.smashable: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
@@ -97,24 +97,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if rel := wp.wiki.get('related', {}):
         wp.body = wp.body + '\n---\n\n## Related Resources\n'
         for item in rel:
-            wp.body = wp.body + f'\n{item}\n'
-            if type(rel[item]) == list:
-                wp.body = wp.body + '\n'
-                for i in rel[item]:
-                    if type(i) == str:
-                        wp.body = wp.body + md.list_item(md.replace(i, lib.full)) + '\n'
-                    else:
-                        for j in i:
-                            wp.body = wp.body + '  ' + md.list_item(md.replace(j, lib.full)) + '\n'
-            else:
-                for item2 in rel[item]:
-                    wp.body = wp.body + f'\n{item2}\n\n'
-                    for i in rel[item][item2]:
-                        if type(i) == str:
-                            wp.body = wp.body + md.list_item(md.replace(i, lib.full)) + '\n'
-                        else:
-                            for j in i:
-                                wp.body = wp.body + '  ' + md.list_item(md.replace(j, lib.full)) + '\n'
+            wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
     return wp.body
 
 def get_headline(wp: wiki.Page, cat: str, lib: rs.Library) -> str:
@@ -125,22 +108,26 @@ def get_headline(wp: wiki.Page, cat: str, lib: rs.Library) -> str:
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
     price = f'Can be sold for *{int(wp.price/5)}* {pixels}.  \n' if wp.price else ''
-    long_desc = (md.enrich(l, lib.names) + '  \n') if (l := wp.obj.get('longdescription')) else ''
-    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}  \n{long_desc}'
+    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}'
 
-def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.'):
+def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.  \n'):
     body = ''
     for abil in wp.abils:
         name = f'**{name}**: ' if (name := wp.abils[abil].get('name')) else ''
-        body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(wiki.get_desc([wp.abils[abil]]), lib.names) or def_desc}\n'
+        body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(wiki.get_desc([wp.abils[abil]]), lib.names) or def_desc}'
     return body
+
+def get_related(l, lib: rs.Library):
+    return '\n' + ''.join(tuple((md_any(i, lib) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib) for j in i))) for i in l))
+
+def md_any(s, lib: rs.Library):
+    return md.list_item(md.replace(s, lib.full)) + '\n'
 
 def nw(n: int = None, w: str = None, p=' '):
     return (f'{p}x*{n}*' if n else '') + (f' (weight: {w})' if w else '')
 
 def get_list_item(uid: str, obj: wiki.Page = None, n: int = None, w: str = None, prefix='  ', suffix='\n', list_md='- '):
-    msg = obj.link if obj else (db.link(*(db.WIKI_LINKS[uid])) if uid in db.WIKI_LINKS else f'`{uid}`')
-    return prefix + list_md + msg + nw(n, w) + suffix
+    return prefix + list_md + (obj.link if obj else (db.link(*(db.WIKI_LINKS[uid])) if uid in db.WIKI_LINKS else md.qs(uid))) + nw(n, w) + suffix
 
 def find_list_item(uid: str, obj_lib: list[wiki.Page], **kwargs):
     return get_list_item(uid, rs.find_obj(uid, obj_lib), **kwargs)
@@ -191,20 +178,20 @@ def get_stats(obj: dict, lib: rs.Library, stat_groups: list[dict[str, dict[str, 
 
 def get_placeable_desc(items: dict, lib: rs.Library):
     body = ''
-    if items.get('objects'):
-        body = body + '\n**Objects**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('objects')))]) + '  '
-    if items.get('treasure'):
-        body = body + '\n**Treasure**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treasure')))]) + '  '
+    if objs := items.get('objects'):
+        body = body + '\n**Objects**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '  '
+    if objs := items.get('treasure'):
+        body = body + '\n**Treasure**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '  '
     if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
-        body = body + '\n**Plants**:\n'
-        if items.get('bushes'):
-            body = body + '\n- **[[ Bushes|Plants#bushes ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('bushes')))]) + '\n'
-        if items.get('grasses'):
-            body = body + '- **[[ Grasses|Plants#grasses ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('grasses')))]) + '\n'
-        if items.get('treetops'):
-            body = body + '- **[[ Foliage|Plants#foliages ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treetops')))]) + '\n'
-        if items.get('treestems'):
-            body = body + '- **[[ Stems|Plants#stems ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(items.get('treestems')))]) + '\n'
+        body = body + '\n**Plants**:\n\n'
+        if objs := items.get('bushes'):
+            body = body + '- **[[ Bushes|Plants#bushes ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
+        if objs := items.get('grasses'):
+            body = body + '- **[[ Grasses|Plants#grasses ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
+        if objs := items.get('treetops'):
+            body = body + '- **[[ Foliage|Plants#foliages ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
+        if objs := items.get('treestems'):
+            body = body + '- **[[ Stems|Plants#stems ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
     return body
 
 def get_biomes(uid: str, obj_lib: list[wiki.Page]):

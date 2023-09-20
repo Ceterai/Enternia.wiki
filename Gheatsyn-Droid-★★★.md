@@ -5,12 +5,12 @@ A robotic giant that could take on an army. Runs on liquid crystal energy from !
 
 ### Primary Ability
 
-**EDS Protector**: Has an arsenal of weaponry on itself. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.
+**EDS Protector**: Has an arsenal of weaponry on itself. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
 
 ### Passive Ability
 
 **Elemental Danger**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]].
-Deals physical damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ Crystal-Poisoned|Crystal-Poisoned ]].
+Deals physical damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ Crystal-Poisoned|Crystal-Poisoned ]].  
 
 ### Crafting
 

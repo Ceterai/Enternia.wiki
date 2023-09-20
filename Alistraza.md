@@ -4,7 +4,7 @@ A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/cra
 
 ### Primary Ability
 
-**Lost Pathfinder**: This tool will always return to you after being thrown.
+**Lost Pathfinder**: This tool will always return to you after being thrown.  
 
 ### Crafting
 

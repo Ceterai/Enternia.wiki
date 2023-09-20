@@ -4,13 +4,13 @@ An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impuls
 
 ### Primary Ability
 
-**Pulsar Charge**: Creates semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charges|Impulse-Charge ]] using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy.
+**Pulsar Charge**: Creates semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charges|Impulse-Charge ]] using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy.  
 
 ### Alt Ability
 
 **Twin Pulse**: Generates syncronized Twin Impulses with different power.
 Press - launch a Twin Impulse;
-Hold - shotgun burst of Twin Impulses.
+Hold - shotgun burst of Twin Impulses.  
 
 ### Crafting
 

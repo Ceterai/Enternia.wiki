@@ -4,11 +4,11 @@ This custom-made ion rocket launcher was used to suppress constant avalanches on
 
 ### Primary Ability
 
-**Inzhiva Suppressor**: Launches stabilizing Ion Rockets that deal electric damage.
+**Inzhiva Suppressor**: Launches stabilizing Ion Rockets that deal electric damage.  
 
 ### Alt Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

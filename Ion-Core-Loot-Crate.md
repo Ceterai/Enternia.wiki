@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) **Ion Core Loot Crate** is a rare lvl.5 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from alterash ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] chests.  
+This mostly includes monitoring equipment, as well as some mysterious alta relics found throughout these areas.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: One of the few places where you can find an actual ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]] in good state. Rarity!
 
 ### Crafting
 

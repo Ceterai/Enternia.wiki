@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_overtension/ct_overtension.png) **Overtension** is a [[ status effect|status-effects ]].  
-  
 
 Blocking stat: `ionicStatusImmunity`  
 Default duration: 5s  

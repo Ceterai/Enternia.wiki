@@ -5,7 +5,7 @@ A compact blast-protected container with spaceship equipment and life packs. Its
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: Ooh! I wonder if there's anything from spacedrifters in there! I love spacedrifters! Maybe a souvenir or something? Please?
+- [[ Alta|Alta ]]: Ooh! I wonder if there's anything from [[ spacedrifters|Spacedrifter-Shield ]] in there! I love spacedrifters! Maybe a souvenir or something? Please?
 
 ### Crafting
 

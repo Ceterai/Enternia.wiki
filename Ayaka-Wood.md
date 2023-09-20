@@ -11,7 +11,7 @@ Race descriptions:
 ### Crafting
 
 <details>
-<summary>Can be used to craft: (Expand 70 items)</summary>
+<summary>Can be used to craft: (Expand 53 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_agitate/icon.png) [[ Alta Agitational Stand|Alta-Agitational-Stand ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed|Alta-Bed ]]
@@ -42,39 +42,22 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) [[ Alta Table|Alta-Table ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) [[ Alta Teleporter|Alta-Teleporter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) [[ Alta Terminal|Alta-Terminal ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Altered Halogen Pack|Altered-Halogen-Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_astera_augment.png) [[ Astera Augment|Astera-Augment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant|Ayaka-Giant ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Tree|Ayaka-Tree ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) [[ Bishyn Augment ★|Bishyn-Augment-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_eva_collar.png) [[ Evarus Collar|Evarus-Collar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_hevika_augment.png) [[ Hevika Augment ★|Hevika-Augment-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare|Hevika-Flare ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ion_core_augment.png) [[ Ioncore Augment ★★|Ioncore-Augment-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) [[ Overgrown Ayaka Sap Blob|Overgrown-Ayaka-Sap-Blob ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png) [[ Oxygen Mask|Oxygen-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_phospholion_augment.png) [[ Phospholion Augment|Phospholion-Augment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) [[ Poison Cloud Collar|Poison-Cloud-Collar ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png) [[ Protective Collar|Protective-Collar ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png) [[ Scientific Backpack|Scientific-Backpack ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png) [[ Scientific Visor|Scientific-Visor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/state_beret/icon.png) [[ State Beret|State-Beret ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png) [[ Tidy Backpack|Tidy-Backpack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_aric_collar.png) [[ Toxic Spores Collar ★★|Toxic-Spores-Collar-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment ★|Warped-Augment-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped Hive Projectile|Warped-Hive-Projectile ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
 - <img src="https://starbounder.org/mediawiki/images/d/d8/Wooden_Log.png" width="16" height="9"/> [Wooden Log](https://starbounder.org/Wooden_Log)
 - <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)
@@ -91,8 +74,8 @@ Race descriptions:
 <details>
 <summary>Can be found as loot in: (Expand 9 items)</summary>
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant Stem|Ayaka-Giant-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]

@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) **Stardust Ore Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

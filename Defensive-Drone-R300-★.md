@@ -5,12 +5,12 @@ Hightech reinforced protective drone. Has powerful ranged attacks and protective
 
 ### Primary Ability
 
-**Defensive Mechanisms**: Will fire charges made from crystal energy when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.
+**Defensive Mechanisms**: Will fire charges made from crystal energy when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
 
 ### Passive Ability
 
 **EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]].
-Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock|Ionic-Shock ]].
+Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock|Ionic-Shock ]].  
 
 ### Crafting
 

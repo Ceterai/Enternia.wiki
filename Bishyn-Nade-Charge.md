@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) **Bishyn Nade Charge** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

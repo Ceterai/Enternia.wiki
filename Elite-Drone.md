@@ -5,12 +5,12 @@ A reinforced drone with enhanced attack arsenal.
 
 ### Primary Ability
 
-**Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.
+**Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.  
 
 ### Passive Ability
 
 **Elite Armor**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]].
-Deals physical damage on touch.
+Deals physical damage on touch.  
 
 ### Crafting
 
@@ -21,6 +21,10 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
   - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" width="13" height="13"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*1*
+
+Can be used to craft:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
 
 ### Loot
 

@@ -1,5 +1,4 @@
  **Pet Ball** is a [[ persistent creature|monsters ]].  
-  
 
 ### Technical Information
 

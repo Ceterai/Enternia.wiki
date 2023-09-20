@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) **Alta Toy Vizhus Worm Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

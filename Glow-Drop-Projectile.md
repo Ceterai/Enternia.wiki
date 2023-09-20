@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/weather/ct_glow_drop/icon.png) **Glow Drop Projectile** is a [[ projectile|projectiles ]].  
-  
 
 Status effects: `glow`  
 

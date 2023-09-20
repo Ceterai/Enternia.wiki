@@ -1,5 +1,4 @@
  **Enternia Cyclone Weather** is a [[ weather type|weather ]].  
-  
 
 Threat level: 0.4  
 

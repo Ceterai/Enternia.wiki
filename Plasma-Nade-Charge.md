@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) **Plasma Nade Charge** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

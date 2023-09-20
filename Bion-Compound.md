@@ -19,9 +19,8 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
 <details>
-<summary>Can be used to craft: (Expand 131 items)</summary>
+<summary>Can be used to craft: (Expand 127 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Accumulator Collar|Accumulator-Collar ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) [[ Alta Lab Barrier|Alta-Lab-Barrier ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Bed|Alta-Lab-Bed ]]
@@ -143,13 +142,10 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_sky_lance.png) [[ Sky Lance|Sky-Lance ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) [[ Time Drifter Figurine|Time-Drifter-Figurine ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Unknown Device|Unknown-Device ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
 - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage)
 

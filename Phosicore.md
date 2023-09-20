@@ -24,7 +24,7 @@ Race descriptions:
 </details>
 
 <details>
-<summary>Can be used to craft: (Expand 135 items)</summary>
+<summary>Can be used to craft: (Expand 131 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]]
@@ -125,7 +125,6 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ionic_augment.png) [[ Ionic Augment ★|Ionic-Augment-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6|Ionic-Rifle-NG6 ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_magmataur_x.png) [[ Magmataur X|Magmataur-X ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]]
@@ -134,7 +133,6 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_oni_nerus.png) [[ Oni-Nerus ★|Oni-Nerus-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_plasma_augment.png) [[ Plasma Augment ★|Plasma-Augment-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5|Plasma-Rifle-NG5 ]]
@@ -151,13 +149,11 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_spectre.png) [[ Spectre WIP|Spectre-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Unknown Device|Unknown-Device ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ Vionos Twins WIP|Vionos-Twins-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]]

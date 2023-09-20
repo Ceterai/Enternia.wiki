@@ -1,5 +1,4 @@
  **Vine Strain** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

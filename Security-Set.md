@@ -2,6 +2,11 @@
 Can be sold for *1600* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] security soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+An open body suit with titanium armor plating and simple defensive mechanisms that run on basic energy cells. Provides additional energy to carried devices and tools as well.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This will allow me to wear an armor of a true order keeper. Exciting!
 
 ### Crafting
 

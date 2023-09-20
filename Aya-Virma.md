@@ -4,7 +4,7 @@ A live poisonous ivy that can be rarely found in ![ ](https://raw.githubusercont
 
 ### Primary Ability
 
-**Poisonous Ivy**: Charges poisonous Vine Strains at an enemy.
+**Poisonous Ivy**: Charges poisonous Vine Strains at an enemy.  
 
 ### Item Upgrades
 
@@ -17,7 +17,7 @@ An intelligent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/item
 **Estralistrains**: The plant has evolved and its vines are more powerful now:
 
 - max amount: 10 (instead of 8)
-- max length: 24 (instead of 20)
+- max length: 24 (instead of 20)  
 
 ### Crafting
 

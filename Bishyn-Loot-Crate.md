@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] biome chests.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ bishyn chests|Bishyn-Chest ]].  
+Lots of shiny green crystals are waiting on the inside, crammed together. Be careful not to cut yourself!  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I'm relieved knowing that only refined crystals find their way in these. Or at least that should be the case, not sure if that's actually 100% true, so better be careful.
 
 ### Crafting
 

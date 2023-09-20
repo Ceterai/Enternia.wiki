@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) **Kinetic Shield** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This directional energy shield multiplies the impact and returns it to your enemies, launching them into the air.  
+It's powered by and projected from a special tiny wrist device that connects to your armor.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I like this spin on energy fields. Useful and effective, but I wonder if I can make it change colors...
 
 Shield parameters:
 
@@ -12,34 +17,35 @@ Shield parameters:
 ### Primary Ability
 
 **Whipshock**: Hold to perform an Ionic Whip Hit.
-Activate block fast enough (parry time) to perform a perfect block.
+Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Passive Ability
 
-**Kinetic Force**: This shield knocks enemies back with great power.
+**Kinetic Force**: This shield knocks enemies back with great power.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) **Energy Blockade ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A shield made of pure energy has been enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. How much energy is too much energy?  
+Its projecting device is now a sunject to overcharges, but thankfully, due to the proper use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ overlocks|Enter-Sphere ]], this energy gets dispersed and adds onto the shield's power level.  
 
 #### Upgraded Primary Ability
 
 **Whipshock**: Hold to perform an Ionic Whip Hit.
-Activate block fast enough (parry time) to perform a perfect block.
+Activate block fast enough (parry time) to perform a perfect block.  
 
 #### Upgraded Passive Ability
 
-**Kinetic Force**: This shield knocks enemies back with great power.
+**Kinetic Force**: This shield knocks enemies back with great power.  
 
 ### Crafting
 
 Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) Kinetic Shield x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*4*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1*
+  - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*2*
   - <img src="https://starbounder.org/mediawiki/images/5/51/Phase_Matter.png" width="13" height="13"/> [Phase Matter](https://starbounder.org/Phase_Matter) x*4*
 
 ### Loot

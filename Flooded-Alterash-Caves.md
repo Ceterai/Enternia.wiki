@@ -11,6 +11,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 **Objects**: <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule), <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule), <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule), <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)  
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]], <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" width="12" height="9.75"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)  
 **Plants**:
+
 - **[[ Grasses|Plants#grasses ]]**: `corals`, `pebbles`, `seaweed`, `strange`, `waterplant2`, `waterplant3`
 - **[[ Foliage|Plants#foliages ]]**: `flowy`, `kelpy`, `leafy`, `wavy`
 - **[[ Stems|Plants#stems ]]**: `kelp`, `seaweed`

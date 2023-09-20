@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) **Plasma Ball** is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

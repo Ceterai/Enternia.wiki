@@ -4,7 +4,7 @@ A blaster meant to spread ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 ### Primary Ability
 
-**Slime Blast**: Press to squirt slime! Hold to charge up sizeable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]], but be careful - they're quite messy.
+**Slime Blast**: Press to squirt slime! Hold to charge up sizeable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]], but be careful - they're quite messy.  
 
 ### Item Upgrades
 
@@ -14,7 +14,7 @@ This izoslime blaster has been upgraded to be even stickier!
 
 #### Upgraded Primary Ability
 
-**Slime Barrage**: Press to burst with slime! Hold to charge up a semiauto burst of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]]. Now charges 40% faster too.
+**Slime Barrage**: Press to burst with slime! Hold to charge up a semiauto burst of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]]. Now charges 40% faster too.  
 
 ### Crafting
 

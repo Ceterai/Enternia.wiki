@@ -4,7 +4,7 @@ This gheablaster was named after a scpecial reaction that ![ ](https://raw.githu
 
 ### Primary Ability
 
-**Gheablast**: Tsyntex under phosic pressure allows to launch semiauto bursts of impulses on press, and create ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] charges on hold.
+**Gheablast**: Tsyntex under phosic pressure allows to launch semiauto bursts of impulses on press, and create ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] charges on hold.  
 
 ### Item Upgrades
 
@@ -14,7 +14,7 @@ A pristine model of original tsyntex blaster with its power enhanced by ![ ](htt
 
 #### Upgraded Primary Ability
 
-**Ultimate Gheablast**: Tsyntex under phosic pressure allows to launch semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) on press (+1 blast per burst), and create 2x ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] charges on hold (40% faster charge).
+**Ultimate Gheablast**: Tsyntex under phosic pressure allows to launch semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) on press (+1 blast per burst), and create 2x ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] charges on hold (40% faster charge).  
 
 ### Crafting
 

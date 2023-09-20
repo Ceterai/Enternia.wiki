@@ -4,7 +4,7 @@ This blaster can launch special charges of enchanted energy. Holding LMB will pr
 
 ### Primary Ability
 
-**Wobblenaut**: Weird enchanted innards make this weapon shoot bursts or <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) plasma on the button press, and launch weird wobbly <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) spheres on hold.
+**Wobblenaut**: Weird enchanted innards make this weapon shoot bursts or <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) plasma on the button press, and launch weird wobbly <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) spheres on hold.  
 
 ### Item Upgrades
 
@@ -17,7 +17,7 @@ Now has an attached laserpointer.
 
 **Super Wobblenaut**: The power has unleashed!
 Press - now 50% more accurate, 4 blasts instead of 3.
-Hold - the size of the Wobbleshot has increased.
+Hold - the size of the Wobbleshot has increased.  
 
 ### Crafting
 

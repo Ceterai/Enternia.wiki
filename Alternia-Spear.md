@@ -4,11 +4,11 @@ Made of pure starsteel, it bursts with electricity.
 
 ### Primary Ability
 
-**Stab'n'Dash**: This ability has no description.
+**Stab'n'Dash**: This ability has no description.  
 
 ### Alt Ability
 
-**Energy Seeker**: This ability has no description.
+**Energy Seeker**: This ability has no description.  
 
 ### Item Upgrades
 
@@ -18,11 +18,11 @@ Made of pure starsteel, it bursts with electricity.
 
 #### Upgraded Primary Ability
 
-**Stab'n'Dash**: This ability has no description.
+**Stab'n'Dash**: This ability has no description.  
 
 #### Upgraded Alt Ability
 
-**Energy Seeker**: This ability has no description.
+**Energy Seeker**: This ability has no description.  
 
 ### Crafting
 

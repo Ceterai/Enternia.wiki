@@ -5,12 +5,12 @@ An armored drone with an alarm system that attracts protective units.
 
 ### Primary Ability
 
-**Careful**: Will avoid the battle if confronted. Will charge at enemy and explode on destruction.
+**Careful**: Will avoid the battle if confronted. Will charge at enemy and explode on destruction.  
 
 ### Passive Ability
 
 **Alert Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Bright Visor.
-Deals physical damage on touch.
+Deals physical damage on touch.  
 
 ### Crafting
 

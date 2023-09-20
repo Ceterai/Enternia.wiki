@@ -4,7 +4,7 @@ A unique wrist device lost in the midst of nowhere. How did it get here? Is it..
 
 ### Primary Ability
 
-**Plasmastrains**: The core of this blaster is able to generate Plasmic Strains able to change their form.
+**Plasmastrains**: The core of this blaster is able to generate Plasmic Strains able to change their form.  
 
 ### Item Upgrades
 
@@ -17,7 +17,7 @@ Seems like the mysterious plasmic claws have grown and come to life... Is this a
 **Starstrains**: This device now generates Staris Strains instead of plasmic ones:
 
 - max amount: 10 (instead of 8)
-- max length: 24 (instead of 20)
+- max length: 24 (instead of 20)  
 
 ### Crafting
 

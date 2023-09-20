@@ -6,11 +6,11 @@ Protospears are used to gather energy and covert it into kinetic force, allowing
 
 ### Primary Ability
 
-**Protocharge**: A sequence of 3 light strikes. Hold to launch yourself into the air.
+**Protocharge**: A sequence of 3 light strikes. Hold to launch yourself into the air.  
 
 ### Alt Ability
 
-**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.
+**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.  
 
 ### Item Upgrades
 
@@ -22,11 +22,11 @@ Protospears are used to gather energy and covert it into kinetic force, allowing
 #### Upgraded Primary Ability
 
 **Protea's Gift**: A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Hold to launch yourself into the air.
+Hold to launch yourself into the air.  
 
 #### Upgraded Alt Ability
 
-**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.
+**Energy Seeker**: Rotates the spear rapidly and launches it forward on release.  
 
 ### Crafting
 
@@ -46,7 +46,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `melee` `plasma` `spear` `uncommon` `weapon`  
+Tags: `alta` `melee` `plasma` `protogear` `spear` `uncommon` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protospear`  

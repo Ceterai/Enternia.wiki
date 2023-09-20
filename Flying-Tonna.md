@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/throwable/ct_tonna/icon.png) **Flying Tonna** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

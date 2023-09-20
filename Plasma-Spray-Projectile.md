@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) **Plasma Spray Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

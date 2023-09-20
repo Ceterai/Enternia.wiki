@@ -4,7 +4,7 @@ Shoots happy water sprinkles. Hold LMB to charge a water balloon!
 
 ### Primary Ability
 
-**Waterblast**: Press to squirt some water or hold to launch a water ball!
+**Waterblast**: Press to squirt some water or hold to launch a water ball!  
 
 ### Crafting
 

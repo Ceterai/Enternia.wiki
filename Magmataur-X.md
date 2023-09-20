@@ -4,7 +4,7 @@ This tiny wrist rocket launcher holds the power equal to that of a whole magmata
 
 ### Primary Ability
 
-**Magmablast**: Instead of storing rockets, this tool generates and launches actual fireballs instead.
+**Magmablast**: Instead of storing rockets, this tool generates and launches actual fireballs instead.  
 
 ### Crafting
 

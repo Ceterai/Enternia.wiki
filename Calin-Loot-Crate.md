@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calin Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ calin|Calin ]] biome chests.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ calin chests|Calin-Chest ]].  
+This includes calin furniture, party equipment and related materials.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Oh wow, a party kit! ..No, wait, it's mostly crystals again. Oh well.
 
 ### Crafting
 

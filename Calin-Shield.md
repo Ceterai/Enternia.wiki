@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Calin Shield** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A shield made of charged crystals with a sharpened surface. Pulsating energy stuggers any attackers on impact.  
+It overwhelmes the shield's body, smoothing its texture yet gripping it to your hand, making the grab sturdier and more certain.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Its made entirely out of crystals! Like... a crystal? I bet I could make some cute bracelets out of it.
 
 Shield parameters:
 
@@ -12,25 +17,26 @@ Shield parameters:
 ### Primary Ability
 
 **Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
-Activate block fast enough (parry time) to perform a perfect block.
+Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystal Heart ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal shield enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Now you can feel it pulsate with new energy, see the sparks come off of it into nowhere.  
+It's barely visible cosmic shimmer is almost hypnotizing.  
 
 #### Upgraded Primary Ability
 
 **Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
-Activate block fast enough (parry time) to perform a perfect block.
+Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Crafting
 
 Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) Calin Shield x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
 
 ### Loot

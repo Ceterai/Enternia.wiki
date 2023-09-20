@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) **Hevika Flare Blast Projectile** is a lvl.10 [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

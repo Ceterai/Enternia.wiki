@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) **Haven Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from alterash haven chests.  
+Contains random loot from alterash [[ haven|haven ]] biome chests.  
+The casings has Low Toxicity markings all over it, and an additional safety switch to make sure that the create can't be opened on accident.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I better not touch this without permissions. I know these are not as toxic as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric pads|Shroomic-Loot-Crate ]], but better be safe than sorry.
 
 ### Crafting
 

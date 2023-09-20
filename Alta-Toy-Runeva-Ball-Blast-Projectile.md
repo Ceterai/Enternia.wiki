@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) **Alta Toy Runeva Ball Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

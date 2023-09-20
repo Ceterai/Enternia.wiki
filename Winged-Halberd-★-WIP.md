@@ -6,7 +6,7 @@ An instrument used by legendary eva [[ altas|Alta ]].
 ### Primary Ability
 
 **Ark Flight**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.
+Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
 
 ### Crafting
 

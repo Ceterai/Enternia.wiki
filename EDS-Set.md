@@ -2,6 +2,11 @@
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+EDS guards and soldiers are a building brick of EDS itself. Altough, recently, due to unforseen circumstances, the focus has shifted towards droids and out-of-control automated systems...  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A full-on EDS soldier look and feel... Extra protection from every little creature in existance. Why not?
 
 ### Crafting
 

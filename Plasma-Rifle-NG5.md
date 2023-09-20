@@ -5,13 +5,13 @@ A rifled alternia ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/d
 ### Primary Ability
 
 **Plasma Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) discharger.
-Firemodes: auto, semiauto, single.
+Firemodes: auto, semiauto, single.  
 
 ### Alt Ability
 
 **Combat Switch**: A combat-specific set of functions.
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]];
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Item Upgrades
 
@@ -22,13 +22,13 @@ This improved NG5 model has enhanced energy capacity due to the use of ![ ](http
 #### Upgraded Primary Ability
 
 **Plasma Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) discharger.
-Firemodes: auto, semiauto, single.
+Firemodes: auto, semiauto, single.  
 
 #### Upgraded Alt Ability
 
 **Combat Switch**: A combat-specific set of functions.
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]];
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Crafting
 

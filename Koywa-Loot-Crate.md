@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) **Koywa Loot Crate** is a common lvl.1 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ flooded alterash caves|Flooded-Alterash-Caves ]] chests.  
+Mostly beach-related and swimming attire. These crates can commonly be found on riverside resorts as rentable beach packs, but can be used for other purposes too.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Oh, oh, I hope it has a floatie in it! With a staris poi on it! Or a firin! Or both!
 
 ### Crafting
 

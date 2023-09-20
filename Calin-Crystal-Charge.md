@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_crystals/icon.png) **Calin Crystal Charge** is a [[ projectile|projectiles ]].  
-  
 
 Status effects: `paralysis`  
 

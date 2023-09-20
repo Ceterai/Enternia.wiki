@@ -4,13 +4,13 @@ A heavy ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_p
 
 ### Primary Ability
 
-**Monster Hunter**: This blaster fires rare, powerful blasts. Perfect for hunting down a huge monster.
+**Monster Hunter**: This blaster fires rare, powerful blasts. Perfect for hunting down a huge monster.  
 
 ### Alt Ability
 
 **Scavenger's Arsenal**: A scavenger is ready for everything.
 Press - change attachments: none, flashlight, laser, stabilizer (x1.25 dmg);
-Hold - launch a Static Nade.
+Hold - launch a Static Nade.  
 
 ### Crafting
 

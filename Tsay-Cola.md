@@ -1,12 +1,18 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) **Tsay-Cola** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A lemon in a can? Isn't it just lemonade then?  
+Apart from the similarities, the preparation methods used for tsay-cola allow for great variance, resulting in interesting results like **Bluemix**, **Tsay-Carel Duo** and others.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I really like the bluemix ones, although they're not as easy to find in [[ alta cities|alta-cities ]]. If this is really how lemons can taste like, then I guess they're pretty neat.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) **Tsay-Pop** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A fresh spin on the Thsay-Cola that definitely has more pop to it!  
+A fresh spin on the Tsay-Cola that definitely has more pop to it!  
+Another pleasant variation that, while not having a great taste difference from the original, provides a new interesting texture and aftertaste.  
 
 ### Loot
 

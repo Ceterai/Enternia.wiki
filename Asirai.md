@@ -3,11 +3,11 @@ This belongs to Ceterai. How did you get it?
 
 ### Primary Ability
 
-**Asirai's Legacy**: This ability has no description.
+**Asirai's Legacy**: This ability has no description.  
 
 ### Alt Ability
 
-**Alternia Discharge**: This ability has no description.
+**Alternia Discharge**: This ability has no description.  
 
 ### Item Upgrades
 
@@ -16,11 +16,11 @@ This belongs to Ceterai. How did you get it?
 
 #### Upgraded Primary Ability
 
-**Asirai's Legacy**: This ability has no description.
+**Asirai's Legacy**: This ability has no description.  
 
 #### Upgraded Alt Ability
 
-**Alternia Discharge**: This ability has no description.
+**Alternia Discharge**: This ability has no description.  
 
 ### Technical Information
 

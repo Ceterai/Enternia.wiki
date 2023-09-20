@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) **Isoslime Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]] biome chests.  
+It's mostly slime. Slime furniture, slime condiments, slime blasters... Maybe some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ izon|Isoslime ]], or other cryogens, like a <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [cryonic extract](https://starbounder.org/Cryonic_Extract).  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I can only imagine how slimey and gooey it is on the inside... Amazing! Wait, no.
 
 ### Crafting
 

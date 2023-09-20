@@ -5,13 +5,13 @@ A rifled ceternia impulse blaster, mostly used by [[ alta|Alta ]] security to su
 ### Primary Ability
 
 **Impulse Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) blast with high precision.
-Firemodes: charge, semiauto.
+Firemodes: charge, semiauto.  
 
 ### Alt Ability
 
 **Security Switch**: All a security unit needs with a rifle.
 Press - change attachments: none, flashlight;
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Item Upgrades
 
@@ -22,13 +22,13 @@ An NG4 with added laser pointer and scope, as well as increased firerate and pre
 #### Upgraded Primary Ability
 
 **Impulse Blast**: A standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) blast with high precision.
-Firemodes: charge, semiauto.
+Firemodes: charge, semiauto.  
 
 #### Upgraded Alt Ability
 
 **Security Switch**: All a security unit needs with a rifle.
 Press - change attachments: none, flashlight;
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Crafting
 

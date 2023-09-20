@@ -2,6 +2,11 @@
 Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an elite [[ alta|Alta ]] soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+Worn by elite alta forces, or **prime vardas**, this powerarmor set is focusing on protection and life support, as well as enhanced energy provision.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A full set of prime armor. Maximum defense! All that's left is to step aboard [[ Al'deron|Al'deron ]] in this.
 
 ### Crafting
 

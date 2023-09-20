@@ -4,7 +4,7 @@ This cooling tool is usually used for firefighting and supercharging specific en
 
 ### Primary Ability
 
-**Superconductor**: This cooling mechanism is able to generate a stream of cold gas mass.
+**Superconductor**: This cooling mechanism is able to generate a stream of cold gas mass.  
 
 ### Item Upgrades
 
@@ -14,7 +14,7 @@ A recreation of a mysterious ![ ](https://raw.githubusercontent.com/Ceterai/Ente
 
 #### Upgraded Primary Ability
 
-**Superconductor Prime**: An advanced cooling mechanism that's able to generate a stream of cold gas mass with a 2x further reach.
+**Superconductor Prime**: An advanced cooling mechanism that's able to generate a stream of cold gas mass with a 2x further reach.  
 
 ### Crafting
 

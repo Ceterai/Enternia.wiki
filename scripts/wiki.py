@@ -83,7 +83,7 @@ def get_name(objs: list[dict]) -> str:
     return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
 
 def get_desc(objs: list[dict]) -> str:
-    return get_attr(objs, ('description',), '')
+    return ''.join(tuple((f'{d}  \n' if (d := get_attr(objs, (key,), '')) else d) for key in ('description', 'longdescription',)))
 
 def get_cat(ext: str, cat: str, obj: dict) -> str:
     tags = obj.get('itemTags', [])

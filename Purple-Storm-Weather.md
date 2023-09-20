@@ -1,5 +1,4 @@
  **Purple Storm Weather** is a [[ weather type|weather ]].  
-  
 
 Threat level: 1.2  
 

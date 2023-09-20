@@ -5,13 +5,13 @@ A rifled cryo energy blaster, mostly used by [[ altas|Alta ]] living near tavriy
 ### Primary Ability
 
 **Cryo Blast**: Phosicore of this weapon can produce sona energy.
-Firemodes: burst, auto, charge.
+Firemodes: burst, auto, charge.  
 
 ### Alt Ability
 
 **Tactical Cryonics**: A set of functions for tavriya environments.
 Press - launch an Ice Cloud Nade;
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Item Upgrades
 
@@ -22,13 +22,13 @@ A sona rifle encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enter
 #### Upgraded Primary Ability
 
 **Cryo Blast**: Phosicore of this weapon can produce sona energy.
-Firemodes: burst, auto, charge.
+Firemodes: burst, auto, charge.  
 
 #### Upgraded Alt Ability
 
 **Tactical Cryonics**: A set of functions for tavriya environments.
 Press - launch an Ice Cloud Nade;
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Crafting
 

@@ -4,13 +4,13 @@ A powerful launcher that forms [[ haven|haven ]] toxins into a poisonous energy 
 
 ### Primary Ability
 
-**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.
+**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.  
 
 ### Alt Ability
 
 **Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
 Press to release toxins around you;
-Hold to charge a slow powerful cloud.
+Hold to charge a slow powerful cloud.  
 
 ### Item Upgrades
 
@@ -20,13 +20,13 @@ A powerful generator of haven toxins, now enhanced with ![ ](https://raw.githubu
 
 #### Upgraded Primary Ability
 
-**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.
+**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.  
 
 #### Upgraded Alt Ability
 
 **Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
 Press to release toxins around you;
-Hold to charge a slow powerful cloud.
+Hold to charge a slow powerful cloud.  
 
 ### Crafting
 

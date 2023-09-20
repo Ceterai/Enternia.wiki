@@ -2,6 +2,11 @@
 Can be sold for *1280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] scout, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+Proper enhancement set to greatly improve one's mobility, while providing some protection and boosting energy to account for different scouting actions, like moving, scanning and using proto-tech.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Scava's clothes! I can wear them, to feel like I'm a real scava!! With a protospear!!!
 
 ### Crafting
 

@@ -4,7 +4,7 @@ This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/
 
 ### Primary Ability
 
-**Gardener's Dream**: Press to squirt slime! Hold to charge up sizeable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]], but be careful - they're quite messy.
+**Gardener's Dream**: Press to squirt slime! Hold to charge up sizeable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime balls|Isoslime ]], but be careful - they're quite messy.  
 
 ### Crafting
 

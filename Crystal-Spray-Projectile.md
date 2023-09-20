@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_crystals/icon.png) **Crystal Spray Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

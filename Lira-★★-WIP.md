@@ -5,7 +5,7 @@ Each attack of this spear replenishes your energy.
 
 ### Primary Ability
 
-**Octavia's Wrath**: WIP. You can hear harmonical humming coming from this instrument.
+**Octavia's Wrath**: WIP. You can hear harmonical humming coming from this instrument.  
 
 ### Crafting
 

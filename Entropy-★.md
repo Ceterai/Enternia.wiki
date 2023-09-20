@@ -4,13 +4,13 @@ This thermoelectric pulsating pressure is all you need to unleash the nuclear po
 
 ### Primary Ability
 
-**Pulsive Haulter**: Provides full auto cannon bursts of high-velocity ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) that are able to pierce through targets.
+**Pulsive Haulter**: Provides full auto cannon bursts of high-velocity ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) that are able to pierce through targets.  
 
 ### Alt Ability
 
 **Troposwitch**: Troposphere analog as core.
 Press - change attachments: none, laser, flashlight;
-Hold - perform an Impulse Discharge.
+Hold - perform an Impulse Discharge.  
 
 ### Crafting
 

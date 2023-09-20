@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_shards/icon.png) **Bishyn Shard Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

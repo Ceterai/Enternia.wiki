@@ -5,7 +5,7 @@ The blade of this axe is made from layered ![ ](https://raw.githubusercontent.co
 
 ### Primary Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

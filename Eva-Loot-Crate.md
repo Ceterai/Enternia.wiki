@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) **Eva Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from alterash eva chests.  
+Contains random loot from alterash [[ eva|eva ]] chests.  
+It comes in form of soft, beautiful clouds and colorful objects, as well as rarely some accidental sky duty equipment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I think these are either packed by the general security systems, or directly by [[ arknights|arknights ]]. Both options make a lot of sense actually.
 
 ### Crafting
 

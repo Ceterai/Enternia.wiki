@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_impulse_nade.png) **Impulse Nade Spray Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

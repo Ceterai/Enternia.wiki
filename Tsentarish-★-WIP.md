@@ -6,7 +6,7 @@ A techno wand able to manipulate orbs of pure magma. Some think wands are obsole
 
 **Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorbs|Magmorb ]].
 Press - launch a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorb|Magmorb ]];
-Hold - create a Magma Shield.
+Hold - create a Magma Shield.  
 
 ### Crafting
 

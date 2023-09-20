@@ -3,6 +3,10 @@ Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 A crate with special aid sent to you by the stars. Signature on the back says [[ MECA|MECA ]].  
 Sometimes simply called starpods, these mysterious containers are sometimes found in the deepest corners of the world, and seem to be filled to the brim by various treasure and legendary equipment. Who makes them and how do they get there? No one knows.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: A GSR pod with a lock on it. I wonder what's inside.
+
 ### Crafting
 
 Can be crafted:

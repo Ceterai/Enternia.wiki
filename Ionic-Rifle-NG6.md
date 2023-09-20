@@ -5,13 +5,13 @@ A rifled enternia ion blaster, mostly used by [[ alta|Alta ]] dreamers and heavy
 ### Primary Ability
 
 **Ionic Blast**: Fires multiple ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charges|Ionic-Charge ]] on activation.
-Firemodes: burst, semiauto.
+Firemodes: burst, semiauto.  
 
 ### Alt Ability
 
 **Tactical Ambush**: Full set of tools to be ready.
 Press - change attachments: none, laser, flashlight, stabilizer (x1.25 dmg);
-Hold - launch an Electro-Cloud Nade.
+Hold - launch an Electro-Cloud Nade.  
 
 ### Crafting
 

@@ -5,7 +5,7 @@ An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impuls
 
 ### Primary Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

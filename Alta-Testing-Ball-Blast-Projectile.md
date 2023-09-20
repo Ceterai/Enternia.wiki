@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) **Alta Testing Ball Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) **Ceterteal Glowstick** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Creates a ceterteal bioluminescent glow when thrown. Is made from rare crystallic materials.  
+While not quite an advanced piece of technology, altas have a variety of uses for it outside of temporary illumination.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These are perfect for parties! I keep a couple of different colors just in case my friends invite me somewhere.
 
 ### Crafting
 

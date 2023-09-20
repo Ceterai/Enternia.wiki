@@ -5,13 +5,13 @@ A reinforced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage
 ### Primary Ability
 
 **One-Blast Snipe**: Easy, frequent silenced shots are the main advantage.
-Firemodes: single, semiauto.
+Firemodes: single, semiauto.  
 
 ### Alt Ability
 
 **Elerune Tactics**: Tools tuned for tactical operations.
 Press - change attachments: none, laser, stabilizer (x1.25 dmg);
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Crafting
 

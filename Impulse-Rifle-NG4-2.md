@@ -5,13 +5,13 @@ An upgraded model of the NG4 rifle, with a new set of fire modes and a stabilize
 ### Primary Ability
 
 **Impulse Blast**: An improved core allows for optimized energy manipulation.
-Firemodes: charge, semiauto, single.
+Firemodes: charge, semiauto, single.  
 
 ### Alt Ability
 
 **Security Switch Mk2**: Adapted tool body offers more options.
 Press - change attachments: none, laser, stabilizer (x1.25 dmg);
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Item Upgrades
 
@@ -22,13 +22,13 @@ An already improved ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 #### Upgraded Primary Ability
 
 **Impulse Blast**: An improved core allows for optimized energy manipulation.
-Firemodes: charge, semiauto, single.
+Firemodes: charge, semiauto, single.  
 
 #### Upgraded Alt Ability
 
 **Security Switch Mk2**: Adapted tool body offers more options.
 Press - change attachments: none, laser, stabilizer (x1.25 dmg);
-Hold - change firemodes.
+Hold - change firemodes.  
 
 ### Crafting
 

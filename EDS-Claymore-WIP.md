@@ -8,11 +8,11 @@ This bastion of EDS defence is a basic combat tool usually carried by EDS mechs 
 
 ### Primary Ability
 
-**Bastion Strike**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.
+**Bastion Strike**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.  
 
 ### Alt Ability
 
-**Elerune CDR Blast**: Launches stabilizing Ion Rockets that deal electric damage.
+**Elerune CDR Blast**: Launches stabilizing Ion Rockets that deal electric damage.  
 
 ### Item Upgrades
 
@@ -25,11 +25,11 @@ The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at
 
 #### Upgraded Primary Ability
 
-**Bastion Stand**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.
+**Bastion Stand**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.  
 
 #### Upgraded Alt Ability
 
-**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage.
+**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage.  
 
 ### Crafting
 

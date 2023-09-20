@@ -6,11 +6,11 @@ The promise of an unknown traveller that should be kept at all costs is ingraved
 
 **Promises Of Vitero**: Launches Dragon Fire charges from energy particles.
 Press - bursts with small Dragon Fire charges;
-Hold - launches a Dragon Fire rocket.
+Hold - launches a Dragon Fire rocket.  
 
 ### Alt Ability
 
-**Aina Veritas**: Launches a Fire Boomerang on press, and Remote Sticky Nades on hold.
+**Aina Veritas**: Launches a Fire Boomerang on press, and Remote Sticky Nades on hold.  
 
 ### Crafting
 

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) **Astera Loot Crate** is a rare lvl.5 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from iorash asteroid and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] chests.  
+Contains random loot from [[ iorash|iorash ]] asteroids and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ astera|Astera ]] pods.  
+Blessed by the stars and tears of astera, this pad is packed with astera alta devices and rarely [[ spacedrifter|Spacedrifter-Shield ]] equipment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I heard these are packed by [[ arknights|arknights ]] as safety measures for [[ astera scouts|Astera's-Tear ]]. Both [[ eva|eva ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ astera|Astera ]] are filled with stardust, so I can only imagine what treasure lies inside...
 
 ### Crafting
 

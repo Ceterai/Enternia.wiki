@@ -4,7 +4,7 @@ An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/uns
 
 ### Primary Ability
 
-**Hyperblaster**: Compact phosicore of this weapon is able to rapidly generate small accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]].
+**Hyperblaster**: Compact phosicore of this weapon is able to rapidly generate small accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]].  
 
 ### Item Upgrades
 
@@ -14,7 +14,7 @@ Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 
 #### Upgraded Primary Ability
 
-**Hyperblaster**: Compact phosicore of this weapon is able to rapidly generate small accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]].
+**Hyperblaster**: Compact phosicore of this weapon is able to rapidly generate small accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]].  
 
 ### Crafting
 

@@ -4,11 +4,11 @@ A multishot crystal blaster filled with poisonous shards.
 
 ### Primary Ability
 
-**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
+**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.  
 
 ### Alt Ability
 
-**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.
+**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.  
 
 ### Item Upgrades
 
@@ -18,11 +18,11 @@ This massive blaster now shoots ![ ](https://raw.githubusercontent.com/Ceterai/E
 
 #### Upgraded Primary Ability
 
-**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
+**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.  
 
 #### Upgraded Alt Ability
 
-**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.
+**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.  
 
 ### Crafting
 

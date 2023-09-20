@@ -1,5 +1,4 @@
  **Dreamy Fog Weather** is a [[ weather type|weather ]].  
-  
 
 Threat level: 0.6  
 

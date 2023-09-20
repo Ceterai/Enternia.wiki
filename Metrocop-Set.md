@@ -2,6 +2,11 @@
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] metrocop, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+A light set of equipment that provides aerodynamic armor as well as a simple visor as eye protection and sight enhancement.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Some diva's clothes. That could be me, honestly. Also, being able to outrun a fellow varda just to show off is enticing.
 
 ### Crafting
 

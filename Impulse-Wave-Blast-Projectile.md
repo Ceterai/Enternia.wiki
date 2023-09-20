@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) **Impulse Wave Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

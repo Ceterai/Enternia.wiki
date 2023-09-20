@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) **Yaara Loot Crate** is a common lvl.2 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] biome chests.  
+It's mostly yaara nature specimes and resources necessary to look after them, as well as other related equipment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A yaara pad full of live yaara matter. I think it acts as a mini ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ eco chamber|Alta-Sapling ]], in order to keep it alive.
 
 ### Crafting
 

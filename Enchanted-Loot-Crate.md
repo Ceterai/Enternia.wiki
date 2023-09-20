@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) **Enchanted Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ enchanted meadow|Enchanted-Meadows ]] chests.  
+Better be cautious, since the create is full of items contaminated with unstable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionia|Enchanted-Datamass ]].  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This pad "reeks" of viona, and the smell is amazing. It's so inviting! I'll open it just a tad, just to do a little peek...
 
 ### Crafting
 

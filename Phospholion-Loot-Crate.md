@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) **Phospholion Loot Crate** is a common lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]] biome chests.  
+Phosic tecnology is the main target content of this category of crates, but it is also often used as a general container for transporting of radioactive materials as well.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: There are Radioactive Hazards markings on this one. I don't think I'm supposed to touch it. Better leave it to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ arco researchers|Enviro-Set ]] instead.
 
 ### Crafting
 

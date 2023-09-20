@@ -7,11 +7,11 @@ Barracudas' fins are pretty powerful and surprisingly easy to swing, and the stu
 
 ### Primary Ability
 
-**Jaw Strike**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.
+**Jaw Strike**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.  
 
 ### Alt Ability
 
-**Finspin**: Hold to perform a Spin Slash.
+**Finspin**: Hold to perform a Spin Slash.  
 
 ### Item Upgrades
 
@@ -22,11 +22,11 @@ The only things left are the most necessary ones - the hard, refined **pillar bo
 
 #### Upgraded Primary Ability
 
-**Perfect Strike**: A sequence of 4 (+1) heavy strikes. Hold to perform an Energy Charge.
+**Perfect Strike**: A sequence of 4 (+1) heavy strikes. Hold to perform an Energy Charge.  
 
 #### Upgraded Alt Ability
 
-**Steelspin**: Hold to perform an electric Super Spin Slash.
+**Steelspin**: Hold to perform an electric Super Spin Slash.  
 
 ### Crafting
 

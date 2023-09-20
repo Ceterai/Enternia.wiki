@@ -4,7 +4,7 @@ This environmental tool is usually used to cut hard materials with rapid and lon
 
 ### Primary Ability
 
-**Minicharges**: Launches a series of small cutting ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] on press and charges a proper long ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charge|Impulse-Charge ]] on hold.
+**Minicharges**: Launches a series of small cutting ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] on press and charges a proper long ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charge|Impulse-Charge ]] on hold.  
 
 ### Item Upgrades
 
@@ -15,7 +15,7 @@ Now with a laser pointer.
 
 #### Upgraded Primary Ability
 
-**Rapid Minicharges**: Enhanced pulses with higher damage output.
+**Rapid Minicharges**: Enhanced pulses with higher damage output.  
 
 ### Crafting
 

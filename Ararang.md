@@ -4,7 +4,7 @@ Made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/a
 
 ### Primary Ability
 
-**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.
+**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.  
 
 ### Item Upgrades
 
@@ -16,7 +16,7 @@ The shards now also inflict poison.
 
 #### Upgraded Primary Ability
 
-**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.
+**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.  
 
 ### Crafting
 

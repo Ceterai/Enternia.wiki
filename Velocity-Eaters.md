@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) **Velocity Eaters** is an uncommon lvl.3 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These trousers boost your jump and disperse your velocity when landing, reducing fall damage. Perfect for scouting missions.  
+They are powered by the special protosystem that replaces usual energy cells with an energy circulation mechanic that flows troughout the whole costume.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I can jump so much higher in these! Like a real scava!
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_velocity_jump.png) [[ Velocity Jump|Velocity-Jump ]]  
 
@@ -10,6 +15,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 Can be sold for *525* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 
 These protective leggings with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals once belonged to Protea. They're yours now. Enjoy!  
+They're part of the Protea's gift to inexperienced alta scouts as means of care and support!  
 
 ### Crafting
 
@@ -28,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legarmour` `tier3armour` `uncommon` `upgradeableweapon`  
+Tags: `alta` `legarmour` `protogear` `tier3armour` `uncommon` `upgradeableweapon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_velocity_eaters`  

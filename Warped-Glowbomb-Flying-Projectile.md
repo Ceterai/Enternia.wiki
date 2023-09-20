@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) **Warped Glowbomb Flying Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

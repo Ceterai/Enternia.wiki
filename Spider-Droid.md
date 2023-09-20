@@ -5,12 +5,12 @@ This [[ alta|Alta ]] droid is fast and small, a patch of these can swarm you in 
 
 ### Primary Ability
 
-**Crawler**: Will charge at the target with high speed. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.
+**Crawler**: Will charge at the target with high speed. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
 
 ### Passive Ability
 
 **Basic Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
-Deals physical damage on touch.
+Deals physical damage on touch.  
 
 ### Crafting
 

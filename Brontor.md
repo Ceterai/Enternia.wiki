@@ -6,13 +6,13 @@ This armored beast was named after centenarian creatures able to survide under t
 
 **Icy Spikes**: Sona energy flows within this tool.
 Press - a semiauto burst of <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) plasma;
-Hold - launches an Ice Burster.
+Hold - launches an Ice Burster.  
 
 ### Alt Ability
 
 **Armored Crest**: Brontorous defences powered by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage).
 Press - launches a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]];
-Hold - a shotgun burst of Sticky Plasma.
+Hold - a shotgun burst of Sticky Plasma.  
 
 ### Crafting
 

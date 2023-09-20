@@ -5,11 +5,11 @@ While it doesn't have a model reference, it comes in different shapes and sizes 
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: A custom devir in pretty colors. I heard one alta got hers colored in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ faradea|Faradea ]] palettes just to confuse local [[ metrocops|metrocops ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] squads. I wish I could do something like that, hehe.
+- [[ Alta|Alta ]]: A custom devir in pretty colors. I heard one alta got hers colored in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ faradea|Faradea ]] palettes just to confuse local ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ metrocops|Metrocop-Set ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] squads. I wish I could do something like that, hehe.
 
 ### Primary Ability
 
-**Ship Pet**: This is a species ship pet. It's an [[ alta|Alta ]] drone, repurposed to be your friend. You can pet it, feed it, and play with it.
+**Ship Pet**: This is a species ship pet. It's an [[ alta|Alta ]] drone, repurposed to be your friend. You can pet it, feed it, and play with it.  
 
 ### Technical Information
 

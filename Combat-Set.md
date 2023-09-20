@@ -2,6 +2,11 @@
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] army soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
+This standard combat equipment is designed with a balance between protection and mobility. Additionaly, special life support systems are in place to increase the surviveability as well.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I think I'd be proud to wear this. Although it does feel a little scary. War is bad and can never be justified.
 
 ### Crafting
 

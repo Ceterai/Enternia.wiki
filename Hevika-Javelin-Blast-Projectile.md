@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) **Hevika Javelin Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

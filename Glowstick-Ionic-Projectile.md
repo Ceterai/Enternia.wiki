@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) **Glowstick Ionic Projectile** is a lvl.10 [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

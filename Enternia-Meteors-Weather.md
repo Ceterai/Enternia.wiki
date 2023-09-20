@@ -1,5 +1,4 @@
  **Enternia Meteors Weather** is a [[ weather type|weather ]].  
-  
 
 Threat level: 2.4  
 

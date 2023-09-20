@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive4 Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

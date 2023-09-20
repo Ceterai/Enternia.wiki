@@ -6,7 +6,7 @@ The blade of this sword is made out of crystalline cave crystals. A bit rough ar
 ### Primary Ability
 
 **Crystalline Blade**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.
+Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
 
 ### Item Upgrades
 
@@ -16,11 +16,11 @@ A combat tool created as an art piece by an unknown Faradea Legend.
 
 #### Upgraded Primary Ability
 
-**Razor Blade**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Razor Blade**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.  
 
 #### Upgraded Alt Ability
 
-**Super Spin**: Hold to perform a Super Spin.
+**Super Spin**: Hold to perform a Super Spin.  
 
 ### Crafting
 

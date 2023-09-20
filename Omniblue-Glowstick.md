@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) **Omniblue Glowstick** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Creates an omniblue bioluminescent glow when thrown. Is made from rare crystallic materials.  
+Often used by [[ arknights|arknights ]] and other [[ eva|eva ]] altas for aircraft navigation. Different colors mean different responses, and same with movements.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The color of altas! I've heard that this is also Ceterai's favourite color too...
 
 ### Crafting
 

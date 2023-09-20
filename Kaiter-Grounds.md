@@ -1,5 +1,4 @@
  **Kaiter Grounds** is a [[ minibiome|biomes ]].  
-  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e/Snow.png" width="10" height="10"/> [Snow](https://starbounder.org/Snow), <img src="https://starbounder.org/mediawiki/images/6/64/Slush.png" width="10" height="10"/> [Slush](https://starbounder.org/Slush), <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
@@ -18,6 +17,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 
 **Objects**: <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule), <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule), <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule), `icestalactite1`, `icestalactite2`, `icestalactite3`, `icestalactite4`, `icestalagmite1`, `icestalagmite2`, `icestalagmite3`, `icestalagmite4`, <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)  
 **Plants**:
+
 - **[[ Grasses|Plants#grasses ]]**: `ceilingice`, `ceilingiceballs`, `ceilingsnow`, `ceilingthinice`
 
 ### Technical Information

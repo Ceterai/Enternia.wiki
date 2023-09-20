@@ -4,7 +4,7 @@ A part of a usually dual combo - these machine blasters are often used by ![ ](h
 
 ### Primary Ability
 
-**Mission Clear**: Instructions are simple - just hold the trigger until mission is clear! For an experienced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc this is the only outcome.
+**Mission Clear**: Instructions are simple - just hold the trigger until mission is clear! For an experienced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc this is the only outcome.  
 
 ### Item Upgrades
 
@@ -14,7 +14,7 @@ These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/
 
 #### Upgraded Primary Ability
 
-**Mission Impossible**: Instructions are simple - just hold the trigger until mission is clear! Your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) blasts can now bounce from surfaces, too.
+**Mission Impossible**: Instructions are simple - just hold the trigger until mission is clear! Your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) blasts can now bounce from surfaces, too.  
 
 ### Crafting
 

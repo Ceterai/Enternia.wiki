@@ -4,7 +4,7 @@ A mysterious ionthrower, in the middle of nowhere, on ![ ](https://raw.githubuse
 
 ### Primary Ability
 
-This ability has no description.
+This ability has no description.  
 
 ### Crafting
 

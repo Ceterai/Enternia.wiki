@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Shield** is a rare lvl.5 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hand-held bastion that will protect you against all unknown threats awaiting in the dark.  
+It's sliding plates allow it to stay relatively combat when unused, while expanding in area when necessary.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A very sturdy shield, it's a shame it only protects your front. Although, I guess you could put another one on your back...
 
 Shield parameters:
 
@@ -13,25 +18,26 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 ### Primary Ability
 
-**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.
+**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Passive Ability
 
-**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.  
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **EDS Protector ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Armor of this shield has beed encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. With more power come more powerful effects!  
+The basic energy has been increased, which also allowed for new, heavier systems to be installed. This is common practice with stardust-enhanced and enternia-enhanced EDS tech.  
 
 #### Upgraded Primary Ability
 
-**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.
+**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.  
 
 #### Upgraded Passive Ability
 
-**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.
+**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.  
 
 ### Crafting
 

@@ -5,11 +5,11 @@ Someone did the seemingly impossible - used anomaly energy to create a tool. You
 
 ### Primary Ability
 
-**Resonation**: A sequence of 3 heavy strikes. Hold to perform a Spin Slash. Hold in air to Downstab.
+**Resonation**: A sequence of 3 heavy strikes. Hold to perform a Spin Slash. Hold in air to Downstab.  
 
 ### Alt Ability
 
-WIP. Hold to perform a Spin Slash.
+WIP. Hold to perform a Spin Slash.  
 
 ### Item Upgrades
 
@@ -19,11 +19,11 @@ A weapon that combines different energies into one, long, powerful paired blade.
 
 #### Upgraded Primary Ability
 
-**Dual Resonation**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.
+**Dual Resonation**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.  
 
 #### Upgraded Alt Ability
 
-**Super Spin Slash**: Hold to perform a Super Spin Slash.
+**Super Spin Slash**: Hold to perform a Super Spin Slash.  
 
 ### Crafting
 

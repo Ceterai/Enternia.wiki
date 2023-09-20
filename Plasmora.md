@@ -4,7 +4,7 @@ A small yet powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/mai
 
 ### Primary Ability
 
-**Plasmic Barrage**: Cover your target in plasma! Press the button for a 4-shot semiauto burst of plasma, hold to wind a Plasmar - a powerful plasma charge.
+**Plasmic Barrage**: Cover your target in plasma! Press the button for a 4-shot semiauto burst of plasma, hold to wind a Plasmar - a powerful plasma charge.  
 
 ### Crafting
 

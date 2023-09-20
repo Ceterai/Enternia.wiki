@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) **Alta Toy Ryushay Ball Blast Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 

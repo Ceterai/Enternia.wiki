@@ -1,5 +1,4 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) **Phospholion Spray Projectile** is a [[ projectile|projectiles ]].  
-  
 
 ### Technical Information
 
