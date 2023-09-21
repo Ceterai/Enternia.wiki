@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `beam` `legendary` `ranged` `staris` `uniqueweapon` `weapon`  
+Tags: `beam` `electric` `legendary` `ranged` `staris` `weapon`  
 Level: 6  
 In-game ID: `ct_phase_cannon`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.activeitem)  

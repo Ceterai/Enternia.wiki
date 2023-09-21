@@ -28,7 +28,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `decorative` `gheatsyn` `pretty` `rare`  
+Tags: `alta` `crystal` `gheatsyn` `pretty` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_sample`  

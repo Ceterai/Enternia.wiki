@@ -2,7 +2,7 @@
 Slowly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) strikes.  
 While in water, damages you regardless and twice as fast.  
 
-Blocking stat: `ionicStatusImmunity`  
+Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]]  
 Default duration: 5s  
 Effect parameters: 
 
@@ -19,8 +19,8 @@ Effect parameters:
 - Energy cost: 10  
 - Damage: 20  
 - Full immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
-- Radio message: `ct_ionized_air_msg`  
-- Radio message immune: `ct_ionized_air_immune_msg`  
+- Radio message: Be careful, the air appears to be [[ ionized|ionized ]]. **Unless you have [[ immunity to electricity|immunity-to-electricity ]], try to not drain your energy as it may damage you periodically.**  
+- Radio message immune: The air appears to be [[ ionized|ionized ]]. **Thankfully, your [[ immunity to electricity|immunity-to-electricity ]] should mitigate the majority of negative effects.**  
 - Liquid i d: 1  
 - Liquid movement modifiers: 
 

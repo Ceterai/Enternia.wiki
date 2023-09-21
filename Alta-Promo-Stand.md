@@ -31,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `common` `decorative` `electronic`  
+Tags: `alta` `alta_city` `common` `electronic`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_stand_promo`  

@@ -50,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `bishyn` `breakable` `common` `crystal` `generic`  
+Tags: `alterash_prime` `bishyn` `common` `crystal` `generic` `poison`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_poison_crystal4`  

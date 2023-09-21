@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `cannon` `gasthrower` `haven` `ranged` `rare` `rocketlauncher` `rocketlauncher` `upgradeableweapon` `weapon`  
+Tags: `cannon` `gasthrower` `haven` `poison` `ranged` `rare` `rocketlauncher` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_haven_storm`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.activeitem)  

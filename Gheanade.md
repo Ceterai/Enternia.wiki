@@ -29,7 +29,7 @@ With higher concentration of <img src="https://starbounder.org/mediawiki/images/
 
 ### Technical Information
 
-Tags: `alta` `common` `drink`  
+Tags: `alta` `common`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheanade`  

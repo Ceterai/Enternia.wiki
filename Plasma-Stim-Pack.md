@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `enhancer` `medicine` `plasma` `rare`  
+Tags: `alta` `enhancer` `plasma` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasma_stim`  

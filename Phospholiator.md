@@ -50,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `cannon` `grenadelauncher` `grenadelauncher` `minelauncher` `phospholion` `radiation` `ranged` `rare` `upgradeableweapon` `weapon`  
+Tags: `cannon` `fire` `grenadelauncher` `minelauncher` `phospholion` `radiation` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_phospholiator`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_cannon/ct_phospholiator.activeitem)  

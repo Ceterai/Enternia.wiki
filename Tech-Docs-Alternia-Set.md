@@ -30,6 +30,6 @@ Researchers of one of the most advanced alta projects use special equipment that
 
 ### Technical Information
 
-Tags: `alta` `codex` `common` `data_source` `docs`  
+Tags: `alta` `common` `data_source` `docs`  
 In-game ID: `ct_docs_units_alternia-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_units_alternia.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_alternia.codex)  

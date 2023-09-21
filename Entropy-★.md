@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `impulse` `legendary` `ranged` `shotgun` `weapon`  
+Tags: `alta` `electric` `impulse` `legendary` `ranged` `shotgun` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_entropy`  

@@ -30,6 +30,6 @@ Elite Energy Greaves - This ceternia-enhanced legwear reduses any falldamage by 
 
 ### Technical Information
 
-Tags: `alta` `codex` `common` `data_source` `docs`  
+Tags: `alta` `common` `data_source` `docs`  
 In-game ID: `ct_docs_units_ceternia-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_units_ceternia.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_ceternia.codex)  

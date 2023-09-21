@@ -46,6 +46,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `datamass` `uncommon`  
+Tags: `alta` `data_source` `datamass` `uncommon`  
 In-game ID: `ct_logs_eds_reload-codex`  
 File path (GitHub link): [/codex/alta/ct_logs_eds_reload.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_logs_eds_reload.codex)  

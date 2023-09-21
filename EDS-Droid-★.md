@@ -55,7 +55,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `monsterspawner` `ranged` `rare` `spawner` `weapon`  
+Tags: `alta` `ranged` `rare` `spawner` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_class1` `ct_alta_eds_class2`  

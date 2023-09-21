@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `shield` `spacedrifter`  
+Tags: `alta` `ice` `legendary` `shield` `spacedrifter`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_spacedrifter_shield`  

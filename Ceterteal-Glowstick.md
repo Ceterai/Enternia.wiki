@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `impulse` `light_source` `reagent` `throwableitem` `uncommon`  
+Tags: `alta` `impulse` `light_source` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_glowstick_ceterteal`  

@@ -25,7 +25,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `decorative` `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_speaker`  

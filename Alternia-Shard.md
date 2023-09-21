@@ -83,7 +83,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alternia` `craftingmaterial` `crystal` `energy_source` `rare` `reagent` `shard`  
+Tags: `alternia` `crystal` `energy_source` `rare` `reagent` `shard`  
 Level: 5  
 In-game ID: `ct_alternia_shard`  
 File path (GitHub link): [/items/generic/crafting/ct_alternia_shard.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_alternia_shard.item)  

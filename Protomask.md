@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `headarmour` `protogear` `tier3armour` `uncommon` `upgradeableweapon`  
+Tags: `alta` `protogear` `tier3armour` `uncommon` `upgradeableweapon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_mask`  

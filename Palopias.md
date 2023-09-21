@@ -20,7 +20,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `preparedfood`  
+Tags: `alta` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_palopias`  

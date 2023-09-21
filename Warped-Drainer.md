@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `generic` `uncommon` `warped` `wire` `wired`  
+Tags: `generic` `uncommon` `warped` `wired`  
 Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_drainer`  

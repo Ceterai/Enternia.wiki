@@ -10,8 +10,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body
     if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
         wp.body = wp.body + f'\nRace descriptions:\n\n' + ''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races)
-    if custom := wp.wiki.get('md'):
-        wp.body = wp.body + ''.join(tuple('\n' + section + '\n\n' + md.enrich(custom[section], lib.names) + '\n' for section in custom))
+    if custom := wp.wiki.get('md'): wp.body = wp.body + ''.join(tuple(f'\n{section}\n\n{md.enrich(custom[section], lib.names)}\n' for section in custom))
     if wp.smashable: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
     if (shield := [wp.obj.get('baseShieldHealth', 0), wp.obj.get('minActiveTime', 0.0), wp.obj.get('cooldownTime', 0.0), wp.obj.get('knockback', 0)])[0]:
         wp.body = wp.body + f'\nShield parameters:\n\n- health: {shield[0]}\n- min time: {shield[1]}\n- cooldown: {shield[2]}\n- knockback: {shield[3]}\n'
@@ -33,11 +32,9 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         else:
             codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), lib.names) + '\n'
         wp.body = wp.body + f'\nContains following information:\n\n{codex}'
-    # Upgrades
-    if wp.obj_upgrades:
+    if craftable(wp.ext) and wp.obj_upgrades:  # Upgrades
         wp.body = wp.body + '\n### Item Upgrades\n\n' + '\n'.join([get_headline(obj, cat, lib) + get_abils_desc(obj, lib, '#### Upgraded ') for obj in wp.obj_upgrades])
-    if wp.ext not in ('monstertype', 'projectile', 'biome', 'statuseffect', 'weather', 'bush', 'grass'):
-        # Crafting
+    if craftable(wp.ext):  # Crafting
         if (bps := lib.bps.find_recipes_of_obj(wp.uid)) + (uses := lib.bps.find_recipes_that_use_obj(wp.uid)):
             wp.body = wp.body + f'\n### Crafting\n'
             if bps:
@@ -53,42 +50,28 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         if lbps := wp.obj.get('learnBlueprintsOnPickup', []):
             body = ''.join(get_item_list(lbps, lib.obj, prefix=''))
             wp.body = wp.body + get_expand(body, 'Unlocks following blueprints/recipes on pickup:', len(lbps), 10)
-        # Loot
+    if lootable(wp.ext):  # Loot
         lts = {**lib.loot.find_loot_of_obj(wp.loot_uids), **lib.loot.find_obj_loot_of_obj(wp.obj)}
         loot_sources = lib.loot.find_loot_that_drops_obj(wp.uid)
         loot_sources_objects = lib.loot.find_objs_that_drop_obj(wp.uid, lib.obj)
         if lts or wp.chest or loot_sources or loot_sources_objects:
             wp.body = wp.body + f'\n### Loot\n'
-        if lts or wp.chest:
-            body = ''.join([f'\nContains following **{name}** loot:\n\n' + get_loot_list(lib.loot, lib.obj, lts[name]) for name in lts])
-            for chest in wp.chest:
-                body = body + f'\nContains following `{chest}` treasure:\n\n'
-                for l in wp.chest[chest]:
-                    body = body + f'- for planet level **{l}+**:\n'
-                    for pool in wp.chest[chest][l]:
-                        body = body + f'  - loot pool `{pool}`:\n' + get_loot_list(lib.loot, lib.obj, lib.loot.find_loot_of_obj({l: pool})[l], '    ')
-            wp.body = wp.body + get_expand(body, 'Full list of possible loot:', 0, 0)
-        if all_uids := (loot_sources + loot_sources_objects):
-            uids = []
-            objs = []
-            for item_uid in list(set(all_uids)):
-                item_objs = []
-                if item_uid in loot_sources:
-                    item_objs.extend(rs.find_objs(item_uid, lib.obj, lib.loot, is_pool=True))
-                if item_uid in loot_sources_objects:
-                    item_objs.extend(rs.find_objs(item_uid, lib.obj))
-                if not item_objs:
-                    uids.append(item_uid)
-                else:
-                    objs.extend(item_objs)
-            full = tuple(get_list_item(uid, prefix='') for uid in sorted(uids)) + tuple(get_list_item('', obj, prefix='') for obj in rs.sort(rs.unique(objs)))
-            wp.body = wp.body + get_expand(''.join(full), 'Can be found as loot in:', len(full))
+            if lts or wp.chest:
+                body = ''.join([f'\nContains following **{name}** loot:\n\n' + get_loot_list(lib.loot, lib.obj, lts[name]) for name in lts])
+                for chest in wp.chest:
+                    body = body + f'\nContains following `{chest}` treasure:\n\n'
+                    for l in wp.chest[chest]:
+                        body = body + f'- for planet level **{l}+**:\n'
+                        for pool in wp.chest[chest][l]:
+                            body = body + f'  - loot pool `{pool}`:\n' + get_loot_list(lib.loot, lib.obj, lib.loot.find_loot_of_obj({l: pool})[l], '    ')
+                wp.body = wp.body + get_expand(body, 'Full list of possible loot:', 0, 0)
+            if full := get_loot_sources(loot_sources, loot_sources_objects, lib, [], []):
+                wp.body = wp.body + get_expand(''.join(full), 'Can be found as loot in:', len(full))
     if found := get_biomes(wp.uid, lib.obj):
         wp.body = wp.body + '\n### Found In Biomes\n\n- ' + '\n- '.join(found) + '\n'
     # Other
     wp.body = wp.body + f'\n### Technical Information\n\n'
-    if wp.ext not in ('monstertype', 'projectile', 'biome', 'statuseffect', 'weather', 'bush', 'grass', 'modularstem', 'modularfoliage'):
-        if tags := sorted(tuple(i.lower() for i in set([*(wp.tags), wp.rarity, wp.cat, wp.obj.get('race')]) if i)): wp.body = wp.body + f'Tags: `{"` `".join(tags)}`  \n'
+    if craftable(wp.ext): wp.body = wp.body + f'Tags: `{"` `".join(wp.tags)}`  \n'
     if wp.level: wp.body = wp.body + f'Level: {wp.level}  \n'
     if race := wp.obj.get('race'): wp.body = wp.body + f'Race: {md.item(race.title(), db.RACES[race]) if race in db.RACES else race.title()}  \n'
     if wp.loot_uids: wp.body = wp.body + f'Loot table ID(s): `{"` `".join(wp.loot_uids.values())}`  \n'
@@ -101,13 +84,12 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     return wp.body
 
 def get_headline(wp: wiki.Page, cat: str, lib: rs.Library) -> str:
-    pixels = '<img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel)'
     element = db.ELEMENTS[e] + ' ' if (e := wp.element) else ''
     hand = '' if (h := wp.obj.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
     rarity = db.RARITIES[wp.rarity] if wp.rarity else 'a'
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
-    price = f'Can be sold for *{int(wp.price/5)}* {pixels}.  \n' if wp.price else ''
+    price = f'Can be sold for *{int(wp.price/5)}* {db.link("pixels", *db.WIKI_LINKS["money"][1:])}.  \n' if wp.price else ''
     return f'{headline}{price}{md.enrich(wp.desc, lib.names)}'
 
 def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.  \n'):
@@ -159,13 +141,10 @@ def get_stat_val(stat, lib: rs.Library, metric: str = '', no_dmg=False):
     if type(stat) == dict:
         return '\n\n' + ''.join([get_stat_desc(stat, lib, stat_name, metric='  ', prefix=metric+'- ', no_dmg=no_dmg) for stat_name in stat])
     if type(stat) == str:
-        return md.replace(stat, lib.uids, True, no_dmg)
+        return md.replace(stat, {**lib.uids, **lib.names}, True, no_dmg, lib.radios)
     if type(stat) == list:
         return ', '.join([get_stat_val(s, lib, no_dmg=no_dmg) for s in [stat[i] for i in range(len(stat)) if i == stat.index(stat[i])]])
     return md.qs(str(stat))
-
-def empty(val, non_empty: bool):
-    return bool(val) if non_empty else (val != None)
 
 def get_stat_desc(obj: dict, lib: rs.Library, stat_name: str, name: str = None, metric: str = '', prefix: str = '', no_dmg=False, non_empty=False):
     return f'{prefix}{name or md.camel_to_name(stat_name)}: {get_stat_val(stat, lib, metric, no_dmg)}  \n' if empty(stat := obj.get(stat_name), non_empty) else ''
@@ -176,27 +155,45 @@ def get_stats(obj: dict, lib: rs.Library, stat_groups: list[dict[str, dict[str, 
             body = body + '\n' + ''.join([get_stat_desc(obj, lib, stat, **(stat_group[stat])) for stat in stat_group])
     return body
 
-def get_placeable_desc(items: dict, lib: rs.Library):
-    body = ''
-    if objs := items.get('objects'):
-        body = body + '\n**Objects**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '  '
-    if objs := items.get('treasure'):
-        body = body + '\n**Treasure**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '  '
+def get_placeable_desc(items: dict, lib: rs.Library, body=''):
+    if objs := items.get('objects'): body = body + '\n**Objects**: ' + get_placeable_item(objs, lib) + '  '
+    if objs := items.get('treasure'): body = body + '\n**Treasure**: ' + get_placeable_item(objs, lib) + '  '
     if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
         body = body + '\n**Plants**:\n\n'
-        if objs := items.get('bushes'):
-            body = body + '- **[[ Bushes|Plants#bushes ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
-        if objs := items.get('grasses'):
-            body = body + '- **[[ Grasses|Plants#grasses ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
-        if objs := items.get('treetops'):
-            body = body + '- **[[ Foliage|Plants#foliages ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
-        if objs := items.get('treestems'):
-            body = body + '- **[[ Stems|Plants#stems ]]**: ' + ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))]) + '\n'
+        if objs := items.get('bushes'): body = body + '- **[[ Bushes|Plants#bushes ]]**: ' + get_placeable_item(objs, lib) + '\n'
+        if objs := items.get('grasses'): body = body + '- **[[ Grasses|Plants#grasses ]]**: ' + get_placeable_item(objs, lib) + '\n'
+        if objs := items.get('treetops'): body = body + '- **[[ Foliage|Plants#foliages ]]**: ' + get_placeable_item(objs, lib) + '\n'
+        if objs := items.get('treestems'): body = body + '- **[[ Stems|Plants#stems ]]**: ' + get_placeable_item(objs, lib) + '\n'
     return body
+
+def get_placeable_item(objs: list[str], lib: rs.Library):
+    return ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))])
 
 def get_biomes(uid: str, obj_lib: list[wiki.Page]):
     biome_objs = rs.sort(tuple(obj for obj in obj_lib if uid in (obj.surface.get('all', []) + obj.caves.get('all', []))))
     return tuple(obj.link for obj in biome_objs)
 
+def get_loot_sources(loot_sources: list, loot_sources_obj: list, lib: rs.Library, uids: list, objs: list):
+    for item_uid in set(loot_sources + loot_sources_obj):
+        item_objs = []
+        if item_uid in loot_sources:
+            item_objs.extend(rs.find_objs(item_uid, lib.obj, lib.loot, is_pool=True))
+        if item_uid in loot_sources_obj:
+            item_objs.extend(rs.find_objs(item_uid, lib.obj))
+        if not item_objs:
+            uids.append(item_uid)
+        else:
+            objs.extend(item_objs)
+    return tuple(get_list_item(uid, prefix='') for uid in sorted(uids)) + tuple(get_list_item('', obj, prefix='') for obj in rs.sort(rs.unique(objs)))
+
 def get_expand(body: str, head: str, n: int, min_n=5):
     return f'\n{head}\n\n{body}' if n < min_n else f'\n<details>\n<summary>{head} (Expand {n or "many"} items)</summary>\n\n{body}\n</details>\n'
+
+def empty(val, non_empty: bool):
+    return bool(val) if non_empty else (val != None)
+
+def lootable(ext):
+    return ext not in ('projectile', 'biome', 'statuseffect', 'weather', 'bush', 'grass')
+
+def craftable(ext):
+    return lootable(ext) and ext not in ('monstertype', 'modularstem', 'modularfoliage')

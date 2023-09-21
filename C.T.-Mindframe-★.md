@@ -29,7 +29,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 ### Technical Information
 
-Tags: `alta` `headarmour` `legendary` `tier6armour`  
+Tags: `alta` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_mindframe`  

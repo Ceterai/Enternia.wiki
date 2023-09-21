@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `cannon` `dreamer` `grenadelauncher` `ionic` `legendary` `ranged` `shotgun` `weapon`  
+Tags: `alta` `cannon` `dreamer` `electric` `grenadelauncher` `ionic` `legendary` `ranged` `shotgun` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ion_reaper`  

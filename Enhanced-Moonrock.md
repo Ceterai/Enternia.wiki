@@ -45,7 +45,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `breakable` `enterash` `enternia` `generic` `nature` `rare`  
+Tags: `enterash` `enternia` `generic` `nature` `rare`  
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enhancedmoonrock`  

@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `decorative` `generic` `nature` `nivera` `rare` `warped`  
+Tags: `alterash` `generic` `nature` `nivera` `rare` `warped`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_nivera_geyser`  

@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `cannon` `elite` `impulse` `legendary` `ranged` `shotgun` `weapon`  
+Tags: `alta` `cannon` `electric` `elite` `impulse` `legendary` `ranged` `shotgun` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_pulsar`  

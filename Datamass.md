@@ -60,7 +60,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `craftingmaterial` `data_source` `data_storage` `datamass` `reagent` `uncommon`  
+Tags: `alta` `data_source` `data_storage` `datamass` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_datamass`  

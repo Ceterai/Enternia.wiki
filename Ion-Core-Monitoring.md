@@ -41,7 +41,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `docs` `rare`  
+Tags: `alta` `data_source` `docs` `rare`  
 Level: 5  
 In-game ID: `ct_ion_core-codex`  
 File path (GitHub link): [/codex/alta/ct_ion_core.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ion_core.codex)  

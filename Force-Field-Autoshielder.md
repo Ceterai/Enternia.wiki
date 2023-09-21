@@ -7,7 +7,7 @@ Effect parameters:
 
 - Effect config: 
 
-  - Name: `Force Shield`  
+  - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_force_shield.png) [[ Force Shield|Force-Shield ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_force_shield.png) [[ Force Shield|Force-Shield ]]  
   - Duration: 12  
   

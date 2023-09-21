@@ -2,7 +2,7 @@
 Quickly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) strikes.  
 Having <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric status immunity](https://starbounder.org/Electric_Resistance) minimizes negative effects, while ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ plasma status immunity|Alternia#immunity ]] blocks the effect completely.  
 
-Blocking stat: `plasmaStatusImmunity`  
+Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
 Default duration: 5s  
 Effect parameters: 
 
@@ -20,8 +20,8 @@ Effect parameters:
 - Energy cost: 40  
 - Damage: 80  
 - Semi immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
-- Radio message: `ct_overcharged_air_msg`  
-- Radio message immune: `ct_overcharged_air_immune_msg`  
+- Radio message: The atmosphere around you is [[ extremely overcharged|extremely-overcharged ]]. **Please leave immediately for your own safety. This area requires proper [[ electric immunity|electric-immunity ]] to proceed.**  
+- Radio message immune: The atmosphere around you is [[ extremely overcharged|extremely-overcharged ]]. **Thankfully, your [[ immunity to electricity|immunity-to-electricity ]] should minimize the negative effects.**  
 - Poison resistance: -0.1  
 - Electric resistance: -0.2  
   

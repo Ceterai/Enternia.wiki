@@ -33,6 +33,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `datamass` `rare`  
+Tags: `alta` `data_source` `datamass` `rare`  
 In-game ID: `ct_notes_eds-codex`  
 File path (GitHub link): [/codex/alta/ct_notes_eds.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_eds.codex)  

@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `ionic` `nade` `rare` `reagent` `throwableitem`  
+Tags: `alta` `ionic` `nade` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ionic_nade`  

@@ -65,7 +65,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `loot` `lootcrate`  
+Tags: `common` `loot`  
 Level: 1  
 Loot table ID(s): `ct_koywa_loot`  
 In-game ID: `ct_koywa_loot`  

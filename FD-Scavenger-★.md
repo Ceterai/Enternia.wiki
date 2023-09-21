@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `faradea` `impulse` `legendary` `plasma` `ranged` `sniperrifle` `sniperrifle` `weapon`  
+Tags: `alta` `electric` `faradea` `impulse` `legendary` `plasma` `ranged` `sniperrifle` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_faradea_scavenger`  

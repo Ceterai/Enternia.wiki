@@ -50,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `cookingingredient`  
+Tags: `common`  
 Level: 2  
 In-game ID: `ct_ionice_cube`  
 File path (GitHub link): [/items/generic/food/other/ct_ionice_cube.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_ionice_cube.item)  

@@ -42,7 +42,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `lootcrate` `uncommon`  
+Tags: `loot` `uncommon`  
 Level: 3  
 Loot table ID(s): `ct_crystalline_prime_loot`  
 In-game ID: `ct_crystalline_prime_loot`  

@@ -21,7 +21,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legarmour` `legendary` `tier6armour`  
+Tags: `alta` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_legwear`  

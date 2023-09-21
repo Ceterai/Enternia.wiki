@@ -46,7 +46,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `breakable` `generic` `legendary` `light` `stardust`  
+Tags: `generic` `legendary` `light` `stardust`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_stardust_prism`  

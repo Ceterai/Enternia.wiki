@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `furniture` `generic` `warped`  
+Tags: `common` `generic` `warped`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_warped_bed`  

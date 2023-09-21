@@ -15,7 +15,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `alta` `alta_ruin` `alta_ship` `decorative` `rare`  
+Tags: `alta` `alta_ruin` `alta_ship` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_teleporter_broken`  

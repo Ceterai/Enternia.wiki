@@ -44,7 +44,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `ayaka` `breakable` `common` `generic` `nature`  
+Tags: `alterash` `ayaka` `common` `generic` `nature`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_sap_blob_small`  
 In-game ID: `ct_ayaka_sap_blob2`  

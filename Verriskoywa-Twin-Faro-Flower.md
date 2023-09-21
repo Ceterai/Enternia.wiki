@@ -64,7 +64,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `breakable` `common` `generic` `nature` `verriskoywa`  
+Tags: `alterash` `common` `generic` `nature` `verriskoywa`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_faro_twin`  

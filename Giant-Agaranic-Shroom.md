@@ -54,7 +54,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `agaranic` `alterash_prime` `common` `decorative` `generic` `nature` `shroom`  
+Tags: `agaranic` `alterash_prime` `common` `generic` `nature` `shroom`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_agaranic1`  

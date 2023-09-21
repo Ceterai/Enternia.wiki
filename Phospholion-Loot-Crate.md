@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `loot` `lootcrate`  
+Tags: `common` `loot`  
 Level: 4  
 Loot table ID(s): `ct_phospholion_loot`  
 In-game ID: `ct_phospholion_loot`  

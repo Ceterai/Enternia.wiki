@@ -26,7 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `arknights` `legendary` `ranged` `shotgun` `stardust` `weapon` `wrist`  
+Tags: `alta` `arknights` `electric` `legendary` `ranged` `shotgun` `stardust` `weapon` `wrist`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_starburst`  

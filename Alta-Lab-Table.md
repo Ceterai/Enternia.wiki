@@ -31,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `commerce` `furniture` `uncommon`  
+Tags: `alta` `alta_lab` `commerce` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_table`  

@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `legendary` `toy`  
+Tags: `legendary` `toy` `water`  
 Level: 3  
 In-game ID: `ct_waterblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.activeitem)  

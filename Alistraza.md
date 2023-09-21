@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `boomerang` `legendary` `plasma` `ranged` `weapon`  
+Tags: `alta` `boomerang` `electric` `legendary` `plasma` `ranged` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alistraza`  

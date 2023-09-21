@@ -28,7 +28,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `hevika` `hunting` `ionic` `rare` `throwableitem`  
+Tags: `alta` `hevika` `hunting` `ionic` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_javelin`  

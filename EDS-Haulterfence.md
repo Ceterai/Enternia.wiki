@@ -31,7 +31,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `combat` `eds` `misc` `trap` `uncommon`  
+Tags: `alta` `combat` `eds` `electric` `misc` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter_fence`  

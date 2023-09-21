@@ -18,7 +18,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `backwear` `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_backpack`  

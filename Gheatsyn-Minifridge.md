@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `cooking` `crystal` `fridgestorage` `gheatsyn` `rare` `storage`  
+Tags: `alta` `cooking` `crystal` `gheatsyn` `rare` `storage`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_minifridge`  

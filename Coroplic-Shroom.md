@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `aric` `generic` `nature` `sapling` `shroom` `uncommon`  
+Tags: `alterash_prime` `aric` `generic` `nature` `shroom` `uncommon`  
 Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_coroplic_mutant`  

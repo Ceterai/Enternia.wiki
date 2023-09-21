@@ -37,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `bishyn` `crystal` `melee` `poison` `rare` `spear` `weapon`  
+Tags: `bishyn` `crystal` `melee` `physical` `poison` `rare` `spear` `weapon`  
 Level: 5  
 In-game ID: `ct_bishyn_spear`  
 File path (GitHub link): [/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem)  

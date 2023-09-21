@@ -26,7 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `dream` `dreamer` `enternia` `legendary` `melee` `spear` `weapon`  
+Tags: `alta` `dream` `dreamer` `enternia` `legendary` `melee` `physical` `spear` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_winged_halberd`  

@@ -61,7 +61,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `breakable` `misc` `uncommon`  
+Tags: `alta` `alta_lab` `misc` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `capsule`  

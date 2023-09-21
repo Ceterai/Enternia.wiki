@@ -60,45 +60,29 @@ def clean(s: str, l: str = '', r: str = '') -> str:
     return safe(re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', l + r'\2' + r, s))
 
 def enrich(s: str, link_lib: dict) -> str:
-    segments = re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'^!sep;\2^!end;^!sep;', s).split('^!sep;')
+    segments = re.sub(r'(\^(?!reset|#ff8888|#88ff88|gray)[^\s\;\^]*\;)([^\;\^]*)(\^(?=reset|#ff8888|#88ff88|gray)[^\s\;\^]*\;)', r'^!sep;\2^!end;^!sep;', s).split('^!sep;')
     for i in range(len(segments)):
         if '^!end;' in segments[i]:
             segments[i] = replace(segments[i][:-6], link_lib)
-    return star(''.join(segments))
+    return re.sub(r'(\^(?=#ff8888|#88ff88|gray)[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'**\2**', star(''.join(segments)))
 
-def replace(s: str, link_lib: dict, uid=False, no_dmg=False) -> str:
+def replace(s: str, link_lib: dict, uid=False, no_dmg=False, custom=None) -> str:
     l = lambda s1, s2: s1.title() if uid else s2
-    old_s = s
-    if s == old_s:
-        for r in db.RACES:
-            if full_compare(r, old_s):
-                s = item(l(r, s), db.RACES[r])
-                break
-    if s == old_s and not no_dmg:
-        for r in db.ELEMENTS:
-            if full_compare(r, old_s):
-                s = db.ELEMENTS[r]
-                break
-    if s == old_s and not uid:
-        for r in db.PAGES:
-            if full_compare(r, old_s):
-                s = item(l(r, s), r, icon(db.PAGES[r]))
-                break
-    if s == old_s and not uid:
-        for r in db.ALIASES:
-            if full_compare(r, old_s):
-                s = item(l(r, s), db.ALIASES[r], icon(db.ICONS.get(r)))
-                break
-    if s == old_s:
-        for obj in link_lib:
-            if (full_compare(obj, old_s) and not uid) or (compare(obj, old_s) and uid):
-                s = item((link_lib[obj][2] if uid else s), link_lib[obj][0], link_lib[obj][1])
-                break
-    if s == old_s:
-        for r in db.WIKI_LINKS:
-            if full_compare(r, old_s):
-                s = db.link(l(db.WIKI_LINKS[r][0], s), db.WIKI_LINKS[r][1], db.WIKI_LINKS[r][2], db.WIKI_LINKS[r][3], db.WIKI_LINKS[r][4])
-                break
-    if s == old_s:
-        s = qs(s) if uid else item(s, urlf(s))
-    return star(s)
+    c = compare if uid else full_compare
+    def search(old_s, objs, found_f):
+        for r in objs:
+            if c(r, old_s):
+                return found_f(r)
+
+    if not uid:
+        s = star(s)
+        if s2 := search(s, db.RACES, lambda r: item(l(r, s), db.RACES[r])): return s2
+        if s2 := search(s, db.PAGES, lambda r: item(l(r, s), r, icon(db.PAGES[r]))): return s2
+    if not no_dmg:
+        if s2 := search(s, db.ELEMENTS, lambda r: db.ELEMENTS[r]): return s2
+    if s2 := search(s, db.ALIASES, lambda r: item(l(r, s), db.ALIASES[r], icon(db.ICONS.get(r)))): return s2
+    if s2 := search(s, link_lib, lambda r: item(((link_lib[r][2] if len(link_lib[r]) > 2 else r) if uid else s), link_lib[r][0], link_lib[r][1])): return s2
+    if s2 := search(s, db.WIKI_LINKS, lambda r: db.link(l(db.WIKI_LINKS[r][0], s), db.WIKI_LINKS[r][1], *db.WIKI_LINKS[r][2:])): return s2
+    if custom:
+        if s2 := search(s, custom, lambda r: enrich(custom[r], link_lib)): return s2
+    return qs(s) if uid else item(s, urlf(s))

@@ -35,7 +35,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `bionid` `generic` `nature` `rare` `sapling` `tonnova`  
+Tags: `alterash_prime` `bionid` `generic` `nature` `rare` `tonnova`  
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_tonnova_wide_tree`  

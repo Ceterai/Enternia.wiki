@@ -60,7 +60,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `common` `decorative` `generic` `nature` `phospholion`  
+Tags: `alterash_prime` `common` `generic` `nature` `phospholion`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_phospholion_deposit1`  

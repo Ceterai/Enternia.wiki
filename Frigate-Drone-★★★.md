@@ -24,7 +24,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `monsterspawner` `ranged` `spawner` `weapon`  
+Tags: `alta` `legendary` `ranged` `spawner` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_frigate_drone`  

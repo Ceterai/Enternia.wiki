@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `floran` `uncommon` `wire` `wired` `yaara`  
+Tags: `floran` `uncommon` `wired` `yaara`  
 Level: 3  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_watcher`  

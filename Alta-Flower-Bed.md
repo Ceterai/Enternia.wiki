@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `alta_garden` `common` `furniture` `pretty`  
+Tags: `alta` `alta_city` `alta_garden` `common` `pretty`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_flower_bed`  

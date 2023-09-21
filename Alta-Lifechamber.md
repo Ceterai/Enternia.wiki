@@ -69,7 +69,7 @@ Contains following **smash** loot:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `furniture` `light` `rare`  
+Tags: `alta` `alta_lab` `light` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `crystal` `decorative` `electronic` `uncommon`  
+Tags: `alta` `bishyn` `crystal` `electronic` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_monitor`  

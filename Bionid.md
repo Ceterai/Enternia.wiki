@@ -58,7 +58,7 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 
 ### Technical Information
 
-Tags: `armor` `bionid` `craftingmaterial` `reagent` `uncommon`  
+Tags: `armor` `bionid` `reagent` `uncommon`  
 Level: 4  
 In-game ID: `ct_bionid`  
 File path (GitHub link): [/items/generic/crafting/ct_bionid.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_bionid.item)  

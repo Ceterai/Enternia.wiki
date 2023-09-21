@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `eds` `impulse` `ionic` `legendary` `ranged` `sniperrifle` `sniperrifle` `weapon`  
+Tags: `alta` `eds` `electric` `impulse` `ionic` `legendary` `ranged` `sniperrifle` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_one`  

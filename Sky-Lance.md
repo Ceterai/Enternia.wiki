@@ -48,7 +48,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `arknights` `ice` `ranged` `rare` `sniperrifle` `sniperrifle` `upgradeableweapon` `weapon`  
+Tags: `alta` `arknights` `ice` `ranged` `rare` `sniperrifle` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_sky_lance`  

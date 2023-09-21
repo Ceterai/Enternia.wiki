@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legarmour` `protogear` `tier3armour` `uncommon` `upgradeableweapon`  
+Tags: `alta` `protogear` `tier3armour` `uncommon` `upgradeableweapon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_scout_velocity_eaters`  

@@ -43,7 +43,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `alta` `backwear` `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_droid_back`  

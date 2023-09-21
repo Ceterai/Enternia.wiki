@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `ice` `ranged` `rare` `uniqueweapon` `upgradeableweapon` `weapon` `wrist`  
+Tags: `alta` `ice` `ranged` `rare` `upgradeableweapon` `weapon` `wrist`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_soniathrower`  

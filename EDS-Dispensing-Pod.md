@@ -17,7 +17,7 @@ Health: 24
 
 ### Technical Information
 
-Tags: `alta` `eds` `electronic` `legendary` `misc` `other`  
+Tags: `alta` `eds` `electronic` `legendary` `misc`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_energy_condenser`  

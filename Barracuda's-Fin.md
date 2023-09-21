@@ -46,7 +46,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `barracuda` `broadsword` `fin` `fish` `flooded` `koywa` `melee` `predatory` `sea` `staris ghura` `sword` `uncommon` `undead` `upgradeableweapon` `weapon`  
+Tags: `barracuda` `broadsword` `fin` `fish` `flooded` `koywa` `melee` `physical` `predatory` `sea` `staris ghura` `sword` `uncommon` `undead` `upgradeableweapon` `weapon`  
 Level: 3  
 In-game ID: `ct_barracuda_fin`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.activeitem)  

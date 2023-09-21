@@ -25,7 +25,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `fire` `legendary` `ranged` `uniqueweapon` `wand` `weapon`  
+Tags: `alta` `fire` `legendary` `ranged` `wand` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tsentarish`  

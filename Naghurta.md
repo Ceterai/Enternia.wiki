@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `electric` `legendary` `ranged` `uniqueweapon` `weapon`  
+Tags: `alta` `electric` `legendary` `ranged` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_naghurta`  

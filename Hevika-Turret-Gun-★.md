@@ -31,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `hevika` `ionic` `legendary` `machinepistol` `machinepistol` `plasma` `ranged` `weapon`  
+Tags: `alta` `electric` `hevika` `ionic` `legendary` `machinepistol` `plasma` `ranged` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret_gun`  

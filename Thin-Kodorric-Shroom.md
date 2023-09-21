@@ -51,7 +51,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `common` `generic` `kodorric` `light` `nature` `shroom`  
+Tags: `alterash_prime` `common` `generic` `kodorric` `nature` `shroom`  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_kodorric1`  
 File path (GitHub link): [/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric1.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric1.object)  

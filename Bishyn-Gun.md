@@ -42,7 +42,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `cannon` `crystal` `minelauncher` `ranged` `rare` `shotgun` `upgradeableweapon` `weapon`  
+Tags: `alta` `bishyn` `cannon` `crystal` `minelauncher` `physical` `ranged` `rare` `shotgun` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_gun`  

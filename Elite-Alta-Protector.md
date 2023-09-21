@@ -26,7 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `enviroprotectionpack` `legendary`  
+Tags: `alta` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_protector`  

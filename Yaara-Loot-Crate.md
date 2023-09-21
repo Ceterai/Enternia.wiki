@@ -66,7 +66,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `loot` `lootcrate`  
+Tags: `common` `loot`  
 Level: 2  
 Loot table ID(s): `ct_yaara_loot`  
 In-game ID: `ct_yaara_loot`  

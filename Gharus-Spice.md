@@ -42,7 +42,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `cookingingredient` `uncommon`  
+Tags: `uncommon`  
 Level: 3  
 In-game ID: `ct_gharus_spice`  
 File path (GitHub link): [/items/generic/food/other/ct_gharus_spice.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_gharus_spice.item)  

@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `floran` `furniture` `yaara`  
+Tags: `common` `floran` `yaara`  
 Level: 1  
 Race: [Floran](https://starbounder.org/Floran)  
 In-game ID: `ct_yaara_table`  

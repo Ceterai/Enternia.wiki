@@ -49,7 +49,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `eds` `melee` `rare` `sword` `upgradeableweapon` `weapon`  
+Tags: `alta` `broadsword` `eds` `melee` `physical` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_eds_claymore`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_eds_claymore.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.activeitem)  

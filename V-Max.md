@@ -30,7 +30,7 @@ Full focus on health, this drink was meant with sprot-related activities in mind
 
 ### Technical Information
 
-Tags: `alta` `drink` `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_vmax`  

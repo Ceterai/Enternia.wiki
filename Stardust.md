@@ -99,7 +99,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `ceterai` `craftingmaterial` `energy_source` `io` `legendary` `life_source` `reagent` `stardust`  
+Tags: `ceterai` `energy_source` `io` `legendary` `life_source` `reagent` `stardust`  
 Level: 8  
 In-game ID: `ct_stardust`  
 File path (GitHub link): [/items/generic/crafting/ct_stardust.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_stardust.item)  

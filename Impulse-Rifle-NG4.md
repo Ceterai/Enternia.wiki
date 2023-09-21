@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `assaultrifle` `assaultrifle` `impulse` `ranged` `uncommon` `upgradeableweapon` `weapon`  
+Tags: `alta` `assaultrifle` `electric` `impulse` `ranged` `uncommon` `upgradeableweapon` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_impulse_rifle`  

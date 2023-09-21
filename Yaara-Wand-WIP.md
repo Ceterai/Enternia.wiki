@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `legendary` `ranged` `tool` `wand` `weapon` `yaara`  
+Tags: `legendary` `physical` `ranged` `wand` `weapon` `yaara`  
 Level: 3  
 In-game ID: `ct_yaara_wand`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.activeitem)  

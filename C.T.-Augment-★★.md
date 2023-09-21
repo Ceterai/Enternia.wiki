@@ -14,7 +14,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `eppaugment` `legendary`  
+Tags: `alta` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_augment`  

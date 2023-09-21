@@ -40,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `combat` `crystal` `electronic` `hevika` `rare` `wire`  
+Tags: `alta` `combat` `crystal` `electric` `electronic` `hevika` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret`  

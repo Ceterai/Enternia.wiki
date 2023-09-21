@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `melee` `plasma` `spear` `weapon`  
+Tags: `alta` `legendary` `melee` `physical` `plasma` `spear` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_stunner`  

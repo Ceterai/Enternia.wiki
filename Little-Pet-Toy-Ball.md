@@ -25,7 +25,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `common` `throwableitem`  
+Tags: `common`  
 Level: 1  
 In-game ID: `ct_alta_toy_pet_ball`  
 File path (GitHub link): [/items/throwables/toys/ct_alta_toy_pet_ball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/toys/ct_alta_toy_pet_ball.thrownitem)  

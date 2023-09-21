@@ -29,7 +29,7 @@ Hopefully the core balance is there as well.
 
 ### Technical Information
 
-Tags: `alta` `food` `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ctcannedfood`  

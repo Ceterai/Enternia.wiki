@@ -18,7 +18,7 @@ class Page:
         self.level = get_attr(self.objs, ('level',))
         self.price = get_price(self.objs, self.level or 1)
         self.element = get_element(self.obj)
-        self.tags = get_attr(self.objs, ('itemTags', 'colonyTags',), [])
+        self.tags = get_tags(self.objs, self.rarity, self.element)
         self.loot_uids = self.get_loot_uids()
         self.pit = lib_cp.weather.get(self.uid, {}) if self.ext == 'weather' else {}
         self.chest = lib_cl.get_pools_by_obj(self.uid)
@@ -87,9 +87,9 @@ def get_desc(objs: list[dict]) -> str:
 
 def get_cat(ext: str, cat: str, obj: dict) -> str:
     tags = obj.get('itemTags', [])
-    if cat == 'throwableItem' and 'spawner' in tags: return 'monsterspawner'
-    if cat == 'mysteriousReward' and 'loot' in tags: return 'lootcrate'
-    if cat == 'mysteriousReward' and 'gsr' in tags: return 'gsrpod'
+    if cat == 'throwableItem' and 'spawner' in tags: return 'spawner'
+    if cat == 'mysteriousReward' and 'loot' in tags: return 'loot'
+    if cat == 'mysteriousReward' and 'gsr' in tags: return 'gsr'
     if cat == 'mysteriousReward' and 'set' in tags: return 'set'
     if ext == 'codex': return 'codex'
     if ext == 'biome': return 'planetarybiome' if obj.get('weather') else 'minibiome' if obj.get('surfacePlaceables') else 'cavebiome'
@@ -105,14 +105,16 @@ def get_cat(ext: str, cat: str, obj: dict) -> str:
     else: return cat
 
 def get_price(objs: list[dict], level: int):
-    price = get_attr(objs, ('price',))
-    return int(price * ((level / 2) + 0.5)) if price is not None else price
+    return int(price * ((level / 2) + 0.5)) if (price := get_attr(objs, ('price',))) is not None else price
 
 def get_element(obj: dict):
     if element := obj.get('elementalType'): return element
     if kind := obj.get('damageKind'):
         for el in db.ELEMENTS:
             if el in kind: return el
+
+def get_tags(objs: list[dict], rarity: str, el: str):
+    return sorted(tuple(i.lower() for i in set(get_attr(objs, ('itemTags', 'colonyTags',), []) + [rarity, el, get_attr(objs, ('race',))]) if i))
 
 def get_obj_icon_link(obj: dict, uid: str, file_path_relative: str, pit: dict = {}) -> str:
     icon = (obj.get('icon') or obj.get('inventoryIcon') or obj.get('damageKindImage') or pit.get('icon') or '').split(':')[0]

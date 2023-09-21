@@ -47,7 +47,7 @@ Contains following **smash** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `breakable` `common` `generic` `isoslime` `misc` `spawner`  
+Tags: `alterash_prime` `common` `generic` `isoslime` `misc` `spawner`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_isoslime`  

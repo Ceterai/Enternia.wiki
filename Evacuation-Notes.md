@@ -26,6 +26,6 @@ I hope we still have a chance. - C.T.
 
 ### Technical Information
 
-Tags: `codex` `legendary`  
+Tags: `legendary`  
 In-game ID: `ct_notes_tiana_leave-codex`  
 File path (GitHub link): [/codex/alta/ct_notes_tiana_leave.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_tiana_leave.codex)  

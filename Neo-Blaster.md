@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `blaster` `legendary` `neo` `peacekeepers` `pistol` `ranged` `weapon`  
+Tags: `blaster` `legendary` `neo` `peacekeepers` `physical` `pistol` `ranged` `weapon`  
 Level: 6  
 In-game ID: `ct_neoblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_neoblaster.activeitem)  

@@ -43,7 +43,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `enchanted` `melee` `sword` `twinblade` `uncommon` `upgradeableweapon` `vionos` `weapon`  
+Tags: `alta` `broadsword` `enchanted` `melee` `physical` `sword` `twinblade` `uncommon` `upgradeableweapon` `vionos` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_enchanted_twins`  

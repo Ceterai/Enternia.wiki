@@ -141,3 +141,19 @@ class ChestLib:
 
     def get_pools_by_obj(self, uid: str):
         return self.get_pools_per_obj().get(uid, {})
+
+
+class RadioLib:
+
+    def __init__(self):
+        self.patches = get_obj(config.RADIO_CONFIG)
+        self.tables = self.get_all_tables()
+
+    def get_path(self, patch: dict):
+        return patch.get('path', '')[1:]
+
+    def get_value(self, patch: dict) -> dict:
+        return patch.get('value', {})
+
+    def get_all_tables(self):
+        return {self.get_path(patch): self.get_value(patch).get('text') for patch in self.patches}

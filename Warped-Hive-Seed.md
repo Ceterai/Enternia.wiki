@@ -42,7 +42,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `common` `nature` `seed` `warped`  
+Tags: `alterash` `common` `nature` `warped`  
 Loot table ID(s): `ct_warped_hive_harvest`  
 In-game ID: `ct_warped_hive_seed`  
 File path (GitHub link): [/objects/farmables/ct_warped_hive_seed/ct_warped_hive_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/ct_warped_hive_seed/ct_warped_hive_seed.object)  

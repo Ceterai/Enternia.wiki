@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `ionic` `legendary` `ranged` `rocketlauncher` `rocketlauncher` `weapon`  
+Tags: `electric` `ionic` `legendary` `ranged` `rocketlauncher` `weapon`  
 Level: 6  
 In-game ID: `ct_ion_launcher`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_heavy/ct_ion_launcher.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_heavy/ct_ion_launcher.activeitem)  

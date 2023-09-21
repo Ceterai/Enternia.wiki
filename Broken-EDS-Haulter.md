@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `combat` `eds` `misc` `trap` `uncommon`  
+Tags: `alta` `combat` `eds` `misc` `physical` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter_broken`  

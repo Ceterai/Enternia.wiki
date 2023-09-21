@@ -59,7 +59,7 @@ Contains following **bow** loot:
 
 ### Technical Information
 
-Tags: `alta` `monsterspawner` `ranged` `spawner` `uncommon` `weapon`  
+Tags: `alta` `ranged` `spawner` `uncommon` `weapon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier1_class2` `ct_alta_tier1_class2`  

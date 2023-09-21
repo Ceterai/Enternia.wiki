@@ -7,7 +7,7 @@ Effect parameters:
 
 - Effect config: 
 
-  - Name: `EDS Shield`  
+  - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ EDS Energy Shield|EDS-Energy-Shield ]]  
   - Duration: 24  
   

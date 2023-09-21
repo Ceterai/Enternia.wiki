@@ -39,6 +39,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `codex` `common` `data_source` `docs`  
+Tags: `alta` `common` `data_source` `docs`  
 In-game ID: `ct_docs_units_security-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_units_security.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_security.codex)  

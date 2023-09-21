@@ -5,7 +5,7 @@ It can also be used in cooking after proper preparation, according to the ![ ](h
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: This tiny shard is full of mysteries! It can be a liqud, or a crystal, or a crystal liquid, or a jam. I think I'm hungry.
+- [[ Alta|Alta ]]: This tiny shard is full of mysteries! It can be a liquid, or a crystal, or a crystal liquid, or a jam. I think I'm hungry.
 
 ### Crafting
 
@@ -86,6 +86,6 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `common` `gheatsyn` `reagent` `throwableitem`  
+Tags: `common` `gheatsyn` `reagent`  
 In-game ID: `ct_gheatsyn_shard`  
 File path (GitHub link): [/items/throwables/ct_gheatsyn_shard.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_gheatsyn_shard.thrownitem)  

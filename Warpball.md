@@ -13,7 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `throwableitem` `uncommon`  
+Tags: `uncommon`  
 Level: 1  
 In-game ID: `ct_alta_toy_warpball`  
 File path (GitHub link): [/items/throwables/toys/ct_alta_toy_warpball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/toys/ct_alta_toy_warpball.thrownitem)  

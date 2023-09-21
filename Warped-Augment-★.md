@@ -20,7 +20,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `eppaugment` `uncommon`  
+Tags: `uncommon`  
 Level: 4  
 In-game ID: `ct_warpedaugment`  
 File path (GitHub link): [/items/augments/back/ct_warpedaugment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_warpedaugment.augment)  

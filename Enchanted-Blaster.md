@@ -37,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `blaster` `enchanted` `pistol` `ranged` `uncommon` `upgradeableweapon` `vionos` `weapon`  
+Tags: `blaster` `enchanted` `ice` `pistol` `ranged` `uncommon` `upgradeableweapon` `vionos` `weapon`  
 Level: 4  
 In-game ID: `ct_enchanted_blaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_enchanted_blaster.activeitem)  

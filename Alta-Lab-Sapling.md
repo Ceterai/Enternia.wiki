@@ -52,7 +52,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_garden` `alta_lab` `rare` `sapling`  
+Tags: `alta` `alta_garden` `alta_lab` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_sapling`  

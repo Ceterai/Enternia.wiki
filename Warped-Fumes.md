@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) **Warped Fumes** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *2* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 For when you need a quick light source.  
-These fumes are made with aired ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped honey|Warped-Hive ]] for a thich texture and fresh [[ yonnur|Warped#yonnur ]] for a bright glowing effect.  
+These fumes are made with aired ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped honey|Warped-Hive#cooking ]] for a thich texture and fresh [[ yonnur|Warped#yonnur ]] for a bright glowing effect.  
 
 Race descriptions:
 
@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `light_source` `reagent` `throwableitem` `uncommon` `warped`  
+Tags: `light_source` `reagent` `uncommon` `warped`  
 Level: 3  
 In-game ID: `ct_warped_glowbomb`  
 File path (GitHub link): [/items/throwables/ct_warped_glowbomb.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_glowbomb.thrownitem)  

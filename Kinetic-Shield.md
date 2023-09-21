@@ -58,7 +58,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `energy` `rare` `shield` `upgradeableweapon`  
+Tags: `alta` `electric` `energy` `rare` `shield` `upgradeableweapon`  
 Level: 5  
 In-game ID: `ct_kinetic_shield`  
 File path (GitHub link): [/items/active/shields/ct_kinetic_shield.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_kinetic_shield.activeitem)  

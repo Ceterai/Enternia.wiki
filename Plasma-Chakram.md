@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `chakram` `plasma` `ranged` `rare` `upgradeableweapon` `weapon`  
+Tags: `alta` `chakram` `electric` `plasma` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasma_chakram`  

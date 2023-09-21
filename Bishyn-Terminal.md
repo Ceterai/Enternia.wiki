@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `crystal` `uncommon` `wire` `wired`  
+Tags: `alta` `bishyn` `crystal` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_terminal`  

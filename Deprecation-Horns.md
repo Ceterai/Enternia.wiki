@@ -11,6 +11,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `headwear` `legendary`  
+Tags: `legendary`  
 In-game ID: `ct_misc_deprecation_horns`  
 File path (GitHub link): [/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head)  

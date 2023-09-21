@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `energy_source` `nade` `phospholion` `reagent` `throwableitem` `uncommon`  
+Tags: `alta` `energy_source` `nade` `phospholion` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_phosphonade`  

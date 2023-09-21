@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `assaultrifle` `assaultrifle` `plasma` `ranged` `rare` `upgradeableweapon` `weapon`  
+Tags: `alta` `assaultrifle` `electric` `plasma` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_plasma_rifle`  

@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `headarmour` `rare` `tier5armour`  
+Tags: `alta` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_arco_helmet_mk2`  

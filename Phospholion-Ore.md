@@ -61,7 +61,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `armor` `craftingmaterial` `phospholion` `radiation` `reagent` `uncommon`  
+Tags: `armor` `phospholion` `radiation` `reagent` `uncommon`  
 Level: 4  
 In-game ID: `ct_phospholion`  
 File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_phospholion.item)  

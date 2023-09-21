@@ -7,7 +7,7 @@ Effect parameters:
 
 - Effect config: 
 
-  - Name: `Emergency Heal`  
+  - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) [[ Emergency Heal|Emergency-Heal ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) [[ Emergency Heal|Emergency-Heal ]]  
   - Duration: 2  
   

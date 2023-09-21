@@ -23,7 +23,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `common` `teleportmarker`  
+Tags: `alta` `common`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_flag`  

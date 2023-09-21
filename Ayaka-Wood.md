@@ -88,7 +88,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `common` `craftingmaterial` `nature` `plant` `reagent`  
+Tags: `common` `nature` `plant` `reagent`  
 Level: 1  
 In-game ID: `ctwood`  
 File path (GitHub link): [/items/generic/crafting/ctwood.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ctwood.item)  

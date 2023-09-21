@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `legendary` `melee` `stardust` `staris` `sword` `weapon`  
+Tags: `alta` `broadsword` `electric` `legendary` `melee` `stardust` `staris` `sword` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_celeste`  

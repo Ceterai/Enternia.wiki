@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `monsterspawner` `ranged` `rare` `spawner` `weapon`  
+Tags: `alta` `ranged` `rare` `spawner` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_drone`  

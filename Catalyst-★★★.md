@@ -19,7 +19,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `debug` `enhancer` `legendary` `medicine`  
+Tags: `alta` `debug` `enhancer` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_catalyst`  

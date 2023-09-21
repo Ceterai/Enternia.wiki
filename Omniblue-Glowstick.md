@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `light_source` `plasma` `reagent` `throwableitem` `uncommon`  
+Tags: `alta` `light_source` `plasma` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_glowstick_omniblue`  

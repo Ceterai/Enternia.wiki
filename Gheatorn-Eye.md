@@ -58,7 +58,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `breakable` `common` `crystal` `generic` `gheatorn` `gheatsyn` `misc`  
+Tags: `common` `crystal` `generic` `gheatorn` `gheatsyn` `misc`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_gheatorn_eye`  

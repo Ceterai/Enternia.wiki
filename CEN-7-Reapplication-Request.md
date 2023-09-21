@@ -24,6 +24,6 @@ Maybe if we could pass it under CEN-6, or even... no protocol? - C.M.
 
 ### Technical Information
 
-Tags: `codex` `legendary`  
+Tags: `legendary`  
 In-game ID: `ct_notes_mira_cen-codex`  
 File path (GitHub link): [/codex/alta/ct_notes_mira_cen.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_mira_cen.codex)  

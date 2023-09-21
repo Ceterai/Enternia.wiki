@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `headarmour` `legendary` `tier6armour`  
+Tags: `alta` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_helmet`  

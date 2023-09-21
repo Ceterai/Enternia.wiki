@@ -41,7 +41,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `armor` `craftingmaterial` `energy_source` `enternia` `rare` `reagent`  
+Tags: `armor` `energy_source` `enternia` `rare` `reagent`  
 Level: 5  
 In-game ID: `ct_enterite`  
 File path (GitHub link): [/items/generic/crafting/ct_enterite.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_enterite.item)  

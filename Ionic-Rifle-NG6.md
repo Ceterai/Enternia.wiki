@@ -31,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `assaultrifle` `assaultrifle` `ionic` `legendary` `ranged` `weapon`  
+Tags: `alta` `assaultrifle` `electric` `ionic` `legendary` `ranged` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ionic_rifle`  

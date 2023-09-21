@@ -169,7 +169,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `core` `craftingmaterial` `energy_source` `phospholion` `rare` `reagent`  
+Tags: `alta` `core` `energy_source` `phospholion` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_phosicore`  

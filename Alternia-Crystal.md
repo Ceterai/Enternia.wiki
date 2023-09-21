@@ -60,7 +60,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `alternia` `breakable` `crystal` `generic` `rare`  
+Tags: `alterash_prime` `alternia` `crystal` `electric` `generic` `rare`  
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_alternia_crystal`  

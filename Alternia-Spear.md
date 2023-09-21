@@ -36,7 +36,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `melee` `rare` `spear` `upgradeableweapon` `weapon`  
+Tags: `electric` `melee` `rare` `spear` `upgradeableweapon` `weapon`  
 Level: 4  
 In-game ID: `ctspear`  
 File path (GitHub link): [/items/active/weapons/other/asirai/alternia_spear.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/other/asirai/alternia_spear.activeitem)  

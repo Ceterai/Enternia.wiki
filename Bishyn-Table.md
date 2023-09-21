@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `crystal` `furniture` `uncommon`  
+Tags: `alta` `bishyn` `crystal` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_table`  

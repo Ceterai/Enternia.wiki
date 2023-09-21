@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `furniture` `misc` `rare`  
+Tags: `alta` `alta_ship` `misc` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_chair`  

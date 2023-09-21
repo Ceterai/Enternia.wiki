@@ -25,7 +25,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `dream` `dreamer` `enternia` `legendary` `melee` `spear` `weapon`  
+Tags: `alta` `dream` `dreamer` `electric` `enternia` `legendary` `melee` `spear` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_dream_eater`  

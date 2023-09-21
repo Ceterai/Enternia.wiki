@@ -45,7 +45,7 @@ Contains following **harvest** loot:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `other` `uncommon`  
+Tags: `alta` `alta_city` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_aid`  

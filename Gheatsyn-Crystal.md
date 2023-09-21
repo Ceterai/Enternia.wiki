@@ -103,7 +103,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `breakable` `crystal` `generic` `gheatsyn` `misc` `uncommon`  
+Tags: `crystal` `generic` `gheatsyn` `misc` `uncommon`  
 Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_gheatsyn_crystal`  

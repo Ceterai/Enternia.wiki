@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `axe` `enterash` `enternia` `legendary` `mace` `melee` `weapon`  
+Tags: `enterash` `enternia` `legendary` `mace` `melee` `physical` `weapon`  
 Level: 6  
 In-game ID: `ct_entermace`  
 File path (GitHub link): [/items/active/weapons/melee/alta/light/ct_entermace.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_entermace.activeitem)  

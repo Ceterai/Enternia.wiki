@@ -22,7 +22,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `codex` `common` `data_source` `datamass`  
+Tags: `alta` `common` `data_source` `datamass`  
 Level: 2  
 In-game ID: `ct_logs_alta_job-codex`  
 File path (GitHub link): [/codex/alta/ct_logs_alta_job.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_logs_alta_job.codex)  

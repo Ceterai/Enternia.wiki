@@ -35,7 +35,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `generic` `nature` `sapling` `uncommon` `yaara`  
+Tags: `alterash` `generic` `nature` `uncommon` `yaara`  
 Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_crystal_node`  

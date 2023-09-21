@@ -89,6 +89,6 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `common` `cookingingredient`  
+Tags: `common`  
 In-game ID: `ctwoodsap`  
 File path (GitHub link): [/items/generic/produce/ctwoodsap.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ctwoodsap.item)  

@@ -53,7 +53,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `alternia` `breakable` `energy` `frozen_energy` `generic` `uncommon`  
+Tags: `alterash_prime` `alternia` `energy` `frozen_energy` `generic` `uncommon`  
 Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy_ball`  

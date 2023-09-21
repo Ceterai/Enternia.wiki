@@ -43,7 +43,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `alterash` `common` `nature` `seed`  
+Tags: `alterash` `common` `nature`  
 Loot table ID(s): `cttsayHarvest`  
 In-game ID: `ct_wild_tsay_seed`  
 File path (GitHub link): [/objects/farmables/tsay/ct_wild_tsay_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/tsay/ct_wild_tsay_seed.object)  

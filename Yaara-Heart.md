@@ -61,7 +61,7 @@ Contains following **drop option 3** loot:
 
 ### Technical Information
 
-Tags: `alterash` `generic` `nature` `rare` `trap` `yaara`  
+Tags: `alterash` `electric` `generic` `nature` `rare` `yaara`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_heart`  

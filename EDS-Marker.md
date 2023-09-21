@@ -37,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `combat` `eds` `misc` `other` `uncommon`  
+Tags: `alta` `combat` `eds` `misc` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_haulter_marker`  

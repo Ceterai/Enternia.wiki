@@ -64,7 +64,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `datamass` `legendary`  
+Tags: `alta` `data_source` `datamass` `legendary`  
 Level: 6  
 In-game ID: `ct_ceterai-codex`  
 File path (GitHub link): [/codex/alta/ct_ceterai.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ceterai.codex)  

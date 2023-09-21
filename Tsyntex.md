@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `blaster` `ghearun` `gheatsyn` `pistol` `ranged` `rare` `upgradeableweapon` `weapon`  
+Tags: `alta` `blaster` `ghearun` `gheatsyn` `pistol` `poison` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tsyntex`  

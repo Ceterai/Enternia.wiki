@@ -5,7 +5,7 @@ Blocking stat: `emiJam`
 Default duration: 1s  
 Effect parameters: 
 
-- Heal stat: `energy`  
+- Heal stat: [[ Energy|World#energy ]]  
 - Heal time: 1  
   
 

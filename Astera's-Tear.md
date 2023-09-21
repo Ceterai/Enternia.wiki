@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `astera` `hunting` `legendary` `throwableitem`  
+Tags: `alta` `astera` `hunting` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_astera_tear`  

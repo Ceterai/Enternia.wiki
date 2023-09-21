@@ -19,7 +19,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `petcollar`  
+Tags: `alta` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_accumulator_collar`  

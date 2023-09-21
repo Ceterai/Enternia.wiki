@@ -30,7 +30,7 @@ Contains following **bow** loot:
 
 ### Technical Information
 
-Tags: `alta` `common` `monsterspawner` `ranged` `spawner` `weapon`  
+Tags: `alta` `common` `ranged` `spawner` `weapon`  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `empty` `ct_alta_tier3_class1`  
 In-game ID: `ct_alta_mini_drone`  

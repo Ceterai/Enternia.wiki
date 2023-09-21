@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `lootcrate` `rare`  
+Tags: `loot` `rare`  
 Level: 5  
 Loot table ID(s): `ct_astera_loot`  
 In-game ID: `ct_astera_loot`  

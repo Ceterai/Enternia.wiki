@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `decorative` `hevika` `rare`  
+Tags: `alta` `crystal` `hevika` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_sample`  

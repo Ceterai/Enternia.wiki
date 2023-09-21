@@ -60,7 +60,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `common` `isoslime` `nature` `reagent` `throwableitem`  
+Tags: `common` `isoslime` `nature` `reagent`  
 In-game ID: `ct_isoslime_ball`  
 File path (GitHub link): [/items/throwables/ct_isoslime_ball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_isoslime_ball.thrownitem)  
 

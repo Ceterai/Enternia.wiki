@@ -26,7 +26,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `captainschair` `furniture` `legendary`  
+Tags: `alta` `captainschair` `legendary`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_captains_chair`  

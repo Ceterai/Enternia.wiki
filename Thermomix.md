@@ -24,7 +24,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `alta` `fire` `nade` `throwableitem` `uncommon`  
+Tags: `alta` `fire` `nade` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_thermomix_nade`  

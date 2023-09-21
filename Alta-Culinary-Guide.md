@@ -63,7 +63,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `ebook` `uncommon`  
+Tags: `alta` `data_source` `ebook` `uncommon`  
 Level: 4  
 In-game ID: `ct_alta_food-codex`  
 File path (GitHub link): [/codex/alta/ct_alta_food.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_food.codex)  

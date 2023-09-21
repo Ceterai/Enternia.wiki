@@ -174,7 +174,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `armor` `bion` `bionid` `cloth` `compound` `craftingmaterial` `rare` `reagent`  
+Tags: `alta` `armor` `bion` `bionid` `cloth` `compound` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bion`  

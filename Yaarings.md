@@ -33,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common` `preparedfood`  
+Tags: `alta` `common`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_yaarings`  

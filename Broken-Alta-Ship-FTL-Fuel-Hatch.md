@@ -15,7 +15,7 @@ Race descriptions:
 
 ### Technical Information
 
-Tags: `alta` `alta_ruin` `alta_ship` `other` `rare`  
+Tags: `alta` `alta_ruin` `alta_ship` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_fuel_hatch_broken`  

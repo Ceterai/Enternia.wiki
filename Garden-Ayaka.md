@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `ayaka` `generic` `nature` `sapling` `uncommon`  
+Tags: `alterash` `ayaka` `generic` `nature` `uncommon`  
 Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_ayaka_garden_tree`  

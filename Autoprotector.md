@@ -7,7 +7,7 @@ Effect parameters:
 
 - Effect config: 
 
-  - Name: `Autoprotection`  
+  - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]  
   - Min health percent: 0.3  
   - Duration: 10  

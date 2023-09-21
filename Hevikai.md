@@ -13,7 +13,7 @@ Important notes:
 This effect might come in use to be able to survive on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ Enterash Prime|Enterash Prime ]].  
 This effect can be artificially induced using a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]].  
 
-Blocking stat: `hevikaiStatusImmunity`  
+Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai_block.png) [[ Hevikai Status Immunity|Hevikai-Block ]]  
 Default duration: 600s  
 Effect parameters: 
 
@@ -21,8 +21,8 @@ Effect parameters:
 
   - Particles: `ember`  
   
-- Semi immunity: `plasmaStatusImmunity`  
-- Radio message: `ct_hevikai_msg`  
+- Semi immunity: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
+- Radio message: Highly charged plasmic signals were detected all over your body. This is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]]. All electric immunity has been significantly decreased. If you don't cure this in time, it might not end well.  
 - Electric resistance: -0.2  
 - Remove electric status immunity: `True`  
   

@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `commerce` `crystal` `furniture` `hevika` `uncommon`  
+Tags: `alta` `commerce` `crystal` `hevika` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_table`  

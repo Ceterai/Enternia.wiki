@@ -15,7 +15,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `headarmour` `rare` `tier5armour`  
+Tags: `alta` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_combat_mask_mk2`  

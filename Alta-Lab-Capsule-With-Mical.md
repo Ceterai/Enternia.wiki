@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `breakable` `light` `misc` `rare`  
+Tags: `alta` `alta_lab` `light` `misc` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

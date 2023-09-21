@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `generic` `nature` `nivera` `rare` `trap` `warped`  
+Tags: `alterash` `generic` `nature` `nivera` `poison` `rare` `warped`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_nivera_thorns4`  

@@ -75,7 +75,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `craftingmaterial` `energy_source` `enternia` `legendary` `reagent`  
+Tags: `alta` `energy_source` `enternia` `legendary` `reagent`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_entersphere`  

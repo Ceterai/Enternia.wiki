@@ -26,7 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `electric` `enhancer` `medicine` `uncommon`  
+Tags: `alta` `electric` `enhancer` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_electric_stim`  

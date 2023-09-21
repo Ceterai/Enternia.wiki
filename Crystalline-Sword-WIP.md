@@ -40,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `broadsword` `crystal` `crystalline` `melee` `rare` `sword` `upgradeableweapon` `weapon`  
+Tags: `broadsword` `crystal` `crystalline` `melee` `physical` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_crystalline_sword`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem)  

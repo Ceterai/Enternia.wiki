@@ -7,7 +7,7 @@ Effect parameters:
 
 - Effect config: 
 
-  - Name: `Static Shield`  
+  - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]  
   - Duration: 16  
   

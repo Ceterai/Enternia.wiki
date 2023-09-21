@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `blaster` `isoslime` `izopoi` `izoslime` `pistol` `ranged` `rare` `slime` `upgradeableweapon` `weapon`  
+Tags: `blaster` `isoslime` `izopoi` `izoslime` `physical` `pistol` `ranged` `rare` `slime` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_isoblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem)  

@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `ayaka` `elin` `generic` `nature` `rare` `sapling`  
+Tags: `alterash` `ayaka` `elin` `generic` `nature` `rare`  
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_ayaka_elin_tree`  

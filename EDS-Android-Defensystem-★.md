@@ -31,7 +31,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `backwear` `rare`  
+Tags: `alta` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_android_back`  

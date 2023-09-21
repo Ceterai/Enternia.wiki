@@ -11,6 +11,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `headwear` `rare`  
+Tags: `rare`  
 In-game ID: `ct_misc_crystal_pillar_hat`  
 File path (GitHub link): [/items/armors/misc/ct_misc_crystal_pillar_hat/ct_misc_crystal_pillar_hat.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/misc/ct_misc_crystal_pillar_hat/ct_misc_crystal_pillar_hat.head)  

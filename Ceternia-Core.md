@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `ceternia` `core` `craftingmaterial` `energy_source` `essence` `living` `rare` `reagent` `remnant`  
+Tags: `ceternia` `core` `energy_source` `essence` `living` `rare` `reagent` `remnant`  
 Level: 5  
 In-game ID: `ct_ceternia_core`  
 File path (GitHub link): [/items/generic/crafting/ct_ceternia_core.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_ceternia_core.item)  

@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `nade` `plasma` `rare` `reagent` `throwableitem`  
+Tags: `alta` `nade` `plasma` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasma_nade`  

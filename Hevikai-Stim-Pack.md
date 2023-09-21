@@ -25,7 +25,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `enhancer` `hevikai` `legendary` `medicine`  
+Tags: `alta` `enhancer` `hevikai` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevikai_stim`  

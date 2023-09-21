@@ -37,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `poison` `ranged` `uncommon` `uniqueweapon` `upgradeableweapon` `wand` `weapon`  
+Tags: `poison` `ranged` `uncommon` `upgradeableweapon` `wand` `weapon`  
 Level: 3  
 In-game ID: `ct_aya_virma`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.activeitem)  

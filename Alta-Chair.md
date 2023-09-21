@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common` `furniture` `misc`  
+Tags: `alta` `common` `misc`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_chair`  

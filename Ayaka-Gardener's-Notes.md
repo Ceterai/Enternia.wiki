@@ -49,7 +49,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `codex` `data_source` `ebook` `rare`  
+Tags: `alta` `data_source` `ebook` `rare`  
 Level: 3  
 In-game ID: `ct_ayaka-codex`  
 File path (GitHub link): [/codex/alta/ct_ayaka.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ayaka.codex)  

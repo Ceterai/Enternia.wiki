@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `nade` `rare` `throwableitem` `viona` `vortex`  
+Tags: `alta` `nade` `rare` `viona` `vortex`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_vortex_nade`  

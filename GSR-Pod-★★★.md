@@ -147,7 +147,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `gsr` `gsrpod` `legendary`  
+Tags: `alta` `gsr` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_gsr_pod`  

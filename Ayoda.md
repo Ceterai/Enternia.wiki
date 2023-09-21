@@ -29,7 +29,7 @@ You might think that the point is kinda lost with a zero sugar aya, but that's n
 
 ### Technical Information
 
-Tags: `alta` `common` `drink`  
+Tags: `alta` `common`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ctayasoda`  

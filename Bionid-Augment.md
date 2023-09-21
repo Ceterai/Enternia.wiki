@@ -13,7 +13,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `eppaugment` `rare`  
+Tags: `rare`  
 Level: 5  
 In-game ID: `ct_bionid_augment`  
 File path (GitHub link): [/items/augments/back/ct_bionid_augment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_bionid_augment.augment)  

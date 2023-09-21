@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `fire` `legendary` `ranged` `rocketlauncher` `rocketlauncher` `weapon` `wrist`  
+Tags: `alta` `fire` `legendary` `ranged` `rocketlauncher` `weapon` `wrist`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_magmataur_x`  

@@ -72,7 +72,7 @@ Contains following **drop option 6** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `alternia` `breakable` `common` `energy` `frozen_energy` `generic`  
+Tags: `alterash_prime` `alternia` `common` `energy` `frozen_energy` `generic`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_frozen_energy1`  

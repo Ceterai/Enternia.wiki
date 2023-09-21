@@ -55,7 +55,7 @@ Contains following **smash** loot:
 
 ### Technical Information
 
-Tags: `alta` `eds` `electronic` `legendary` `light` `misc` `other`  
+Tags: `alta` `eds` `electronic` `legendary` `light` `misc`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

@@ -26,7 +26,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `plasma` `ranged` `uniqueweapon` `weapon` `wrist`  
+Tags: `alta` `electric` `legendary` `plasma` `ranged` `weapon` `wrist`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasmorbs`  

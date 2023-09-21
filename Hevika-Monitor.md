@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `decorative` `electronic` `hevika` `uncommon`  
+Tags: `alta` `crystal` `electronic` `hevika` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_monitor`  

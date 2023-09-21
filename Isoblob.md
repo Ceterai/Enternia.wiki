@@ -54,7 +54,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `breakable` `common` `generic` `isoslime`  
+Tags: `alterash_prime` `common` `generic` `isoslime`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_isoslime_blob`  

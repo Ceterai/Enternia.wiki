@@ -149,7 +149,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `armor` `compound` `craftingmaterial` `eds` `rare` `reagent`  
+Tags: `alta` `armor` `compound` `eds` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_edsarmor`  

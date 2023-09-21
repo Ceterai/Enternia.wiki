@@ -24,7 +24,7 @@ This belongs to Ceterai. How did you get it?
 
 ### Technical Information
 
-Tags: `melee` `rare` `spear` `upgradeableweapon` `weapon`  
+Tags: `electric` `melee` `rare` `spear` `upgradeableweapon` `weapon`  
 Level: 4  
 In-game ID: `ct_asirai`  
 File path (GitHub link): [/items/active/weapons/other/asirai/asirai.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/other/asirai/asirai.activeitem)  

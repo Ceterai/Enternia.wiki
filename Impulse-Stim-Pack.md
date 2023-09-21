@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `enhancer` `impulse` `medicine` `rare`  
+Tags: `alta` `enhancer` `impulse` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_impulse_stim`  

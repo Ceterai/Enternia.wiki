@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `calin` `crystal` `decorative` `rare`  
+Tags: `alta` `calin` `crystal` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_sample`  

@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `eds` `rare` `wire` `wired`  
+Tags: `alta` `eds` `rare` `wired`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_terminal`  

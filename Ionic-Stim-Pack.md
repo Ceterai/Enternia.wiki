@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `enhancer` `ionic` `medicine` `rare`  
+Tags: `alta` `enhancer` `ionic` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ionic_stim`  

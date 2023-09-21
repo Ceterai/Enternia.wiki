@@ -43,7 +43,7 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `alterash` `common` `nature` `seed`  
+Tags: `alterash` `common` `nature`  
 Loot table ID(s): `ctgilHarvest`  
 In-game ID: `ct_wild_gil_seed`  
 File path (GitHub link): [/objects/farmables/gil/ct_wild_gil_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_wild_gil_seed.object)  

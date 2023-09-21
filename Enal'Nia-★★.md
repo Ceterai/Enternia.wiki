@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `assaultrifle` `assaultrifle` `ionic` `legendary` `plasma` `ranged` `weapon`  
+Tags: `alta` `assaultrifle` `electric` `ionic` `legendary` `plasma` `ranged` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_enalnia`  

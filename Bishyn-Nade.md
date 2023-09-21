@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_bishyn_nade.png) **Bishyn Nade** is an uncommon lvl.4 [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A poison crystal shrapnel blast device. 2 in 1.  
-A powerful discharge forces the crystal core to erupt, launching in different directions. This pressure-based self-eruption, or [[ bishyn disharge|bishyn-disharge ]], is what makes this device so useful in more than just combat.  
+A powerful discharge forces the crystal core to erupt, launching in different directions. This pressure-based self-eruption, or [[ bishyn discharge|bishyn-discharge ]], is what makes this device so useful in more than just combat.  
 
 Race descriptions:
 
@@ -28,7 +28,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `nade` `throwableitem` `uncommon`  
+Tags: `alta` `bishyn` `nade` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_nade`  

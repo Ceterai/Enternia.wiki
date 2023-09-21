@@ -18,7 +18,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `throwableitem`  
+Tags: `common`  
 Level: 1  
 In-game ID: `ct_alta_toy_ryushay_ball`  
 File path (GitHub link): [/items/throwables/toys/ct_alta_toy_ryushay_ball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/toys/ct_alta_toy_ryushay_ball.thrownitem)  

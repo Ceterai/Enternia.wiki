@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `commerce` `common` `decorative`  
+Tags: `alta` `commerce` `common`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_table`  

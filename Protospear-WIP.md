@@ -46,7 +46,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `melee` `plasma` `protogear` `spear` `uncommon` `weapon`  
+Tags: `alta` `melee` `physical` `plasma` `protogear` `spear` `uncommon` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protospear`  

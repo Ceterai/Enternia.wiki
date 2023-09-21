@@ -9,6 +9,10 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's full of poisonous insects. If'll throw it, I better make sure it lands somewhere far away from me.
 
+#### Cooking
+
+**Warped Honey**, that is often extracted from the hive, is a very thick, honey-like substance, that can vary in taste from blend to sweet to slightly sour. Altas usually pick the sweetest and thickest types for cooking and leave the rest for other purposes.
+
 ### Crafting
 
 Can be crafted:
@@ -43,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `nature` `reagent` `throwableitem` `uncommon` `warped`  
+Tags: `nature` `reagent` `uncommon` `warped`  
 Level: 3  
 In-game ID: `ct_warped_hive`  
 File path (GitHub link): [/items/throwables/ct_warped_hive.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_hive.thrownitem)  

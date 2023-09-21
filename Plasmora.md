@@ -25,7 +25,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `blaster` `legendary` `machinepistol` `plasma` `ranged` `upgradeableweapon` `weapon`  
+Tags: `alta` `blaster` `electric` `legendary` `machinepistol` `plasma` `ranged` `upgradeableweapon` `weapon`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasmora`  

@@ -77,7 +77,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alternia` `craftingmaterial` `energy_source` `legendary` `reagent`  
+Tags: `alta` `alternia` `energy_source` `legendary` `reagent`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_altersphere`  

@@ -64,7 +64,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `ceternia` `craftingmaterial` `energy_source` `legendary` `reagent`  
+Tags: `alta` `ceternia` `energy_source` `legendary` `reagent`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_cetersphere`  

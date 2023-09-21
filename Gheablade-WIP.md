@@ -25,7 +25,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `axe` `ghearun` `gheatsyn` `melee` `rare` `weapon`  
+Tags: `axe` `ghearun` `gheatsyn` `melee` `physical` `rare` `weapon`  
 Level: 5  
 In-game ID: `ct_gheablade`  
 File path (GitHub link): [/items/active/weapons/melee/alta/light/ct_gheablade.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_gheablade.activeitem)  

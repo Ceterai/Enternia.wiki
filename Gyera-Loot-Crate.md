@@ -54,7 +54,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common` `loot` `lootcrate`  
+Tags: `alta` `common` `loot`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_gyera_loot`  

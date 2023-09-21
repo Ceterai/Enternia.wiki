@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_ai` `alta_citadel` `alta_ship` `decorative` `legendary`  
+Tags: `alta` `alta_ai` `alta_citadel` `alta_ship` `legendary`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_ai`  

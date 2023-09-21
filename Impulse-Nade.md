@@ -24,7 +24,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `impulse` `nade` `rare` `reagent` `throwableitem`  
+Tags: `alta` `impulse` `nade` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_impulse_nade`  

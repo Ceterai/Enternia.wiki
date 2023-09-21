@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `food`  
+Tags: `common`  
 Level: 1  
 In-game ID: `cttsay`  
 File path (GitHub link): [/items/generic/produce/cttsay.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/cttsay.consumable)  

@@ -43,7 +43,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `astera` `grenadelauncher` `grenadelauncher` `ionic` `ranged` `rare` `upgradeableweapon` `weapon`  
+Tags: `astera` `grenadelauncher` `ionic` `physical` `ranged` `rare` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_meteoblaster`  
 File path (GitHub link): [/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.activeitem)  

@@ -45,7 +45,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `ayaka` `breakable` `common` `generic` `nature`  
+Tags: `alterash` `ayaka` `common` `generic` `nature`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 Loot table ID(s): `ct_smashable_aya`  

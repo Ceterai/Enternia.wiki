@@ -105,7 +105,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `loot` `lootcrate` `uncommon`  
+Tags: `alta` `loot` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_pod_loot_tier1`  
