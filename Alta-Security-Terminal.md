@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `uncommon` `wired`  
+Tags: `alta` `alta_city` `alta_security` `electronic` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_terminal`  

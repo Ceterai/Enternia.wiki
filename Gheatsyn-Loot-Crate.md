@@ -46,8 +46,8 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_tank/icon.png) [[ Gheatsyn Tank|Gheatsyn-Tank ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) [[ Gheatsyn Terminal|Gheatsyn-Terminal ]] x*1* (weight: 0.015)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Accumulator Collar|Accumulator-Collar ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]] x*1* (weight: 0.019)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) [[ Gheablade WIP|Gheablade-WIP ]] x*1* (weight: 0.019)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]] x*1* (weight: 0.019)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) [[ Gheablade|Gheablade ]] x*1* (weight: 0.019)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png) [[ Ghearun M1 Forcefield|Ghearun-M1-Forcefield ]] x*1* (weight: 0.0004)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/chest/icon.png) [[ Ghearun M1 Chest|Ghearun-M1-Chest ]] x*1* (weight: 0.0004)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]] x*1* (weight: 0.0004)
@@ -67,7 +67,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `loot` `uncommon`  
+Tags: `alta` `gheatsyn` `loot` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_gheatsyn_loot`  

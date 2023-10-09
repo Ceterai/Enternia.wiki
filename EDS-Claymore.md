@@ -1,14 +1,13 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) **EDS Claymore WIP** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) **EDS Claymore** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ This weapon is WIP and hasn't been implemented properly yet.|This-weapon-is-WIP-and-hasn't-been-implemented-properly-yet. ]]  
-A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
+[[ WIP|WIP ]] A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
 This bastion of EDS defence is a basic combat tool usually carried by EDS mechs or by EDS [[ arcanas|Plasmasword-★ ]].
 
 **Elerune CDR** is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.  
 
 ### Primary Ability
 
-**Bastion Strike**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.  
+**Bastion Strike**: A sequence of **3** heavy strikes. Hold to perform a [[ Rising Slash|Rising-Slash ]]. Hold in air to [[ Downstab|Downstab ]].  
 
 ### Alt Ability
 
@@ -25,17 +24,17 @@ The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at
 
 #### Upgraded Primary Ability
 
-**Bastion Stand**: A sequence of 3 heavy strikes. Hold to perform a Fang Discharge. Hold in air to Downstab.  
+**Bastion Stand**: A sequence of 4 **(+1)** heavy strikes. Hold to perform a [[ Rising Slash|Rising-Slash ]]. Hold in air to [[ Downstab|Downstab ]].  
 
 #### Upgraded Alt Ability
 
-**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage.  
+**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage. **Press for 1 or hold for 3.**  
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) EDS Claymore WIP x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) EDS Claymore x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
@@ -49,7 +48,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `eds` `melee` `physical` `rare` `sword` `upgradeableweapon` `weapon`  
+Tags: `broadsword` `eds` `melee` `physical` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_eds_claymore`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_eds_claymore.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.activeitem)  

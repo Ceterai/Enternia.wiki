@@ -52,7 +52,7 @@ The mod adds a total of 16 cave minibiomes:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Flooded Alterash Caves|Flooded-Alterash-Caves ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Starfields|Starfields ]]

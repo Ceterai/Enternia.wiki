@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) **Phosphonade** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) **Phosphonade** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A dangerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]] device that bursts with radioactive waves on impact.  
 This is a piece of adapted kaiter technology, used as a defensive tactic against similar threats, but is mainly considered kaiter technology. While it doesn't create any radioactive waste with usage, it should be used sparingly to ensure alta safety.  
@@ -13,7 +13,7 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) Phosphonade x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) [[ Thermomix|Thermomix ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1*
 
 ### Loot
 
@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `energy_source` `nade` `phospholion` `reagent` `uncommon`  
+Tags: `alta` `energy_source` `fire` `nade` `phospholion` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_phosphonade`  

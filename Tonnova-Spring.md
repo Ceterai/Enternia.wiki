@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) **Tonnova Spring** is a [[ bush|plants ]].  
 A strange dimly glowing plant.  
+This is what naturally-grown tonnovas look like during early stages of their life. While beautiful, altas prefer to grow them via ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ eco chambers|Alta-Sapling ]] instead.  
 
 Race descriptions:
 

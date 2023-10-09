@@ -27,7 +27,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `rare` `wired`  
+Tags: `alta` `alta_lab` `electronic` `rare` `wired`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_terminal`  

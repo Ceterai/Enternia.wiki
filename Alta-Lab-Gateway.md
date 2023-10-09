@@ -26,7 +26,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `door` `uncommon`  
+Tags: `alta` `alta_lab` `door` `mechanical` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_gateway`  

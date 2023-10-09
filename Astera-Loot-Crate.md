@@ -42,7 +42,7 @@ Contains following **treasure** loot:
 - `astrovent` x*1* (weight: 0.03)
 - `astrowallpanel` x*1* (weight: 0.03)
 - `causticstaghead` x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster.png) [[ Meteoblaster WIP|Meteoblaster-WIP ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]] x*1* (weight: 0.04)
@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `rare`  
+Tags: `astera` `loot` `rare`  
 Level: 5  
 Loot table ID(s): `ct_astera_loot`  
 In-game ID: `ct_astera_loot`  

@@ -45,12 +45,12 @@ Can be found as loot in:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
 
 ### Technical Information
 
-Tags: `alterash_prime` `common` `generic` `isoslime`  
+Tags: `alterash_prime` `common` `generic` `isoslime` `izopoi` `slime`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_isoslime1`  

@@ -3,7 +3,11 @@ This sparkling rainfall lights up the sky and land to show the way in the dark!.
 ..why are you looking up? ..oh.
 Beautiful!  
 
-Threat level: 0.0  
+Race descriptions:
+
+- [[ Alta|Alta ]]: Love the sight of what looks like thousands of tiny falling stars igniting the sky. The best light show there is.
+
+Threat level: -0.1  
 
 ### Technical Information
 

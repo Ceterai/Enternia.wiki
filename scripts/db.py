@@ -123,7 +123,7 @@ PAGES = {
 ALIASES = {
     'faction': 'Factions',
     'planet': 'Planets',
-    'biome': 'Biomes',
+    'tree': 'Plants#saplings',
     'weapon': 'Weapons',
     'energy': 'World#energy',
     'crystallic': 'World#crystallic',

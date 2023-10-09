@@ -99,9 +99,9 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/industrial/helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]] x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.005)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]] x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.005)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1* (weight: 0.03)
@@ -121,7 +121,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `loot` `rare`  
+Tags: `alta` `alta_lab` `loot` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_pod_loot_tier3`  

@@ -33,7 +33,7 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand 6 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
@@ -60,7 +60,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `common` `isoslime` `nature` `reagent`  
+Tags: `common` `isoslime` `izopoi` `nature` `reagent` `slime`  
 In-game ID: `ct_isoslime_ball`  
 File path (GitHub link): [/items/throwables/ct_isoslime_ball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_isoslime_ball.thrownitem)  
 
@@ -70,11 +70,11 @@ File path (GitHub link): [/items/throwables/ct_isoslime_ball.thrownitem](https:/
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoslime Plasts|Isoslime-Plasts ]]
+- [[ Izoplast|Izoplast ]]
 
 ### [[ Monsters ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Iso Slime|Isoslime ]]
+- [[ Sona Slime|Sona-Slime ]]
   - [[ Ionic Slime|Ionic-Slime ]]
 - [[ Isopod|Isopod ]]
 
@@ -94,8 +94,8 @@ File path (GitHub link): [/items/throwables/ct_isoslime_ball.thrownitem](https:/
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster_2.png) [[ Isoblaster Prime ★|Isoblaster ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster_2.png) [[ Isoblaster Prime ★|Isoblaster ]]
 
 #### [[ Throwable Items ]]
 

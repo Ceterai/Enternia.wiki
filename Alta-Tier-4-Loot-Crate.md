@@ -94,7 +94,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]] x*1* (weight: 0.03)
@@ -112,7 +112,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `loot`  
+Tags: `alta` `alta_ship` `legendary` `loot`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_pod_loot_tier4`  

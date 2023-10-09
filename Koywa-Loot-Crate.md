@@ -47,7 +47,7 @@ Contains following **treasure** loot:
 - `snorkelhead` x*1* (weight: 0.01)
 - `oxygentank` x*1* (weight: 0.01)
 - `divingmaskhead` x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Barracuda's Fin|Barracuda's-Fin ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]] x*1* (weight: 0.02)
@@ -65,7 +65,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `loot`  
+Tags: `common` `koywa` `loot`  
 Level: 1  
 Loot table ID(s): `ct_koywa_loot`  
 In-game ID: `ct_koywa_loot`  

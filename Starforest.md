@@ -10,7 +10,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
 - **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]]
@@ -21,7 +21,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_yaara/mid6.png) [[ Yaara Vines|Yaara-Vines ]]
 - **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]

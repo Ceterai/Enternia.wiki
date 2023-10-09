@@ -29,8 +29,8 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Alta Ship Teleporter|Alta-Ship-Teleporter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Alter-EPP|Alter-EPP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ Alternia Augment ★★|Alternia-Augment-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_brontor.png) [[ Brontor|Brontor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png) [[ Brontor|Brontor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ C.T. Alternia Set|C.T.-Alternia-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceterai_augment.png) [[ C.T. Augment ★★|C.T.-Augment-★★ ]]
@@ -39,24 +39,24 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/chest/icon.png) [[ C.T. Suit|C.T.-Suit ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png) [[ C.T. Walkers|C.T.-Walkers ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png) [[ Celeste ★★★ WIP|Celeste-★★★-WIP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png) [[ Celeste ★★★|Celeste-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png) [[ Lira ★★ WIP|Lira-★★-WIP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png) [[ Lira ★★|Lira-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_mindframe_collar.png) [[ Mindframe Collar|Mindframe-Collar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_plasmorbs.png) [[ Plasmorbs|Plasmorbs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_plasmorbs.png) [[ Plasmorbs|Plasmorbs ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★|Sentry-Drone-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★|Shieldrone-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png) [[ Staris Sword ★ WIP|Staris-Sword-★-WIP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_winged_halberd.png) [[ Winged Halberd ★ WIP|Winged-Halberd-★-WIP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png) [[ Staris Sword ★|Staris-Sword-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_winged_halberd.png) [[ Winged Halberd ★|Winged-Halberd-★ ]]
 
 </details>
 
@@ -77,7 +77,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alternia` `energy_source` `legendary` `reagent`  
+Tags: `alta` `alternia` `energy_source` `legendary` `plasma` `reagent`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_altersphere`  

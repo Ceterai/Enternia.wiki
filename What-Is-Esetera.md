@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `rare`  
+Tags: `alta` `data_source` `ebook` `esetera` `rare`  
 Level: 5  
 In-game ID: `ct_esetera-codex`  
 File path (GitHub link): [/codex/alta/ct_esetera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_esetera.codex)  

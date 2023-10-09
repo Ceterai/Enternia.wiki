@@ -101,8 +101,8 @@ Contains following `ct_alta_pod_tier5` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.14)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]] x*1* (weight: 0.02)
 

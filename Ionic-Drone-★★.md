@@ -16,7 +16,7 @@ Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ion
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) Ionic Drone ★★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 1.675s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) Ionic Drone ★★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*6*
   - <img src="https://starbounder.org/mediawiki/images/7/7d/Refined_Violium.png" width="11" height="11"/> [Refined Violium](https://starbounder.org/Refined_Violium) x*4*
@@ -54,7 +54,7 @@ Contains following **bow** loot:
 
 ### Technical Information
 
-Tags: `alta` `ranged` `rare` `spawner` `weapon`  
+Tags: `alta` `alta_robotics` `drone` `ionic` `rare` `spawner` `throwable`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier3_class1` `ct_alta_tier3_class2`  

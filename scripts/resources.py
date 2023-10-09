@@ -164,7 +164,7 @@ class LootLib:
 
 class Library:
 
-    def __init__(self, obj_lib: list[wiki.Page]):
+    def __init__(self, obj_lib: list[wiki.Page], names: dict[list] = {}):
         self.bps = RecipeLib()
         self.loot = LootLib()
         self.names = {}
@@ -175,6 +175,7 @@ class Library:
             self.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
             for tag in obj.tags:
                 self.tags[tag] = self.tags[tag] + 1 if self.tags.get(tag) else 1
+        self.names.update(names)
         self.tags = dict(sorted(self.tags.items()))
         self.names = dict(sorted(self.names.items()))
         self.uids = dict(sorted(self.uids.items()))
@@ -182,7 +183,8 @@ class Library:
         self.obj = obj_lib.copy()
         self.obj.reverse()
         self.radios = load.RadioLib().tables
-        print(self.tags)
+        # [print(l, names[l]) for l in names]
+        # [print(l, self.tags[l]) for l in self.tags]
 
 
 def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False, first=False):

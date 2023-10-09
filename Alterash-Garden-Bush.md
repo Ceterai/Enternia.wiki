@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) **Alterash Garden Bush** is a [[ bush|plants ]].  
-A small bush, which appears to be a spring of an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] tree.  
+A small bush, which appears to be a spring of an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka tree|Ayaka ]].  
+While not proven to neseccarily be a direct spring, it does look similar to the growth surrounding it, although some variants tend to look nothing alike.  
 
 Race descriptions:
 

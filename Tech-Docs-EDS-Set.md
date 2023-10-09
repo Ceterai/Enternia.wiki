@@ -30,6 +30,6 @@ EDS Armored Greaves - Defensive legwear with added EDS Protection Module providi
 
 ### Technical Information
 
-Tags: `alta` `common` `data_source` `docs`  
+Tags: `common` `data_source` `docs`  
 In-game ID: `ct_docs_units_eds-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_units_eds.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_eds.codex)  

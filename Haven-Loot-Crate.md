@@ -40,8 +40,8 @@ Contains following **treasure** loot:
 - `toxicflowerback` x*1* (weight: 0.02)
 - `pinkeyeparasitehead` x*1* (weight: 0.01)
 - `corobocklehead` x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword.png) [[ Flowersword WIP|Flowersword-WIP ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword.png) [[ Flowersword|Flowersword ]] x*1* (weight: 0.02)
 - `fireflowerpot` x*1* (weight: 0.05)
 - `flowerlamp` x*1* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Haven Toxins|Haven-Toxins ]] x*1* (weight: 0.04)
@@ -55,7 +55,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `uncommon`  
+Tags: `haven` `loot` `uncommon`  
 Level: 3  
 Loot table ID(s): `ct_haven_loot`  
 In-game ID: `ct_haven_loot`  

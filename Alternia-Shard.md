@@ -58,7 +58,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_table/icon.png) [[ Hevika Table|Hevika-Table ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) [[ Hevika Turret|Hevika-Turret ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) [[ Staris Soup|Staris-Soup ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) [[ Time Drifter Figurine|Time-Drifter-Figurine ]]

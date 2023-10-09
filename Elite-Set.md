@@ -12,7 +12,7 @@ Race descriptions:
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) Elite Set x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) Elite Set x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*5*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*20*
   - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" width="13" height="13"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*26*
@@ -37,7 +37,7 @@ Contains following **treasure** loot:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `set`  
+Tags: `alta` `alta_capital` `alta_ship` `elite` `legendary` `set`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_elite_set`  

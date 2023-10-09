@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `hazard` `misc` `rare` `spawner`  
+Tags: `alta` `alta_city` `alta_robotics` `alta_security` `electronic` `hazard` `misc` `rare` `spawner`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_stand`  

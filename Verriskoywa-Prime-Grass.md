@@ -29,7 +29,7 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand 7 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ Verriskoywa Bushy Grass|Verriskoywa-Bushy-Grass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/lush/icon.png) [[ Verriskoywa Lush Grass|Verriskoywa-Lush-Grass ]]

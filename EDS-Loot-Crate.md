@@ -42,12 +42,12 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Terminal|EDS-Terminal ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret|EDS-Duty-Beret ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]] x*1* (weight: 0.01)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) [[ EDS Claymore WIP|EDS-Claymore-WIP ]] x*1* (weight: 0.01)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) [[ EDS Claymore|EDS-Claymore ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_augment.png) [[ EDS Augment|EDS-Augment ]] x*1* (weight: 0.008)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_aimbot_augment.png) [[ EDS Aimbot Augment ★★|EDS-Aimbot-Augment-★★ ]] x*1* (weight: 0.0015)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.0005)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.0005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]] x*1* (weight: 0.02)
@@ -63,7 +63,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `loot` `uncommon`  
+Tags: `alta` `eds` `loot` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_eds_loot`  

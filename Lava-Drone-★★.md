@@ -16,7 +16,7 @@ Deals <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) Lava Drone ★★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 1.925s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) Lava Drone ★★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/b/b1/Scorched_Core.png" width="12" height="11"/> [Scorched Core](https://starbounder.org/Scorched_Core) x*2*
 
@@ -35,7 +35,7 @@ Contains following **default** loot:
         - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]] x*1* (weight: 0.002)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]] x*1* (weight: 0.002)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]] x*1* (weight: 0.002)
@@ -52,7 +52,7 @@ Contains following **bow** loot:
         - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion Ore|Phospholion-Ore ]] x*1* (weight: 0.25)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.95)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1* (weight: 0.05)
 
@@ -60,7 +60,7 @@ Contains following **bow** loot:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `ranged` `spawner` `weapon`  
+Tags: `alta` `alta_robotics` `droid` `fire` `lava` `legendary` `spawner` `throwable`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  

@@ -11,4 +11,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 ### Technical Information
 
 In-game ID: `ct_phospholion_mines`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_phospholion_mines.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera_entrance/ct_phospholion_mines.biome)  
+File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_phospholion_mines.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_phospholion_mines.biome)  

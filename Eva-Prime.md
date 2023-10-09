@@ -14,4 +14,4 @@ Main block: <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" w
 ### Technical Information
 
 In-game ID: `ct_eva_prime`  
-File path (GitHub link): [/biomes/alterash_prime/evarus prime/ct_eva_prime.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/evarus_prime/ct_eva_prime.biome)  
+File path (GitHub link): [/biomes/alterash_prime/evarus prime/ct_eva_prime.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/evarus%20prime/ct_eva_prime.biome)  

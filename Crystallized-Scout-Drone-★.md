@@ -16,7 +16,7 @@ Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_imp
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) Crystallized Scout Drone ★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 1.175s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) Crystallized Scout Drone ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*4*
 
@@ -56,7 +56,7 @@ Contains following **bow** loot:
 
 ### Technical Information
 
-Tags: `alta` `ranged` `spawner` `uncommon` `weapon`  
+Tags: `alta` `alta_robotics` `drone` `spawner` `stardust` `staris` `throwable` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier1_crystal` `ct_alta_tier1_class2`  

@@ -12,7 +12,7 @@ In this season, [[ alta|Alta ]] mercs from all around can compete in a series of
   
 Engage in *regulated combat with other [[ altas|Alta ]] and opponents of crowd's choice and prove that you are the true Legend!
 
-This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_faradea_scavenger.png) [[ F.D. Scavenger|FD-Scavenger-★ ]]!
+This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ F.D. Scavenger|FD-Scavenger-★ ]]!
 
 ### Crafting
 
@@ -29,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `docs` `rare`  
+Tags: `alta` `data_source` `docs` `faradea` `rare`  
 Level: 5  
 In-game ID: `ct_faradea-codex`  
 File path (GitHub link): [/codex/alta/ct_faradea.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_faradea.codex)  

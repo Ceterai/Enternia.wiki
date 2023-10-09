@@ -1,9 +1,10 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) **Small Alternia Crystal** is a [[ bush|plants ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) **Stray Crystal** is a [[ bush|plants ]].  
 A small deposit of saturated crystals.  
+Due to its size and unstable structure, it has little use besides decor. This can occur due to an overly fast growth in natural crystallic environments without proper control.  
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: These tiny crystals were saturated with alternia.
+- [[ Alta|Alta ]]: These tiny crystals were saturated with the energy around them.
 - [Floran](https://starbounder.org/Floran): Ssshiny crystals.
 - [Glitch](https://starbounder.org/Glitch): Statement. Crystals.
 

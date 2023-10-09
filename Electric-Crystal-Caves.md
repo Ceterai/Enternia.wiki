@@ -14,7 +14,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/9/93
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]]
 
 ### Technical Information
 

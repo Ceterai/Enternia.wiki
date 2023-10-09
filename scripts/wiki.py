@@ -33,14 +33,11 @@ class Page:
         self.dir_path = '/'.join(self.file_path.split('/')[:-1])
         self.icon = md.icon(get_obj_icon_link(self.obj, self.uid, self.dir_path, self.pit))
         self.link = md.item(self.name, self.name_wiki, self.icon)
-        self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '_')
+        self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '%20')
 
         self.surface = get_placeables(self.obj.get('surfacePlaceables', {}), lib_cl)
         self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}), lib_cl)
-        self.abils: dict[str, dict] = {}
-        for abil in ('primary', 'alt', 'passive',):
-            if abil_obj := get_attr(self.objs, (abil + 'Ability',)):
-                self.abils[abil] = abil_obj.copy()
+        self.abils = {abil: obj.copy() for abil in ('primary', 'alt', 'passive',) if (obj := get_attr(self.objs, (abil + 'Ability',)))}
         self.obj_upgrades: list[Page] = []
         if upgrade := self.obj.get('upgradeParameters'):
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade, lib_cp, lib_cl))
@@ -55,7 +52,7 @@ class Page:
             if icon == 'none':
                 self.aliases.update({a: (self.name_wiki + anchor, None)})
             elif (size := als[a].get('icon_size')):
-                self.aliases.update({a: (self.name_wiki + anchor, md.icon((icon, size[0], size[1]),))})
+                self.aliases.update({a: (self.name_wiki + anchor, md.icon((icon, *size),))})
             else:
                 self.aliases.update({a: (self.name_wiki + anchor, (md.icon(get_icon_link(icon, self.dir_path)) if icon else self.icon))})
         self.body = ''

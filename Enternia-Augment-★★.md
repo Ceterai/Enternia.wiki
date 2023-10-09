@@ -7,7 +7,7 @@ Adds 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) Enternia Augment ★★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5.85s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) Enternia Augment ★★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*3*
   - <img src="https://starbounder.org/mediawiki/images/7/7d/Refined_Violium.png" width="11" height="11"/> [Refined Violium](https://starbounder.org/Refined_Violium) x*2*
   - <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> [Diamond](https://starbounder.org/Diamond) x*2*

@@ -63,7 +63,35 @@ def generate(subdirs=False):
                 objs[main_cat][super_cat][cat] = [obj for obj in obj_lib if obj.cat == cat and obj.name]
 
     print(f'Initializing library...')
-    lib = resources.Library(obj_lib)
+    links = {}
+    for main_cat in objs:
+            links.update({md.up(main_cat): (md.up(main_cat), None)})
+            total = get_total(main_cat, objs)
+            if len(objs[main_cat]) > 1:
+                if total < 200:
+                    for super_cat in objs[main_cat]:
+                        links.update({md.up(md.safe(super_cat)): (md.urlf(main_cat) + "#" + md.urlf(super_cat), None)})
+                        for cat in objs[main_cat][super_cat]:
+                            cat_link = md.safe(md.many(config.flat_cats[cat]))
+                            links.update({md.up(cat_link): (md.urlf(main_cat) + "#" + md.urlf(cat_link), None)})
+                else:
+                    for super_cat in objs[main_cat]:
+                        links.update({md.up(md.safe(super_cat)): (md.urlf(super_cat), None)})
+                        for cat in objs[main_cat][super_cat]:
+                            cat_link = md.safe(md.many(config.flat_cats[cat]))
+                            links.update({md.up(cat_link): (md.urlf(super_cat) + "#" + md.urlf(cat_link), None)})
+            else:
+                for super_cat in objs[main_cat]:
+                    cats_objs = objs[main_cat][super_cat]
+                    if total < 200:
+                        for cat in cats_objs:
+                            cat_link = md.safe(md.many(config.flat_cats[cat]))
+                            links.update({md.up(cat_link): (md.urlf(main_cat + "#" + cat_link), None)})
+                    else:
+                        for cat in cats_objs:
+                            cat_link = md.safe(md.many(config.flat_cats[cat]))
+                            links.update({md.up(cat_link): (md.urlf(cat_link), None)})
+    lib = resources.Library(obj_lib, links)
 
     print(f'Creating pages...')
     for main_cat in objs:

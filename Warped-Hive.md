@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon lvl.3 [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) **Warped Hive** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hive of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_warped_swarm/icon.png) [[ warped flies|Warped-Swarm ]]. These tiny poisonous creatures can become quite a threat when a hive is disturbed.  
 These hives can be grown like plants. Sometimes they can grow to enormous sizes, forming [[ warped hive trees|warped-hive-trees ]]. These kinds of mutations are a natural process for all ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] forms of life.
@@ -31,7 +31,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chair/icon.png) [[ Warped Chair|Warped-Chair ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) [[ Warped Fumes|Warped-Fumes ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]]
 - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre)
 
@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `nature` `reagent` `uncommon` `warped`  
+Tags: `nature` `poison` `reagent` `uncommon` `warped`  
 Level: 3  
 In-game ID: `ct_warped_hive`  
 File path (GitHub link): [/items/throwables/ct_warped_hive.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_hive.thrownitem)  

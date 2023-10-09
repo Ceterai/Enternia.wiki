@@ -12,7 +12,7 @@ Race descriptions:
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) Dreamer Set x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) Dreamer Set x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]] x*5*
   - <img src="https://starbounder.org/mediawiki/images/5/55/Liquid_Erchius_Fuel.png" width="10" height="14"/> [Liquid Erchius Fuel](https://starbounder.org/Liquid_Erchius_Fuel) x*64*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*24*
@@ -37,7 +37,7 @@ Contains following **treasure** loot:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `set`  
+Tags: `alta` `dreamer` `legendary` `set`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_dreamer_set`  

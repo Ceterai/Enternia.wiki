@@ -93,18 +93,20 @@ Weapon Base:
 
 Melee Bases:
 
-- [/items/active/weapons/melee/ct_alta_melee.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/ct_alta_melee.lua)
+- [/items/active/weapons/melee/alta/melee.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/melee.lua)
+- [/items/active/weapons/melee/alta/enhanced.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/enhanced.lua)
+- [/items/active/weapons/melee/alta/special.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/special.lua)
 
 Ranged Bases:
 
-- [/items/active/weapons/ranged/ct_alta_ranged.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_ranged.lua)
-- [/items/active/weapons/ranged/ct_alta_rifle.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_rifle.lua)
+- [/items/active/weapons/ranged/alta/ranged.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/ranged.lua)
+- [/items/active/weapons/ranged/alta/rifle.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/rifle.lua)
 
 Special Ranged Abilities:
 
-- [/items/active/weapons/ranged/ct_alta_abils/chakram/chakram.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_abils/chakram/chakram.lua)
-- [/items/active/weapons/ranged/ct_alta_abils/grapple/grapple.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_abils/grapple/grapple.lua)
-- [/items/active/weapons/ranged/ct_alta_abils/orbs/orbs.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_abils/orbs/orbs.lua)
+- [/items/active/weapons/ranged/alta/abils/chakram/chakram.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/abils/chakram/chakram.lua)
+- [/items/active/weapons/ranged/alta/abils/grapple/grapple.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/abils/grapple/grapple.lua)
+- [/items/active/weapons/ranged/alta/abils/orbs/orbs.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/abils/orbs/orbs.lua)
 
 Read more about supported weapon abilities: [[ Weapon Mechanics|Weapons#Mechanics ]]
 

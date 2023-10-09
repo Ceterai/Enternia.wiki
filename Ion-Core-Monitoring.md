@@ -18,7 +18,7 @@ Responsible team: A.R.C.O. RS-17 "Vera"
 
 Further report:  
   
-An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ arco|A.R.C.O. Research ]] scout, codename ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ "Ion Fortress"|Ion-Fortress ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
+An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ arco|A.R.C.O. Research ]] scout, codename ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ "Ion Fortress"|Ion-Fortress ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
   
 All findings went to the coordination center.  
   
@@ -41,7 +41,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `docs` `rare`  
+Tags: `alta` `data_source` `datamass` `ion_core` `rare`  
 Level: 5  
 In-game ID: `ct_ion_core-codex`  
 File path (GitHub link): [/codex/alta/ct_ion_core.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ion_core.codex)  

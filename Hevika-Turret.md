@@ -30,7 +30,7 @@ Can be crafted:
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
 
 ### Loot
 
@@ -40,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `combat` `crystal` `electric` `electronic` `hevika` `rare`  
+Tags: `alta` `alta_robotics` `combat` `crystal` `electric` `electronic` `hevika` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_turret`  

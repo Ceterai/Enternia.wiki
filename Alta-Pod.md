@@ -99,7 +99,7 @@ Contains following `ct_alta_pod_tier1` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask_colorful/icon.png) [[ Colored Respiratory Mask|Colored-Respiratory-Mask ]] x*1* (weight: 0.005)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ Omniblue Visor|Omniblue-Visor ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) [[ Protospear WIP|Protospear-WIP ]] x*1* (weight: 0.01)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) [[ Protospear|Protospear ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/proto/helmet/icon.png) [[ Protohelmet|Protohelmet ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocop Set|Metrocop-Set ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]] x*1* (weight: 0.06)
@@ -129,7 +129,7 @@ Contains following `ct_alta_pod_tier1` treasure:
 
 ### Technical Information
 
-Tags: `alta` `common` `mechanical` `storage` `wired`  
+Tags: `alta` `alta_scout` `common` `mechanical` `storage` `wired`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pod`  

@@ -5,7 +5,7 @@ This mostly includes monitoring equipment, as well as some mysterious alta relic
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: One of the few places where you can find an actual ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]] in good state. Rarity!
+- [[ Alta|Alta ]]: One of the few places where you can find an actual ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]] in good state. Rarity!
 
 ### Crafting
 
@@ -37,10 +37,10 @@ Contains following **treasure** loot:
 - `scalpionhead` x*1* (weight: 0.02)
 - `causticstaghead` x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]] x*1* (weight: 0.014)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.014)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]] x*1* (weight: 0.004)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ion_launcher.png) [[ Ion Launcher WIP|Ion-Launcher-WIP ]] x*1* (weight: 0.004)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]] x*1* (weight: 0.004)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.014)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]] x*1* (weight: 0.004)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.png) [[ Ion Launcher WIP|Ion-Launcher-WIP ]] x*1* (weight: 0.004)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ion_collider.png) [[ Ion Collider WIP|Ion-Collider-WIP ]] x*1* (weight: 0.004)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]] x*1* (weight: 0.1)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ion Core Monitoring|Ion-Core-Monitoring ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]] x*1* (weight: 0.02)
@@ -53,7 +53,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `rare`  
+Tags: `ion_core` `loot` `rare`  
 Level: 5  
 Loot table ID(s): `ct_ion_core_loot`  
 In-game ID: `ct_ion_core_loot`  

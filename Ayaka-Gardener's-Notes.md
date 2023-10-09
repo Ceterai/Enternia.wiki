@@ -7,7 +7,7 @@ It seems to be caovered in dried up blue stains. The notes were carefully writte
 
 Contains following information:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka trees|Ayaka-Tree ]] are generally relatively easy to grow and maintain. This is true for almost all ayaka tree types with small exceptions.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka trees|Ayaka ]] are generally relatively easy to grow and maintain. This is true for almost all ayaka tree types with small exceptions.  
   
 When it comes to the difference between cultivated and wild ayakas, it's significantly hard to cultivate rare ayaka species, as most of them require very spicific conditions to exist.  
   
@@ -17,7 +17,7 @@ The most common species, or the common ayaka tree, however, is pretty cultivatio
   
 Besides, the all-new ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ alta eco chambers|Alta-Sapling ]] are able to provide most requirements for even the most rare ayaka species, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ stardust ayakas|Stardust-Ayaka ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Elin ayakas|Elin-Ayaka ]] and even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ ayaka giants|Ayaka-Giant ]].
 
-When taking care of wild forest ayakas, make sure to be aware of and careful around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.png) [[ aya virmas|Aya-Virma ]] - live poisonous ivy that sometimes grows among ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ ayaka bushes|Alterash-Garden-Bush ]].  
+When taking care of wild forest ayakas, make sure to be aware of and careful around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virmas|Aya-Virma ]] - live poisonous ivy that sometimes grows among ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ ayaka bushes|Alterash-Garden-Bush ]].  
 While mostly docile, they can get pretty touchy, especially during their mating season.  
   
 Their poison is not meant to hurt you as much as immobilize, so be wary to not step on one.
@@ -49,7 +49,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `rare`  
+Tags: `alta` `ayaka` `data_source` `ebook` `rare`  
 Level: 3  
 In-game ID: `ct_ayaka-codex`  
 File path (GitHub link): [/codex/alta/ct_ayaka.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ayaka.codex)  

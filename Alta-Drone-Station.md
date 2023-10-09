@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `combat` `spawner` `uncommon` `wired`  
+Tags: `alta` `alta_robotics` `alta_scout` `combat` `spawner` `uncommon` `wired`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_drone_spawner`  

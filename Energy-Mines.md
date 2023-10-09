@@ -31,6 +31,6 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common` `data_source` `docs`  
+Tags: `common` `data_source` `docs`  
 In-game ID: `ct_docs_mining_desc-codex`  
 File path (GitHub link): [/codex/alta/ct_docs_mining_desc.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_mining_desc.codex)  

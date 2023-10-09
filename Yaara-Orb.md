@@ -61,7 +61,7 @@ Contains following `ct_yaaraChest` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) [[ Yaara Crystal Flower|Yaara-Crystal-Flower ]] x*1* (weight: 0.03)
     - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" width="16" height="16"/> [Crystal Backpack](https://starbounder.org/Crystal_Backpack) x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) [[ Lifespring|Lifespring ]] x*1* (weight: 0.015)

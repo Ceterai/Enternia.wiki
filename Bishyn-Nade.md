@@ -18,7 +18,7 @@ Can be crafted:
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]]
 
 ### Loot
 

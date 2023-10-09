@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `calin` `crystal` `electronic` `musical` `rare`  
+Tags: `alta` `calin` `crystal` `electronic` `musical` `party` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_clubdecks`  

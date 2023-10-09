@@ -40,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `electric` `legendary` `shield`  
+Tags: `alta` `crystal` `electric` `legendary` `shield` `stardust` `staris`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protolaris`  

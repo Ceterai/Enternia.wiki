@@ -37,6 +37,6 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `uncommon`  
+Tags: `data_source` `datamass` `uncommon`  
 In-game ID: `ct_logs_eds_chatter-codex`  
 File path (GitHub link): [/codex/alta/ct_logs_eds_chatter.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_logs_eds_chatter.codex)  

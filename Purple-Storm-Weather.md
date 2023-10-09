@@ -1,6 +1,6 @@
  **Purple Storm Weather** is a [[ weather type|weather ]].  
 
-Threat level: 1.2  
+Threat level: 1.5  
 
 Status effects: `wet`  
 

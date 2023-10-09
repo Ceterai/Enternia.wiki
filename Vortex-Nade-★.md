@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) **Vortex Nade ★** is a rare lvl.5 [[ throwable item|throwable-items#throwable-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) **Vortex Nade ★** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A grenade that creates a localised vortex field that slows and damages enemies. Covered with signature ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] stripes.  
 It utilizes particular types of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionia|Enchanted-Datamass ]] to create a point of immediate energy conflict.  
@@ -23,7 +23,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `nade` `rare` `viona` `vortex`  
+Tags: `alta` `ice` `nade` `rare` `viona` `vortex`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_vortex_nade`  

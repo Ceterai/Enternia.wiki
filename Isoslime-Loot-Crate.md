@@ -37,7 +37,7 @@ Contains following **treasure** loot:
 - <img src="https://starbounder.org/mediawiki/images/d/da/Slime_Chest.png" width="12" height="9"/> [Slime Chest](https://starbounder.org/Slime_Chest) x*1* (weight: 0.07)
 - `slimetorch` x*4* (weight: 0.09)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_iso_ball.png) [[ Izo Ball|Izo-Ball ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]] x*1* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.02)
 - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1* (weight: 0.03)
@@ -52,7 +52,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `uncommon`  
+Tags: `isoslime` `izopoi` `loot` `uncommon`  
 Level: 3  
 Loot table ID(s): `ct_isoslime_loot`  
 In-game ID: `ct_isoslime_loot`  

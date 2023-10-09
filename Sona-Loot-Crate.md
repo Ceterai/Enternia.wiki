@@ -5,7 +5,7 @@ An alta pad with heat-preserving casing for usage in below-zero environments. Us
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: These pads preserve heat and contain warm clothes inside. I think they're usually used by [[ sona soldiers|sona-soldiers ]] in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].
+- [[ Alta|Alta ]]: These pads preserve heat and contain warm clothes inside. I think they're usually used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldiers|Sona-Soldier-Helmet ]] in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].
 
 ### Crafting
 
@@ -38,9 +38,9 @@ Contains following **treasure** loot:
 - `icetable` x*1* (weight: 0.05)
 - `alienskullhead` x*1* (weight: 0.035)
 - `iceboomerang` x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]] x*1* (weight: 0.018)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]] x*1* (weight: 0.018)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]] x*1* (weight: 0.018)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_brontor.png) [[ Brontor|Brontor ]] x*1* (weight: 0.004)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png) [[ Brontor|Brontor ]] x*1* (weight: 0.004)
 - `snowcone` x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 0.03)
 - `snowflakeshuriken` x*2* (weight: 0.03)
@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `uncommon`  
+Tags: `loot` `sona` `tavriya` `uncommon`  
 Level: 3  
 Loot table ID(s): `ct_sona_loot`  
 In-game ID: `ct_sona_loot`  

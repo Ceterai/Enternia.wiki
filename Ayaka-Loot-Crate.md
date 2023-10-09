@@ -35,7 +35,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya-Pile ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) [[ Ayaka Sap Blob|Ayaka-Sap-Blob ]] x*1* (weight: 0.0075)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) [[ Ayaka Sap Pile|Ayaka-Sap-Pile ]] x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Tree|Ayaka-Tree ]] x*1* (weight: 0.005)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Ayaka|Ayaka ]] x*1* (weight: 0.005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka|Garden-Ayaka ]] x*1* (weight: 0.0025)
 - `wavebed` x*1* (weight: 0.05)
 - `wavechair` x*1* (weight: 0.06)
@@ -44,7 +44,7 @@ Contains following **treasure** loot:
 - `wavelight` x*1* (weight: 0.06)
 - `wavetable` x*1* (weight: 0.05)
 - <img src="https://starbounder.org/mediawiki/images/3/38/Bad_Goo_Plushie.png" width="12" height="8"/> [Bad Goo Plushie](https://starbounder.org/Bad_Goo_Plushie) x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Boiled Ayas|Boiled-Ayas ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ Aya Fresh|Aya-Fresh ]] x*1* (weight: 0.04)
@@ -59,7 +59,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `loot`  
+Tags: `ayaka` `common` `loot`  
 Level: 1  
 Loot table ID(s): `ct_ayaka_loot`  
 In-game ID: `ct_ayaka_loot`  

@@ -32,7 +32,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `generic` `light` `rare` `stardust`  
+Tags: `generic` `light` `rare` `stardust` `staris`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_stardust_crystal`  

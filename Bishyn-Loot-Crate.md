@@ -45,8 +45,8 @@ Contains following **treasure** loot:
 - `thinkingcaphead` x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bishyn_augment.png) [[ Bishyn Augment ★|Bishyn-Augment-★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/bishyn/helmet/icon.png) [[ Bishyn Helmet ★|Bishyn-Helmet-★ ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) [[ Bishyn Spear WIP|Bishyn-Spear-WIP ]] x*1* (weight: 0.015)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]] x*1* (weight: 0.015)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) [[ Bishyn Spear|Bishyn-Spear ]] x*1* (weight: 0.015)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]] x*1* (weight: 0.015)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) [[ Shady Bishyn Crystal|Shady-Bishyn-Crystal ]] x*1* (weight: 0.04)
 - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.04)
 - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.02)
@@ -61,7 +61,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `loot` `uncommon`  
+Tags: `alta` `bishyn` `crystal` `loot` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_bishyn_loot`  

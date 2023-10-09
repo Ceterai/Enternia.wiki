@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) **Isoblaster** is a rare lvl.5 1-handed [physical](https://starbounder.org/Damage) [[ pistol|active-items#pistols ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) **Isoblaster** is a rare lvl.5 1-handed [physical](https://starbounder.org/Damage) [[ pistol|active-items#pistols ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A blaster meant to spread ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]] everywhere. Holding LMB will charge up an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime ball|Isoslime ]].  
 
@@ -8,7 +8,7 @@ A blaster meant to spread ![ ](https://raw.githubusercontent.com/Ceterai/Enterni
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster_2.png) **Isoblaster Prime ★** is a legendary lvl.6 1-handed [physical](https://starbounder.org/Damage) [[ pistol|active-items#pistols ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster_2.png) **Isoblaster Prime ★** is a legendary lvl.6 1-handed [physical](https://starbounder.org/Damage) [[ pistol|active-items#pistols ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This izoslime blaster has been upgraded to be even stickier!  
 
@@ -20,7 +20,7 @@ This izoslime blaster has been upgraded to be even stickier!
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.png) Isoblaster x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) Isoblaster x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Isoslime|Isoslime ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `blaster` `isoslime` `izopoi` `izoslime` `physical` `pistol` `ranged` `rare` `slime` `upgradeableweapon` `weapon`  
+Tags: `blaster` `isoslime` `izopoi` `physical` `pistol` `ranged` `rare` `slime` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_isoblaster`  
-File path (GitHub link): [/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/ct_alta_blaster/ct_isoblaster.activeitem)  
+File path (GitHub link): [/items/active/weapons/ranged/alta/blaster/ct_isoblaster.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.activeitem)  

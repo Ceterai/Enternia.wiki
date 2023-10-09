@@ -31,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `docs` `rare`  
+Tags: `alta` `data_source` `docs` `rare` `sona`  
 Level: 5  
 In-game ID: `ct_sona-codex`  
 File path (GitHub link): [/codex/alta/ct_sona.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_sona.codex)  

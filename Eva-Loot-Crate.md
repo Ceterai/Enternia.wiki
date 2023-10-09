@@ -41,7 +41,7 @@ Contains following **treasure** loot:
 - `pastelbunnyplush` x*1* (weight: 0.015)
 - `unicornplush` x*1* (weight: 0.015)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_sky_lance.png) [[ Sky Lance|Sky-Lance ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png) [[ Sky Lance|Sky-Lance ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_eva_collar.png) [[ Evarus Collar|Evarus-Collar ]] x*1* (weight: 0.02)
@@ -56,7 +56,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `uncommon`  
+Tags: `eva` `loot` `uncommon`  
 Level: 4  
 Loot table ID(s): `ct_eva_loot`  
 In-game ID: `ct_eva_loot`  

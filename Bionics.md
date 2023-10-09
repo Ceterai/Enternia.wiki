@@ -21,7 +21,7 @@ Considered a light tier armor.
 Often used for robotics armor plating, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drones|Watcher-Drone ]] or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droids|Spider-Droid ]]. Considered a medium tier armor.  
   
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionix|Bion-Compound ]] - a sturdy, less bendable variant, that makes it up in hardness and slight shape memory capabilities.  
-Often used for in-place objects, like alta lab decorations, and combat tools, for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]].  
+Often used for in-place objects, like alta lab decorations, and combat tools, for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]].  
 Considered a heavy tier armor.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Dianid|Bion-Compound ]] - a light-colored armor variant that utilizes diamonds as a secret ingridient. This is the hardest bendable compound yet, but is also quite expensive to make.  
@@ -47,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `rare`  
+Tags: `alta` `bion` `bionid` `data_source` `ebook` `rare`  
 Level: 5  
 In-game ID: `ct_bionics-codex`  
 File path (GitHub link): [/codex/alta/ct_bionics.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_bionics.codex)  

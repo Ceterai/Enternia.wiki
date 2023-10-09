@@ -53,7 +53,7 @@ Contains following **treasure** loot:
 - `hazmatchest` x*1* (weight: 0.005)
 - `hazmatlegs` x*1* (weight: 0.005)
 - `hazmatback` x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_aric_collar.png) [[ Toxic Spores Collar ★★|Toxic-Spores-Collar-★★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.04)
 - <img src="https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png" width="12" height="10.5"/> [Luminous Cave Treasure](https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure) x*1* (weight: 0.06)
@@ -68,7 +68,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `loot` `uncommon`  
+Tags: `aric` `loot` `uncommon`  
 Level: 4  
 Loot table ID(s): `ct_shroomic_loot`  
 In-game ID: `ct_shroomic_loot`  

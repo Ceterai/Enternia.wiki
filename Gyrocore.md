@@ -26,7 +26,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alternia` `energy_source` `reagent` `uncommon`  
+Tags: `alta` `energy_source` `plasma` `reagent` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_testing_ball`  

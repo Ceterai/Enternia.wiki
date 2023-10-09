@@ -11,7 +11,7 @@ Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/m
   
 Come to the grand opening and recieve gifts for participating in the party events!
 
-Grab your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_waterblaster.png) [[ waterblaster|Waterblaster ]], your floatie and your [[ snorkel|snorkel ]], and don't forget your [[ bikini top|bikini-top ]]! ..And [[ bikini bottom|bikini-bottom ]] too, obviously. Your choice.  
+Grab your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ waterblaster|Waterblaster ]], your floatie and your [[ snorkel|snorkel ]], and don't forget your [[ bikini top|bikini-top ]]! ..And [[ bikini bottom|bikini-bottom ]] too, obviously. Your choice.  
   
 The fun starts now!
 
@@ -30,7 +30,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `rare`  
+Tags: `alta` `data_source` `ebook` `koywa` `rare`  
 Level: 3  
 In-game ID: `ct_koywa-codex`  
 File path (GitHub link): [/codex/alta/ct_koywa.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_koywa.codex)  

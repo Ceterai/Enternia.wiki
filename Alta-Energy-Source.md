@@ -32,7 +32,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `alta_robotics` `energy_source` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_energy_source`  

@@ -24,7 +24,7 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) [[ Warped Door|Warped-Door ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) [[ Warped Drainer|Warped-Drainer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) [[ Warped Lamp|Warped-Lamp ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_light/icon.png) [[ Warped Light|Warped-Light ]]
 
@@ -38,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `light_source` `reagent` `uncommon` `warped`  
+Tags: `light` `reagent` `uncommon` `warped`  
 Level: 3  
 In-game ID: `ct_warped_glowbomb`  
 File path (GitHub link): [/items/throwables/ct_warped_glowbomb.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_glowbomb.thrownitem)  

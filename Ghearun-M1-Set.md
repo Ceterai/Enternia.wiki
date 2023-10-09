@@ -39,7 +39,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `set`  
+Tags: `alta` `ghearun` `legendary` `set`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_ghearun_set`  

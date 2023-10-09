@@ -50,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `rare`  
+Tags: `alta` `arco` `data_source` `datamass` `rare`  
 Level: 5  
 In-game ID: `ct_arco-codex`  
 File path (GitHub link): [/codex/alta/ct_arco.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_arco.codex)  

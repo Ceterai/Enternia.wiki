@@ -12,9 +12,9 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) [[ Hevika Chest|Hevika-Chest ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]]
 
 ### Technical Information
 
 In-game ID: `ct_hevika_tunnels`  
-File path (GitHub link): [/biomes/alterash_prime/esetera caves/ct_hevika_tunnels.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera_caves/ct_hevika_tunnels.biome)  
+File path (GitHub link): [/biomes/alterash_prime/esetera caves/ct_hevika_tunnels.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20caves/ct_hevika_tunnels.biome)  

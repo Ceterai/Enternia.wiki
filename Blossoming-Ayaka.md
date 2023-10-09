@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) **Blossoming Ayaka** is an uncommon lvl.3 [[ sapling|Saplings ]].  
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka tree|Ayaka-Tree ]] on its blossoming stage. While short and fruitless, it's quite pretty and its leaves can be used to produce <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [silk](https://starbounder.org/Silk).  
+An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka tree|Ayaka ]] on its blossoming stage. While short and fruitless, it's quite pretty and its leaves can be used to produce <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [silk](https://starbounder.org/Silk).  
 
 Race descriptions:
 

@@ -7,9 +7,14 @@ This **energy tool** is considered a visit card of **alta gladiators**, and is o
 
 **Arcanas**, or alta gladiators, are berserk-type combat units, enhanced with a powerful **arcana exoskeleton**, allowing them to move at great speeds and jump much higher that usual, as well as put significatnly more power into each hit of their weapon.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through [[ titanium|titanium ]] and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayakut|Ayaka-Wood ]]!
+
 ### Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 4 combo hits, with the last 2 applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]. Hold in air to Downstab.  
+**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 4 combo hits, with the last 2 applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]. Hold in air to [[ Downstab|Downstab ]].  
+The combo itself is very familiar to any alta soldier as it follows standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ combat protocols|Combat-Protocol-Datamass ]].  
 
 ### Alt Ability
 
@@ -26,7 +31,8 @@ These rare devices were secretly developed specifically as part of the [[ projec
 
 #### Upgraded Primary Ability
 
-**Plasmic Overlock**: Can provide up to 5 (+1) combo hits, with 3rd & 4th applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]], and the last one - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]. Hold in air to Downstab.  
+**Plasmic Overlock**: Can provide up to 5 (+1) combo hits, with 3rd & 4th applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]], and the last one - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]. Hold in air to [[ Downstab|Downstab ]].  
+The combo itself is very familiar to any alta soldier as it follows standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ combat protocols|Combat-Protocol-Datamass ]].  
 
 #### Upgraded Alt Ability
 
@@ -36,14 +42,14 @@ These rare devices were secretly developed specifically as part of the [[ projec
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png) Plasmasword ★ x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png) Plasmasword ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `ceterai` `combat` `electric` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
+Tags: `broadsword` `ceterai` `combat` `electric` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_plasmasword`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem)  

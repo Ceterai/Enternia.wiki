@@ -13,12 +13,12 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 **Treasure**: <img src="https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png" width="12" height="10.5"/> [Crystal Chest](https://starbounder.org/Crystal_Chest)  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Small Alternia Crystal|Small-Alternia-Crystal ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]]
 
 ### Technical Information
 
 In-game ID: `ct_crystalline_prime`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline_prime.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera_entrance/ct_crystalline_prime.biome)  
+File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline_prime.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_crystalline_prime.biome)  
 
 ---
 

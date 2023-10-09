@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) **Isoslime Plasts** is a [[ cave minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) **Isoplast** is a [[ cave minibiome|biomes ]].  
 These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]] caves are drowning in slime. Slime is everythere here - slimy walls, slimy floor, slime drops from the ceiling, moves towards you and even tries to harm you.  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
@@ -11,4 +11,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/6/64
 ### Technical Information
 
 In-game ID: `ct_isoslime_plasts`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_isoslime_plasts.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera_entrance/ct_isoslime_plasts.biome)  
+File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_isoslime_plasts.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_isoslime_plasts.biome)  

@@ -11,4 +11,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 ### Technical Information
 
 In-game ID: `ct_calin`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_calin.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera_entrance/ct_calin.biome)  
+File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_calin.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_calin.biome)  

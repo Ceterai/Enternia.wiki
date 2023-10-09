@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) **Ayaka Giant** is an uncommon lvl.4 [[ sapling|Saplings ]].  
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A very rare type of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka tree|Ayaka-Tree ]] that can grow to enormous hights.  
+A very rare type of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ ayaka tree|Ayaka ]] that can grow to enormous hights.  
 
 Race descriptions:
 
@@ -12,6 +12,10 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This sapling will grow into a tree.
 - [Hylotl](https://starbounder.org/Hylotl): Such wondrous life, springing forth from the tiniest shoot. Sigh.
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
+
+#### Great Ayaka Prime
+
+An old gigantic ayaka tree, able to compete in its size with most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]]. Its roots spread vast in all directions, forming it's own overgrown microclimate.
 
 Health: 1.5  
 

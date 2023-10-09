@@ -29,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `misc` `uncommon`  
+Tags: `alta` `alta_city` `electronic` `misc` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `remoteteleporter`  

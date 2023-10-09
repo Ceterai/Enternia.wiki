@@ -23,7 +23,7 @@ INFORMATIONAL SECTION
 All equipment is made with power-materials designed to withstand the environment and excessive pressure.  
 It is also important to note that most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] equipment operates on extracted gheatsyn energy, decreasing overall fingerprint of the ordis and helping the cause.  
   
-This can be seen in combat tool advances in the general tech sphere - examples being the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]] blaster and the [[ Gheablade|Gheablade ]].
+This can be seen in combat tool advances in the general tech sphere - examples being the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]] blaster and the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) [[ Gheablade|Gheablade ]].
 
 This concept also makes it easier to perform excavations in environments with matching energy types.
 
@@ -50,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `rare`  
+Tags: `alta` `data_source` `datamass` `gheatsyn` `rare`  
 Level: 5  
 In-game ID: `ct_gheatsyn-codex`  
 File path (GitHub link): [/codex/alta/ct_gheatsyn.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_gheatsyn.codex)  

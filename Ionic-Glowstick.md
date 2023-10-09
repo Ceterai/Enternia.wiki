@@ -36,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `ionic` `light_source` `reagent` `uncommon`  
+Tags: `alta` `ionic` `light` `reagent` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_glowstick_ionic`  

@@ -28,7 +28,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `door` `rare`  
+Tags: `alta` `alta_ship` `door` `mechanical` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_hatch`  

@@ -24,7 +24,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `electronic` `uncommon` `wired`  
+Tags: `alta` `electronic` `gaming` `uncommon` `wired`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_laptop`  

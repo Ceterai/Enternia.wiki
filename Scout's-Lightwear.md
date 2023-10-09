@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) **Scout's Lightwear** is an uncommon lvl.3 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *640* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Regular protective wear of [[ alta|Alta ]] scouts on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
-The wrist mechanisms are meant to be connected to any equiped proto-gear, like [[ protospears|protospears ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ protomasks|Protomask ]] or even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ velocity eaters|Velocity-Eaters ]].  
+The wrist mechanisms are meant to be connected to any equiped proto-gear, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) [[ protospears|Protospear ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ protomasks|Protomask ]] or even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ velocity eaters|Velocity-Eaters ]].  
 
 Race descriptions:
 

@@ -3,7 +3,7 @@ Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 These biocrystals are a complex combination of cells and crystal molecules called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]. Can be refined into different ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]].  
 This organic material is often obtained from biocrystal growth, like tonnovas, bulbonid stems, and rarely in form of simple deposits. It's natural luminescent abilities make it easy to detect, but it's complex bion connectios require special tools break apart. For this reason, materials made from bion compounds are very sturdy and agile, making it perfect for producing things like bulletproof cloth.
 
-Bionid is a natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionic|Bion-Compound ]], and its bioluminescent glow comes from its ability to effectively turn energy into light-producing chemical reactions.  
+Bionid is a natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]], and its bioluminescent glow comes from its ability to effectively turn energy into light-producing chemical reactions.  
 Even if not really crystallic, alta commonly call its more structured variations an organic crystal, or **biotsyn**. These variations are often found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnovas|Tonnova ]], as opposed to a more "pure" variant that can be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ bulbonid|Bulbonid ]] stems.
 
 Most natural bionid objects, like tonnova trees or bulbonid, drop bionid when destroyed.  
@@ -16,7 +16,7 @@ Race descriptions:
 
 Bion is the primary material that makes up majority of any bion connections and variations, the most common of which is the naturally occuring bionid. Refining it into pure bion and further reinforcing it into a compound makes it a perfect armoring material. Pure bion is not as luminescent, but is very bendable and adaptable.  
 Popular bion compounds and variations include materials like **bionium**, **dianid** or **bionix**.  
-Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionics|Bion-Compound ]]
+Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
 
 #### Bulbonid
 
@@ -86,8 +86,8 @@ File path (GitHub link): [/items/generic/crafting/ct_bionid.item](https://github
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_wrist/ct_soniathrower_2.png) [[ Sonia's Breath ★|Soniathrower ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower_2.png) [[ Sonia's Breath ★|Soniathrower ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 
@@ -96,7 +96,7 @@ File path (GitHub link): [/items/generic/crafting/ct_bionid.item](https://github
 
 #### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionics|Bion-Compound ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
 
 #### [[ Loot Items ]]
 
