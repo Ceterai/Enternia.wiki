@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A little strainght-forward with the taste, but the texture is amazing! Especially if you carbonate it...
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Bio Essence** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
 Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

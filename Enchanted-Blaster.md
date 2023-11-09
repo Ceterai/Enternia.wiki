@@ -12,7 +12,7 @@ Race descriptions:
 **Wobblenaut**: Weird enchanted innards make this weapon shoot bursts or <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) plasma on the button press, and launch weird wobbly <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) spheres on hold.  
 These spheres seem to contain a weird magnetic anomaly, very similar in its behaviour to common ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ miazmas|Vionos-Twins#miazma ]].  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster_2.png) **Enchanted Pulser ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) [[ pistol|active-items#pistols ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

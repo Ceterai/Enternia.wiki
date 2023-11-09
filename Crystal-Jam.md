@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Nice one for putting in cookies. Or pies. Love the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png) [[ crunchy pies|Crunchy-Pie ]] some altas can cook up.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) **Crystalline Jam** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

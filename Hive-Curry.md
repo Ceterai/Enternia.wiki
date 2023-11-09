@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I think these cryobugs are called izolings? Might be wrong, but the are the things that compile those huge scary caves in undergrounds.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) **Spice-Hive Curry** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

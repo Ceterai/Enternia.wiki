@@ -432,6 +432,15 @@ WIKI_LINKS = {
     'costume': ('Costume Treasure', 'https://starbounder.org/Treasure#Costume', 'https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png', 16, 16),
     'tool': ('Instrument Treasure', 'https://starbounder.org/Tool_(treasure)', 'https://starbounder.org/mediawiki/images/6/67/Platinum_Drill.png', 24, 11.25),
 
+    # Grass
+    'grass-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower2-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower3-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower4-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower5-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower6-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+    'testflower7-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
 }
 
 WIKI_ICONS = {

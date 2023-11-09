@@ -65,7 +65,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
                 wp.body = wp.body + get_expand(body, 'Full list of possible loot:', 0, 0)
             if full := get_loot_sources(loot_sources, loot_sources_objects, lib, [], []):
                 wp.body = wp.body + get_expand(''.join(full), 'Can be found as loot in:', len(full))
-    if found := get_biomes(wp.uid, lib.obj):
+    if found := get_biomes(wp.uid if wp.ext not in ('bush', 'grass') else wp.wid, lib.obj):
         wp.body = wp.body + '\n### Found In Biomes\n\n- ' + '\n- '.join(found) + '\n'
     # Other
     wp.body = wp.body + f'\n### Technical Information\n\n'
@@ -172,7 +172,7 @@ def get_placeable_desc(items: dict, lib: rs.Library, body=''):
     return body
 
 def get_placeable_item(objs: list[str], lib: rs.Library):
-    return ', '.join([md.replace(obj, lib.uids, True) for obj in sorted(set(objs))])
+    return ', '.join(rs.unique([md.replace(obj, {**lib.wids, **lib.uids}, True) for obj in sorted(set(objs))]))
 
 def get_biomes(uid: str, obj_lib: list[wiki.Page]):
     biome_objs = rs.sort(tuple(obj for obj in obj_lib if uid in (obj.surface.get('all', []) + obj.caves.get('all', []))))

@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Nice saturation, almost as if you're drinking some sort of hot yaara juice.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Ceternia Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

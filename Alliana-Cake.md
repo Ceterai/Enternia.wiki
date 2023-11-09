@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A deliciousness you would by for something like a love party!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_trans_cake.png) **Orchid Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This goes well with heavier meals, like pies or pizza, or even sweet desserts like cakes, or the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_tonna_split.png) [[ tonna split|Tonna-Split ]].
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ct_vmax.png) **V-Max Plus** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

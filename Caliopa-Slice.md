@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Very interesting turn on a pizza. Really depends on what you want in the moment with stuff like this, I don't think that I would go for it if I just wanted plain pizza.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) **Caliopa Stuffed Crust Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

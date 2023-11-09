@@ -6,7 +6,7 @@ A live poisonous ivy that can be rarely found in ![ ](https://raw.githubusercont
 
 **Poisonous Ivy**: Charges poisonous Vine Strains at an enemy.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma_2.png) **Estralis Vyurm ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ unique weapon|active-items#unique-weapons ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

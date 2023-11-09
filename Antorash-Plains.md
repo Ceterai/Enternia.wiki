@@ -13,7 +13,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ Alterash Garden Bush|Alterash-Garden-Bush ]]
-- **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
+- **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]
 
@@ -24,7 +24,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ Alterash Garden Bush|Alterash-Garden-Bush ]]
-- **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
+- **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]
 

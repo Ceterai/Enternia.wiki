@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Motsus in general are a good meal to start your day off, but this one feels like you would get it any time of day.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) **Perfect Rimar Motsu** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

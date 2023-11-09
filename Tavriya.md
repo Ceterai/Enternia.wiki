@@ -23,7 +23,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], `icechest`, `icespherechest`  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: `algae`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]]
+- **[[ Bushes|Plants#bushes ]]**: `algae-bush`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]]
 - **[[ Foliage|Plants#foliages ]]**: `geometricfoliage`, `icespherefoliage`, `purewhitey`, `snowblank`
 - **[[ Stems|Plants#stems ]]**: `geometricstem`, `icespherestem`, `purewhite`, `snowslimey`, `snowspikey`, `snowtwisted`
 
@@ -33,7 +33,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], `icechest`, `icespherechest`  
 **Plants**:
 
-- **[[ Grasses|Plants#grasses ]]**: `ceilingice`, `ceilingiceballs`, `ceilingsnow`, `ceilingthinice`
+- **[[ Grasses|Plants#grasses ]]**: `ceilingice-grass`, `ceilingiceballs-grass`, `ceilingsnow-grass`, `ceilingthinice-grass`
 
 ### Technical Information
 
@@ -53,7 +53,7 @@ File path (GitHub link): [/biomes/alterash_prime/surface/ct_tavriya.biome](https
 #### [[ Weapons ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]]
-  - [[ Sona Rifle SG5X ^#8020f0;★^reset;|Sona-Rifle-SG5X-^#8020f0;★^reset; ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png) [[ Sona Rifle SG5X ★|Sona-Rifle-SG5 ]]
 
 #### [[ Clothing ]]
 

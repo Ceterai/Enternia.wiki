@@ -9,7 +9,7 @@ Race descriptions:
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]]  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png) **Alta Lab Guard Pads** is a rare lvl.5 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

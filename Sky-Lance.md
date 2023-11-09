@@ -13,7 +13,7 @@ Firemodes: single, semiauto.
 Press - change attachments: none, laser, stabilizer (x1.25 dmg);
 Hold - launch an Icy Cloud Nade.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance_2.png) **Eva Linn ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) [[ sniper rifle|active-items#sniper-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

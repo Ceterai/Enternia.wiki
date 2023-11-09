@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Ai-ai, cookies with jam!! My favourite!!! I've heard that if you eat one whole without biting, it could change its flavor right in your mouth!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Candy Cookies ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *310* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

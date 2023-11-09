@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Wouldn't call it better than an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ aya essence|Aya-Fresh ]] or a proper ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ aya punch|Aya-Punch ]], but it's definitely up there.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) **Ayoda Zero Sugar** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

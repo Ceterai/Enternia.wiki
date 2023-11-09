@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: You can eat this with your hands! At least that's how I do it. Maybe through a napkin, if I want to keep my hands clean.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) **Aya Mash** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

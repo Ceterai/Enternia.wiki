@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Wow, a plain, non-polarized nia cocktail? This is pretty rare.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_ceternia_cocktail.png) **Ceternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Something you would see in a fancy restaurant. Or prepared by your friend for a party, really goes both ways here.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png) **Fival'do Banquet** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *770* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

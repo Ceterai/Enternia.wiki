@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A sweet party drink with an interesting recipe!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Glowarp ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

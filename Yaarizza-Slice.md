@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Just because something was made out of yaara, doesn't mean that it's alive.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) **Yaarizza Extra Toppings Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

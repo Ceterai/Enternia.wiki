@@ -10,8 +10,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
-- **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_warped/5.png) [[ Warped Plant|Warped-Plant ]]
+- **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_warped/5.png) [[ Warped Growth|Warped-Growth ]]
 
 ### Underground
 
@@ -19,8 +19,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
-- **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
+- **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_warped/5.png) [[ Warped Plant|Warped-Plant ]]
+- **[[ Grasses|Plants#grasses ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/grass/ceiling/ct_warped/5.png) [[ Warped Growth|Warped-Growth ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_warped/mid4.png) [[ Warped Vines|Warped-Vines ]]
 
 ### Technical Information

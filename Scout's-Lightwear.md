@@ -9,7 +9,7 @@ Race descriptions:
 
 Status effects: <img src="https://starbounder.org/mediawiki/images/b/b6/Status_Swim_Boost.png" width="16" height="16"/> [[ Swim Boosters|Swim-Boosters ]]  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) **Protea's Jacket ★** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *1190* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Slimey, but so sweet and nice, and overall pretty chill.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Cryo Jam** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

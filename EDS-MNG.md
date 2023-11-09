@@ -6,7 +6,7 @@ An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/uns
 
 **Hyperblaster**: Compact phosicore of this weapon is able to rapidly generate small accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]].  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng_2.png) **Double Point MNG ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ machine pistol|active-items#machine-pistols ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

@@ -19,7 +19,7 @@ Shield parameters:
 **Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
 Activate block fast enough (parry time) to perform a perfect block.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystal Heart ★** is a legendary lvl.6 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

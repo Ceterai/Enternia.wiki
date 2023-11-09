@@ -18,7 +18,7 @@ The crystallic mix used as rim cover is harder then a lot of crystals. The only 
 **Spearing**: Hold to perform a rocket spear ability.  
 This technology is part of the design, however not without flaws. It requires an energy source to function, but has poor compatability with usual alta tech.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear_2.png) **Razhus Az'Ar ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

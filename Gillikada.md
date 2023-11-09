@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: If I stare at it long enough, it'll cool down, so probably shouldn't do that.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada Split** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *152* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

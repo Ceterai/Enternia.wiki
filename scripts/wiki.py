@@ -15,6 +15,7 @@ class Page:
 
         self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
         self.cat = self.wiki.get('category') or get_cat(self.ext, self.obj.get('category'), self.obj)
+        self.wid = self.uid if '-' in self.uid else (f'{self.uid}-{self.cat}')
         self.rarity = get_attr(self.objs, ('rarity',))
         self.level = get_attr(self.objs, ('level',))
         self.price = get_price(self.objs, self.level or 1)
@@ -154,10 +155,10 @@ def get_placeables(obj: dict, lib_cl: load.ChestLib):
                     objects.append(obj[1])
         if 'bushes' in item:
             for bush in item['bushes']:
-                if bush: bushes.append(bush.get('name'))
+                if bush: bushes.append(bush.get('name') + '-bush')
         if 'grasses' in item:
             for grass in item['grasses']:
-                if grass: grasses.append(grass)
+                if grass: grasses.append(grass + '-grass')
         if 'treeFoliageList' in item:
             for grass in item['treeFoliageList']:
                 if grass: treetops.append(grass)

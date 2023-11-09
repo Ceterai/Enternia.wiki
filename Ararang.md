@@ -6,7 +6,7 @@ Made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/a
 
 **Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 1-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|active-items#boomerangs ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

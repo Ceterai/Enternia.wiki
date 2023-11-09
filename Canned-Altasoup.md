@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Obviously I prefer it kitchen-made, but this is perfect for long space travels and any other adventures.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) **Canned Altasoup Extra Size** is an uncommon lvl.4 [[ food item|consumable-items#food-items ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

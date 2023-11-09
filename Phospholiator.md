@@ -14,7 +14,7 @@ Hold - burst with Phosic Blasts.
 Press - launch a Sticky Firenade;
 Hold - burst with Fire Mines.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator_2.png) **Phosic Cannon ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ grenade launcher|active-items#grenade-launchers ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

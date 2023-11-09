@@ -12,7 +12,7 @@ This cannon is overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 Press - launch an Acid Nade;
 Hold - launch a Poison Cloud Nade.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun_2.png) **Biowarper ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ shotgun|active-items#shotguns ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

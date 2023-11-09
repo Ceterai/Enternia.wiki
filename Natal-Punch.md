@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Very nice and, most importantly, healthy too! I've heard they boil it with herbs after the whole sugaring process.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) **Natal Punch Deluxe** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

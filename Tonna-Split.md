@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A fun sizeable dessert with interesting presentation.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_tonna_split_extra.png) **Tonna Split Extra** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

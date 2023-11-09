@@ -20,7 +20,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) [[ Valley Bush|Valley-Bush ]]
-- **[[ Grasses|Plants#grasses ]]**: `grass`, `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
+- **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Short Ayaka Stem|Short-Ayaka-Stem ]]
 
@@ -31,7 +31,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_crystal/3.png) [[ Stray Crystal|Stray-Crystal ]]
-- **[[ Grasses|Plants#grasses ]]**: `testflower`, `testflower2`, `testflower3`, `testflower4`, `testflower5`, `testflower6`, `testflower7`
+- **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
 
 ### Technical Information

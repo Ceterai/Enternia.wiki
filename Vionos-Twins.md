@@ -21,7 +21,7 @@ The special resonation creates slight energy vibrations between the twins, provi
 **Resonation**: Raises an ice pillar in front of you.  
 The impact from this special attack quickly dissipates, as not all viona combinations are able to exist for extended periods of time.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins_2.png) **Bi-Blade ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

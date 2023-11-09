@@ -10,7 +10,7 @@ A multishot crystal blaster filled with poisonous shards.
 
 **Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png) **Bishyn Cannon ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ shotgun|active-items#shotguns ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

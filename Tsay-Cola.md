@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I really like the bluemix ones, although they're not as easy to find in [[ alta cities|alta-cities ]]. If this is really how lemons can taste like, then I guess they're pretty neat.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) **Tsay-Pop** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

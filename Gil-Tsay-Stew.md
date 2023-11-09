@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Home meal to comfort yourself during bad weather outside.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctgiltsaystew.png) **Gharus Stew** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

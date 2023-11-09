@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: One of the exotic or multifruit punches, of which there are quite a lot. Although I do quite like them, they are a bit more interesting since they don't just taste like single fruit, like with aya punch.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png) **Extra Heecho Punch** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

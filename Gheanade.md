@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Nice and refreshing. Although I wouldn't drink it from a can. Seems a little impractical.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ct_gheanade.png) **Gheanade Max** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

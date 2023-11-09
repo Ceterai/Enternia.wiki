@@ -12,7 +12,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]], <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" width="12" height="9.75"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)  
 **Plants**:
 
-- **[[ Grasses|Plants#grasses ]]**: `corals`, `pebbles`, `seaweed`, `strange`, `waterplant2`, `waterplant3`
+- **[[ Grasses|Plants#grasses ]]**: `corals-grass`, `pebbles-grass`, `seaweed-grass`, `strange-grass`, `waterplant2-grass`, `waterplant3-grass`
 - **[[ Foliage|Plants#foliages ]]**: `flowy`, `kelpy`, `leafy`, `wavy`
 - **[[ Stems|Plants#stems ]]**: `kelp`, `seaweed`
 

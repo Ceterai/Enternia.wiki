@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Ayas are pretty sweet as it is, so having a less-sweet drink with a similar taste is pretty neat.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) **Bluesweet Punch** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

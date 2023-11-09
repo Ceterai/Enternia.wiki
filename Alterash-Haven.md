@@ -11,7 +11,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
-- **[[ Grasses|Plants#grasses ]]**: `colourfulflower`, `grass`, `lillies`, `pods`, `r`, `sflower`, `spikes`, `spin`, `springy`, `sticky`, `thickpetals`, `viney`
+- **[[ Grasses|Plants#grasses ]]**: `colourfulflower-grass`, <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass), `lillies-grass`, `pods-grass`, `r-grass`, `sflower-grass`, `spikes-grass`, `spin-grass`, `springy-grass`, `sticky-grass`, `thickpetals-grass`, `viney-grass`
 - **[[ Foliage|Plants#foliages ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka Stem|Garden-Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 
@@ -22,7 +22,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/d/d2
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_haven/1.png) [[ Haven Flowery|Haven-Flowery ]]
-- **[[ Grasses|Plants#grasses ]]**: `colourfulflower`, `grass`, `lillies`, `pods`, `r`, `sflower`, `spikes`, `spin`, `springy`, `sticky`, `thickpetals`, `viney`
+- **[[ Grasses|Plants#grasses ]]**: `colourfulflower-grass`, <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass), `lillies-grass`, `pods-grass`, `r-grass`, `sflower-grass`, `spikes-grass`, `spin-grass`, `springy-grass`, `sticky-grass`, `thickpetals-grass`, `viney-grass`
 - **[[ Stems|Plants#stems ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_haven/floweryvinemid1.png) [[ Haven Vines|Haven-Vines ]]
 
 ### Technical Information

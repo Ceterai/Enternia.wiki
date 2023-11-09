@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Nice and self-contained. I can hold it with my bare hands, which is very convenient.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada Split** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *152* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

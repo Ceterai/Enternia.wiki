@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Tzheshe awe wevy gweaf! ...Whaf?
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayacandy.png) **Aya Pop ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *180* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

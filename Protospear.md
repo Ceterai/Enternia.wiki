@@ -17,7 +17,7 @@ This set of strikes was taught to most altas by Protea herself. It combines spee
 **Energy Seeker**: Rotates the spear rapidly and launches it forward on release.  
 Unlike most special abilities, this technique doesn't just simply consume energy - it transforms it into the very charges used to launch it forward.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear_2.png) **Protea's Spear ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

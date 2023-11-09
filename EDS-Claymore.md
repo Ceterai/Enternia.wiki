@@ -13,7 +13,7 @@ This bastion of EDS defence is a basic combat tool usually carried by EDS mechs 
 
 **Elerune CDR Blast**: Launches stabilizing Ion Rockets that deal electric damage.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore_2.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A very refreshing drink with a pretty simple recipe. I heard it was on of Orchid's favorites!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_mohitava_cocktail.png) **Mohitava Deluxe ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

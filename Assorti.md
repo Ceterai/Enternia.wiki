@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I won't get tired of the same taste thanks to spice, but I would recomment switching the bite from one to another for maximum enjoyment.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Aya-Tsay Salad ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *290* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

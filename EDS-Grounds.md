@@ -14,7 +14,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]  
 **Plants**:
 
-- **[[ Grasses|Plants#grasses ]]**: `ceilingice`, `ceilingiceballs`, `ceilingsnow`, `ceilingthinice`
+- **[[ Grasses|Plants#grasses ]]**: `ceilingice-grass`, `ceilingiceballs-grass`, `ceilingsnow-grass`, `ceilingthinice-grass`
 
 ### Technical Information
 

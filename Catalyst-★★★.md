@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: An incredibly powerful enhancer called situria, or "the catalyst". It can completely wipe through your body, as if resetting it to factory settings. I've heard others say you feel almost completely numb for a couple of seconds after taking it... Sounds scary.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) **Repelling Stim Pack ★** is a rare lvl.5 [[ medicine item|consumable-items#medicine-items ]].  
 Can be sold for *105* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

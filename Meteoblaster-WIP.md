@@ -10,7 +10,7 @@ Its core was constructed from enternia-enhanced moonrock meteorites of ![ ](http
 
 This ability has no description.  
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster_2.png) **Starblaster ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ grenade launcher|active-items#grenade-launchers ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

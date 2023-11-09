@@ -78,8 +78,8 @@ Since altas are a very research-centered species, you will find many scientific 
   
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]  
-- [[ Tserera|Alta#tserera ]]  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]  
+- [[ Tserera|Alta#tserera ]]  
 - [[ Neiteru-1|Neiteru-1 ]]  
 - [[ Yava Gyera Ordis|Yava-Gyera-Ordis ]]  
 - [[ Project C.T.|Project-C.T. ]]  

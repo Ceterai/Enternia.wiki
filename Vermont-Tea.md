@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Frrr, yeah, that's a kick and a half! You need to be prepared for this. So tasty too!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Exotic Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

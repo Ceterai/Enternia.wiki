@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Appreciate a good herb mix with a roast dish, or just as it is. After properly drying and adding boiling water, even haven flowers can become a nice safe to drink tea.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Riverside Surprise ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

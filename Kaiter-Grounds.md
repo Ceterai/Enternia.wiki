@@ -9,7 +9,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]  
 **Plants**:
 
-- **[[ Bushes|Plants#bushes ]]**: `algae`, `alien`, `bioroots`, `cone`, `coral`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]], `oshroom`, `swampplant`, `toxiccone`, `toxiccoral`, `toxicoshroom`
+- **[[ Bushes|Plants#bushes ]]**: `algae-bush`, `alien-bush`, `bioroots-bush`, `cone-bush`, `coral-bush`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]], `oshroom-bush`, `swampplant-bush`, `toxiccone-bush`, `toxiccoral-bush`, `toxicoshroom-bush`
 - **[[ Foliage|Plants#foliages ]]**: `geometricfoliage`, `icespherefoliage`, `purewhitey`, `snowblank`
 - **[[ Stems|Plants#stems ]]**: `geometricstem`, `icespherestem`, `purewhite`, `snowslimey`, `snowspikey`, `snowtwisted`
 
@@ -18,7 +18,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 **Objects**: <img src="https://starbounder.org/mediawiki/images/8/83/Large_Capsule.png" width="10" height="16"/> [Large Capsule](https://starbounder.org/Large_Capsule), <img src="https://starbounder.org/mediawiki/images/e/e0/Medium_Capsule.png" width="10" height="12"/> [Medium Capsule](https://starbounder.org/Medium_Capsule), <img src="https://starbounder.org/mediawiki/images/b/b9/Small_Capsule.png" width="10" height="10"/> [Small Capsule](https://starbounder.org/Small_Capsule), `icestalactite1`, `icestalactite2`, `icestalactite3`, `icestalactite4`, `icestalagmite1`, `icestalagmite2`, `icestalagmite3`, `icestalagmite4`, <img src="https://starbounder.org/mediawiki/images/d/de/Status_Pod.gif" width="8" height="16"/> [Status Pod](https://starbounder.org/Status_Pod)  
 **Plants**:
 
-- **[[ Grasses|Plants#grasses ]]**: `ceilingice`, `ceilingiceballs`, `ceilingsnow`, `ceilingthinice`
+- **[[ Grasses|Plants#grasses ]]**: `ceilingice-grass`, `ceilingiceballs-grass`, `ceilingsnow-grass`, `ceilingthinice-grass`
 
 ### Technical Information
 

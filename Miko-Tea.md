@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: If you're too afraid to hug someone, or maybe they're just not in the mood, this is a great alternative to that!
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) **Yae Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

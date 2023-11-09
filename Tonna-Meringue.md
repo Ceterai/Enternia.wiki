@@ -7,7 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A very sweet dessert that's presented to look like a slice of pie. Presumably because that's part of how these are made.
 
-### Item Upgrades
+### Item Variants
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) **Tonnakada Meringue** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  

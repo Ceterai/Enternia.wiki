@@ -171,15 +171,18 @@ class Library:
         self.names = {}
         self.uids = {}
         self.tags = {}
+        self.wids = {}
         for obj in obj_lib:
             self.names.update(obj.aliases)
             self.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
+            self.wids.update({obj.wid: (obj.name_wiki, obj.icon, obj.name)})
             for tag in obj.tags:
                 self.tags[tag] = self.tags[tag] + 1 if self.tags.get(tag) else 1
         self.names.update(names)
         self.tags = dict(sorted(self.tags.items()))
         self.names = dict(sorted(self.names.items()))
         self.uids = dict(sorted(self.uids.items()))
+        self.wids = dict(sorted(self.wids.items()))
         self.full = {**self.names, **self.uids}
         self.obj = obj_lib.copy()
         self.obj.reverse()
@@ -202,7 +205,9 @@ def find_obj(uid, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=Fals
     return objs[0] if objs else None
 
 def unique(objs: list[wiki.Page]):
-    return list(set(objs))
+    seen = set()
+    seen_add = seen.add
+    return [x for x in objs if not (x in seen or seen_add(x))]
 
 def sort(objs: list[wiki.Page]):
     return sorted(objs, key=lambda x: x.name_wiki)
