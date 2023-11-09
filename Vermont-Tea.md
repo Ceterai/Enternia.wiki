@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Vermont Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A spicy tea mixture with sweetness of ayas. A good choice if you caught a cold or just feeling spicy.  
+A spicy tea mixture with sweetness of ayas. A good choice if you caught a cold or just feeling spicy.  
+This hot brew stands out due to its strong kick, compared to most alta tea, and is an often find in a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldier|Sona-Soldier-Helmet ]]'s backpack.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Frrr, yeah, that's a kick and a half! You need to be prepared for this. So tasty too!
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Exotic Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
-Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This definitely tastes weird. Good weird, I think you're onto something.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) **Exotic Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
+Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This definitely tastes weird. Good weird, I think you're onto something.  
+The original vermont tea mix with significant modifications. It's secret lies in switching up spices with aya powder, and using less soury ingredients.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's really hard to describe the flavor other than a sweet and milky vermont tea. I feel like I've unlocked a new color palette.
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `runeva_cuisine` `tea` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_vermont_tea`  

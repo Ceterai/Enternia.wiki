@@ -1,7 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Aya Pile** is a common [[ breakable|Breakables ]].  
 A pile of blue ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] fruits. Probably not in the best condition.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Freshly fallen ripe ayas from nearby ayakas. Even a smashed aya is a nice source of aya powder.
 - [Apex](https://starbounder.org/Apex): A small mound of fruits. How am I meant to store this?
@@ -12,14 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A pile of fallen fruit. I could take some.
 - [Novakid](https://starbounder.org/Novakid): I reckon this'll come in handy for something.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) Aya Pile x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*3*
 
 ### Loot
 

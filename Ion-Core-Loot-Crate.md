@@ -7,14 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: One of the few places where you can find an actual ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]] in good state. Rarity!
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) Ion Core Loot Crate x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian) x*16*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
-
 ### Loot
 
 <details>

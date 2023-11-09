@@ -2,7 +2,15 @@
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This energy legwear refills your energy when you loose your health.  
 
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_longfall.png) [[ 1 by 4 Falldamage|1-by-4-Falldamage ]]  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_longfall.png) [[ 1 by 4 Falldamage|1-by-4-Falldamage ]], 
+
+- Stat: `fallDamageMultiplier`  
+- Effective multiplier: 0.85  
+, 
+
+- Stat: `knockbackThreshold`  
+- Amount: 3.0  
+  
 
 ### Crafting
 
@@ -21,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `dreamer` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_dreamer_legwear`  

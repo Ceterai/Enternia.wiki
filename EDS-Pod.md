@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored pod with red markings all over it. Can be used as a storage unit. Belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This pod is covered in EDS markings. Perhaps there is some EDS tech inside.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pod chest is always a welcome sight.
 - [Hylotl](https://starbounder.org/Hylotl): Presents are most exciting when they're still wrapped.
 - [Novakid](https://starbounder.org/Novakid): A pod chest. Wonder what's inside...
+
+</details>
 
 Slot count: 24  
 
@@ -75,7 +78,7 @@ Contains following `ct_faradea_pod` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.0395)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.0005)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]] x*3* (weight: 0.04)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]] x*1* (weight: 0.06)
+    - `cttsaycooked` x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) [[ Brawl Of Legends Poster|Brawl-Of-Legends-Poster ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]] x*1* (weight: 0.02)
 

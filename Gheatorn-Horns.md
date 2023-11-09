@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Found in esetera on some alterash prime planets, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystals are growing inside rocks. [[ Alta|Alta ]]-scan for more.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This rock can be destroyed to extract some gheatsyn, though the preferable way is to slowly catch the drops.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
@@ -13,16 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A glowing, sound-emitting stone.
 - [Novakid](https://starbounder.org/Novakid): Big ol' green rock that rings like a church bell. It's a head scratcher alright.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 12  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_horns/icon.png) Gheatorn Horns x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*4*
 
 ### Loot
 

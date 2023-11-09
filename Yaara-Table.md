@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vine table with some glowing stuff inside. Unexpectedly smooth at the top.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A table from yaara vines and some calin crystals. Probably made by Yaara Keepers.
 - [Apex](https://starbounder.org/Apex): Something shines inside of those vines. Be careful.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): We, humans, call these tables 'kotatsu'. Usually they have some heat source inside of them.
 - [Hylotl](https://starbounder.org/Hylotl): I wouldn't want to place anything onto this table. Those vines look freaky.
 - [Novakid](https://starbounder.org/Novakid): Some plants almost completely absorbed this table. This is lookin' strange and somehow scary.
+
+</details>
 
 ### Crafting
 

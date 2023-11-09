@@ -31,7 +31,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `eds` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_android_back`  

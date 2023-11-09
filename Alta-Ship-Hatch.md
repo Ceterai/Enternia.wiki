@@ -2,7 +2,8 @@
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hatch suitable for a spaceship.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A reinforced ship airtight gateway. Very sturdy.
 - [Apex](https://starbounder.org/Apex): Hatch designs like this are common on ships.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A spaceship hatch.
 - [Hylotl](https://starbounder.org/Hylotl): A basic ship hatch.
 - [Novakid](https://starbounder.org/Novakid): A hatch, the type you'd find on a ship.
+
+</details>
 
 Health: 4.0  
 

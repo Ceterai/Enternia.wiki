@@ -21,7 +21,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `dreamer` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_dreamer_chest`  

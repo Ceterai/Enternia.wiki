@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) **Crystal Ice Cream** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. Crystal plants are ideal for dusting them down and making an icecream!  
+Crystal plants are ideal for dusting them down and making an icecream!  
+Just like with most alta ice creams, isoslime plays a big role as a coolant, and koywa dough or aya dough is often used for the waffle casing.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You can feel the carel taste with each lick, especially when you get halfway through.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) **Iced Crystal Desert** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *384* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. It's like a pile of magical sparkles that melt in your mouth!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) **Iced Crystal Dessert ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+It's like a pile of magical sparkles that melt in your mouth!  
+A dessert by nature, an ice cream in presentation, this dish can really impress and surpise with its contents.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This iced dessert has incredible presentation to it, you can really how much effort went into small details inside and outside.
 
 ### Crafting
 
@@ -23,7 +33,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `calin_cuisine` `dessert` `ice` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_crystal_icecream`  

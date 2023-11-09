@@ -2,7 +2,8 @@
 Can be sold for *595* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A personal ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] teleporter, connects to bookmarked locations. This doesn't seem to be [[ alta|Alta ]] technology.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A piece of acquired tech with EDS markings on it. Lets you beam in and out pretty quickly.
 - [Apex](https://starbounder.org/Apex): A personal teleporter. A functional but fun piece of equipment.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A personal teleporter! Now this is travelling in style.
 - [Hylotl](https://starbounder.org/Hylotl): A personal teleporter, it sports a custom design.
 - [Novakid](https://starbounder.org/Novakid): As teleporters go, this sure is fancy lookin'!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

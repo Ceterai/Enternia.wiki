@@ -2,7 +2,8 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A natural source of salt, wow.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Gil is great for salty meals! Wouldn't mind having one right now.
 - [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
@@ -13,12 +14,12 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
 - [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
 
+</details>
+
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) Gil Seeds x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]] x*4*
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) Gil Seeds x*1*):
   - `ctgilseed` x*1*
 

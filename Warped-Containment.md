@@ -3,6 +3,10 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains information and instructions on how to (somewhat) contain or limit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] growth. Judging by the look of the datamass, doesn't seem like it worked really well.  
 The datamass is partially covered in warped growth. This indicates that it was left out near such for a bit too long. Thankfully, the data inside seems to be intact.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: The spread of warped growth is a prominent topic, especially since it tends to contaminate yaara groves and many underground facilities.
+
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] growth is an uncontrollable, constantly mutating and slowly expanding plant matter.  
@@ -44,3 +48,13 @@ Tags: `alta` `data_source` `datamass` `uncommon` `warped`
 Level: 4  
 In-game ID: `ct_warped-codex`  
 File path (GitHub link): [/codex/alta/ct_warped.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_warped.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]

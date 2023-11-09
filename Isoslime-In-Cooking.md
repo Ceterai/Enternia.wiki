@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) **Isoslime In Cooking** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ebook that explains proper ways of izopoi preparation and even provides some cooking recipes (and more).  
-It includes simple recipes some of which require hard-to-find ingredients.  
+It includes a set of simple recipes, some of which require hard-to-find ingredients.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Love poi-based desserts, and also icy stuff like ice creams and iced desserts. Though disturbing actual live poi for this is a bad idea, so I'm glad there are other ways to do this instead.
 
 Contains following information:
 

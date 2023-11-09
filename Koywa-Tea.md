@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Koywa Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A tea brewed from various koywa herbs. Very healthy.  
+A tea brewed from various koywa herbs. Very healthy.  
+Its recipe includes petals and spices from different koywa flowers, as well as giana leaves, dryed up and mixed together. One of a few recipes to use giana leaves as an ingredient.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Appreciate a good herb mix with a roast dish, or just as it is. After properly drying and adding boiling water, even haven flowers can become a nice safe to drink tea.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Riverside Surprise** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
-Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A regular herb tea with a special touch. You feel recognizably better after drinking it.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) **Riverside Surprise ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
+Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A regular herb tea with a special touch. You feel recognizably better after drinking it.  
+Aside from additional ingredients, the secret of the recipe tends to include a bit of fresh-boiled koywa grass in small amounts, which adds a slight touch of sweet bitterness to the drink.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This one is more interesting to drink than anything. You wouldn't exactly call this comfort food, but would still make some on occasion.
 
 ### Crafting
 
@@ -29,7 +39,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `koywa` `tea` `uncommon` `yava_cuisine`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_koywa_tea`  

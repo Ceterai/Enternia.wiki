@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic table made out of titanium.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A simple, yet sturdy table with minimal details. It's easy to clean and will last for a very long time.
 - [Apex](https://starbounder.org/Apex): A decent table.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A table.
 - [Hylotl](https://starbounder.org/Hylotl): An unattractive table.
 - [Novakid](https://starbounder.org/Novakid): Just a table.
+
+</details>
 
 ### Crafting
 

@@ -2,7 +2,8 @@
 Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simplistic titanium shelf with small crystal markings.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular shelf you would often see in alta interiors.
 - [Apex](https://starbounder.org/Apex): It's a wall shelf.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A blue wall shelf.
 - [Hylotl](https://starbounder.org/Hylotl): I need to arrange my goods.
 - [Novakid](https://starbounder.org/Novakid): An attractive shelf.
+
+</details>
 
 ### Crafting
 

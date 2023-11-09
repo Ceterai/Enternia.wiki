@@ -2,7 +2,8 @@
 Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An emergency aid station that dispences various madicine. Needs time to recharge.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A first aid stand! I can get some medicine here, if it's recharged.
 - [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A salty tomato!
 - [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
 - [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

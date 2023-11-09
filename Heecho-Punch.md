@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png) **Heecho Punch** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. A mixture of only the sweetest of sweet fruit.  
+A mixture of only the sweetest of sweet fruit.  
+The origins of the recipe are pretty obvious - this is a classic multifruit drink discovered by mixing different fruits together and seeing what happens, and the name of the drink reflects exactly that.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: One of the exotic or multifruit punches, of which there are quite a lot. Although I do quite like them, they are a bit more interesting since they don't just taste like single fruit, like with aya punch.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png) **Extra Heecho Punch** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. A mistery mixture that takes a fresh turn on the heecho punch.  
+A mistery mixture that takes a fresh turn on the heecho punch.  
+An exciting twist that makes a punch enjoyable with changing it too much. This one is also a shorter blend and has a slightly thicker texture compared to the original.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This is what happens when a friend making this decides to experiment with it a bit, and it's pretty delicious.
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `alta_cuisine` `fruit` `punch` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_heecho_punch`  

@@ -35,15 +35,6 @@ With enhanced capabilities, the tool is able to concentrate enough energy to pro
 **Stardust Seeker**: Rotates the spear rapidly and launches it forward on release. Now 30% faster charge and flying speed.  
 This is due to the enhancement allowing more stardust to go through and fill up with energy much quicker, but it also means higher energy costs in return for speed and power.  
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) Protospear x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*8*
-  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
-
 ### Loot
 
 Can be found as loot in:

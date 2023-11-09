@@ -7,14 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I heard these are packed by [[ arknights|arknights ]] as safety measures for [[ astera scouts|Astera's-Tear ]]. Both [[ eva|eva ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ astera|Astera ]] are filled with stardust, so I can only imagine what treasure lies inside...
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) Astera Loot Crate x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*16*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
-
 ### Loot
 
 <details>

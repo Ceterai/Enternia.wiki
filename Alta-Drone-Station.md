@@ -2,7 +2,8 @@
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This strange device contains ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drones|Scout-Drone ]]. They can be released via a node signal.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A scout drone dispenser. Harmful enough.
 - [Apex](https://starbounder.org/Apex): What's that moving inside...?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I swear I just saw something moving inside that.
 - [Hylotl](https://starbounder.org/Hylotl): This green substance smells absolutely horrendous.
 - [Novakid](https://starbounder.org/Novakid): Some sort of green gel. Ain't sure about it.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

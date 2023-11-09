@@ -2,7 +2,8 @@
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A militaristic protected terminal owned by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Seems like it'll keep working under any conditions.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A typical EDS terminal. Has a special set of encryptions.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
 - [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
 - [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+</details>
 
 Health: 2.0  
 
@@ -32,7 +35,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `eds` `rare` `wired`  
+Tags: `alta` `eds` `electronic` `holographic` `rare` `wired`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_terminal`  

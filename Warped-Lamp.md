@@ -2,7 +2,8 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some red vines with glowing bits entangled into a lamp-like form. Are they alive?  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
 - [Apex](https://starbounder.org/Apex): A plant with glowing elements.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Lets pretend that this is a Christmas tree.
 - [Hylotl](https://starbounder.org/Hylotl): A plexus of these vines creates together a fine lamp. If you can forget about that it's a living being.
 - [Novakid](https://starbounder.org/Novakid): What a handy living lamp.
+
+</details>
 
 ### Crafting
 

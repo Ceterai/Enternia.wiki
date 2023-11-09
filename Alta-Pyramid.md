@@ -2,7 +2,8 @@
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pyramid-like alterash structure.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A generator. It's usual to see these in parks, powering nearby lights and stuff.
 - [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A metal pyramid.
 - [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
 - [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
+
+</details>
 
 Health: 60  
 
@@ -33,7 +36,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `electronic` `energy_source` `rare`  
+Tags: `alta` `alta_city` `electronic` `energy_source` `massive` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pyramid`  

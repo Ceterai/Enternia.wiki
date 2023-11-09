@@ -3,6 +3,10 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains gathered metrics from monitoring an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] environment.  
 Seems like this is an [[ alta|Alta ]] report on the state of the core of one of the ionic planets.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] report on the stability of an ion core. The anomaly bit in the end makes me a little cautious.
+
 Contains following information:
 
 The core stability has regular fluctuations as usual, and the ion radiation seems to be still so far.  
@@ -18,7 +22,7 @@ Responsible team: A.R.C.O. RS-17 "Vera"
 
 Further report:  
   
-An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ arco|A.R.C.O. Research ]] scout, codename ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ "Ion Fortress"|Ion-Fortress ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
+An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] scout, codename ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ "Ion Fortress"|Ion-Fortress ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
   
 All findings went to the coordination center.  
   

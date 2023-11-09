@@ -24,15 +24,6 @@ It feels a little heavier than usual, but part of that can be attributed to a di
 **Ultimate Gheablast**: Semiauto ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) bursts on press (+1 blast per burst), or 2x [[ gheatsyn charges|gheatsyn-charges ]] on hold (40% faster charge). The hold damage increases by 0.2% for every ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn shard|Gheatsyn-Shard ]] in inventory (max 300 or 60%).  
 Now packing a special accelerator module ran on stardust, it speeds up tsyntex significantly, improving overall performace of this tool.  
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) Tsyntex x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
-
 ### Loot
 
 Can be found as loot in:

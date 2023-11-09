@@ -1,0 +1,34 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) **A Virma's Friend** is a rare lvl.3 [[ codex item|codexes#codex-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This alta ebook tells a fairytail about an alta who was living in a forest and was able to talk to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] plants.  
+Obviously, no alta is truly able to talk to plants and command them, but there are cases close to that, and special education courses are put in place for [[ alta gardeners|alta-gardeners ]] and [[ virma tamers|virma-tamers ]] that teach them proper communication with different intelligent creatures, like virmas.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Wouldn't it be cool to become a virma tamer some day? And have a tentacle monster plant to protect you from all the silly poi?
+
+Contains following information:
+
+
+
+### Crafting
+
+Can be crafted:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) A Virma's Friend x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+
+### Technical Information
+
+Tags: `alta` `ayaka` `data_source` `ebook` `rare`  
+Level: 3  
+In-game ID: `ct_virma-codex`  
+File path (GitHub link): [/codex/alta/ct_virma.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_virma.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]

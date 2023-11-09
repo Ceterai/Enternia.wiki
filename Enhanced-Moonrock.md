@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems suspicious.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A bunch of moonrock filled with enternia dream gas.
 - [Apex](https://starbounder.org/Apex): A fascinating rock formation! Seems like a great place to rest nearby...
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Something is happening. Why is this here?
 - [Novakid](https://starbounder.org/Novakid): I'm dozing off...
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 10  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) Enhanced Moonrock x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] x*2*
 
 ### Loot
 

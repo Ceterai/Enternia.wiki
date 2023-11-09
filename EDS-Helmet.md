@@ -1,8 +1,24 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) **EDS Helmet** is a rare lvl.5 [[ head armor|clothing#head-armors ]].  
 Can be sold for *600* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced headwear upgrade for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] security units.  
+This cap-like metal headwear is supplied with a standardized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS visor|EDS-Visor ]] module in place.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This helmet kinda looks like it has a cap.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) **Thermo Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
+Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A power ranger helmet often used by riverside alta scouts.  
+Similar to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ thermoscreen|Combat-MKII-Mask-★★ ]], this helmet is equipped with thermodetective technology.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You can look like a camouflaging EDS soldier with this helmet.
 
 ### Crafting
 
@@ -21,7 +37,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare` `tier5armour`  
+Tags: `alta` `eds` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_helmet`  

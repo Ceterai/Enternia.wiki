@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) **Natal Punch** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A punch high on calcium.  
+A punch high on calcium.  
+Its ingredients are mainly crystals and minty herbs, and the puch itself in general is not just refreshing, but also quite high on vitamins.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Very nice and, most importantly, healthy too! I've heard they boil it with herbs after the whole sugaring process.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_natal_punch.png) **Natal Punch Deluxe** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *644* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A punch so high on calcium it might grow bones and run away, so better drink it quickly.  
+A punch so high on calcium it might grow bones and run away, so better drink it quickly.  
+This "premium" version of the recipe contains a much higher concentration of crystals and thus might not be for everyone.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Nice touch if you have something chewy to go along with it, or something like a pizza.
 
 ### Crafting
 
@@ -25,7 +35,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `alta_cuisine` `fruit` `punch` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_natal_punch`  

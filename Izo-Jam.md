@@ -1,12 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Izo Jam** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A great way to prepare nia treats is with a good amount of cold izoslime jam.  
+Can be sold for *78* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A great way to prepare nia treats is with a good amount of cold isoslime jam. It's also really useful for making ice cream!  
+It's cooling capabilities make it a great ingredient in almost any cold dish, really.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Slimey, but so sweet and nice, and overall pretty chill.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Cryo Jam** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. This iso jam turned out colder and purer than usual. Some say it tastes much better this way.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Cryo Jam** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This izo jam turned out colder and purer than usual. Some say it tastes much better this way. Can be used as a substitute for izo jam.  
+Can also be used as a substitute for actual ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ izon|Isoslime#izon ]], you're smart enough. Or brave enough.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Better to not freeze myself by eating a cryo jam candy.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Izopoi Honey** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A surpridingly sticky isoslime ferment, often used a sweet honey mix in desserts. Can be used as a substitute for izo jam.  
+While its freezing capabilities are not as well defined as in other isoslime condiments, it definitely is easy to melt or dissolve.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Sweet and sticky, just like any honey. Right, honey?
 
 ### Crafting
 
@@ -42,7 +61,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `isoslime` `jam` `nia_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_iso_jam`  

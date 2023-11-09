@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A short, yet beautiful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_leaves/saplingicon.png) [[ yaara node|Yaara-Node ]], patched with <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) growing on top of it. Wonderful!  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A crystal-enhanced yaara node will grow from this eco chamber.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.
@@ -13,19 +14,12 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Such wondrous life, springing forth from the tiniest shoot. Sigh.
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
 
+</details>
+
 Health: 1.5  
 
 Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/saplingicon.png) [[ Yaara Node Stem|Yaara-Node-Stem ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/saplingicon.png) [[ Crystal Yaara Leaves|Crystal-Yaara-Leaves ]]  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/saplingicon.png) Crystal Yaara Node x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
 
 ### Loot
 

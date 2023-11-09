@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Assorti** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A healthy mix of ayas and tsays.  
+A healthy mix of ayas and tsays.  
+These slightly-dryed, spiced fruits are served as-is, and can be eaten with hands in no time.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I won't get tired of the same taste thanks to spice, but I would recomment switching the bite from one to another for maximum enjoyment.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Aya-Tsay Salad** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This dish went beyond a simple assorti and became a full-fledged salad with proper slicing, mixing & dressing.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) **Aya-Tsay Salad ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *290* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This dish went beyond a simple assorti and became a full-fledged salad with proper slicing, mixing & dressing.  
+With additional length of preparation this gives a much more fulfilling result, while also turning into a functional dish.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This would go perfect with a condiment, like a sweet cream or a frinsh.
 
 ### Crafting
 
@@ -29,7 +39,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `ayaka` `runeva_cuisine` `tsay` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ctassorti`  

@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) **Tonna Shake** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. Milky substance you get from baked ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnas|Tonna ]] turned into a milkshake!  
+Milky substance you get from baked ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnas|Tonna ]] turned into a milkshake!  
+A multistep process to achieve a milkshakey goodness in this case differs from a lot of classic alta shakes, as this one includes and additional step of baking the tonna to get proper milk consistency.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: If you're into nia cuisine and are at a party, this choice is definitely for you. Don't forget to cover it in some jam! Gheatsyn one will work quite well.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png) **Perfect Tonna Shake** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A tonna milkshake made with the best baked tonnas around!  
+A tonna milkshake made with the best baked tonnas around!  
+This shake has turned out really well. Experimenting does pay back pretty nicely sometimes.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's extra-good! Yum...
 
 ### Crafting
 
@@ -24,7 +34,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `nia_cuisine` `rare` `shake` `tonna`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tonna_shake`  

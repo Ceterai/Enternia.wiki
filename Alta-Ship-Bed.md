@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These cosy beds can stack on top of each other.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: I absolutely love these! You can build these with a window to see outside!
 - [Apex](https://starbounder.org/Apex): A basic bunk bed.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A bunk bed. Not terribly spacious, but surprisingly comfortable.
 - [Hylotl](https://starbounder.org/Hylotl): I have fond memories of sleeping in such a bed at the Protectorate academy.
 - [Novakid](https://starbounder.org/Novakid): A regular bunk bed.
+
+</details>
 
 Health: 2.5  
 

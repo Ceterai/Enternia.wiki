@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Pavolda Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *784* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A crystally cake with a strange name. Most [[ altas|Alta ]] love it anyway.  
+A crystally cake with a strange name. Most [[ altas|Alta ]] love it anyway.  
+While the origin of the name is related to the mix of crystals used in its recipe, referring to the name of the taste, the ingredients themself are a combination of crystal plants, aya dough and some additional sweet spices and frosting.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The frosting is my favorite part! Also the candy balls on the sides. And the cream filling. And the jam. All of it is good.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Celestia's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1064* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. The mother of stars looks at you with love through the crystal specs in this masterpiece of a cake.  
+The mother of stars looks at you with love through the crystal specs in this masterpiece of a cake.  
+The recipe itself makes the cakes crunchier than the original recipe, with an additional shift in taste.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I feel cared for while eating this, maybe because it was actually made with love.
 
 ### Crafting
 
@@ -20,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `cake` `calin_cuisine` `dessert` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_pavolda_cake`  

@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Yaara Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. This tea is blooming with life.  
+This tea is blooming with life.  
+A mix of general ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]] with added spices and yaara petal matter. These petals and fibres, if roughly cut, result in a pretty thick tea coloring.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Nice saturation, almost as if you're drinking some sort of hot yaara juice.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Ceternia Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
-Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. Perhapts a tad too much life in this one. You can feel its stare and menacing presence.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_yaara_tea.png) **Ceternia Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
+Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Perhaps a tad too much life in this one. You can feel its stare and menacing presence.  
+Freshly made from various roots and flowers commonly found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]], like [[ ialistas|Yaara-Bush#Ialista ]], [[ bayuns|Yaara-Bush#Bayun ]] and [[ caloyas|Yaara-Bush#Caloya ]].  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A pleasant texture and a promising variety in the recipe, which sounds exciting.
 
 ### Crafting
 
@@ -24,7 +34,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `tea` `uncommon` `yaara` `yava_cuisine`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_yaara_tea`  

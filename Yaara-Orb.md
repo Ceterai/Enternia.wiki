@@ -2,7 +2,8 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing orb. It looks like there's room to store things inside.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Yaara orbs are hollow on the inside, and if found in the wild you might just find something inside.
 - [Apex](https://starbounder.org/Apex): This round plant emits a blueish glow. I think I can see something inside.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): There's room to store quite a few things inside this little orb.
 - [Hylotl](https://starbounder.org/Hylotl): The light this orb casts is hauntingly beautiful.
 - [Novakid](https://starbounder.org/Novakid): It don't look like much, but you never know what's hidin' inside.
+
+</details>
 
 Slot count: 16  
 

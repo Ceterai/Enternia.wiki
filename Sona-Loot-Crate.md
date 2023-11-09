@@ -7,14 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: These pads preserve heat and contain warm clothes inside. I think they're usually used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldiers|Sona-Soldier-Helmet ]] in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) Sona Loot Crate x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*16*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
-
 ### Loot
 
 <details>

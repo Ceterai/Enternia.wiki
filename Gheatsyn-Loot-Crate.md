@@ -7,14 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A small pad packed with useful technology and some small pleasant bonuses. Maybe there's some shiny gheacal in there as well.
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) Gheatsyn Loot Crate x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatsyn_crystal/icon.png) [[ Gheatsyn Crystal|Gheatsyn-Crystal ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
-
 ### Loot
 
 <details>

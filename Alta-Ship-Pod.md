@@ -2,7 +2,8 @@
 Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced advanced pod with isolated airtight space that can be used for storage.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A high-tech containment pod with isolated environment. Used in alta ships for extra-special equipment.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pod chest is always a welcome sight.
 - [Hylotl](https://starbounder.org/Hylotl): Presents are most exciting when they're still wrapped.
 - [Novakid](https://starbounder.org/Novakid): A pod chest. Wonder what's inside...
+
+</details>
 
 Slot count: 24  
 

@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheatsyn Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A good balance of sour and bitter with a hint of sweetness, no need to add sugar or lemon!  
+A good balance of sour and bitter with a hint of sweetness, no need to add sugar or lemon!  
+This tea is also the main ingredient in multiple popular alta cocktails, sodas and lemonades due to its disctint taste and ease of preparation.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This is very nice to mix with a couple of spices and enjoy with some freshly baked cookies.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheamont** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
-Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. Some gheatsyn vermont tea. You can feel the spice just enough to get the resemblance.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) **Gheamont ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
+Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Some gheatsyn vermont tea. You can feel the spice just enough to get the resemblance.  
+The mix is much more complicated than with a regular gheatsyn tea, and requires a set of roasted spices to prepare.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Perfect. Now to get myself some cookies, a cozy blanket and some ionic rain outside.
 
 ### Crafting
 
@@ -29,7 +39,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `calin_cuisine` `gheatsyn` `tea` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_tea`  

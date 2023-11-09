@@ -7,15 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I'm going on a true merc adventure with this! Anywhere, anytime! "To Our Own Path"!
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) Faradea Loot Crate x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*16*
-
 ### Loot
 
 <details>
@@ -37,7 +28,7 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.0395)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]] x*1* (weight: 0.0005)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]] x*3* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]] x*1* (weight: 0.06)
+- `cttsaycooked` x*1* (weight: 0.06)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) [[ Brawl Of Legends Poster|Brawl-Of-Legends-Poster ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]] x*1* (weight: 0.02)
 

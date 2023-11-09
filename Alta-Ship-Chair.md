@@ -2,7 +2,8 @@
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A comfortable reinforced chair that stands firmly on the ground.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular ship chair.
 - [Apex](https://starbounder.org/Apex): A pretty comfortable chair. I'm happy with it.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pretty soft chair. Reminds me of being at home.
 - [Hylotl](https://starbounder.org/Hylotl): Almost the luxury Hylotl are used to. There's satisfaction to be gained here.
 - [Novakid](https://starbounder.org/Novakid): This kinda chair makes me wanna put my feet up!
+
+</details>
 
 Health: 2.5  
 

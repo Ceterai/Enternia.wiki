@@ -49,8 +49,8 @@ A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubuser
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun.png) [[ Bishyn Gun ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★|Bishyn Gun ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png) [[ Bishyn Gun ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★|Bishyn Gun ]]
 
 #### [[ Throwable Items ]]
 

@@ -6,7 +6,8 @@ Tall, blue reed flower.
 
 Veraltai is a spice extracted from the petals of this flower. It is often used in various [[ alta foods|Alta#food ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Blue 'skoywa flowers can be used as spices in some alta dishes. Nifty!
 - [Apex](https://starbounder.org/Apex): Reeds.
@@ -16,6 +17,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Reeds.
 - [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

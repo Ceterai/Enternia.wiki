@@ -80,8 +80,8 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex.png) [[ Tsyntex ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★|Tsyntex ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★|Tsyntex ]]
 
 #### Armor
 

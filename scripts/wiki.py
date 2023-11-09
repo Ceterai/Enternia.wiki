@@ -10,6 +10,7 @@ class Page:
         self.obj = obj if obj else load.get_obj(file_path)
         self.objs = ((load.get_obj(config.ROOT_SOURCE + ast) if (ast := self.obj.get('asset')) else {}), self.obj, self.obj.get('itemConfig', {}),)
         self.wiki: dict[str] = dict(get_attr(self.objs, ('wiki',), {}) or {})
+        if self.wiki.get('skip'): return None
         self.ext = file_path.split('.')[-1]
 
         self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
@@ -41,8 +42,8 @@ class Page:
         self.obj_upgrades: list[Page] = []
         if upgrade := self.obj.get('upgradeParameters'):
             self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade, lib_cp, lib_cl))
-        for variant in self.obj.get('variants', []):
-            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'variants', variant, lib_cp, lib_cl))
+        for variant in (variants := self.obj.get('presets', {})):
+            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'presets', variants[variant], lib_cp, lib_cl))
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
         self.aliases = {self.name: (self.name_wiki, self.icon), **{obj.name: (self.name_wiki, obj.icon) for obj in self.obj_upgrades}}
         if alkey := self.obj.get('alkey'): self.aliases.update({alkey: (self.name_wiki, self.icon)})
@@ -129,7 +130,7 @@ def get_icon_link(icon: str, file_path_relative: str) -> str:
 def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict, lib_cp: load.CockpitLib, lib_cl: load.ChestLib):
     new_obj = {**(obj.copy())}
     for key in child_params_obj:
-        if new_obj.get(key) and type(new_obj[key]) == dict:
+        if new_obj.get(key) and type(new_obj[key]) == dict and child_params_obj[key] != None:
             new_obj[key].update(child_params_obj[key])
         else:
             new_obj[key] = child_params_obj[key]

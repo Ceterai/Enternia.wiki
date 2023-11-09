@@ -14,7 +14,8 @@ class RecipeLib:
         for recipe in self.recipes:
             output_uid = self.get_output_uid(recipe)
             if obj_uid == output_uid:
-                result.append(recipe)
+                if self.get_crafting_tables(recipe) != ['none']:
+                    result.append(recipe)
         return result
 
     def find_recipes_that_use_obj(self, obj_uid: str):

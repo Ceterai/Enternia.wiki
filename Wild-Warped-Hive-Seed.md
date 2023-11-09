@@ -2,7 +2,8 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Warped plant with hive growing atop of it.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): Some strange insects swarm in this hive.
 - [Avian](https://starbounder.org/Avian): Fie! Something is swarming in this hive!
@@ -11,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Why is this plant looks like some kind of a tentacle monster?
 - [Hylotl](https://starbounder.org/Hylotl): These 'fruits' can be useful in fights.
 - [Novakid](https://starbounder.org/Novakid): Please tell me that this plant isn't alive!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

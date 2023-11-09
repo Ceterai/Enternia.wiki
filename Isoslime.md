@@ -22,10 +22,6 @@ The cooking capabilities are described in ![ ](https://raw.githubusercontent.com
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) Isoslime x*4*):
-  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) Isoslime x*1*):
   - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob) x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*4*
@@ -60,7 +56,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `common` `isoslime` `izopoi` `nature` `reagent` `slime`  
+Tags: `common` `isoslime` `izopoi` `nature` `slime`  
 In-game ID: `ct_isoslime_ball`  
 File path (GitHub link): [/items/throwables/ct_isoslime_ball.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_isoslime_ball.thrownitem)  
 

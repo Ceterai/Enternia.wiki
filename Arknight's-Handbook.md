@@ -3,6 +3,10 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An ebook containing brief notes about duty and responsibilities.  
 This was written by a beginner arknight alta as part of her learning experience.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: If I were to learn from this, could I possibly become an arknight myself one day?
+
 Contains following information:
 
 According to the [[ Arknight Protocol|Arknight-Protocol ]], my duties include patroling, general help and coordination, as well as emergencies and missions.  
@@ -40,3 +44,11 @@ Tags: `alta` `arknight` `data_source` `ebook` `rare`
 Level: 5  
 In-game ID: `ct_arknight-codex`  
 File path (GitHub link): [/codex/alta/ct_arknight.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_arknight.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/stardust.png) [[ Eva Nature|Eva-Nature ]]

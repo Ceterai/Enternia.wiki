@@ -2,7 +2,8 @@
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A shipping container. Probably doesn't contain a ship.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A shipping cargo container. Highly reinforced to withstand the harshest environments.
 - [Apex](https://starbounder.org/Apex): A large container.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A shipping container.
 - [Hylotl](https://starbounder.org/Hylotl): A container for shipping all manner of items.
 - [Novakid](https://starbounder.org/Novakid): I could ship all kindsa cargo in this.
+
+</details>
 
 Slot count: 64  
 
@@ -29,7 +32,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_ship` `rare` `storage`  
+Tags: `alta` `alta_ship` `cargo` `massive` `rare` `storage`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_container_large`  

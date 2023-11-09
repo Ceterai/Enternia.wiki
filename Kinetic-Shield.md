@@ -9,7 +9,7 @@ Race descriptions:
 
 Shield parameters:
 
-- health: 24
+- health: 28
 - min time: 0.2
 - cooldown: 0.45
 - knockback: 64
@@ -39,14 +39,47 @@ Activate block fast enough (parry time) to perform a perfect block.
 
 **Kinetic Force**: This shield knocks enemies back with great power.  
 
-### Crafting
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) **Red Kinetic Shield** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
+Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This directional energy shield multiplies the impact and returns it to your enemies, launching them into the air.  
+It's powered by and projected from a special tiny wrist device that connects to your armor.  
 
-Can be crafted:
+#### Upgraded Primary Ability
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) Kinetic Shield x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*2*
-  - <img src="https://starbounder.org/mediawiki/images/5/51/Phase_Matter.png" width="13" height="13"/> [Phase Matter](https://starbounder.org/Phase_Matter) x*4*
+**Whipshock**: Hold to perform an Ionic Whip Hit.
+Activate block fast enough (parry time) to perform a perfect block.  
+
+#### Upgraded Passive Ability
+
+**Kinetic Force**: This shield knocks enemies back with great power.  
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) **Orange Kinetic Shield** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
+Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This directional energy shield multiplies the impact and returns it to your enemies, launching them into the air.  
+It's powered by and projected from a special tiny wrist device that connects to your armor.  
+
+#### Upgraded Primary Ability
+
+**Whipshock**: Hold to perform an Ionic Whip Hit.
+Activate block fast enough (parry time) to perform a perfect block.  
+
+#### Upgraded Passive Ability
+
+**Kinetic Force**: This shield knocks enemies back with great power.  
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) **Strong Kinetic Shield ★** is a rare lvl.5 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
+Can be sold for *312* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This directional energy shield multiplies the impact and returns it to your enemies, launching them into the air.  
+It's powered by and projected from a special tiny wrist device that connects to your armor.  
+
+#### Upgraded Primary Ability
+
+**Whipshock**: Hold to perform an Ionic Whip Hit.
+Activate block fast enough (parry time) to perform a perfect block.  
+
+#### Upgraded Passive Ability
+
+**Kinetic Force**: This shield knocks enemies back with great power.  
 
 ### Loot
 

@@ -2,7 +2,8 @@
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A complex device on a small stand. What is it for?  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These amplifiers are often parts of huge constructions, like esetera labs, mothership, or even terraformers...
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Can I take it? For educational purposes only. I won't sell it. Absolutely.
 - [Hylotl](https://starbounder.org/Hylotl): An interesting sample that, seemingly, can power its stand by itself.
 - [Novakid](https://starbounder.org/Novakid): Two-in-one, a fine exhibit and a mirror.
+
+</details>
 
 Health: 2.0  
 
@@ -27,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `light` `rare`  
+Tags: `alta` `alta_lab` `ceterai` `electronic` `light` `rare` `science`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_amplifier`  

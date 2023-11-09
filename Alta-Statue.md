@@ -2,7 +2,8 @@
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A statue on a titanium platform. The label says the statue was build in the name of all [[ altas|Alta ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Looking at the monument to all of us and the progress we've made fills me with determination.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Seems like its broken.
 - [Hylotl](https://starbounder.org/Hylotl): You can't see anything here. This monitor needs to be configured first.
 - [Novakid](https://starbounder.org/Novakid): I can't make out anythin' on it. Is it broken?
+
+</details>
 
 ### Crafting
 
@@ -25,7 +28,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `pretty` `rare`  
+Tags: `alta` `alta_city` `massive` `patriotic` `pretty` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_statue`  

@@ -2,7 +2,8 @@
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The Captain sits here to fly the ship.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This chair has ship navigation interface integrated. I can control the ship from here.
 - [Apex](https://starbounder.org/Apex): Ahh... Sweet freedom. I can use the ship's navigator from this chair.
@@ -13,16 +14,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Sitting on the Captain's chair allows me to fly this ship.
 - [Novakid](https://starbounder.org/Novakid): The Captain's chair. The guy who sits here decides where the ship goes! That's me!
 
+</details>
+
 Health: 2.5  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) Alta Ship Captain's Chair x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*2*
 
 ### Technical Information
 

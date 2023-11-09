@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glob of dripping sap that got stuck in the ceiling.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A blob of ionic sap. I could gather it for cooking, or even crafting.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
@@ -13,14 +14,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A blob of purple resin.
 - [Novakid](https://starbounder.org/Novakid): Oozing resin.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling2/icon.png) Dripping Ayaka Sap Blob x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*2*
 
 ### Loot
 

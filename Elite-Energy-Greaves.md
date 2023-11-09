@@ -1,8 +1,32 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) **Elite Energy Greaves** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ceternia-enhanced legwear reduses any falldamage by 75%.  
+Made with defence in mind, these greaves are designed to do everything possible to protect the wearer's legs and ensure their survival.  
 
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_longfall.png) [[ 1 by 4 Falldamage|1-by-4-Falldamage ]]  
+Race descriptions:
+
+- [[ Alta|Alta ]]: Wearing these feels like you're operating a mini-mech of sorts.
+
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_velocity_jump/ct_longfall.png) [[ 1 by 4 Falldamage|1-by-4-Falldamage ]], 
+
+- Stat: `fallDamageMultiplier`  
+- Effective multiplier: 0.85  
+, 
+
+- Stat: `knockbackThreshold`  
+- Amount: 3.0  
+  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) **Imperial Greaves** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
+Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Worn by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]] protecting different [[ alta capitals|alta-capitals ]] around Io.  
+While similar in characteristics to the original model, this one has alternative markings to signify its belonging.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Full protection to every alta. I hope someday we're able to give this equipment to evry varda out there.
 
 ### Crafting
 
@@ -21,7 +45,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `elite` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_legwear`  

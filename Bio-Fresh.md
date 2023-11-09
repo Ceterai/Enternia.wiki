@@ -1,12 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Bio Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A healthy fresh made out of pure biosamples rich on vitamins.  
+Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A healthy fresh made out of pure <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [biosamples](https://starbounder.org/Bio_Sample) rich on vitamins. Tastes a bit like medicine.  
+The taste however is not far off when it comes to the qualities of the drink. Though there' poison in every medicine, as they say.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A little strainght-forward with the taste, but the texture is amazing! Especially if you carbonate it...
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Bio Essence** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
-Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. This vitamin-full juice, made from finest prime biosamples, is both very healthy and exceptionally refreshing.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Bio Essence** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
+Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This vitamin-full juice, made from finest prime <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [biosamples](https://starbounder.org/Bio_Sample), is both very healthy and exceptionally refreshing.  
+Biosample primification involves exposing it to environments of differing toxicity levels, and seeing which one will "click".  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This looks like it was synthesysed in a lab, even if it was made on accident.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Miko Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A direct extract from [[ miko koywa|miko-koywa ]] petals. Active components in its fibres tend to positively impact inner workings of different organisms.  
+Aspiring [[ alta artists|alta-artists ]] often drink these in search of muse and inspiration, as miko flower dishes tend to have culturally positive connotations to them.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Aww, this is so sweet and inspiring! Kinda like [[ miko honey|miko-honey ]].
 
 ### Crafting
 
@@ -36,7 +55,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `extract` `fresh` `yava_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bio_fresh`  

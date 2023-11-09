@@ -2,7 +2,8 @@
 Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored automated security turret. Seems like anyone could become its target. Mark on the back says '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]'.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An EDS turret. Has some blind spots, but pretty effective in general.
 - [Apex](https://starbounder.org/Apex): Always ready to fire.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An automated security gun. Nasty piece of work.
 - [Hylotl](https://starbounder.org/Hylotl): A reminder of the extreme lengths the some will go to.
 - [Novakid](https://starbounder.org/Novakid): An automated gun has no soul to keep in it check.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

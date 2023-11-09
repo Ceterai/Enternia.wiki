@@ -1,41 +1,31 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) **Boiled Ayas** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) **Boiled Ayas** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A bowl of boiled grinded ayas. Less sweet, but very nourishing.  
+A bowl of boiled grinded ayas. Less sweet, but very warm and nourishing. Extra-big portion to compensate for an extra-bad day.  
+Caretakers often make these for sick and unwell altas, while also adding small slices of other fruits or baking it into a pie for a group of petients.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Turn your mind off and enjoy this goodness. No chewing needed, just a spoon and some good-girl behaviour to make your caretaker happy.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) **Blue Boil** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A bowl of thick dense boiled ayas. Often prepared this way in [[ alta|Alta ]] hospitals for patients. Very yummy!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) **Blue Boil** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A bowl of thick dense boiled ayas. Often prepared this way in [[ alta|Alta ]] hospitals for patients. Very yummy!  
+The denseness of the fruits in this dish is also good for making a boiled fruit salad afterwards, if anything is left.  
 
-### Crafting
+Race descriptions:
 
-Can be crafted:
-
-- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) Boiled Ayas x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*3*
-
-Can be used to craft:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctpie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayajam.png) [[ Aya Jam|Aya-Jam ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) [[ Special Mimosa|Special-Mimosa ]]
+- [[ Alta|Alta ]]: For when you feel like having more fruit than boil. I should add something to it to make it even better!
 
 Unlocks following blueprints/recipes on pickup:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayajam.png) [[ Aya Jam|Aya-Jam ]]
-
-### Loot
-
-Can be found as loot in:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+- `ctayajam`
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `ayaka` `common` `runeva_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
-In-game ID: `ctayaboiled`  
-File path (GitHub link): [/items/generic/food/tier1/ctayaboiled.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier1/ctayaboiled.consumable)  
+In-game ID: `ct_aya_boiled`  
+File path (GitHub link): [/items/generic/food/tier1/ct_aya_boiled.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier1/ct_aya_boiled.consumable)  

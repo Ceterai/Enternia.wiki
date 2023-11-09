@@ -1,8 +1,9 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon lvl.4 [[ decorative object|Decorative-objects ]].  
-Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It looks like a server. I wonder what kind of games could be hosted on that.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
 - [Apex](https://starbounder.org/Apex): A secure server. Inaccessible.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It looks like a data server. No way we're getting anything from this.
 - [Hylotl](https://starbounder.org/Hylotl): This server would contain enough data to fill a thousand Hylotl libraries.
 - [Novakid](https://starbounder.org/Novakid): This piece of technology stores information.
+
+</details>
 
 Health: 2.0  
 

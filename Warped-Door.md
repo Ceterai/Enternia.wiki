@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vine door that slightly glows in the dark. The bulb in the middle seems to be its own plant.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A warped door with a small gloworb. All those tiny little blue dots are settled warped flies.
 - [Apex](https://starbounder.org/Apex): A dreadful living door.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a pity that this bulb wasn't made from gold.
 - [Hylotl](https://starbounder.org/Hylotl): What a horrific door.
 - [Novakid](https://starbounder.org/Novakid): Poor door. Each time when it's closing it tries to hand over this egg to its another part but no way.
+
+</details>
 
 ### Crafting
 

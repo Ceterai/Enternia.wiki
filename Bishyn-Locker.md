@@ -2,7 +2,8 @@
 Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker with crystal sliding doors.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Since the bishyn decor is popular among some alta factions, they often use the style for secure storage spaces.
 - [Apex](https://starbounder.org/Apex): A metal locker with crystal doors.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Is this thing gonna eat me?
 - [Hylotl](https://starbounder.org/Hylotl): Some space to store up my goods.
 - [Novakid](https://starbounder.org/Novakid): Wow, that ol' fella has a really scary sharp mouth, dontcha think?
+
+</details>
 
 Slot count: 48  
 

@@ -7,16 +7,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can only imagine how slimey and gooey it is on the inside... Amazing! Wait, no.
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) Isoslime Loot Crate x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*2*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*4*
-
 ### Loot
 
 <details>

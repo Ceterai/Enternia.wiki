@@ -2,7 +2,8 @@
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This mechanism made out of weird plants sucks in liquids around it. Looks like a hungry plant monster.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This warped drainer utilizes some plants' sensory abilities and predatory nature to absorb certain liquids.
 - [Apex](https://starbounder.org/Apex): An unpleasant sight.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An odd living creature.
 - [Hylotl](https://starbounder.org/Hylotl): Seems like this creature sucks liquids around it for some reason.
 - [Novakid](https://starbounder.org/Novakid): This thing is lookin' really bizarre.
+
+</details>
 
 ### Crafting
 

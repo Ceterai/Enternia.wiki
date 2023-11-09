@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] terminal.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular terminal in bishyn style. Anything is better then a console.
 - [Apex](https://starbounder.org/Apex): An easy-to-use control panel.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A remote handy terminal.
 - [Hylotl](https://starbounder.org/Hylotl): This control panel has some charm in it.
 - [Novakid](https://starbounder.org/Novakid): This little buddy is really helpful!
+
+</details>
 
 ### Crafting
 
@@ -29,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bishyn` `crystal` `uncommon` `wired`  
+Tags: `alta` `bishyn` `crystal` `electronic` `holographic` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_terminal`  

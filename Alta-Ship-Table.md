@@ -2,7 +2,8 @@
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced table with a heavy stand and safety handles on all sides. Airtight compartments included.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These tables are made to stick in place in case of emergencies, with safety handles and airtight compartments aswell.
 - [Apex](https://starbounder.org/Apex): This executive table is exceptionally sleek.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A cool executive table.
 - [Hylotl](https://starbounder.org/Hylotl): A table that outdoes even Hylotl craftsmanship.
 - [Novakid](https://starbounder.org/Novakid): I could throw some mighty fancy parties with a table like this.
+
+</details>
 
 Health: 2.5  
 

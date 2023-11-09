@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A door made from interlocking vines.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These doors are somehow made by Yaara Keepers, not entirely sure how they work.
 - [Apex](https://starbounder.org/Apex): I suppose that was made by some Floran.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Ha-ha, is it really a door? It's just a bunch of tangled vines.
 - [Hylotl](https://starbounder.org/Hylotl): Florans can do really amazing stuff, I would say!
 - [Novakid](https://starbounder.org/Novakid): So, how am I supposed to open it?
+
+</details>
 
 ### Crafting
 

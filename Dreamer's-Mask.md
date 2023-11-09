@@ -1,12 +1,28 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/helmet/icon.png) **Dreamer's Mask** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Mask worn by the one who's able to withstand the consuming power of enternia. Has built-in breath protection.  
+Mask worn by the one who's able to withstand the consuming power of enternia. Has built-in [[ breath protection|breath-protection ]].  
+While it covers the head only partially, there are aerodynamic flexible membranes prtecting the rest of it and providing extra mobility.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It looks so beautiful, yet I know what consequences lie behind wearing it.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]], 
 
 - Stat: `breathProtection`  
 - Amount: 1.0  
   
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/helmet/icon.png) **Sunset Heart** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
+Can be sold for *500* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Some fashionable altas like to wear this stylish safety helmet when riding scouting and traveling hoverbikes, and so can you!  
+Designed by... Wait, what? This helment wasn't designed by Perizhad. Wow. Well, thanks to "Viona's Surprize Shop" for such a find!  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Smells like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ blossoming ayaka leaves|Blossoming-Ayaka-Leaves ]]. Very romantic.
 
 ### Crafting
 
@@ -25,7 +41,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `dreamer` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_dreamer_helmet`  

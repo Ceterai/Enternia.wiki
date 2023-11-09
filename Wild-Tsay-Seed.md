@@ -2,7 +2,8 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Grows bitter-sour tsay fruits that when cooked properly can taste like meat.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: I wonder if wild tsays taste differently from farmed ones. Welp, perhaps it's time to find out!
 - [Apex](https://starbounder.org/Apex): If I cook this fruit, it'll taste like chicken.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Is this a lemon?
 - [Hylotl](https://starbounder.org/Hylotl): Tsays can be sweet, but mostly they just taste bitter and sour. Great spice for a meal.
 - [Novakid](https://starbounder.org/Novakid): Heard this one's a doozy!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

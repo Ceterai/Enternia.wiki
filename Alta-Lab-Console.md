@@ -2,7 +2,8 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A control console.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Although considered an outdated tech by altas, these consoles can still be found in some labs.
 - [Apex](https://starbounder.org/Apex): A control console for some unknown thing.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A console. I can turn it on and off again.
 - [Hylotl](https://starbounder.org/Hylotl): A console for something unknown.
 - [Novakid](https://starbounder.org/Novakid): If I press enough buttons it might do somethin'.
+
+</details>
 
 Health: 2.0  
 

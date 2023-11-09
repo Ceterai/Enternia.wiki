@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A table made from a giant flower. Or probably a giant flower that looks like a table.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An almost natural-looking table, with the stand made from nivera vines, and the top from purple vein matter.
 - [Apex](https://starbounder.org/Apex): A large flower in form of a table. Or a table made of some living flower.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Is it a table, or is it a flower?
 - [Hylotl](https://starbounder.org/Hylotl): I don't think we can use this 'table' for purposes of the table.
 - [Novakid](https://starbounder.org/Novakid): This table isn't going to attack me, is it?
+
+</details>
 
 ### Crafting
 

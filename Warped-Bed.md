@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bed with tentacle-like vines and different colorful glowing bulbs of random sizes.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A bed made from warped growth. Such growth is hard to manage and contain, which is why it looks so chaotic.
 - [Apex](https://starbounder.org/Apex): This bed looks disgustingly.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I-I-I t-think I prefer to stay awake tonight.
 - [Hylotl](https://starbounder.org/Hylotl): A horrifying living bed. You can sleep here if you want to see a nightmare.
 - [Novakid](https://starbounder.org/Novakid): This bed won't look that scary if we bring some music with us.
+
+</details>
 
 ### Crafting
 

@@ -24,7 +24,7 @@ Race descriptions:
 </details>
 
 <details>
-<summary>Can be used to craft: (Expand 131 items)</summary>
+<summary>Can be used to craft: (Expand 132 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]]
@@ -85,8 +85,8 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Alta Protector|Elite-Alta-Protector ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) [[ Elite Ceter-Helm|Elite-Ceter-Helm ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) [[ Elite Energy Greaves|Elite-Energy-Greaves ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Generator ★|Elite-Generator-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Imperial Generator ★|Elite-Imperial-Generator-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ Elite Set|Elite-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]]
@@ -157,6 +157,7 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]]
+- `ct_alta_active_mimic`
 
 </details>
 

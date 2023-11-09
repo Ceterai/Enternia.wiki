@@ -2,7 +2,8 @@
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored status pod with red paint and markings that read '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]'. Certainly not a usual status pod.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An EDS status pod. I'll take my chances.
 - [Apex](https://starbounder.org/Apex): A status pod. Will I be lucky?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a status pod! Should I tempt fate by triggering it?
 - [Hylotl](https://starbounder.org/Hylotl): I bet something bad happens.
 - [Novakid](https://starbounder.org/Novakid): A status pod! I sure hope today's my lucky day!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

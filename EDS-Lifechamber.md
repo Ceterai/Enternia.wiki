@@ -2,7 +2,8 @@
 Can be sold for *154* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] healing station. Provides healing and protective effects.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An EDS version of Tserera healing stations, the ones used mainly in labs. This one's a real deal.
 - [Apex](https://starbounder.org/Apex): Devices like these look out of place in the middle of nowhere.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Is it dangerous to go in? Well, only one way to find out!
 - [Hylotl](https://starbounder.org/Hylotl): An inclosed tall capsule with semi-transparent glass. Fancy.
 - [Novakid](https://starbounder.org/Novakid): Ain't afraid of no booth I tell ya. Let's try it!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

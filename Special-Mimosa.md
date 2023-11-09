@@ -1,26 +1,36 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) **Special Mimosa** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A special version of mimosa salad made of the finest [[ alta|Alta ]] fruits and spices.  
+A special version of mimosa salad made of the finest [[ alta|Alta ]] fruits and spices.  
+The recipe follows an original concept of a layered sauce-like salad.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This will brobably more then enough for a whole party.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) **Lenn's Mimosa ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A very special mimosa that tastes exactly like that one time! That one time...  
+A very special mimosa that tastes exactly like that one time! That one time...  
+This very special recipe variation was created for a very special person.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: As far as I know, dishes like mohitavas and mimosas were brought to us by time drifters. I guess that's why it's named like that...
 
 ### Crafting
 
 Can be crafted:
 
 - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) Special Mimosa x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Boiled Ayas|Boiled-Ayas ]] x*1*
+  - `ctayabaked` x*1*
+  - `cttsaycooked` x*1*
+  - `ctayaboiled` x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]] x*2*
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `legendary` `runeva_cuisine` `salad`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_special_mimosa`  

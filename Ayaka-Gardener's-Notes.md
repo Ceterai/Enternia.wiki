@@ -32,7 +32,7 @@ It's mostly used as a building material for light objects, decorations and as ca
   
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] is often used as printing material or a cooking ingredient, and as plasma accelerator.  
   
-Common cooking recipes from ayaka biproducts include: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ Aya Fresh|Aya-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ Bluesweet Punch|Aya-Punch ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Aya Mash|Baked-Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayaboiled.png) [[ Blue Boil|Boiled-Ayas ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayajam.png) [[ Runeva Jam|Aya-Jam ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Fresh|Ionic-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ Aya Essence|Aya-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Essence|Ionic-Fresh ]], etc.
+Common cooking recipes from ayaka biproducts include: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Aya Fresh|Aya-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ Bluesweet Punch|Aya-Punch ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ Aya Mash|Baked-Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) [[ Blue Boil|Boiled-Ayas ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_jam.png) [[ Runeva Jam|Aya-Jam ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ Baked Aya|Baked-Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Fresh|Ionic-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Aya Essence|Aya-Fresh ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Essence|Ionic-Fresh ]], etc.
 
 ### Crafting
 
@@ -53,3 +53,11 @@ Tags: `alta` `ayaka` `data_source` `ebook` `rare`
 Level: 3  
 In-game ID: `ct_ayaka-codex`  
 File path (GitHub link): [/codex/alta/ct_ayaka.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ayaka.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) [[ A Virma's Friend|A-Virma's-Friend ]]

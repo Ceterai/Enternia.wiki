@@ -1,4 +1,4 @@
-The mod adds a total of 453 items.
+The mod adds a total of 465 items.
 
 ## Navigation
 
@@ -11,8 +11,8 @@ The mod adds a total of 453 items.
 - [[ Consumable Items|consumable-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Food Items|consumable-items#food-items ]] (5 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Medicine Items|consumable-items#medicine-items ]] (7 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Prepared Food Items|consumable-items#prepared-food-items ]] (44 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ Drinks|consumable-items#drinks ]] (22 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Prepared Food Items|consumable-items#prepared-food-items ]] (43 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Drinks|consumable-items#drinks ]] (22 items)
 - [[ Throwable Items|throwable-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Throwable Items|throwable-items#throwable-items ]] (26 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Monster Spawners|throwable-items#monster-spawners ]] (25 items)
@@ -47,4 +47,4 @@ The mod adds a total of 453 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Backwears|clothing#backwears ]] (8 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Epps|clothing#EPPs ]] (9 items)
 - [[ Codexes|codexes ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Codex Items|codexes#codex-items ]] (63 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Codex Items|codexes#codex-items ]] (76 items)

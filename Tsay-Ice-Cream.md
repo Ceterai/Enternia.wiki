@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) **Tsay Ice Cream** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A sour icecream, how?  
+A sour icecream, how?  
+The answer is simple lots of powdered tsays and ionice. Rare alta powder balls act as rare sweeteners, almost like raisins in a piece of bread.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I like to single out the aya bits and see how much I can eat without them!
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) **Iced Tsay Desert** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *384* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This icy creamy desert is sparkling with sourness! Can you lick it without flinching?  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) **Iced Tsay Dessert ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This icy creamy dessert is sparkling with sourness! Can you lick it without flinching?  
+Almost like a lemon ice cream, this dessert can be decieving in its presentation.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Very much worth it, especially if you can ask for a sweeter option. Or if you want to make a funny face.
 
 ### Crafting
 
@@ -19,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `dessert` `ice` `runeva_cuisine` `tsay` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `cttsayicecream`  

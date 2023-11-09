@@ -2,7 +2,8 @@
 Can be sold for *80* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A one-way titanium teleporter. Oddly enough, this doesn't feel like [[ alta|Alta ]] technology.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A city teleporter, this one is not alta tech, so I'm not sure of how it works.
 - [Apex](https://starbounder.org/Apex): This ancient teleporter no longer appears to function.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This teleporter would take me to unknown lands, if it worked.
 - [Hylotl](https://starbounder.org/Hylotl): This teleporter appears to have been broken for some time.
 - [Novakid](https://starbounder.org/Novakid): This ol' teleporter doesn't seem to be workin'.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

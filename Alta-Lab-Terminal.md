@@ -2,7 +2,8 @@
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic terminal on a metal stand.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A lab terminal on a slim bion stand. I can use this to control something.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
 - [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
 - [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+</details>
 
 Health: 2.0  
 
@@ -27,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `electronic` `rare` `wired`  
+Tags: `alta` `alta_lab` `electronic` `holographic` `rare` `wired`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_terminal`  

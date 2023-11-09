@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic console-like device on a sturdy titanium base. Can be used to operate nearby security measures.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A protected interface that most likely controls some nearby security devices.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A control console, it's just gotta be played with.
 - [Hylotl](https://starbounder.org/Hylotl): This control console has a sleek and stylish design.
 - [Novakid](https://starbounder.org/Novakid): This console sure is somethin', I just wanna use it.
+
+</details>
 
 Health: 1.5  
 
@@ -27,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_city` `alta_security` `electronic` `uncommon` `wired`  
+Tags: `alta` `alta_city` `alta_security` `electronic` `holographic` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_terminal`  

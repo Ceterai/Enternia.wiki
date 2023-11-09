@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) **Yaarizza Slice** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. Yaara roots make this pizza satisfyingly crunchy.  
+Yaara roots make this pizza satisfyingly crunchy.  
+The overall recipe follows classic alta pizza preparation, including runeva cheese and some herbs and spices.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Just because something was made out of yaara, doesn't mean that it's alive.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_yaarizza.png) **Yaarizza Extra Toppings Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. This yaarizza ended up with extra toppings. More deliciousness for you I guess!  
+This yaarizza ended up with extra toppings. More deliciousness for you I guess!  
+The recipe itself is not much different from the original, with the only signeficant change being extra generosity.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The flavor and texture are oozing from the sides! Be careful not to get it on your clothes!
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `pizza` `rare` `yaara` `yava_cuisine`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_yaarizza`  

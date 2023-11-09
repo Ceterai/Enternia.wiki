@@ -14,18 +14,18 @@ Race descriptions:
 <summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctassorti.png) [[ Assorti|Assorti ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
+- `cttsaycooked`
 - <img src="https://starbounder.org/mediawiki/images/b/be/Green_Dye.png" width="8" height="12"/> [Green Dye](https://starbounder.org/Green_Dye)
 
 </details>
 
 Unlocks following blueprints/recipes on pickup:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/cttsaycooked.png) [[ Cooked Tsay|Cooked-Tsay ]]
+- `cttsaycooked`
 
 ### Loot
 

@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium light fixture on simplistic holders. Has crystals instead of lightbulbs.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A basic ceiling light, you can find these in most alta buildings.
 - [Apex](https://starbounder.org/Apex): A light fixture made from metal.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): These lights are great, until they start flickering.
 - [Hylotl](https://starbounder.org/Hylotl): This light is harsh and unforgiving.
 - [Novakid](https://starbounder.org/Novakid): A light that works, what more could you want?
+
+</details>
 
 ### Crafting
 

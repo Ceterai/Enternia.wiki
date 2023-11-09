@@ -49,8 +49,8 @@ Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dr
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_cannon/ct_ion_reaper.png) [[ Ion Reaper ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6 ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_ion_reaper.png) [[ Ion Reaper ★ ]]
 
 #### Consumable
 

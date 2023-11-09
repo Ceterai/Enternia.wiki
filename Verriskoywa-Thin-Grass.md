@@ -2,7 +2,8 @@
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A patch of tall grass. Be sure to check for critters!  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): Tall grass. It rustles gently in the breeze.
 - [Avian](https://starbounder.org/Avian): Tall, feathery grass.
@@ -12,14 +13,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Grass swaying in the wind, is there anything more peaceful?
 - [Novakid](https://starbounder.org/Novakid): This grass is awful tall, no time for gardenin'.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 ### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/thin/icon.png) Verriskoywa Thin Grass x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] x*1*
 
 Can be used to craft:
 

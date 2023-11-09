@@ -2,7 +2,8 @@
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This prism is packed with uncrystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be destroyed to extract it.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: That large prism in the middle contains pure stardust. I can just break it to get it.
 - [Apex](https://starbounder.org/Apex): Light is refracted as it passes through this prism.
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Prisms are a true wonder of the natural world.
 - [Novakid](https://starbounder.org/Novakid): I enjoy a good light show!
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 20  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) Stardust Prism x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*8*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*8*
 
 ### Loot
 

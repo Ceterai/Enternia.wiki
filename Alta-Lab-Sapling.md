@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tree sapling. Securely contained within a monitored environment.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A lab eco chamber for growing giant non-plants like aric shrooms and tonnovas.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This sapling will grow into a tree.
 - [Hylotl](https://starbounder.org/Hylotl): Such wondrous life, springing forth from the tiniest shoot. Sigh.
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
+
+</details>
 
 ### Crafting
 
@@ -52,7 +55,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_garden` `alta_lab` `rare`  
+Tags: `alta` `alta_garden` `alta_lab` `rare` `science`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_sapling`  

@@ -2,7 +2,8 @@
 Can be sold for *30* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bench found in [[ alta|Alta ]] cities, parks and labs.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: I love these benches. They're always so clean and comfortable! And convenient, too.
 - [Apex](https://starbounder.org/Apex): A nice, practical bench.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a bench that fits several people. At least three!
 - [Hylotl](https://starbounder.org/Hylotl): A wide bench.
 - [Novakid](https://starbounder.org/Novakid): If I had time to rest my legs, I would do it on this here bench. But I don't.
+
+</details>
 
 Health: 1.5  
 

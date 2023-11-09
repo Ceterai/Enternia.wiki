@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A smashable ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal. Can be used for cooking, crafting furniture and useful items. [[ Alta|Alta ]]-scan for more.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A refined gheatsyn crystal. They can be used in a variety of fields, from cooking to crafting, popular for its unique specs.
 - [Apex](https://starbounder.org/Apex): I must smash this crystal!
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Time to make some crystal mess.
 - [Hylotl](https://starbounder.org/Hylotl): Green crystals. Pretty. I hope I don't smash them!
 - [Novakid](https://starbounder.org/Novakid): I just got the strongest urge to smash this 'ere crystal.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

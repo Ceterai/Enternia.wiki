@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly upside-down container powered by the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]] attached to it.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A reverse-pod powered by alternia crystals. Useful for loading hazardous objects.
 - [Apex](https://starbounder.org/Apex): They really made a mistake when constructed this chest upside down...
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This chest is staring at me! I swear I saw it's moved those eyes!
 - [Hylotl](https://starbounder.org/Hylotl): This chest resembles a robotic head and looks creepy in some way. Like it can eat you at any minute or something like that.
 - [Novakid](https://starbounder.org/Novakid): Ain't you gonna eat me, pal?
+
+</details>
 
 Slot count: 24  
 
@@ -73,7 +76,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `hevika` `storage` `uncommon`  
+Tags: `alta` `crystal` `hevika` `mechanical` `storage` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_chest`  

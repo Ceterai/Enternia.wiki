@@ -1,12 +1,15 @@
 > Main page: [[ Items|items ]]
 
-The mod adds a total of 63 codexes.
+The mod adds a total of 76 codexes.
 
 ## Codex Items
 
-The mod adds a total of 63 codex items:
+The mod adds a total of 76 codex items:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ A Secret Note|A-Secret-Note ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/astera.png) [[ A Spacedrifter's Adventure|A-Spacedrifter's-Adventure ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) [[ A Virma's Friend|A-Virma's-Friend ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ About Yaara Keepers|About-Yaara-Keepers ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Alta's Recommendation Letter|Alta's-Recommendation-Letter ]]
@@ -24,12 +27,15 @@ The mod adds a total of 63 codex items:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) [[ Bionid Extraction Note|Bionid-Extraction-Note ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) [[ Brawl Of Legends Poster|Brawl-Of-Legends-Poster ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ CEN-7 Reapplication Request|CEN-7-Reapplication-Request ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) [[ Colorful Poster|Colorful-Poster ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) [[ Crystalline Primification|Crystalline-Primification ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]]
@@ -39,8 +45,10 @@ The mod adds a total of 63 codex items:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Enchanted Datamass|Enchanted-Datamass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Energy Mines|Energy-Mines ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/stardust.png) [[ Eva Nature|Eva-Nature ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Evacuation Notes|Evacuation-Notes ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gyera Park Guide|Gyera-Park-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Haven Toxins|Haven-Toxins ]]
@@ -48,6 +56,8 @@ The mod adds a total of 63 codex items:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ion Core Monitoring|Ion-Core-Monitoring ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) [[ Isoslime In Cooking|Isoslime-In-Cooking ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) [[ River Camping Brochure|River-Camping-Brochure ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]]
@@ -64,7 +74,10 @@ The mod adds a total of 63 codex items:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Enviro Set|Tech-Docs-Enviro-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative|Unika-Offices-Initiative ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ What Is Esetera|What-Is-Esetera ]]

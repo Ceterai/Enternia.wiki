@@ -31,10 +31,11 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1*
 
 <details>
-<summary>Can be used to craft: (Expand 9 items)</summary>
+<summary>Can be used to craft: (Expand 10 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ Aric Sporelings|Aric-Sporelings ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) [[ Bionid Extraction Note|Bionid-Extraction-Note ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Energy Mines|Energy-Mines ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]]

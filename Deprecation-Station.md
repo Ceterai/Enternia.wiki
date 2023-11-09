@@ -2,7 +2,8 @@
 Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Get rewards for deprecated or lost items from Enternia mod.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): I can create equipment to use for wiring here.
 - [Avian](https://starbounder.org/Avian): It's a workstation for crafting equipment to use for wiring.
@@ -11,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Wiring related equipment can be crafted on this workstation. Neat!
 - [Hylotl](https://starbounder.org/Hylotl): For wiring tools and accessories, this is the go to workstation.
 - [Novakid](https://starbounder.org/Novakid): A workstation for all things wirin' related.
+
+</details>
 
 ### Crafting
 

@@ -121,7 +121,7 @@ General technology developments company that researches and produces common devi
 
 ##### Neiteru-1
 
-A secret network of lab compounds that develop powerful energy tools far beyond standardized usage. Their most powerful development to date, which also became their last, is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_heavy/ct_ngx000.png) [[ NGX-000 ★★ ]].
+A secret network of lab compounds that develop powerful energy tools far beyond standardized usage. Their most powerful development to date, which also became their last, is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png) [[ NGX-000 ★★ ]].
 
 #### Alliana
 

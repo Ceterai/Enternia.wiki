@@ -2,7 +2,15 @@
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This alternia-enhanced legwear provides additional energy to its wearer.  
 
-Status effects: `maxenergyboostaugment3`  
+Status effects: `maxenergyboostaugment3`, 
+
+- Stat: `fallDamageMultiplier`  
+- Effective multiplier: 0.85  
+, 
+
+- Stat: `knockbackThreshold`  
+- Amount: 3.0  
+  
 
 ### Crafting
 

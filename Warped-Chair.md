@@ -2,7 +2,8 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chair made from spiked nivera vines with a seat made from purple warped vein matter.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Usually nivera spikes are sharp and filled with poison, but not this time I guess.
 - [Apex](https://starbounder.org/Apex): A chair made of vines. With spikes. Do you still want to sit?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Everything about this chair is wrong! Just everything!
 - [Hylotl](https://starbounder.org/Hylotl): This chair has a really interesting swirl around its back. Although everything else about it is terrifying.
 - [Novakid](https://starbounder.org/Novakid): A frightfully lookin' chair with sharp spikes.
+
+</details>
 
 ### Crafting
 

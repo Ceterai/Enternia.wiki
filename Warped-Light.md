@@ -2,7 +2,8 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An organic biolight, that softly flickers in the dark.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A glowing bulb, another form of warped growth. This one can be used as a wall light.
 - [Apex](https://starbounder.org/Apex): A wall light, previously a part of a living being.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Please tell me that this bulb won't explode.
 - [Hylotl](https://starbounder.org/Hylotl): Just forget about the origin of this wall light. Now. It's. Just. A. Wall. Light.
 - [Novakid](https://starbounder.org/Novakid): Wow, a little glowin' orb!
+
+</details>
 
 ### Crafting
 

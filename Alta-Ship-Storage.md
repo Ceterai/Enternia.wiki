@@ -2,7 +2,8 @@
 Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A nice, spacious, wall-mounted storage solution.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A storage option for alta ships.
 - [Apex](https://starbounder.org/Apex): A locker made from metal.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's an industrial looking storage locker.
 - [Hylotl](https://starbounder.org/Hylotl): Somewhere to store personal belongings.
 - [Novakid](https://starbounder.org/Novakid): A locker in the wall.
+
+</details>
 
 Slot count: 48  
 

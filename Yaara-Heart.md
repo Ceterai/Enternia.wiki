@@ -2,7 +2,8 @@
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A gigantic flower surrounded by ionized thorns. Looks like it's somehow important.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This is one of the hearts of the surrounding yaara. I can gather living yaara root from it.
 - [Apex](https://starbounder.org/Apex): A big flower with sharp vines around it. Better not tuch them.
@@ -13,18 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This astonishing flower somehow feels important.
 - [Novakid](https://starbounder.org/Novakid): That's pretty big flower if I've ever seen one.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 50  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) Yaara Heart x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
 
 ### Loot
 

@@ -2,7 +2,8 @@
 Can be sold for *18* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple titanium locker. Has mechanical connectors to stack these on top of each other.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular cabinet, not much space inside. Doesn't mean there's nothing special in there.
 - [Apex](https://starbounder.org/Apex): I wonder if there are any secrets inside...
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A lab locker.
 - [Hylotl](https://starbounder.org/Hylotl): Perhaps something useful is inside.
 - [Novakid](https://starbounder.org/Novakid): A locker. What does it contain?
+
+</details>
 
 Slot count: 9  
 

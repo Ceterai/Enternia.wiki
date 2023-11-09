@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced reinforced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] lamppost. Designed to be seen from long distances in dark and foggy environments.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An EDS lamp. Bright yellow light on a tall post can be seen from afar. Helpful.
 - [Apex](https://starbounder.org/Apex): Tall and thin, provides high area of visibility.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Uh... Who is this even for?
 - [Hylotl](https://starbounder.org/Hylotl): The height of this lamppost is an interesting choice.
 - [Novakid](https://starbounder.org/Novakid): I'm not climbin' up there.
+
+</details>
 
 Status effects:   
 

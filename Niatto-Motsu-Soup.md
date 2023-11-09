@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) **Niatto Motsu Soup** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A regular herb-based [[ alta|Alta ]] soup but based on nia ingredients.  
+A regular herb-based [[ alta|Alta ]] soup but based on nia ingredients.  
+Prepared with a cross-cuisine twist in mind, this motsu still falls under the milk-herb soup and does follow the taste range well too.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A classic nia motsu. I know that there are tons of variations of it, generally called nitsus for short.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) **Perfect Niatto Motsu** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A perfectly crafted motsu based on nia ingredients.  
+A perfectly crafted motsu based on nia ingredients.  
+This recipe is not very different from the original, however, it does happen to feature a great ingredient balance, making perfectly following the recipe very worth it.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You might not notice the difference at first, because it's pretty subtle. And pretty satisfying.
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `motsu` `nia_cuisine` `rare` `soup`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_niatto_motsu`  

@@ -1,0 +1,48 @@
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) **Complicated Nature of Bion** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
+Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A datamass containing explanations of complex concepts behind alta biology.  
+This datamass is covered in ongrown bionid clumps - **nidias**. It might not fit well into some sockets.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The information inside is pretty insightful. Although we are usually created with that knowledge, or at list its general outlines, this can be exceptionally useful to someone else, or maybe as a part of a more global study, like the "Environmental Causes Of Crystallic Formations In Organic Creatures" one, or **"ECOC-FIOC"**. Quite popular.
+
+Contains following information:
+
+It is still unclear how to properly categorize bion as a material because of its origins and a complicated nature.  
+  
+On one hand, it shows strong metal qualities, while having a crystallic molecular structure, and reacts to electricity in a similar way to a lot of specific crystal families.  
+  
+On the other hand, bion molecules often form in otherwise organic lifeforms, the best example being natural biocrystals - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]] plants.
+
+Tonnovas themselves are quite interesting in their biology too, as biocrystals and biocrystallic connections are incredibly rare in nature and are mostly found in cold highly-ionized environments, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.  
+  
+So far most prominent known biocrystal species of plants and creatures are tonnovas, [[ hevaltors|hevaltors ]], [[ bionflies|bionflies ]], **excriduras** and rare organic crystal deposits.
+
+The most prominent example of this will always be us - altas, us our bionic nature mostly consists of biocrystallic and biometallic nature.  
+  
+The concept of bionic creatures, or bionicas, is one of the most common ones in researched subjects, and is the best source of data for said research.
+
+### Crafting
+
+Can be crafted:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) Complicated Nature of Bion x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+
+### Technical Information
+
+Tags: `alta` `bion` `bionid` `data_source` `ebook` `rare`  
+Level: 5  
+In-game ID: `ct_bion-codex`  
+File path (GitHub link): [/codex/alta/ct_bion.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_bion.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) [[ Bionid Extraction Note|Bionid-Extraction-Note ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]

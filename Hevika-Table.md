@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium table with crystals and a reinforced stand. Spacey and functional.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Usually hevika crystals can be dangerous and are kept away and discharged, or are powering something.
 - [Apex](https://starbounder.org/Apex): A one-legged table with hanging down crystals.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Wouldn't it overturn onto me if I sit on the other side? No?
 - [Hylotl](https://starbounder.org/Hylotl): You might think that the crystals on the other side of the table serve as another pair of legs, but no, this table has only one leg.
 - [Novakid](https://starbounder.org/Novakid): Look a that! Ain't it a pretty one-legged pal?
+
+</details>
 
 ### Crafting
 

@@ -2,7 +2,8 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console on a crystal rack.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A console with an uncharged crystal as a stand. I'd prefer a terminal instead, much easier to interact with.
 - [Apex](https://starbounder.org/Apex): This sure comes handy.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A small console. Lets see what happens if I push here!
 - [Hylotl](https://starbounder.org/Hylotl): A control console that, surprisingly, controls some mechanisms.
 - [Novakid](https://starbounder.org/Novakid): Lets push all buttons and see what happens!
+
+</details>
 
 ### Crafting
 

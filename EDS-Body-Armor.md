@@ -1,8 +1,24 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png) **EDS Body Armor** is a rare lvl.5 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] armor upgrade for [[ alta|Alta ]] security units. Now has Life Support module integrated, although half as powerful as the Security Pack.  
+It compensates lesser effect with mobility and protection, as well as a freen back slot.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You do feel quite safe in stuff like this, especially with all the life support systems.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_module.png) [[ Life Support Module|Life-Support-Module ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png) **Thermoarmor ★** is an uncommon lvl.4 [[ chest armor|clothing#chest-armors ]].  
+Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A power ranger body protection often used by riverside alta scouts.  
+A fireblast material is covering most of this chestpiece's surface to protect from dangerous environment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You can look like a camouflaging EDS soldier with this helmet.
 
 ### Crafting
 
@@ -24,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare` `tier5armour`  
+Tags: `alta` `eds` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_chest`  

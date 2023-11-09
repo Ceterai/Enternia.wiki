@@ -2,7 +2,8 @@
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some sort of crystal energy extractor. Perhaps an [[ alta|Alta ]] could provide more insight.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This device generates alternia energy from a crystal. Very useful.
 - [Apex](https://starbounder.org/Apex): A structure of unknown purpose.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A metal pyramid.
 - [Hylotl](https://starbounder.org/Hylotl): What could be the purpose of this structure?
 - [Novakid](https://starbounder.org/Novakid): T'is a weird shape for a building.
+
+</details>
 
 ### Crafting
 

@@ -5,7 +5,7 @@ In fact, in order to not blend the natural ![ ](https://raw.githubusercontent.co
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: Wouldn't call it better than an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayafresh.png) [[ aya essence|Aya-Fresh ]] or a proper ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ aya punch|Aya-Punch ]], but it's definitely up there.
+- [[ Alta|Alta ]]: Wouldn't call it better than an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ aya essence|Aya-Fresh ]] or a proper ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ aya punch|Aya-Punch ]], but it's definitely up there.
 
 ### Item Upgrades
 

@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ball of lightning got frozen. How is that even possible?  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A frozen plasma charge. A lot of these can form in cold ionic environments.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
@@ -13,18 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
 - [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 8  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) Frozen Energy Impulse x*4*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1*
 
 ### Loot
 

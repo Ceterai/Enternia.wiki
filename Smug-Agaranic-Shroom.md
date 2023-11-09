@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A greenish mushroom.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An agaranic. Probably contains a useful biosample.
 - [Apex](https://starbounder.org/Apex): It's cuter than the Agarans.
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A vile mushroom of Agaran origin.
 - [Novakid](https://starbounder.org/Novakid): What's so special about this mushroom?
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 4  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.png) Smug Agaranic Shroom x*4*):
-  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
 
 ### Loot
 

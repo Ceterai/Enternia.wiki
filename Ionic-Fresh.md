@@ -1,12 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) **Ionic Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. Charges you with fresh energy to get through the day! Literally.  
+Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Charges you with fresh energy to get through the day! Literally.  
+It's base is made from ionic ferment with lots of usual alta sweeteners. This one of rare freshes not made directly from a fruit.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I love drinking fermented foaming ennia goo! It's sarcasm by the way. The drink is still good tho.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) **Ionic Essence** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
-Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. Very energy-full drink that turned out more fresh than ever. Feels like drinking pure energy!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) **Ionic Essence** is an uncommon lvl.3 [[ drink|consumable-items#drinks ]].  
+Can be sold for *88* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Very energy-full drink that turned out more fresh than ever. Feels like drinking pure energy!  
+Maybe because it is partially filled with pure energy. This is what a right-polarity chrage will do to a regular ionic fresh.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I wonder if the bubbles in it are electric too.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) **Party Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
+Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A multifruit mix of energetic goodness that will keep a party going! Please don't spill it out on your friends, that's not how it works.  
+Another, more formal name of this drink is "Multifruit Fresh Mix", but it's not as popular given where you can find it the most frequently.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Let's throw a party! I know what drink to bring!!
 
 ### Crafting
 
@@ -34,7 +53,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `fresh` `nia_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ionic_fresh`  

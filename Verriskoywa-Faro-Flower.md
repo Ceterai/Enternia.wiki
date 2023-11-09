@@ -2,7 +2,8 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, yellow reed flower.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): Reeds.
 - [Avian](https://starbounder.org/Avian): Just reeds.
@@ -11,6 +12,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Reeds.
 - [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

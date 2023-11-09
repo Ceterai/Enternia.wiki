@@ -23,7 +23,7 @@ Can be crafted:
   - `ctsphere2` x*1*
 
 <details>
-<summary>Can be used to craft: (Expand 38 items)</summary>
+<summary>Can be used to craft: (Expand 39 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch|Alta-Ship-FTL-Fuel-Hatch ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
@@ -63,6 +63,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png) [[ Tsentarish ★ WIP|Tsentarish-★-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
+- `ct_alta_active_mimic`
 
 </details>
 

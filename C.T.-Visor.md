@@ -1,12 +1,28 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) **C.T. Visor** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A C.T. series helmet. Has a built-in 'Omniblue' lightsource. The label on the side reads 'Mark I'. Has built-in breath protection.  
+A C.T. series helmet. Has a built-in 'Omniblue' lightsource. The label on the side reads 'Mark I'. Has built-in [[ breath protection|breath-protection ]].  
+This analytical alternia-powered protected headwear is a dream of many [[ alta researchers|alta-researchers ]], as there are quite a few comparable alternatives.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Many Project Ceterai associates used to wear this on-field. Now I could be the one utilizing it to the fullest.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]], 
 
 - Stat: `breathProtection`  
 - Amount: 1.0  
   
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) **Space Helmet** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
+Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A piece of equipment worn by alta researchers and workers in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Ordis|Astera-Industries ]]. Can sometimes be found on a spacedrifter as well.  
+Its special built-in visor protects your eyes from direct light from nearby stars and disperces it, allowing you to see better in the dark spots.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Looks exactly how it tastes. Why would you taste a helmet? No idea.
 
 ### Crafting
 
@@ -33,7 +49,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `ceterai` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_helmet`  

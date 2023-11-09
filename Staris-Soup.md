@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) **Staris Soup** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-like taste experience! This dreamy aftertaste fills you with determination.  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-like taste experience! This dreamy aftertaste fills you with determination.  
+This recipe includes many cooked crystal plants, which gives a somewhat unusual taste for an alta soup.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A nice calin soup that might just suit your taste.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) **Perfect Staris Soup ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *882* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A dish of the fallen! What are these feelings inside of you? Have you ever felt them before?  
+A dish of the fallen! What are these feelings inside of you? Have you ever felt them before?  
+A perfectly followed recipe that led to a perfectly cooked meal. Nothing else to add here, really.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Something you would expect from a perfectly cooked dish.
 
 ### Crafting
 
@@ -20,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `calin_cuisine` `legendary` `soup`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_staris_soup`  

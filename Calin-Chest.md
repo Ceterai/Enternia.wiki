@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A dark metal pod chest.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: The mechanism and looks are similar to regular alta pods, except with encrusted calin crystals.
 - [Apex](https://starbounder.org/Apex): A chest. What's inside? Food? Any valuables?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A metal chest.
 - [Hylotl](https://starbounder.org/Hylotl): A simple chest with simple contents inside it.
 - [Novakid](https://starbounder.org/Novakid): A heavy chest. Does it have some valuable goods inside?
+
+</details>
 
 Slot count: 24  
 
@@ -72,7 +75,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `calin` `crystal` `storage` `uncommon`  
+Tags: `alta` `calin` `crystal` `mechanical` `storage` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_chest`  

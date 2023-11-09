@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]] depths and in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]], this blueish crystal deposit is highly ionized. [[ Alta|Alta ]]-scan for more.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A crystal full of alternia energy. So powerful! I can break it to get some fully-charged alternia shards.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
 - [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 16  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) Alternia Crystal x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*2*
 
 ### Loot
 

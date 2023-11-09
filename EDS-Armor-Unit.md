@@ -18,7 +18,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
 <details>
-<summary>Can be used to craft: (Expand 104 items)</summary>
+<summary>Can be used to craft: (Expand 105 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair|Alta-Ship-Chair ]]
@@ -122,6 +122,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
 - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light)
+- `ct_alta_active_mimic`
 - <img src="https://starbounder.org/mediawiki/images/d/d3/Electrical_Barrier.gif" width="3" height="15"/> [Electrical Barrier](https://starbounder.org/Electrical_Barrier)
 - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
 

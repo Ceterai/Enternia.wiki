@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Onitti Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *756* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A delicious layered cake with yaara flower topping. There's a rare chance you'll get ceternia core out of it.  
+A delicious layered cake with yaara flower topping. Legends says there's a rare chance you'll get ceternia core out of it.  
+The process of preparation includes quite a lot of yaara fibres and petals, which sometimes might result in some ceternia essence transfering to the cake.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A nicely-sized portioned caked that you can by either for yourself, or for a group of friends!
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_onitti_cake.png) **Elin's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *1036* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. Multiple layers of pure love and care for all [[ altas|Alta ]] in existance. It melts your heart with essence of love.  
+Multiple layers of pure love and care for all [[ altas|Alta ]] in existance. It melts your heart with essence of love.  
+This advanced recipe makes sure you put a lot of effort in it to achieve perfection.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I've heard that this is momma Elin's own recipe. Very exciting!
 
 ### Crafting
 
@@ -20,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `cake` `dessert` `legendary` `yava_cuisine`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_onitti_cake`  

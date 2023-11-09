@@ -8,8 +8,6 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     wp.body = get_headline(wp, cat, lib)
     if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
     if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body
-    if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
-        wp.body = wp.body + f'\nRace descriptions:\n\n' + ''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races)
     if custom := wp.wiki.get('md'): wp.body = wp.body + ''.join(tuple(f'\n{section}\n\n{md.enrich(custom[section], lib.names)}\n' for section in custom))
     if wp.smashable: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
     if (shield := [wp.obj.get('baseShieldHealth', 0), wp.obj.get('minActiveTime', 0.0), wp.obj.get('cooldownTime', 0.0), wp.obj.get('knockback', 0)])[0]:
@@ -33,7 +31,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
             codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), lib.names) + '\n'
         wp.body = wp.body + f'\nContains following information:\n\n{codex}'
     if craftable(wp.ext) and wp.obj_upgrades:  # Upgrades
-        wp.body = wp.body + '\n### Item Upgrades\n\n' + '\n'.join([get_headline(obj, cat, lib) + get_abils_desc(obj, lib, '#### Upgraded ') for obj in wp.obj_upgrades])
+        wp.body = wp.body + '\n### Item Variants\n\n' + '\n'.join([get_headline(obj, cat, lib, wp) + get_abils_desc(obj, lib, '#### Upgraded ') for obj in wp.obj_upgrades])
     if craftable(wp.ext):  # Crafting
         if (bps := lib.bps.find_recipes_of_obj(wp.uid)) + (uses := lib.bps.find_recipes_that_use_obj(wp.uid)):
             wp.body = wp.body + f'\n### Crafting\n'
@@ -83,14 +81,14 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
             wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
     return wp.body
 
-def get_headline(wp: wiki.Page, cat: str, lib: rs.Library) -> str:
+def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, original_wp: wiki.Page = None) -> str:
     element = db.ELEMENTS[e] + ' ' if (e := wp.element) else ''
     hand = '' if (h := wp.obj.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
     rarity = db.RARITIES[wp.rarity] if wp.rarity else 'a'
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
     price = f'Can be sold for *{int(wp.price/5)}* {db.link("pixels", *db.WIKI_LINKS["money"][1:])}.  \n' if wp.price else ''
-    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}'
+    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}{get_races(wp, lib, original_wp)}'
 
 def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.  \n'):
     body = ''
@@ -101,6 +99,13 @@ def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_d
 
 def get_related(l, lib: rs.Library):
     return '\n' + ''.join(tuple((md_any(i, lib) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib) for j in i))) for i in l))
+
+def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
+    if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
+        body = get_expand(''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races), 'Race descriptions:', len(races))
+        if not original_wp or get_races(original_wp, lib) != body:
+            return body
+    return ''
 
 def md_any(s, lib: rs.Library):
     return md.list_item(md.replace(s, lib.full)) + '\n'

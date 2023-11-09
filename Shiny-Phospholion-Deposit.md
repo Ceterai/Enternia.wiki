@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation contains some sort of material.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
 - [Apex](https://starbounder.org/Apex): A deposit of some sort of metallic material.
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Something is inside that rock. Perhaps this is a deposit of some sort.
 - [Novakid](https://starbounder.org/Novakid): I can see metal 'n there!
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 12  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) Shiny Phospholion Deposit x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*2*
 
 ### Loot
 

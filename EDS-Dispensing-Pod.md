@@ -2,7 +2,8 @@
 Can be sold for *224* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A material dispensing pod.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 6 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): This pod dispenses materials for crafting.
 - [Avian](https://starbounder.org/Avian): Free crafting materials. Nice.
@@ -10,6 +11,8 @@ Race descriptions:
 - [Glitch](https://starbounder.org/Glitch): Wonder. A machine that gives materials for free!
 - [Human](https://starbounder.org/Human): This is like a gashapon machine, but useful!
 - [Hylotl](https://starbounder.org/Hylotl): A pod that supplies basic materials.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

@@ -2,7 +2,8 @@
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] crate containing cargo. What cargo? Who knows.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Some EDS shipping containers. Probably armor and security tech.
 - [Apex](https://starbounder.org/Apex): A mysterious cargo crate.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Ooh, cargo!
 - [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
 - [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
+
+</details>
 
 Slot count: 24  
 
@@ -33,7 +36,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `commerce` `eds` `rare` `storage`  
+Tags: `alta` `cargo` `eds` `rare` `storage`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_containers`  

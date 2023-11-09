@@ -27,7 +27,6 @@ Race descriptions:
 <summary>Can be used to craft: (Expand 29 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayajam.png) [[ Aya Jam|Aya-Jam ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) [[ Ayaka Sap Blob|Ayaka-Sap-Blob ]]
@@ -45,10 +44,11 @@ Race descriptions:
 - [[ Pet Ball|Pet-Ball ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) [[ Tonna Meringue|Tonna-Meringue ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) [[ Tonnakada|Tonnakada ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctvelcrojello.png) [[ Velcro Jello|Velcro-Jello ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_warpball.png) [[ Warpball|Warpball ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ Zandarm Tart|Zandarm-Tart ]]
 - <img src="https://starbounder.org/mediawiki/images/9/95/Alien_Wood_Sap.png" width="10" height="14"/> [Alien Wood Sap](https://starbounder.org/Alien_Wood_Sap)
+- `ctayajam`
+- `ctvelcrojello`
 - <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [Pixel](https://starbounder.org/Pixel)
 - <img src="https://starbounder.org/mediawiki/images/f/fc/Moondust.png" width="10" height="10"/> [Moondust](https://starbounder.org/Moondust)
 - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)
@@ -63,7 +63,7 @@ Unlocks following blueprints/recipes on pickup:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Fresh|Ionic-Fresh ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctvelcrojello.png) [[ Velcro Jello|Velcro-Jello ]]
+- `ctvelcrojello`
 
 ### Loot
 

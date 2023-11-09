@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A scary looking crystal chest.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Probably the most compact peace of bishyn furniture. Holds quite a lot for its size aswell.
 - [Apex](https://starbounder.org/Apex): Yeah, a poisonous chest... Really?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A pretty rough chest wrapped in crystals.
 - [Hylotl](https://starbounder.org/Hylotl): Won't open it. It has toxic crystals around it.
 - [Novakid](https://starbounder.org/Novakid): Some kind of crystals are growin' around this chest.
+
+</details>
 
 Slot count: 16  
 

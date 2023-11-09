@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_mohitava_cocktail.png) **Mohitava** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A mojito made with appropriate yava alternatives. Very refreshing!  
+A mojito made with appropriate yava alternatives. Very refreshing!  
+While its origins fall outside of alta culture, it got quickly adapted with ingredients being replaced with ones more common in alta culture.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A very refreshing drink with a pretty simple recipe. I heard it was on of Orchid's favorites!
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_mohitava_cocktail.png) **Mohitava Deluxe ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A prime mohitava with an extra refreshing aftertaste.  
+A prime mohitava with an extra refreshing aftertaste.  
+The base in this recipe changed from plain water to yaara crystal juice for added taste!  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: This cocktail feels like it has more taste than usual.
 
 ### Crafting
 
@@ -20,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `cocktail` `legendary` `yava_cuisine`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_mohitava_cocktail`  

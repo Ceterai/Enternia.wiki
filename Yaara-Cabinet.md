@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The cabinet made of plant fibre stretched between four large vines.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This furniture is mainly made by a sentient plant-based species that often live in yaara caves and valleys.
 - [Apex](https://starbounder.org/Apex): A big cabinet. Looks like it was made from some plants.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Some kind of a plant cabinet. If I pour a water onto it, will it grow bigger?
 - [Hylotl](https://starbounder.org/Hylotl): A bit strangely designed cabinet, but very imposing.
 - [Novakid](https://starbounder.org/Novakid): Those vines are lookin' pretty impressive, I would say.
+
+</details>
 
 Slot count: 40  
 

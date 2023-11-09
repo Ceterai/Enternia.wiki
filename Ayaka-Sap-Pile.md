@@ -1,7 +1,8 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) **Ayaka Sap Pile** is a common [[ breakable|Breakables ]].  
 A small pile of ionic sap.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A puddle of ionic ferment. Can be used for cooking.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
@@ -12,14 +13,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Resin blobs are not unpleasant to handle when you have amphibian skin.
 - [Novakid](https://starbounder.org/Novakid): I reckon this'll come in handy for something.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) Ayaka Sap Pile x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1*
 
 ### Loot
 

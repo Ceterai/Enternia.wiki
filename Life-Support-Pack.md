@@ -1,8 +1,24 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png) **Life Support Pack** is an uncommon lvl.4 [[ backwear|clothing#backwears ]].  
 Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A standard protocol life support system for [[ alta|Alta ]] units. Adds slow health regen, unaffected by regen blockers.  
+This necessary life-saving technology is required for every security guard by safety protocols, but has to be worn separately from the suit.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: No additional weight can be dismissed in exchange for a life.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png) [[ Life Support System|Life-Support-System ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png) **Alta Lab Guard Pack** is a rare lvl.5 [[ backwear|clothing#backwears ]].  
+Can be sold for *384* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A piece of equipment worn by [[ alta lab guards|alta-lab-guards ]] in most [[ alta laboratories|alta-laboratories ]].  
+Mostly consisting of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and suspending materials, it provides a decent amount of protection for a guard.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: First line of protection of all the precious research we've made and knowledgge we've gained.
 
 ### Crafting
 

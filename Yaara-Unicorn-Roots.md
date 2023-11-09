@@ -2,7 +2,8 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bunch of electrified thorny roots. That big spike on top makes it look like a unicorn's horn.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: To some extent it's altas fault that these yaara roots are like this. Excessive alternia energy is to blame.
 - [Apex](https://starbounder.org/Apex): I don't really beleive in unicorns, but this bunch of thorns remind me of one.
@@ -13,17 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): That one looks like a narval's head to me. Rare and fascinating species.
 - [Novakid](https://starbounder.org/Novakid): Gotta keep my guard up, that one thorn's lookin' bity.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 4.5  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) Yaara Unicorn Roots x*4*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
 ### Loot
 

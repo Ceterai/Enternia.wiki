@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A metal chair with bion plates and silk cushioning. Very comfortable and doesn't get in the way of work.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A bion chair, often found in alta labs. Comfortable and small enough to leave room for thought.
 - [Apex](https://starbounder.org/Apex): An enormously stylish chair.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A sturdy looking but disarmingly comfy chair.
 - [Hylotl](https://starbounder.org/Hylotl): I'm not sure how it's standing up, but it is outrageously attractive.
 - [Novakid](https://starbounder.org/Novakid): This chair is floatin' in the air.
+
+</details>
 
 Health: 2.0  
 

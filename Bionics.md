@@ -5,6 +5,10 @@ This ebook explains what bionics are and provides examples of popular compounds.
 
 It's worth noting, that altas themselves are classified as **bionical** creatures, or simply **bionicas**.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: I've seen some of the compounds discussed in this having a closer look taken at then in some popular alta studies, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ CNOB|Complicated-Nature-of-Bion ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ ECOC-FIOC|Complicated-Nature-of-Bion ]].
+
 Contains following information:
 
 Bionics, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ bion|Bionics ]]-based materials, including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], are a family of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]-related variations used mainly by [[ altas|Alta ]] as armor plating and protective clothing.  
@@ -51,3 +55,13 @@ Tags: `alta` `bion` `bionid` `data_source` `ebook` `rare`
 Level: 5  
 In-game ID: `ct_bionics-codex`  
 File path (GitHub link): [/codex/alta/ct_bionics.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_bionics.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) [[ Bionid Extraction Note|Bionid-Extraction-Note ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]

@@ -2,7 +2,8 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some spiked roots, but instead of spikes it's electric crystlas. This one's more blue then usual.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These yaara roots are overflowing with alternia, hense the blueish tint and ionized crystals.
 - [Apex](https://starbounder.org/Apex): Are those spikes... crystals? Never thought a plant could grow ones.
@@ -13,17 +14,13 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): It seems like those small crystal thorns are electrified. Dangerous.
 - [Novakid](https://starbounder.org/Novakid): Something's not right with this I tell ya, better stay away.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 4.5  
 
 ### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) Yaara Prime Roots x*4*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
 Can be used to craft:
 

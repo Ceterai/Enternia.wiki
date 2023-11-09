@@ -7,6 +7,26 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A gaush frag that can light things it touches up. Fire is dangerous, so this shouldn't be used unless necessary and authorized for a certain process.
 
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) **Handmade Thermomix** is a common lvl.2 <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A piece of craftsmanship made by an aspiring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc. Not as efficient as a manufactured version, but still quite good.  
+No markings, a handmade casing and an amature mix of volatile ingredients that somehow resulted in something useful.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Oh wow, some one hand-making devices! Is there a master class I could watch in my spare time?
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) **Thermofrag Nade** is an uncommon lvl.4 <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A highly combustable substance made from modified ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) [[ thermomix|Thermomix ]] nades. Sometimes used by riverside scouts.  
+The technology behind it is meant to create a fast line of fire in a contained or outlined are to prevent it from spreading.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Highly dangerous thermomix mod. I should be very careful with it.
+
 ### Crafting
 
 Can be crafted:
@@ -24,7 +44,7 @@ Can be used to craft:
 
 ### Technical Information
 
-Tags: `alta` `fire` `nade` `reagent` `uncommon`  
+Tags: `alta` `fire` `nade` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_thermomix_nade`  

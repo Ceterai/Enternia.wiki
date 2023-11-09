@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) **Calio Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
 Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A sweet and sour slightly dense tea, brewed using various alterash prime crystals.  
+A sweet and sour slightly dense tea, brewed using various alterash prime crystals. Edible ones, of course.  
+Their extracts are pretty hard to get, but are very easily brewable into a typical tea.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: One might be wondering - how in Io do you make tea out of crystals? The answer is simple - you... Oh, I forgot. Unfortunate.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) **Thick Calio Tea** is a rare lvl.5 [[ drink|consumable-items#drinks ]].  
-Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. This calio tea is dense with tingy calin sweetness! Like some nice tea with honey, this is definitely perfect.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_calio_tea.png) **Thick Calio Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
+Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This calio tea is dense with tingy calin sweetness! Like some nice tea with honey, this is definitely perfect.  
+Jam is a prevalent ingredient in thick types of tea, often replaced with honey, extract, sap, and other sweet jam-like substances.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You can feel the saturation on your tongue!
 
 ### Crafting
 
@@ -27,7 +37,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `calin_cuisine` `crystal` `tea` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calio_tea`  

@@ -1,8 +1,33 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) **Elite Guard Armor** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Worn by imperial guards of Alliana, the Citadel protectors and the elite fighters on the Al'deron mothership.  
+The life-saving techonlogy is powered by two main energy sources, one in the front, and one in the back, just in case.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: An armor piece this heavy requires a proper exoskeleton to wear.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png) [[ Life Support System|Life-Support-System ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) **Imperial Guard Armor** is a legendary lvl.6 [[ chest armor|clothing#chest-armors ]].  
+Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Worn by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]] protecting different [[ alta capitals|alta-capitals ]] around Io.  
+While similar in characteristics to the original model, this one has alternative markings to signify its belonging.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Full protection to every alta. I hope someday we're able to give this equipment to evry varda out there.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) **Alta Lab Guard Armor** is a rare lvl.5 [[ chest armor|clothing#chest-armors ]].  
+Can be sold for *960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A piece of equipment worn by [[ alta lab guards|alta-lab-guards ]] in most [[ alta laboratories|alta-laboratories ]].  
+Mostly consisting of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and suspending materials, it provides a decent amount of protection for a guard.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: First line of protection of all the precious research we've made and knowledgge we've gained.
 
 ### Crafting
 
@@ -21,7 +46,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `elite` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_chest`  

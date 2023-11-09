@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) **Hive Curry** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. Healthy, spicy, squishy. Do you like bugs?  
+Healthy, spicy, squishy. Do you like bugs?  
+The larva themself are considered a very rarily used ingredient, since altas are vegetarian by nature, but this dish utilizes them in moderate amounts.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I think these cryobugs are called izolings? Might be wrong, but the are the things that compile those huge scary caves in undergrounds.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) **Spice-Hive Curry** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. Don't try this if you're even slightly scared of larva, spices, taste, or eating in general.  
+Don't try this if you're even slightly scared of larva, spices, taste, or eating in general.  
+This recipe is ablsolutely overloaded on spices, which might scare some altas off, but will atract other ones looking for something exotic.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Spicy! Overwhelmingly curry, to the point where you might not even realise that it's all izoling-based.
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `curry` `hive` `rare` `yava_cuisine`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hive_curry`  

@@ -2,7 +2,8 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bulb of irradiated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This phospholion deposit collected too much radiation. Better be careful.
 - [Apex](https://starbounder.org/Apex): This seems lie it's about to burst, better be careful.
@@ -13,18 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Phosphobulbs, smaller than sea mines but still lethal.
 - [Novakid](https://starbounder.org/Novakid): This thing could still blow!
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 4  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) Irradiated Phosphobulb x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1*
 
 ### Found In Biomes
 

@@ -2,7 +2,8 @@
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal sample. The stand is powered by the crystal itself. An exhibit of entertainment.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Despite holding probably the least energy among all types of crystals, it's still enough to power the stand.
 - [Apex](https://starbounder.org/Apex): A crystal sample.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A big blue crystal.
 - [Hylotl](https://starbounder.org/Hylotl): It's a crystal sample. Nothing more, nothing less.
 - [Novakid](https://starbounder.org/Novakid): Can I see a reflection in it?
+
+</details>
 
 ### Crafting
 
@@ -29,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `calin` `crystal` `rare`  
+Tags: `alta` `calin` `crystal` `pretty` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_sample`  

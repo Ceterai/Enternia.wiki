@@ -19,7 +19,7 @@ More complicated examples, like ![ ](https://raw.githubusercontent.com/Ceterai/E
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Tarts|Runeva-Cuisine-Book ]] are sweet gil desserts, that involve the gil pulp with no seeds. Instead, the seeds are sprinkled on top and mashed to add to the bottom cover. Tarts as a type of desserts were initially brought in by outsiders, but have slowly found their popularity among some altas.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]] is a popular alta dessert that consists of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ baked aya|Baked-Aya ]] & gil powder covered in gil oil and some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]] is a popular alta dessert that consists of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ baked aya|Baked-Aya ]] & gil powder covered in gil oil and some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]].  
   
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Aya Prime|Runeva-Cuisine-Book ]] is a semi-baked boiled aya, mashed and put back into its cover, creating an illusion of a regular alta. This is often used as a surprise dish or as a party trick.
 

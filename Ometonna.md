@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Ometonna** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A delicious ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] omelette! Avoid the bionid parts when cooking.  
+A delicious ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] omelette! Avoid the bionid parts when cooking.  
+While cooking, the [[ tonna fruit|tonna-fruit ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna milk|Tonna#cooking ]] boils up into an omelette-like substance, perfect for a morning charge-up.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Those dark spots are clumps of the fruit part sticking together. It's pretty hard to do everything evenly, so you can see this quite often in ometonnas.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Caretaker's Ometonna** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. Usually only the most proficient caretakers at elin gardens and [[ alta|Alta ]] corfals can cook it this good.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) **Caretaker's Ometonna ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *310* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Usually only the most proficient caretakers at elin gardens and [[ alta|Alta ]] corfals can cook it this good.  
+With the addition of spices, perfect cooking timing and evenly spread tonna fruit part, this ometonna looks better than ever.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I'm convinced most caretakers are proffesional chefs. Or at least are re-ealy good at cooking. Such delicious memories!
 
 ### Crafting
 
@@ -25,7 +35,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `nia_cuisine` `tonna` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ometonna`  

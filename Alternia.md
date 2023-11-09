@@ -49,8 +49,8 @@ Alternia is part of [[ stardust ]] energy. As part of stardust, it represents kn
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5 ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/ct_alta_rifle/ct_alta_plasma_rifle_2.png) [[ Plasma Rifle NG5X ★|Plasma Rifle NG5 ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5 ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) [[ Plasma Rifle NG5X ★|Plasma Rifle NG5 ]]
 
 #### Consumable
 

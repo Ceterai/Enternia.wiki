@@ -2,7 +2,8 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium control console with a reinforced stand. The crystals at the bottom shine with electricity.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A console with alternia crystals. Although consoles are considered outdated technology, this one seems to function well enough.
 - [Apex](https://starbounder.org/Apex): I'm curious, is this console powered via those crystals?
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Rule №1 — I'm always right. Rule №2 — If I see a console, I touch it. Rule №3 — If I'm wrong look at Rule №1.
 - [Hylotl](https://starbounder.org/Hylotl): This control panel was performed in contrasting colors.
 - [Novakid](https://starbounder.org/Novakid): I'm gonna push some buttons.
+
+</details>
 
 ### Crafting
 

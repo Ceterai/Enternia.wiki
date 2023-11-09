@@ -1,16 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) **Minto Soup** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A spicy variation on the traditional [[ alta|Alta ]] soup. Has a chance to turn out a bit too spicy.  
+A spicy variation on the traditional [[ alta|Alta ]] soup. Has a chance to turn out a bit too spicy.  
+The recipe has lots of variations, including maitai - a very spicy alta soup enjoyed by many altas.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I like the classic variation quite a lot. Very nice balance of taste.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_maitai_soup.png) **Maitai Soup** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A very spicy [[ alta|Alta ]] soup that is also very nourishing and tasty. Maybe some ionice cubes can help with spice.  
+A very spicy [[ alta|Alta ]] soup that is also very nourishing and tasty. Maybe some ionice cubes can help with spice.  
+This variation also has a slightly different texture, as some of the spices are prepared in clumps and thus add to the overall thickness.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A spicy meal for spicy meal lovers.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_minto_soup.png) **Perfect Minto Soup ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *882* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. This soup turned out to be just perfectly spicy and tasty! For pristine spice enjoyers.  
+This soup turned out to be just perfectly spicy and tasty! For pristine spice enjoyers.  
+A perfectly followed recipe that led to a perfectly cooked meal. Nothing else to add here, really.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A very good outcome, what an enjoyable piece of culinary art!
 
 ### Crafting
 
@@ -23,7 +38,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `calin_cuisine` `legendary` `soup`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_minto_soup`  

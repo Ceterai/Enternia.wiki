@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Warped Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. Despite its name and looks, this drink isn't actually made out of poisonous warped roots. Duh.  
+Despite its name and looks, this drink isn't actually made out of poisonous warped roots. Duh.  
+It's a calin dish, where different crystal extracts were mixed together to create a crimson luminescent cocktail.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A sweet party drink with an interesting recipe!
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) **Glowarp ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. An extra-warpy drink that will warp your perception of drinks as a concept.  
+An extra-warpy drink that will warp your perception of drinks as a concept.  
+This recipe actually uses some warped ingredients in its recipe, like archulins and a little bit of warped honey.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A pretty interesting mix of calin and yava ingredients.
 
 ### Crafting
 
@@ -15,13 +25,13 @@ Can be crafted:
 - <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_warped_cocktail.png) Warped Cocktail x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_gheatsyn_tea.png) [[ Gheatsyn Tea|Gheatsyn-Tea ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) [[ Crystal Jam|Crystal-Jam ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ctayabaked.png) [[ Baked Aya|Baked-Aya ]] x*1*
+  - `ctayabaked` x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*1*
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `calin_cuisine` `cocktail` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_warped_cocktail`  

@@ -2,7 +2,8 @@
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Used for upgrading technology and resources.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This station allows to upgrade equipment using gheatsyn shards.
 - [Apex](https://starbounder.org/Apex): A workbench, presumably for general works with titanium and crystal matters.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A crafting table out of a titanium. Do you need to have another workbench just to create this one?
 - [Hylotl](https://starbounder.org/Hylotl): The simplicity of its design compliments the simplicity of its functionality.
 - [Novakid](https://starbounder.org/Novakid): Basic lookin' bench.
+
+</details>
 
 ### Crafting
 

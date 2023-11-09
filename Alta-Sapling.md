@@ -4,7 +4,8 @@ A tree sapling inside of some sort of eco chamber. It's not clear what tree is g
 Can be placed on moonstone.  
 The capabilities are rather limited, yet even still this is a fascinating peace of technology able to keep a growing lifeform alive and well.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Eco chambers like this one are used to safely grow trees on alterash planets, mainly ayakas.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.
@@ -14,6 +15,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This sapling will grow into a tree.
 - [Hylotl](https://starbounder.org/Hylotl): Such wondrous life, springing forth from the tiniest shoot. Sigh.
 - [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
+
+</details>
 
 Health: 1.5  
 

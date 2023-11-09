@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced vertical hatch with dark red lines all over it. A powerful blast door made by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A reinforced gateway constructed by EDS.
 - [Apex](https://starbounder.org/Apex): This door is solid and airtight.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It looks like a reliable door to keep things out. Or in.
 - [Hylotl](https://starbounder.org/Hylotl): This doorway is slanted. Maybe to remind us to see things from different angles.
 - [Novakid](https://starbounder.org/Novakid): It's like a normal doorway. But diagonal.
+
+</details>
 
 Health: 3.0  
 
@@ -31,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `door` `eds` `uncommon`  
+Tags: `alta` `door` `eds` `mechanical` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_gateway`  

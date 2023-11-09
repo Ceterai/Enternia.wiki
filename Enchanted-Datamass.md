@@ -3,13 +3,23 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 This encrypted data has partially corrupted due to outside factors.  
 Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] has spent quite a long time in an anomalous zone.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: You chould always be careful with these things. Viona, Warped, Void, Hevika, and many other unstable environments, changing the way you understand energy, but in ways less than safe to your health.
+
 Contains following information:
 
 Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionostera|Enchanted-Meadows ]] without special equipment.  
   
 The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the are, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
 
-If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia energy.
+If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia.  
+  
+Vionia has a potential to be an efficient power source, and thus is a frequent subject of interest for research for groups like [[ Neiteru-1|Neiteru-1 ]].  
+  
+Many scientific groups are also interested in developing means to either resist, or even "de-enchant" viona, although so far few attempts have been completely succesful.
+
+This is why, in its current state, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion cores|Alterash-Prime#ion-core ]] of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] plantes still require constant monitoring - rare explosions of vionia activity put the core's stability in danger, and fully getting rid of such cases is a priority for many safety and research teams.
 
 ### Crafting
 
@@ -30,3 +40,13 @@ Tags: `alta` `data_source` `ebook` `uncommon` `viona`
 Level: 4  
 In-game ID: `ct_enchanted-codex`  
 File path (GitHub link): [/codex/alta/ct_enchanted.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_enchanted.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) [[ Colorful Poster|Colorful-Poster ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]

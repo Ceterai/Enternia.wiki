@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) **Zandarm Tart** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A dish form weird ingredients that somehow tastes good.  
+A dish form weird ingredients that somehow tastes good.  
+A special baking recipe that results in a sweet, chewy desset full of melty condiment.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Not a big fan of tarts, but this one is pretty interesting, even if in concept.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) **Zandarm Prime** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. This tart turned out amazing. The tingy filling slowly oozes from the side, waiting to be eaten.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) **Zandarm Prime ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *290* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This tart turned out amazing. The tingy filling slowly oozes from the side, waiting to be eaten.  
+The right amount of exposure, the temperature and the distribution of ingredients played a huge role in the result.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Not too soft, not too crunchy, letting you fully focus on the taste. Very nice!
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `dessert` `nia_cuisine` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_zandarm_tart`  

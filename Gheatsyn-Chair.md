@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A simple chair with inlaid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal in its back.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Similar to other calin chairs, this one is not that comfortable, even if made from gheatsyn.
 - [Apex](https://starbounder.org/Apex): An ordinary gheatsyn chair.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This chair is shaped like a toilet.
 - [Hylotl](https://starbounder.org/Hylotl): A nice and simple chair.
 - [Novakid](https://starbounder.org/Novakid): Bartender, give me some whiskey!
+
+</details>
 
 ### Crafting
 

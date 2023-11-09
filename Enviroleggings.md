@@ -1,8 +1,24 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png) **Enviroleggings** is a rare lvl.5 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A great balance between armor and hazard protection.  
+These leggings include multiple layers of high quality materials to ensure heat retention, electric isolation and poison blocks.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: You could walk through fire in these easily.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png) **Alta Lab Guard Pads** is a rare lvl.5 [[ leg armor|clothing#leg-armors ]].  
+Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A piece of equipment worn by [[ alta lab guards|alta-lab-guards ]] in most [[ alta laboratories|alta-laboratories ]].  
+Mostly consisting of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and suspending materials, it provides a decent amount of protection for a guard.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: First line of protection of all the precious research we've made and knowledgge we've gained.
 
 ### Crafting
 
@@ -22,7 +38,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare` `tier5armour`  
+Tags: `alta` `arco` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_arco_legwear`  

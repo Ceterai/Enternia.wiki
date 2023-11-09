@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing calin lamp. The mix of lights and shadows reminds of water light reflection.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A supercharged calin used as a lamp. These do crystals have a broad use after all.
 - [Apex](https://starbounder.org/Apex): A lamp made from a blue crystal.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A little lamp made of blue crystal.
 - [Hylotl](https://starbounder.org/Hylotl): This light gives me a feeling of peace.
 - [Novakid](https://starbounder.org/Novakid): I'm gonna add this to my collection. Always wanted a crystal lamp.
+
+</details>
 
 ### Crafting
 

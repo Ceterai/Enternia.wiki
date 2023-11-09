@@ -20,13 +20,6 @@ Race descriptions:
 
 ### Crafting
 
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 0.5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) Tonna x*4*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk) x*1*
-  - <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell) x*1*
-
 <details>
 <summary>Can be used to craft: (Expand 5 items)</summary>
 
@@ -52,6 +45,6 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common` `nature` `reagent` `tonnova`  
+Tags: `common` `nature` `tonnova`  
 In-game ID: `ct_tonna`  
 File path (GitHub link): [/items/throwables/ct_tonna.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_tonna.thrownitem)  

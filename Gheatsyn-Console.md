@@ -2,7 +2,8 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console floating on a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular console that uses gheatsyn crystals as support. To be honest, I'm more of a terminal fan.
 - [Apex](https://starbounder.org/Apex): Some useful floating console.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Wow, this console is floating on a crystal!
 - [Hylotl](https://starbounder.org/Hylotl): A control panel.
 - [Novakid](https://starbounder.org/Novakid): A control panel which, surprisingly, controls stuff!
+
+</details>
 
 ### Crafting
 

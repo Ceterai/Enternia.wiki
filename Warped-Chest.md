@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A chest-like growth with a natural compartment perfectly fit for some loot.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Warped chests are actually a bulbous growth called 'niishu'. It can slowly warp, or digest, stuff inside it.
 - [Apex](https://starbounder.org/Apex): It's not just a chest, it's an organic creature.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This chest reminds me of a piñata. Although piñata is not alive.
 - [Hylotl](https://starbounder.org/Hylotl): An organic chest made by some Floran.
 - [Novakid](https://starbounder.org/Novakid): Two-in-one. Floran can grow a chest and don't even bother to decorate it for any celebration, cuz it's already lookin' cool.
+
+</details>
 
 Slot count: 16  
 

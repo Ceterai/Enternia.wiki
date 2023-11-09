@@ -2,7 +2,8 @@
 Can be sold for *55* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced bed with a life support system.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These beds are good for ensuring one's safety. They are also very comfortable.
 - [Apex](https://starbounder.org/Apex): The most comfortable bed in the universe.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): The most fun I've had in bed since I ate cheese before going to sleep.
 - [Hylotl](https://starbounder.org/Hylotl): I am speechless with wonder at how comfortable this bed is.
 - [Novakid](https://starbounder.org/Novakid): This has to be the best darn bed I've slept in.
+
+</details>
 
 Health: 2.0  
 

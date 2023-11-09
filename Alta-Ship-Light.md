@@ -2,7 +2,8 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tiny wall light made with isolating airtight materials. Works perfectly even in outer space.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A small protected light, often found on alta ships. Despite its size, produces lots of light.
 - [Apex](https://starbounder.org/Apex): It's a wall light.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a light.
 - [Hylotl](https://starbounder.org/Hylotl): A light fixture.
 - [Novakid](https://starbounder.org/Novakid): A tiny light.
+
+</details>
 
 Health: 2.5  
 

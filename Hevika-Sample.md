@@ -2,7 +2,8 @@
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hevika sample. The stand is powered by the crystal itself. An exhibit of knowledge.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Charged crystals filled with pure alternia energy are divided into hevikal and altecal, this one is the former.
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Can I take it? For educational purposes only. I won't sell it. Absolutely.
 - [Hylotl](https://starbounder.org/Hylotl): An interesting sample that, seemingly, can power its stand by itself.
 - [Novakid](https://starbounder.org/Novakid): Two-in-one, a fine exhibit and a mirror.
+
+</details>
 
 ### Crafting
 
@@ -29,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `hevika` `rare`  
+Tags: `alta` `crystal` `hevika` `knowledge` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_sample`  

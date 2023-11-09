@@ -2,7 +2,8 @@
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one is broken.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This haulter seems to be out of order. It's still sharp, so I better be cautious.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This could stop a tank! Better be careful about those wires aswell.
 - [Hylotl](https://starbounder.org/Hylotl): A broken tank trap. I believe altas call these 'haulters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

@@ -2,7 +2,8 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A beautiful bed with crystals on the corners. Well-balanced and light.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Although not as rich on energy, calin crystals look nice and are often used as lounge and party decor.
 - [Apex](https://starbounder.org/Apex): A pretty charming bed.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An awesome bed. Bet I could get a good sleep here.
 - [Hylotl](https://starbounder.org/Hylotl): A really glorious bed.
 - [Novakid](https://starbounder.org/Novakid): Wow, this bed is really ravishin'!
+
+</details>
 
 ### Crafting
 

@@ -1,12 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A properly cooked ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] fresh from a fully grown ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]]!  
+A properly cooked ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] fresh from a fully grown ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]]!  
+Like many kadas, this one takes advantage of each part of a tonna separately to make a dish that tastes completely different.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Nice and self-contained. I can hold it with my bare hands, which is very convenient.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada Split** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A perfectly cooked tonna. These soft milky insides are oozing from the sides!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Tonnakada Split** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *152* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A perfectly cooked tonna. These soft milky insides are oozing from the sides!  
+Interesting how extra effort can result in a different taste and an even more enticing presentation.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I think I will need a napkin for this one.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Virmakada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A kada made out of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] ivy. Tastes nice until you realise that it fooled you. Again.  
+Soury virma cream and succulent juices make this an especially interesting dish to taste, including the tentacle parts.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: But why though? I mean, it's tasty and everything, but, like, what if it comes alive?
 
 ### Crafting
 
@@ -36,7 +55,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `kada` `nia_cuisine` `tonna`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tonnakada`  

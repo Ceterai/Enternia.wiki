@@ -2,7 +2,8 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Small bunch of poisonous thorns.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A young nivera plant. Still growing, yet already pretty deadly.
 - [Apex](https://starbounder.org/Apex): Sharp. I'd better avoid them.
@@ -13,16 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): These look deadly.
 - [Novakid](https://starbounder.org/Novakid): These sure look sharp, I'm ready to hightail it outta here!
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 1.5  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) Nivera Young Thorns x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*8*
 
 ### Loot
 

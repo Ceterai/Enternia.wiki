@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Wires from an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] G3 Haulter. Electrified.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Some electrified haulter wires.
 - [Apex](https://starbounder.org/Apex): Wires from an alta 'haulter'. It's electrified, better be careful.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This could stop a tank! Better be careful about those wires aswell.
 - [Hylotl](https://starbounder.org/Hylotl): An electrified tank trap. I believe altas call these 'haulters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

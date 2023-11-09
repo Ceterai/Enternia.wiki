@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) **Tonna Meringue** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *456* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A wery soft ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] pie with meringue topping.  
+A very soft ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]] pie with meringue topping.  
+The way tonnas are utilized to create a topping and the filling at the same time requires some culinary skill.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A very sweet dessert that's presented to look like a slice of pie. Presumably because that's part of how these are made.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) **Tonnakada Meringue** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. The softness of this pie makes it feel like it's melting in your mouth.  
+The softness of this pie makes it feel like it's melting in your mouth.  
+This recipe uses a freshly-made tonnakada as base for its recipe. Therefore, the baked tonna shell is used as pie casing too.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A very cool turn on a regular tonna meringue, that just sounds like a fun idea.
 
 ### Crafting
 
@@ -24,7 +34,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `dessert` `nia_cuisine` `rare` `tonna`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tonna_meringue`  

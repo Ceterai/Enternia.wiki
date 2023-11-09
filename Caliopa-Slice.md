@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) **Caliopa Slice** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A pizza with crystal toppings that taste similar to pineapple. That's right, you can run but you can't hide.  
+A pizza with crystal toppings that taste similar to pineapple. That's right, you can run but you can't hide.  
+Full on refreshinly slightly sweet carels, this pizza will surprize you with that flavor bit and how well it balances with the rest of the palette.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Very interesting turn on a pizza. Really depends on what you want in the moment with stuff like this, I don't think that I would go for it if I just wanted plain pizza.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) **Caliopa Stuffed Crust Slice** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. This caliopa has a stuffed crust! Delicious!  
+This caliopa has a stuffed crust! Delicious!  
+To compliment the carels, the stuffing is made from baked-in gheatsyn jam, as opposed to a nia-tonna pizza cream used in most stuffed crusts.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Can I call this a pie because of the crust? I think I can. This pie is delicious!
 
 ### Crafting
 
@@ -24,7 +34,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `calin_cuisine` `carel` `pizza` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_caliopa`  

@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_palopias.png) **Palopias** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A flowery dish full of color and flavor. Often has a fortune hidden in one of the flowers!  
+A flowery dish full of color and flavor. Often has a fortune hidden in one of the flowers!  
+This fine meal has every flower prepared separately, and decorated for proper presentation. A home-cooked version often comes in a salad-like form instead.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's hard to choose where to start.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_palopias.png) **Blooming Palopias ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *938* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A bouquet of flavors on a plate. These palopias turned out better than ever! Check the fortune afterwards!  
+A bouquet of flavors on a plate. These palopias turned out better than ever! Check the fortune afterwards!  
+This recipe is quite special in that it requires certain ingredients to be in a very specific stage of their lifecycle, which isn't always easy to achieve.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A delicacy full of tasty yaara flowers. Exquisite!
 
 ### Crafting
 
@@ -20,7 +30,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `legendary` `meal` `yava_cuisine`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_palopias`  

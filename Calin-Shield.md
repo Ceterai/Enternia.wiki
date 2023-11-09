@@ -9,7 +9,7 @@ Race descriptions:
 
 Shield parameters:
 
-- health: 40
+- health: 48
 - min time: 0.2
 - cooldown: 0.45
 - knockback: 10
@@ -31,13 +31,19 @@ It's barely visible cosmic shimmer is almost hypnotizing.
 **Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
 Activate block fast enough (parry time) to perform a perfect block.  
 
-### Crafting
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystallite** is an uncommon lvl.3 1-handed [[ shield|active-items#shields ]].  
+Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A rare amethyst crystal formation with good protective capabilities. Quite pretty as well.  
+This variation of a regular gemstone is much more resistant than usual, however, not nearly as resistant as some other crystals.  
 
-Can be crafted:
+Race descriptions:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) Calin Shield x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+- [[ Alta|Alta ]]: I've heard that these grow naturally in special geodes, and then researchers cut them out in proper shapes.
+
+#### Upgraded Primary Ability
+
+**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
+Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Loot
 

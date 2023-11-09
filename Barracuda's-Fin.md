@@ -36,15 +36,6 @@ The fin is pretty heavy, so any of this might take some additional effort.
 **Steelspin**: Hold to perform an electric Super Spin Slash.  
 The inertia makes it much easier to execute then regular attacks.  
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) Barracuda's Fin x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/f/f2/Hardened_Carapace.png" width="14" height="10"/> [Hardened Carapace](https://starbounder.org/Hardened_Carapace) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*2*
-  - `sharpenedclaw` x*2*
-
 ### Loot
 
 Can be found as loot in:

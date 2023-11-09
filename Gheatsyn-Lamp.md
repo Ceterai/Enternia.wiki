@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A green glowing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] lamp.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular crystal-based lightsource. Gheatsyn here is fully incased, since it liqufies when discharged.
 - [Apex](https://starbounder.org/Apex): A gheatsyn lamp.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A green crystal lamp. Time to do some witchcraft!
 - [Hylotl](https://starbounder.org/Hylotl): This green light is so enigmatic and bewitching.
 - [Novakid](https://starbounder.org/Novakid): A brightly shining crystal lamp.
+
+</details>
 
 ### Crafting
 

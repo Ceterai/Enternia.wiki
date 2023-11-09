@@ -2,7 +2,8 @@
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Ship-based Artificial Intelligence Lattice, or S.A.I.L for short.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A broken piece of acquired tech. Lets you talk to an AI assistant.
 - [Apex](https://starbounder.org/Apex): When it's working, I can talk to SAIL through this console.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): If I can reboot this station SAIL should come back online!
 - [Hylotl](https://starbounder.org/Hylotl): This console will allow me to communicate with SAIL. I need to reboot it first.
 - [Novakid](https://starbounder.org/Novakid): Time to reboot this station so I can talk to SAIL.
+
+</details>
 
 ### Technical Information
 

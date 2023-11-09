@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png) **Fival'do Salad** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *528* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. Various tasty stuff all conveniently mixed together.  
+Various tasty stuff all conveniently mixed together.  
+The roughly cut fruit pieces are mixed with herbs and edible crystals, with added dressing and spice create a unique experince with intertwined taste scope of different cuisines.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Something you would see in a fancy restaurant. Or prepared by your friend for a party, really goes both ways here.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png) **Fival'do Banquet** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *770* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. Now we're talking! This salad goes far and beyond, what a masterpiece!  
+Now we're talking! This salad goes far and beyond, what a masterpiece!  
+While this particular variation doesn't require as much cutting and mixing as the original salad, the presentation and distribution play a big role in the overall experience.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A whole banquet is very much a party thing. Fast to prepare, and the big portion size is great for a lot of friends. Or even just for you.
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `alta_cuisine` `rare` `salad`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_fivaldo_salad`  

@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It's some sort of electrical barrier. Looks dangerous...  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Technically you could pass through this barrier... but I wouldn't recommend.
 - [Apex](https://starbounder.org/Apex): This current forms a shield to keep things from passing through.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a gate made from electricity. Who makes a door like this?
 - [Hylotl](https://starbounder.org/Hylotl): The Hylotl are very cautious with electrical currents.
 - [Novakid](https://starbounder.org/Novakid): A big rowdy spark of electric energy.
+
+</details>
 
 Health: 2.0  
 

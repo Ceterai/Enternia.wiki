@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) **Aya Ice Cream** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. One tasty snowcone, aya flavoured!  
+One tasty snowcone, aya flavoured!  
+It seems that aya powder was perfectly made for ice creams. It mixes with isoslime incredibly well, resulting in a great dessert.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The most basic ice cream flavor you can pick. It's also usually the most cheap one.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) **Iced Aya Desert** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *384* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This is not any regular ice cream, this is a full desert with extra-sweetness!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) **Iced Aya Dessert ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This is not any regular ice cream, this is a full dessert with extra-sweetness!  
+The process of preparation is slightly more complicated, but the presentation does the most difference.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: While not very different from aya ice cream in flavor, the texture is incredibly pleasant, and you can even bite into it without much problem!
 
 ### Crafting
 
@@ -19,7 +29,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `ayaka` `dessert` `ice` `runeva_cuisine` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ctayaicecream`  

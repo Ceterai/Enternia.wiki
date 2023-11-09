@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) **Rimar Motsu Soup** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. A tasty mix of various ingredients turned into a favorite [[ alta|Alta ]] motsu!  
+A tasty mix of various ingredients turned into a favorite [[ alta|Alta ]] motsu!  
+This recipe is slightly more fruit-heavy than usual, with the pallete being pretty diverse depending on its variations.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Motsus in general are a good meal to start your day off, but this one feels like you would get it any time of day.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) **Perfect Rimar Motsu** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *728* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. A perfect mix of various ingredients turned into an exquisite [[ alta|Alta ]] motsu!  
+A perfect mix of various ingredients turned into an exquisite [[ alta|Alta ]] motsu!  
+Though this motsu turned out better than usual, it's important to understand that there is no recipe for excellence.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Yum!
 
 ### Crafting
 
@@ -26,7 +36,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `alta_cuisine` `motsu` `rare` `soup`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_rimar_motsu`  

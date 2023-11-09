@@ -2,7 +2,8 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glob of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This tiny blob of isoslime hasn't fermented yet. I don't think it contains anything useful.
 - [Apex](https://starbounder.org/Apex): A putrid mound of slime. How am I meant to store this?
@@ -13,14 +14,9 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): Slime blobs are not unpleasant to handle when you have amphibian skin.
 - [Novakid](https://starbounder.org/Novakid): I reckon this'll come in handy for something.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/isoslime/ct_isoslime1/icon.png) Isoslime Puddle x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/d/dc/Slime_Blob.png" width="10" height="14"/> [Slime Blob](https://starbounder.org/Slime_Blob) x*1*
 
 ### Loot
 

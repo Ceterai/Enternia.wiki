@@ -2,7 +2,8 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This door is airtight and made with incredibly strong materials.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular blast door, used primarily in alta cities.
 - [Apex](https://starbounder.org/Apex): This door is solid and airtight.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It looks like a reliable door to keep things out. Or in.
 - [Hylotl](https://starbounder.org/Hylotl): This doorway is slanted. Maybe to remind us to see things from different angles.
 - [Novakid](https://starbounder.org/Novakid): It's like a normal doorway. But diagonal.
+
+</details>
 
 Health: 2.0  
 

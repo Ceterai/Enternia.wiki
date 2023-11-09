@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protective bionid blast door.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Airtight blast door, used mainly in alta labs.
 - [Apex](https://starbounder.org/Apex): This door is entirely secure.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An impenetrable executive door.
 - [Hylotl](https://starbounder.org/Hylotl): A robust executive door.
 - [Novakid](https://starbounder.org/Novakid): This door sure is swish.
+
+</details>
 
 Health: 3.0  
 

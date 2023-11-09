@@ -1,24 +1,49 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Nia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A mistery dish that can have multiple tastes. Find out what you got!  
+A mistery dish that can have multiple tastes. Find out what you got!  
+Although not achieved naturally, it is a known gimmick of this recipe to be altered in a way to become "polarized" into one of energy types.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Wow, a plain, non-polarized nia cocktail? This is pretty rare.
 
 ### Item Upgrades
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_ceternia_cocktail.png) **Ceternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A floaty drink that will make you feel alive. Nice addition to a full meal.  
+A floaty drink that will make you feel alive. Nice addition to a full meal.  
+Some say the taste and coloration are achieved through the addition of tsay bits and sweetened tsay juice.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Yup, pretty energetic. Probably all of the tsay stuff, although this is exactly what I would expect from a nia drink, so maybe not.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_alternia_cocktail.png) **Alternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A nice middleground. You could say the same about the taste, but a lot of [[ altas|Alta ]] like it this way.  
+A nice middleground. You could say the same about the taste, but a lot of [[ altas|Alta ]] like it this way.  
+This drink feels surprisingly thick and fulfilling, making sure to spread accross your tongue to engage as much taste buds as possible.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: If you get this option, be sure not to drink it all at once, because what's the point then.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/images/ct_enternia_cocktail.png) **Enternia Cocktail** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Nia alta cuisine|Alta#nia ]]. A tingy cocktail full of enternia energy. Does not classify as an energy drink.  
+A tingy cocktail full of enternia energy. Does not classify as an energy drink.  
+Maximum tingyness to still be able to call this a cocktail, its ingredients will make you fill slightly pleasantly numb if you chug it down at once!  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A cocktail not made for chugging, but made for chugging. Challenge you party friends.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) **Staris Cocktail ★** is a legendary lvl.6 [[ drink|consumable-items#drinks ]].  
 Can be sold for *840* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This soup is exceptionally nourishing! Only the best [[ alta|Alta ]] restaurants are able to make them taste this good.  
+An ultimate nia cocktail that perfactly encompasses the vibe and original taste.  
+Representing stardust energy and stardust, this drink feels almost like a powder, or a powdery drink, with the food coloring mixixng as you drink, making it seem like the drink is changing colors, or "reacting" to you drinking it.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The most lucky you can get with a nia cocktail, I believe.
 
 ### Crafting
 
@@ -32,7 +57,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `cocktail` `legendary` `nia_cuisine`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_nia_cocktail`  

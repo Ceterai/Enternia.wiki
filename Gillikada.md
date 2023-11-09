@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. A properly cooked gil insides with mashed seeds, served in its fresh salty outsides for extra flavor.  
+A properly cooked gil insides with mashed seeds, served in its fresh salty outsides for extra flavor.  
+A pretty rare 1-ingredient dish that utilizes every distinct part of a fruit to achieve a pretty tasty result.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: If I stare at it long enough, it'll cool down, so probably shouldn't do that.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada Split** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Runeva alta cuisine|Alta#runeva ]]. This perfectly crafted gillikada has a thin, satisfying crust covering its gentle mash. Very fulfilling.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) **Gillikada Split** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *152* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+This perfectly crafted gillikada has a thin, satisfying crust covering its gentle mash. Very fulfilling.  
+The crust can be achieved in many ways, but is often made by covering the outside in an even layer of mashed gil seeds and some cooking oil.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Not sure if I prefer this or the regular version. Both are pretty neat.
 
 ### Crafting
 
@@ -34,7 +44,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `gil` `kada` `runeva_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gillikada`  

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) **Sona Soldier's Notes** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A snow-white paper with notes made by an [[ alta|Alta ]] [[ sona|sona ]] soldier about the icy climate of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].  
+A snow-white paper with notes made by an [[ alta|Alta ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldier|Sona-Soldier-Helmet ]] about the icy climate of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].  
+The paper also depicts further plans for an exploration task for building a bridge over a canyon - a common occurance for places like tavriya.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Life of an explorer is always exciting, even as a soldier with orders. I hope this alta had a pleasant travel!
 
 Contains following information:
 
@@ -14,7 +19,15 @@ These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome
   
 Fascinating.
 
-My squad is tasked with traversing a snow canyon to help build a bridge over it, let's see what we can find on it's bottom. I'm very exited!
+My squad is tasked with traversing a snow canyon to help build a bridge over it, so we're going to have to explore the bottom of it, mostly to take measurements, and ensure the area is safe.  
+  
+I've heard there are numerous caves down there, full of either ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]] or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].  
+  
+And, in case an avalanche happens while we down there, we've got these cool new ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona helmets|Sona-Soldier-Helmet ]] with us, and they can help seeing in pitch dark, and also navigate through the avalanche!
+
+Regardless, my hopes are up, and so is my mood.  
+  
+Let's see what we can find. I'm very exited!
 
 ### Crafting
 
@@ -35,3 +48,11 @@ Tags: `alta` `data_source` `docs` `rare` `sona`
 Level: 5  
 In-game ID: `ct_sona-codex`  
 File path (GitHub link): [/codex/alta/ct_sona.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_sona.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]]

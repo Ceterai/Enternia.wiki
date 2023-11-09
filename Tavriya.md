@@ -1,5 +1,18 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) **Tavriya** is a [[ minibiome|biomes ]].  
 Plains and canyons full of ice and snow covering otherwise barren <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [moonrock](https://starbounder.org/Moonrock) base layer. Under the surface, you might find rare ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]] plasts and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]] formations.  
+The climate here is usually colder than on the rest of the planet, and contains higher levels of ionization.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's pretty shill in here, perfect environment for kaiters, so always better to avoid if possible.
+
+#### Canyons
+
+Quite often you can find sizeable canyons around tavriya, going as deep as to reach the numerous subsurface passages underneath. Sona alta squads are often tasked with building bridges over the canyons to ensure safe travel points. An instance of this is mentioned in ^#e8e8ff;Sona Soldier's Notes^reset.
+
+#### Frozen Energy
+
+Sometimes, and specific planetary conditions and the right average temperature and ionization, most electric charges forming in the atmsophere, if powerful enough, can freeze, or crystallize, and fall to the surface, forming differently-sized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Balls|Frozen-Energy-Ball ]].
 
 Main block: <img src="https://starbounder.org/mediawiki/images/4/4e/Snow.png" width="10" height="10"/> [Snow](https://starbounder.org/Snow)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice), <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock), <img src="https://starbounder.org/mediawiki/images/6/64/Slush.png" width="10" height="10"/> [Slush](https://starbounder.org/Slush), <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice)  
@@ -26,3 +39,31 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 
 In-game ID: `ct_tavriya`  
 File path (GitHub link): [/biomes/alterash_prime/surface/ct_tavriya.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/surface/ct_tavriya.biome)  
+
+---
+
+## Related Resources
+
+### [[ Biomes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]]
+
+### [[ Items ]]
+
+#### [[ Weapons ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]]
+  - [[ Sona Rifle SG5X ^#8020f0;★^reset;|Sona-Rifle-SG5X-^#8020f0;★^reset; ]]
+
+#### [[ Clothing ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]]
+
+#### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]]
+
+#### [[ Loot Items ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]

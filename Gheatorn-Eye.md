@@ -2,7 +2,8 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A natural circle-like rock formation with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystals growing on the inside. [[ Alta|Alta ]]-scan for more.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Seems like this gheatorn growth is yet to fully burst. For now it almost looks like an eye.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
@@ -13,16 +14,11 @@ Race descriptions:
 - [Hylotl](https://starbounder.org/Hylotl): A glowing, sound-emitting stone.
 - [Novakid](https://starbounder.org/Novakid): Big ol' green rock that rings like a church bell. It's a head scratcher alright.
 
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 12  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_eye/icon.png) Gheatorn Eye x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*4*
 
 ### Loot
 

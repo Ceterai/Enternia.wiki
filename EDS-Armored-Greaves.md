@@ -1,8 +1,24 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) **EDS Armored Greaves** is a rare lvl.5 [[ leg armor|clothing#leg-armors ]].  
 Can be sold for *420* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced legwear upgrade for ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] security units with added leg protection.  
+Its full focus goes to reinforcing critical parts of the leg - feet and knees. This creates a good weight-defence balance.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: One can definitely feel their step in these.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]]  
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) **Thermoleggings ★** is an uncommon lvl.4 [[ leg armor|clothing#leg-armors ]].  
+Can be sold for *380* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A power ranger legwear often used by riverside alta scouts.  
+It provides additional armor and step extendings to protect the legs and add weight to them.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These leggings make you slightly taller, or so I've heard. Would be neat to try, since we're all the same height.
 
 ### Crafting
 
@@ -24,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare` `tier5armour`  
+Tags: `alta` `eds` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_legwear`  

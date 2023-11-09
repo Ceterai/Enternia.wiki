@@ -1,12 +1,28 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) **Elite Ceter-Helm** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
 Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A helmet worn by elite [[ alta|Alta ]] forces. Has built-in breath protection.  
+The visor in this helmet has an extended field of view to provide better clearance.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A prime forces helmet. Looks similar to varda captain's helmet, but with even more protection.
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]], 
 
 - Stat: `breathProtection`  
 - Amount: 1.0  
   
+
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) **Imperial Guard Armor** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
+Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Worn by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]] protecting different [[ alta capitals|alta-capitals ]] around Io.  
+While similar in characteristics to the original model, this one has alternative markings to signify its belonging.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Full protection to every alta. I hope someday we're able to give this equipment to evry varda out there.
 
 ### Crafting
 
@@ -26,7 +42,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `legendary` `tier6armour`  
+Tags: `alta` `elite` `legendary` `tier6armour`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_elite_helmet`  

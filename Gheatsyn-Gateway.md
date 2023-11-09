@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An exceedingly firm ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] gateway.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This gateway has an emergency airtight mode, like most alta gateways do, except here it works by liquifying inner geatchyn panels
 - [Apex](https://starbounder.org/Apex): This gateway is way too secure.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A massive rugged gateway.
 - [Hylotl](https://starbounder.org/Hylotl): A robust gateway.
 - [Novakid](https://starbounder.org/Novakid): This gateway is lookin' real sturdy.
+
+</details>
 
 Health: 1.5  
 
@@ -30,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `door` `gheatsyn` `uncommon`  
+Tags: `alta` `crystal` `door` `gheatsyn` `mechanical` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_gateway`  

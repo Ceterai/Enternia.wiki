@@ -31,13 +31,19 @@ This powerful tool of the fallen, adapted by altas, is almost an indirect Io's g
 **Ionic Stand**: Hold to lauch a traveling Ionic Wave.
 Activate block fast enough (parry time) to perform a perfect block.  
 
-### Crafting
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) **Thermoprotector ★** is an uncommon lvl.4 1-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shield|active-items#shields ]].  
+Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An armored heat dispencer with a built-in energy generator. Better be careful around plants.  
+Often used by riverside scouts, it can often be used to heat up the environment.  
 
-Can be crafted:
+Race descriptions:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) Ion Fortress x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian) x*12*
+- [[ Alta|Alta ]]: A hand-held directional microwave. Very creative.
+
+#### Upgraded Primary Ability
+
+**Redistribution**: Provides an [[ Burning|Burning ]] on knockback.  
+Activate block fast enough (parry time) to perform a perfect block.  
 
 ### Loot
 

@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing hevika lamp on a reinforced stand. The crystal energy is enough to produce light.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This powerful lamp produces light by creating a plasma sphere from pure energy. Neat.
 - [Apex](https://starbounder.org/Apex): This lamp was created in a very strange shape.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): An elegant light source on a firm stand.
 - [Hylotl](https://starbounder.org/Hylotl): Is this a lamp? At first glance I thought it was some kind of a magical stuff or spear. Why would a lamp be shaped like that?
 - [Novakid](https://starbounder.org/Novakid): You can't hurt anyone, can you?
+
+</details>
 
 ### Crafting
 

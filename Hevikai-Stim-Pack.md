@@ -7,6 +7,17 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can't believe someone would take this on purpose. But, thanks to it, we're able to travel to enterash prime... I guess it's true that there's medicine in every poison.
 
+### Item Upgrades
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) **Light Stim Pack** is an uncommon lvl.3 [[ medicine item|consumable-items#medicine-items ]].  
+Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Adds a little bioluminescence in safe level to your body for 2 mins. Taking more than one won't make you shine brighter, but will cause an overdose.  
+The mixture in this enhancer is safe for most organic and semi-organic creatures and provides a dim glow after reacting with the body.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: If there's no kight source, I can be the light source.
+
 ### Crafting
 
 Can be crafted:

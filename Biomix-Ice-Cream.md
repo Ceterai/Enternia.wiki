@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) **Biomix Ice Cream** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. This icecream flavor is a refreshing mix of crystal-, bio- and herb-based ingredients.  
+This icecream flavor is a refreshing mix of crystal-, bio- and herb-based ingredients.  
+The recipe includes separate mixes from different cuisines, that are then piled on top of each other, resulting in a layered ice cream.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Like it when I can get a little bite of everything, or do it separately to compare the flavors!
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) **Biomix Desert** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *384* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An [[ alta|Alta ]] cuisine. Un indescribable taste mix in a very special desert. This is not a regular ice cream anymore!  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) **Biomix Dessert ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+An indescribable taste mix in a very special desert. This is not a regular ice cream anymore!  
+Often described as a general icy dessert, it is sometimes served in different alta cafes and restaurants, thanks to its versatile flavor mix.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The presentation is pretty imaginitive, and the overall palette only makes it better.
 
 ### Crafting
 
@@ -28,7 +38,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `alta_cuisine` `dessert` `ice` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_biomix_icecream`  

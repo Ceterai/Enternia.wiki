@@ -2,7 +2,8 @@
 Can be sold for *13* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A natural biolight source in form of a tiny bulb that looks like a flower.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This flower's light is fueled by the surrounding yaara. After all, it's all a one big plant.
 - [Apex](https://starbounder.org/Apex): Perhaps this plant contains a bioluminescent substance.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A little friendly glowing flower! Now I can see!
 - [Hylotl](https://starbounder.org/Hylotl): I looks like this flower is just a part of a bigger plant.
 - [Novakid](https://starbounder.org/Novakid): It's shinin' with colorful lights!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 

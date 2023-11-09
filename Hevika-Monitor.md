@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A wall mounted titanium monitor. Doesn't really show anything. May need configuring first.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This monitor only accepts encrypted alta signals and should be configured, but I don't have access.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Seems like its broken.
 - [Hylotl](https://starbounder.org/Hylotl): You can't see anything here. This monitor needs to be configured first.
 - [Novakid](https://starbounder.org/Novakid): I can't make out anythin' on it. Is it broken?
+
+</details>
 
 ### Crafting
 
@@ -30,7 +33,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `electronic` `hevika` `uncommon`  
+Tags: `alta` `crystal` `electronic` `hevika` `knowledge` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_hevika_monitor`  

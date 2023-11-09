@@ -9,7 +9,7 @@ Race descriptions:
 
 Shield parameters:
 
-- health: 56
+- health: 60
 - min time: 0.2
 - cooldown: 0.7
 - knockback: 16
@@ -28,15 +28,6 @@ Its mysterious cosmic shine distinquishes it from the rest of arknight shields. 
 #### Upgraded Primary Ability
 
 **Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.  
-
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) Arknight's Shield x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*8*
 
 ### Loot
 

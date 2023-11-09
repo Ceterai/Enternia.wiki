@@ -2,7 +2,8 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A dark armored metal table with a red label on the back. It says '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]'.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An armored EDS table. Maximum protection - even for the simplest things, huh.
 - [Apex](https://starbounder.org/Apex): An armored table. Seems to be powered.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This thing looks pretty heavy and aggressive. Is this on purpose?
 - [Hylotl](https://starbounder.org/Hylotl): Looks like table, but judging by the lights I'll assume it's a device of sorts.
 - [Novakid](https://starbounder.org/Novakid): Nothin' looks good to me about this one table.
+
+</details>
 
 Health: 12  
 

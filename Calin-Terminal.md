@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pretty blue terminal. The calin is used both as a stand and autonomous energy source.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A neat and stylish terminal, the best way to provide user interface in public places.
 - [Apex](https://starbounder.org/Apex): This control panel looks really great.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): I'm gonna push here!!
 - [Hylotl](https://starbounder.org/Hylotl): This terminal is fascinating. Not to mention that it's almost floating.
 - [Novakid](https://starbounder.org/Novakid): Ain't this terminal floatin'?
+
+</details>
 
 ### Crafting
 
@@ -29,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `calin` `crystal` `uncommon` `wired`  
+Tags: `alta` `calin` `crystal` `electronic` `holographic` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_calin_terminal`  

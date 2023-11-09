@@ -1,12 +1,31 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Crystal Cookies** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. Spiky cookies with crystal jam filling and crystal bits all around.  
+Spiky cookies with crystal jam filling and crystal bits all around.  
+The koywa dough that was used for these cookies had to be dehydrated and powdered first to make the result crunchy, yet still reasonably soft.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Ai-ai, cookies with jam!! My favourite!!! I've heard that if you eat one whole without biting, it could change its flavor right in your mouth!
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Candy Cookies** is a rare lvl.5 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *480* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Calin alta cuisine|Alta#calin ]]. A perfect amount of crystals creates a perfect candy-like substance! So are these cookies or candy?  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Candy Cookies ★** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *310* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+A perfect amount of crystals creates a perfect candy-like substance! So are these cookies or candy?  
+Technically speaking, these are candies, since the koywa dough is no longer used in the recipe, but the texture tends to say otherwise, prompting the confusion.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I personally believe that these are nuts. They have a shell in form of candy and a seed in for of jam. No, I don't take critisisms of my theory.
+
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Calin Chip Cookies** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+Classic alta cookies with edible colored carel chip. Pretty creative, and also tasty.  
+Carel plants get saturated with edible dye and baked together with the dough, resulting in an interesting palette.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Munch! Oaa, ia riso~
 
 ### Crafting
 
@@ -26,7 +45,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `alta` `uncommon`  
+Tags: `alta` `calin_cuisine` `cookies` `dessert` `uncommon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_crystal_cookies`  

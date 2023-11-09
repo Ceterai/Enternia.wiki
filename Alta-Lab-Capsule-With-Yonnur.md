@@ -2,9 +2,10 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bionid capsule containing some luminescent material.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
-- [[ Alta|Alta ]]: A lab capsule filled with glowing juice from bulbs of warped plants. It's called 'Yonnur'.
+- [[ Alta|Alta ]]: A lab capsule filled with glowing juice from bulbs of warped plants. It's called '[[ Yonnur|Warped#yonnur ]]'.
 - [Apex](https://starbounder.org/Apex): Perhaps this object contains a glowing liquid material.
 - [Avian](https://starbounder.org/Avian): It glows in the dark!
 - [Floran](https://starbounder.org/Floran): Floran wonderssss what's inssside.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's a chest! Or a capsule! Or a plane! Wait, no.
 - [Hylotl](https://starbounder.org/Hylotl): I believe illumination is not the true purpose of this device.
 - [Novakid](https://starbounder.org/Novakid): It's shinin' with colorful lights!
+
+</details>
 
 This object **doesn't drop itself** when broken.  
 
@@ -55,7 +58,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `light` `misc` `rare`  
+Tags: `alta` `alta_lab` `light` `misc` `rare` `warped`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

@@ -2,7 +2,8 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A green ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] console.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Ah, a terminal. Hopefully it has connection to some databases. ...Or not. Oh well.
 - [Apex](https://starbounder.org/Apex): A great easy-to-use terminal.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This pop-out green screen is really cool!
 - [Hylotl](https://starbounder.org/Hylotl): A screen on this terminal is themed to the materials from which it was made.
 - [Novakid](https://starbounder.org/Novakid): A nice lookin' green handy console.
+
+</details>
 
 ### Crafting
 
@@ -28,7 +31,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `crystal` `gheatsyn` `uncommon` `wired`  
+Tags: `alta` `crystal` `electronic` `gheatsyn` `holographic` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gheatsyn_terminal`  

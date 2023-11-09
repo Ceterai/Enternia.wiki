@@ -2,7 +2,8 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A standard alterash civilian lamppost.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Ah, this crystal-blue light makes me feel like home and fills with determination.
 - [Apex](https://starbounder.org/Apex): Tall and thin, provides high area of visibility.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Uh... Who is this even for?
 - [Hylotl](https://starbounder.org/Hylotl): The height of this lamppost is an interesting choice.
 - [Novakid](https://starbounder.org/Novakid): I'm not climbin' up there.
+
+</details>
 
 Health: 1.5  
 

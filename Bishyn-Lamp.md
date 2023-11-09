@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A weirdly shaped crystal lamp.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular stacked indoors lamppost. This furniture style is often used for offices by some factions.
 - [Apex](https://starbounder.org/Apex): I wonder what source this crystal lamp uses.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): It's just a bunch of crystals placed one upon another. How do they even lit up?
 - [Hylotl](https://starbounder.org/Hylotl): With the way it glows, this crystal lamp somehow resembles a flashlight.
 - [Novakid](https://starbounder.org/Novakid): How is this grotesque lamp even workin'?
+
+</details>
 
 ### Crafting
 

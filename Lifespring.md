@@ -1,12 +1,22 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifespring** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. A fresh alto koywa stuffed into a yaara spring. Looks like a heart!  
+A fresh alto koywa stuffed into a yaara spring. Looks like a heart!  
+It symbolizes life and goes well with different kinds of dressings, which are thigns you wouldn't expect to hear in the same sentence.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Very crunchy and minty! Very good with tead, or with a cool fruit fresh.
 
 ### Item Upgrades
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifesapling** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ Yava alta cuisine|Alta#yava ]]. The alto koywa merged perfectly with yaara roots, making it even more fulfilling.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) **Lifesapling** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
+Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+The alto koywa merged perfectly with yaara roots, making it even more fulfilling.  
+Popular in elin gardens, this dish is used as a general snack newly-born altas can munch on while waiting in their flower beds for a caretaker.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It has a slight tingyness to it that is hard to forget and make it pretty easy to distinquish from other lifespring variations.
 
 ### Crafting
 
@@ -35,7 +45,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `common`  
+Tags: `alta` `common` `yaara` `yava_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_lifespring`  

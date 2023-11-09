@@ -2,7 +2,8 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] light.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An office wall light made out of bishyn crystals. Makes the light cold yet comfortably bright.
 - [Apex](https://starbounder.org/Apex): A green crystal light for a wall.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): This light will come in handy.
 - [Hylotl](https://starbounder.org/Hylotl): It looks like a torch, but more convinient.
 - [Novakid](https://starbounder.org/Novakid): Lights up! Lights out!
+
+</details>
 
 ### Crafting
 

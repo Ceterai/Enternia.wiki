@@ -2,7 +2,8 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A flower that functions as a lamp. Like a sunflower, but not.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A natural yaara lamp flower. Yaara Keepers use it as natural light source.
 - [Apex](https://starbounder.org/Apex): This is a delightful idea for a lamp.
@@ -12,6 +13,8 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): A powered flower. Heh.
 - [Hylotl](https://starbounder.org/Hylotl): An interesting idea for a lamp.
 - [Novakid](https://starbounder.org/Novakid): A pretty lamp.
+
+</details>
 
 Status effects:   
 

@@ -2,7 +2,8 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small geyser wrapped in growing nivera vines.  
 
-Race descriptions:
+<details>
+<summary>Race descriptions: (Expand 7 items)</summary>
 
 - [[ Alta|Alta ]]: A natural geyser filled with wapred fumes. Or at least was. Not it's just overgrown with nivera.
 - [Apex](https://starbounder.org/Apex): This small geyser doesn't seem to be active.
@@ -12,13 +13,7 @@ Race descriptions:
 - [Human](https://starbounder.org/Human): Plants have crept all over this little geyser.
 - [Hylotl](https://starbounder.org/Hylotl): This little geyser seems inert, but I should stay away just in case.
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_geyser/icon.png) Nivera-Overgrown Geyser x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2*
-  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1*
+</details>
 
 ### Loot
 
