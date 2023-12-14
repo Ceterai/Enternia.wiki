@@ -28,7 +28,7 @@ Can be crafted:
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctgiltsaystew.png) [[ Gil-Tsay Stew|Gil-Tsay-Stew ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_gil_tsay_stew.png) [[ Gil-Tsay Stew|Gil-Tsay-Stew ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) [[ Haruplavu Venetto|Haruplavu-Venetto ]]
 
 Unlocks following blueprints/recipes on pickup:

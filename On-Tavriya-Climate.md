@@ -14,9 +14,7 @@ This report provides further insight into specifics of certain types and variati
 We're continuing to look into ways of possible ways of accquiring cryonic extract from the discovered specimens, and ways to cultivate them to make the process more efficient and scalable.
 
 Pure cryonic exctract has proven to be more efficient at certain tasks than another, much more available cryonic - izon.  
-  
 While doesn't seem to be universally better than izon, the tests and experiments have shown better performance when it comes to creating coolants and ice-polarized energy tools.  
-  
 However, izon continues to be better at warped containment, general cooling and organic usages, such as in cooking. Unlike pure cryonic extract, izon is alta-safe, which would be a priority in most cases.
 
 Currently, the most prominent location of natural habitat for Izo-Algae seems to be in warmer areas of tavriya, where temperature tends to raise just below the melting point of snow during seasonal temperature peaks.  
@@ -29,6 +27,13 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) On Tavriya Climate x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
 
 ### Technical Information
 

@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) **Astera Industries** is a legendary lvl.6 [[ codex item|codexes#codex-items ]].  
 Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that contains information about [[ alta labs|alta-labs ]] and mines on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] asteroids.  
+A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that contains information about ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ alta labs|Alta-Labs ]] and mines on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] asteroids.  
 There are relatively big asteroids floating around astera perfectly fit for big industrial compounds like these. Altas call them ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ moonrock space islands|Astera ]].  
 
 Race descriptions:
@@ -28,6 +28,12 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) Astera Industries x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+
+Can be used to craft:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/astera.png) [[ A Spacedrifter's Adventure|A-Spacedrifter's-Adventure ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Life, Value And Meaning|Life,-Value-And-Meaning ]]
 
 ### Loot
 
@@ -41,3 +47,11 @@ Tags: `alta` `astera` `data_source` `datamass` `legendary`
 Level: 6  
 In-game ID: `ct_astera-codex`  
 File path (GitHub link): [/codex/alta/ct_astera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_astera.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/astera.png) [[ A Spacedrifter's Adventure|A-Spacedrifter's-Adventure ]]

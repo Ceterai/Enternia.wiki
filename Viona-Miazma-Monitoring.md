@@ -30,8 +30,8 @@ A [[ Neiteru|Neiteru ]] research group got involved, and proceeded to collect sa
   
 They have also provided help in finding proper samples for uor cause, including capturing a live anomaly using their experimental equipment.  
   
-The sample should be held under the High Containment Protocol, according to their documentation. This should significantly boost our research.  
-  
+The sample should be held under the High Containment Protocol, according to their documentation. This should significantly boost our research.
+
 As far as we're aware, Neiteru were already able to successfully use a live miazma before, in a project called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ "Vionos Twins"|Vionos-Twins ]], so let's keep our hopes up.
 
 ### Crafting
@@ -40,6 +40,13 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) Viona Miazma Monitoring x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Enchanted Datamass|Enchanted-Datamass ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
 
 ### Technical Information
 

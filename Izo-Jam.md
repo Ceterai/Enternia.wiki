@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Better to not freeze myself by eating a cryo jam candy.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) **Izopoi Honey** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A surpridingly sticky isoslime ferment, often used a sweet honey mix in desserts. Can be used as a substitute for izo jam.  
-While its freezing capabilities are not as well defined as in other isoslime condiments, it definitely is easy to melt or dissolve.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Sweet and sticky, just like any honey. Right, honey?
-
 ### Crafting
 
 Can be crafted:

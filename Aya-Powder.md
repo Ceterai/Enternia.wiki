@@ -19,15 +19,15 @@ Can be crafted:
 <details>
 <summary>Can be used to craft: (Expand 10 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Aya Fresh|Aya-Fresh ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ Aya Punch|Aya-Punch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) [[ Boiled Ayas|Boiled-Ayas ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]]
-- `ctayaboiled`
-- `ctayafresh`
 - `ctvelcrojello`
 
 </details>

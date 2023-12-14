@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/stardust.png) **Eva Nature** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png) **Eva Nature** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An informational ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] that briefly describes a rare occurence of nature in the sky.  
 From the text it is clear that most of the flora found in eva is of cosmic origins, and boils down to alien lifeforms getting stuck in the clouds on their way down, surviving the fall.  
@@ -22,7 +22,6 @@ These meteorites are coming in from beyond the asteroid layer of the planet, wit
 **Eva Fauna**, on the other hand, is mostly natural to the area and had slowly developed over the years of living in the sky realm.  
   
 This includes different types of skyfish and aerojellies, who like to make homes inside eva clouds and mostly feed on the energy impulses of the ionized atmosphere.  
-  
 It's worth noting that there are some species alien to the area that are slowly adopting their new home, and altas are trying their best to make that transition as easy as possible.
 
 In general, the species of both worlds can be relatively hard to come by, as they heavily depend on the presence and amount of clouds, as well as othe climate-related characteristics.
@@ -31,12 +30,19 @@ In general, the species of both worlds can be relatively hard to come by, as the
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/stardust.png) Eva Nature x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png) Eva Nature x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `alta` `arknight` `data_source` `ebook` `rare`  
+Tags: `alta` `data_source` `ebook` `eva` `rare`  
 Level: 5  
 In-game ID: `ct_eva-codex`  
 File path (GitHub link): [/codex/alta/ct_eva.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_eva.codex)  
@@ -48,3 +54,4 @@ File path (GitHub link): [/codex/alta/ct_eva.codex](https://github.com/Ceterai/E
 ### [[ Codexes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Arknight's Handbook|Arknight's-Handbook ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Sky Above Us|The-Sky-Above-Us ]]

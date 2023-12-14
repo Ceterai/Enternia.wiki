@@ -40,23 +40,9 @@ class Page:
         self.surface = get_placeables(self.obj.get('surfacePlaceables', {}), lib_cl)
         self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}), lib_cl)
         self.abils = {abil: obj.copy() for abil in ('primary', 'alt', 'passive',) if (obj := get_attr(self.objs, (abil + 'Ability',)))}
-        self.obj_upgrades: list[Page] = []
-        if upgrade := self.obj.get('upgradeParameters'):
-            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'upgradeParameters', upgrade, lib_cp, lib_cl))
-        for variant in (variants := self.obj.get('presets', {})):
-            self.obj_upgrades.append(get_child(self.obj.copy(), self.file_path_full, 'presets', variants[variant], lib_cp, lib_cl))
-        self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.obj_upgrades]
-        self.aliases = {self.name: (self.name_wiki, self.icon), **{obj.name: (self.name_wiki, obj.icon) for obj in self.obj_upgrades}}
-        if alkey := self.obj.get('alkey'): self.aliases.update({alkey: (self.name_wiki, self.icon)})
-        for a in (als := self.wiki.get('aliases', {})):
-            icon = als[a].get('icon')
-            anchor = (('#' + anc) if (anc := als[a].get('anchor')) else '')
-            if icon == 'none':
-                self.aliases.update({a: (self.name_wiki + anchor, None)})
-            elif (size := als[a].get('icon_size')):
-                self.aliases.update({a: (self.name_wiki + anchor, md.icon((icon, *size),))})
-            else:
-                self.aliases.update({a: (self.name_wiki + anchor, (md.icon(get_icon_link(icon, self.dir_path)) if icon else self.icon))})
+        self.upgrades = get_upgrades(self.obj.copy(), self.file_path_full, lib_cp, lib_cl)
+        self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.upgrades]
+        self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, self.upgrades, self.wiki, self.dir_path)
         self.body = ''
 
     def get_loot_uids(self):
@@ -128,6 +114,14 @@ def get_icon_link(icon: str, file_path_relative: str) -> str:
     icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
     return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
 
+def get_upgrades(obj: dict, path: str, cp, cl):
+    return get_children('upgradeParameters', obj, path, cp, cl) + get_children('presets', obj, path, cp, cl, True)
+
+def get_children(key: str, obj: dict, path: str, lib_cp, lib_cl, multi = False):
+    presets = obj.get(key, {}) if multi else ({'0': upg} if (upg := obj.get(key)) else {})
+    cs = [get_child(obj, path, key, presets[p], lib_cp, lib_cl) for p in presets]
+    return [c for c in cs if not c.wiki.get('skip')]
+
 def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict, lib_cp: load.CockpitLib, lib_cl: load.ChestLib):
     new_obj = {**(obj.copy())}
     for key in child_params_obj:
@@ -178,3 +172,17 @@ def get_placeables(obj: dict, lib_cl: load.ChestLib):
         'treasure': treasure,
         'all': objects + bushes + grasses + treetops + treestems + treasure,
     }
+
+def get_aliases(name: str, name_wiki: str, icon: str, obj: dict, upgrades: list[Page], wiki: dict, dirp: str):
+    aliases = {name: (name_wiki, icon), **{obj.name: (name_wiki, obj.icon) for obj in upgrades}}
+    if alkey := obj.get('alkey'): aliases.update({alkey: (name_wiki, icon)})
+    for a in (als := wiki.get('aliases', {})):
+        icn = als[a].get('icon')
+        anchor = (('#' + anc) if (anc := als[a].get('anchor')) else '')
+        if icn == 'none':
+            aliases.update({a: (name_wiki + anchor, None)})
+        elif (size := als[a].get('icon_size')):
+            aliases.update({a: (name_wiki + anchor, md.icon((icn, *size),))})
+        else:
+            aliases.update({a: (name_wiki + anchor, (md.icon(get_icon_link(icn, dirp)) if icn else icon))})
+    return aliases

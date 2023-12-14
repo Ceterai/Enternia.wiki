@@ -17,7 +17,7 @@ Race descriptions:
 <summary>Can be used to craft: (Expand 9 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ctpie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_gil_pie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_gillikada.png) [[ Gillikada|Gillikada ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_miko_tea.png) [[ Miko Tea|Miko-Tea ]]

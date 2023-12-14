@@ -10,7 +10,16 @@ Contains following information:
   
   
   
+  
+  
+  
+  
+  
  MY ENTERNIA  
+  
+  
+  
+  
   
   
   
@@ -23,7 +32,6 @@ Contains following information:
 Here's a list of stuff you could try to achieve!  
   
 - [ ] Craft the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]! Need to start with something, and this neat little table will give you a way around it! **Can be found in tier 1 Inventor's Table.**  
-  
 - [ ] **Max it out!** Welp, not so easy now, huh. Might want to explore? **Datamasses can be found in random chests or in Alta Datacenter.**
 
 EXPLORE: ALTERASH (T3-4)  
@@ -60,14 +68,14 @@ Io is a type of celestial environments high on electric charges and ![ ](https:/
 Yaara Groves are huge underground megaplants, that spread into large disctances and form their own microclimate with different plants and creatures inside.  
   
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]]  
-A constantly spreading plant-like matter, that "warps" the surroundings it contaminates. Can often be quite poisonous, and, in some cases, bioluminescent.  
-  
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted|Enchanted-Meadows ]]  
-Also known as Viona, enchanted areas are anomalous places where different types of energy merge and combine, creating a highly unstable environment.
+A constantly spreading plant-like matter, that "warps" the surroundings it contaminates. Can often be quite poisonous, and, in some cases, bioluminescent.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]  
-A militaristic alta faction centered around protecting altas against various threats. Lately, something went wrong with their command centers, leading to defensive technology going rogue.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted|Enchanted-Meadows ]]  
+Also known as Viona, enchanted areas are anomalous places where different types of energy merge and combine, creating a highly unstable environment.  
   
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]  
+A militaristic alta faction centered around protecting altas against various threats. Lately, something went wrong with their command centers, leading to defensive technology going rogue.
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]  
 A freedom-loving faction of mercenaries, rarely found in the wild. Unlike most altas, faradea mercs' lifestyle revolves around roaming the plannet, scavenging for treasure.  
   
@@ -94,31 +102,42 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
 
 <details>
-<summary>Can be used to craft: (Expand 25 items)</summary>
+<summary>Can be used to craft: (Expand 36 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/astera.png) [[ A Spacedrifter's Adventure|A-Spacedrifter's-Adventure ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) [[ A Virma's Friend|A-Virma's-Friend ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ A Virma's Friend|A-Virma's-Friend ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Alta Capitals|Alta-Capitals ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide|Alta-Chef's-Guide ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) [[ Alta Citadels ★★|Alta-Citadels-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Cities|Alta-Cities ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Culinary Guide|Alta-Culinary-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta History - Born With A Purpose|Alta-History---Born-With-A-Purpose ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) [[ Alta History - From A Speck|Alta-History---From-A-Speck ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta History - To Find Out|Alta-History---To-Find-Out ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Alta History - What We Are|Alta-History---What-We-Are ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Labs|Alta-Labs ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) [[ Alta Ships|Alta-Ships ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Altas & Crystals|Altas-&-Crystals ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Antorash Tour Guide|Antorash-Tour-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Arknight's Handbook|Arknight's-Handbook ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) [[ Crystalline Primification|Crystalline-Primification ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gheatsyn.png) [[ Gheatsyn Nature|Gheatsyn-Nature ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gyera Park Guide|Gyera-Park-Guide ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Haven Toxins|Haven-Toxins ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/isoslime.png) [[ Isoslime In Cooking|Isoslime-In-Cooking ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Life, Value And Meaning|Life,-Value-And-Meaning ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Little Star and Her Ray Of Light|Little-Star-and-Her-Ray-Of-Light ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Little Star and The Starflower Order|Little-Star-and-The-Starflower-Order ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Observer|The-Observer ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Sky Above Us|The-Sky-Above-Us ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ What Is Esetera|What-Is-Esetera ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]]
 

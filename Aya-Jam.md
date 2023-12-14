@@ -19,30 +19,19 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's as if someone made a jam out of an aya punch. I like it.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_jam.png) **Virma Honey** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A proper ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] honey with a light sweet flavor. Can be used as a substitute for aya jam.  
-Made from virma or estralis nectar, this honey is perfectly safe to make and doesn't harm or negatively affect the plant at all.  
+### Crafting
 
-Race descriptions:
+Can be used to craft:
 
-- [[ Alta|Alta ]]: Pretty much what I expected a virma's flower to taste like. Not bad!
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_jam.png) **Estralis Extract** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *152* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Estralis extract, also known as **estralis sap**, is a natural juice that can be safely gathered from a ripe ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_estralis_vi_2.png) [[ estralis vyurm|Estralis-Vi ]].  
-Usually only done by experienced [[ alta gardeners|alta-gardeners ]], the process of extraction is quite complicated.  
-Good substitute for aya jam.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: They could've just called it a passion juice or love nectar or something at this point. Very nice smell though.
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Alliana Cake|Alliana-Cake ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_candy.png) [[ Aya Candy|Aya-Candy ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ Aya Punch|Aya-Punch ]]
 
 Unlocks following blueprints/recipes on pickup:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayacandy.png) [[ Aya Candy|Aya-Candy ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ctayaicecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/cttsayicecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
+- `ctayacandy`
+- `ctayaicecream`
+- `cttsayicecream`
 
 ### Technical Information
 

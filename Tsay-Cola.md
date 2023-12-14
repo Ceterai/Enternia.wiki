@@ -5,7 +5,7 @@ Apart from the similarities, the preparation methods used for tsay-cola allow fo
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: I really like the bluemix ones, although they're not as easy to find in [[ alta cities|alta-cities ]]. If this is really how lemons can taste like, then I guess they're pretty neat.
+- [[ Alta|Alta ]]: I really like the bluemix ones, although they're not as easy to find in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]]. If this is really how lemons can taste like, then I guess they're pretty neat.
 
 ### Item Variants
 

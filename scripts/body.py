@@ -30,8 +30,8 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         else:
             codex = md.enrich('\n\n'.join(['  \n'.join(page.split('  ')) for page in pages]), lib.names) + '\n'
         wp.body = wp.body + f'\nContains following information:\n\n{codex}'
-    if craftable(wp.ext) and wp.obj_upgrades:  # Upgrades
-        wp.body = wp.body + '\n### Item Variants\n\n' + '\n'.join([get_headline(obj, cat, lib, wp) + get_abils_desc(obj, lib, '#### Upgraded ') for obj in wp.obj_upgrades])
+    if craftable(wp.ext) and wp.upgrades:  # Upgrades
+        wp.body = wp.body + '\n### Item Variants\n\n' + '\n'.join([get_headline(obj, cat, lib, wp) + get_abils_desc(obj, lib, '#### Upgraded ') for obj in wp.upgrades])
     if craftable(wp.ext):  # Crafting
         if (bps := lib.bps.find_recipes_of_obj(wp.uid)) + (uses := lib.bps.find_recipes_that_use_obj(wp.uid)):
             wp.body = wp.body + f'\n### Crafting\n'

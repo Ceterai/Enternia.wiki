@@ -8,6 +8,14 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Ssshiny crystals.
 - [Glitch](https://starbounder.org/Glitch): Statement. Crystals.
 
+#### Variations
+
+Since these crystals are quite generic in nature, different environments can have differing variations, most noticable in their color.
+
+#### Blank Reflections
+
+A rare occurance in small crystals like these, with high saturation levels that might cause slight restructure, making reflections blurry and misterious, as if there's fog in the reflection.
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]]

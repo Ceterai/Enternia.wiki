@@ -4,7 +4,7 @@ The climate here is usually colder than on the rest of the planet, and contains 
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: It's pretty shill in here, perfect environment for kaiters, so always better to avoid if possible.
+- [[ Alta|Alta ]]: It's pretty shill out here, a perfect environment for kaiters, so always better to avoid if possible.
 
 #### Canyons
 

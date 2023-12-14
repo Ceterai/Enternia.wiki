@@ -39,7 +39,8 @@ Contains following **treasure** loot:
 - `ctayabaked` x*1* (weight: 0.03)
 - `ctayaboiled` x*1* (weight: 0.03)
 - `ctayafresh` x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ A Virma's Friend|A-Virma's-Friend ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>

@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I personally believe that these are nuts. They have a shell in form of candy and a seed in for of jam. No, I don't take critisisms of my theory.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) **Calin Chip Cookies** is an uncommon lvl.4 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Classic alta cookies with edible colored carel chip. Pretty creative, and also tasty.  
-Carel plants get saturated with edible dye and baked together with the dough, resulting in an interesting palette.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Munch! Oaa, ia riso~
-
 ### Crafting
 
 Can be crafted:

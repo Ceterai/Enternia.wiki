@@ -27,15 +27,12 @@ And so, hopeful sentia came up with a plan. She decided to bake a lot of tasty p
 "This way", Kria thought, "they won't be able to run away an will have to become friends with me!"
 
 As shecarried out her plan, she started to catch more and more altas into her trap, paralyzing them and dragging them into her pretty garden, that now was their prison.  
-  
 And at first, successful sentia was happy with the results. She was talking to devastated altas she caught, and showing them around the garden.  
   
 Eventually, she finally noticed how unhappy and sad her new "friends" were, so she became worried for them decided to try and fix that.
 
 Kria tried to bake more delicious food for them, and even started to bring them various gifts she was able to find, but nothing seemed to work, nothing was making poor altas any happier.  
-  
 "I don't understand!" - she cried in devastation. "I'm bringing you food, and gift, and letting you walk around freely in my garden, why are you unhappy?!"  
-  
 One of altas then walked up to her, and silently gave Kria a crown she make from the nivera bushes sentia spent so much time taking care of.
 
 The crown was covered in thorns. "Here is my gift to you, Kria. Wear it, and you will understand."  
@@ -56,10 +53,17 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) A Sentia's Crown x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `uncommon` `warped`  
+Tags: `alta` `data_source` `ebook` `uncommon` `warped`  
 Level: 4  
 In-game ID: `ct_sentia-codex`  
 File path (GitHub link): [/codex/alta/ct_sentia.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_sentia.codex)  

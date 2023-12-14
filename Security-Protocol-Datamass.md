@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) **Security Protocol Datamass** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A list of short descriptions of some kind of regulations. Parts of data are corrupted. Code on the back reads 'CEN-411'.  
-**CEN-411** is a set of security-related regulations in [[ alta cities|alta-cities ]] and other semi-protected facilities, like [[ alta|Alta ]] parks and general ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]] spaces. Places like these are usually guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guards|Security-Set ]].  
+**CEN-411** is a set of security-related regulations in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]] and other semi-protected facilities, like [[ alta|Alta ]] parks and general ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]] spaces. Places like these are usually guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guards|Security-Set ]].  
 
 Contains following information:
 

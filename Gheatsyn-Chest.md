@@ -70,7 +70,8 @@ Contains following `ct_gheatsynChest` treasure:
     - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.05)
     - <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) [[ Crystal Jam|Crystal-Jam ]] x*1* (weight: 0.035)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gheatsyn.png) [[ Gheatsyn Nature|Gheatsyn-Nature ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>

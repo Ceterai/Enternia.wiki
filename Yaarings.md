@@ -18,24 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's hard to describe these without drooling all over the place, so I'll just keep on eating.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Poivani** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *66* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A delicious slime dessert in form of small smooth blobs. Not as slimy as, you know... Regular slime.  
-Very nicely prepared and roasted, and then almost polished from all sides to give it a smooth look.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: The izo jam gives these a very nice poi flavor... Even though I prefer hugging them instead of eating.
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) **Alien Pearls** is an uncommon lvl.3 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Crunchy, unlike real pearls, candy-like desserts, meant to go along with tea. No wrap because that's not very environmentally friendly.  
-No one knows what they're made from exactly except for the chef. "Alien fruits" is the usual answer you'll get, but, like, which ones then?  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Never tried to eat "Domestic" Pearls, or whatever the opposite is supposed to be, but these are quite nice.
-
 ### Crafting
 
 Can be crafted:

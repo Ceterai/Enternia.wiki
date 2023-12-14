@@ -8,6 +8,10 @@ Race descriptions:
 - [Floran](https://starbounder.org/Floran): Ssshrub.
 - [Glitch](https://starbounder.org/Glitch): Statement. A shrub.
 
+#### Starcatchers
+
+As a rare occurance, a falling little star might get stuck in dense shrubbery, softening her fall. Unfortunately, this is quite hard to test on purpose.
+
 ### Found In Biomes
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]]

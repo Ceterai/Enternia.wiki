@@ -37,7 +37,9 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_eva_collar.png) [[ Evarus Collar|Evarus-Collar ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Arknight's Handbook|Arknight's-Handbook ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Arknight's Handbook|Arknight's-Handbook ]] x*1* (weight: 0.0134)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png) [[ Eva Nature|Eva-Nature ]] x*1* (weight: 0.0134)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Sky Above Us|The-Sky-Above-Us ]] x*1* (weight: 0.0132)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>

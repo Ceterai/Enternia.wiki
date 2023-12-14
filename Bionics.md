@@ -7,7 +7,7 @@ It's worth noting, that altas themselves are classified as **bionical** creature
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: I've seen some of the compounds discussed in this having a closer look taken at then in some popular alta studies, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ CNOB|Complicated-Nature-of-Bion ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ ECOC-FIOC|Complicated-Nature-of-Bion ]].
+- [[ Alta|Alta ]]: I've seen some of the compounds discussed in this having a closer look taken at then in some popular alta studies, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ CNOB|Complicated-Nature-of-Bion ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ ECOC-FIOC|Complicated-Nature-of-Bion ]].
 
 Contains following information:
 
@@ -63,5 +63,5 @@ File path (GitHub link): [/codex/alta/ct_bionics.codex](https://github.com/Ceter
 ### [[ Codexes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) [[ Bionid Extraction Note|Bionid-Extraction-Note ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) **A Virma's Friend** is a rare lvl.3 [[ codex item|codexes#codex-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **A Virma's Friend** is a rare lvl.3 [[ codex item|codexes#codex-items ]].  
 Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This alta ebook tells a fairytail about an alta who was living in a forest and was able to talk to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] plants.  
 Obviously, no alta is truly able to talk to plants and command them, but there are cases close to that, and special education courses are put in place for [[ alta gardeners|alta-gardeners ]] and [[ virma tamers|virma-tamers ]] that teach them proper communication with different intelligent creatures, like virmas.  
@@ -9,14 +9,25 @@ Race descriptions:
 
 Contains following information:
 
+There's a powerful virmamancer living in the woods, the legends say she rules over all virmas in those woods and they do anything she wants on just a single command.  
+  
+Not many know, but the virmamancer is actually just a kind litlle alta gardener, who loved growing and studying plants so much she was able to find a common language even with the wild virmas in the forest.
 
+They quickly became great friends, and were able to live together despite seemingly ominous language barriers.
 
 ### Crafting
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ayaka.png) A Virma's Friend x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) A Virma's Friend x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 
 ### Technical Information
 

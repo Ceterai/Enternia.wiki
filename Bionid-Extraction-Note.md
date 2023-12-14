@@ -9,7 +9,13 @@ Race descriptions:
 
 Contains following information:
 
+Local bionid subtype is increasingly reactive to sunlight and general radiation. Given the environment, some of the area is already exposed to rich phospholion deposits in the upper layers of esetera.  
+  
+There is noticable visual difference between safe state bioned and unstable one, exposed to the deposits.
 
+This implies that this specific bionid variation could be used to determine radioactive presence in the are, but it also means that the extraction should be done in radio-low areas, with further refinement process.  
+  
+This bionid variation cannot be used as a direct building material due to its unstable abilities.
 
 ### Crafting
 
@@ -17,6 +23,12 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bionid.png) Bionid Extraction Note x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
 
 ### Technical Information
 
@@ -32,5 +44,5 @@ File path (GitHub link): [/codex/alta/ct_bionid.codex](https://github.com/Cetera
 ### [[ Codexes ]]
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ Bionics|Bionics ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/bion.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ The Neon Forest|The-Neon-Forest ]]

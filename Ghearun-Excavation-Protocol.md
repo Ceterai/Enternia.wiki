@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) **Ghearun Excavation Protocol** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] containing encrypted data. It describes a geological protocol.  
+These protocols are used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] geologists and miners during excavations.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's always important to adhere to safety rules and protocols, so nice to see this in an easy-to-read form.
 
 Contains following information:
 
@@ -11,7 +16,7 @@ Please refer to an according coordinator in case of any questions.
 
 CAUTIONAL SECTION  
   
-Be aware that the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] environment you're exposed to is highly unstable.  
+Be aware that the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gheatsyn.png) [[ gheatsyn environment|Gheatsyn-Nature ]] you're exposed to is highly unstable.  
 This includes potential dangers relating to ground movement and natural gheatsyn behavior - [[ tsyntex process|Gheatsyn#crystals ]],  
   
 Due to a constant, although arguably unlikely threat of avalanches, collapses, or coming in contact with liquid gheatsyn, be sure to always wear designated protective equipment, even when operating inside a mech.
@@ -41,6 +46,7 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) Ghearun Excavation Protocol x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
 
 ### Loot
 
@@ -50,7 +56,15 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `gheatsyn` `rare`  
+Tags: `alta` `data_source` `datamass` `ghearun` `rare`  
 Level: 5  
-In-game ID: `ct_gheatsyn-codex`  
-File path (GitHub link): [/codex/alta/ct_gheatsyn.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_gheatsyn.codex)  
+In-game ID: `ct_ghearun-codex`  
+File path (GitHub link): [/codex/alta/ct_ghearun.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ghearun.codex)  
+
+---
+
+## Related Resources
+
+### [[ Codexes ]]
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]]

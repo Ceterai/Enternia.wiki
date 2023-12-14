@@ -51,4 +51,5 @@ File path (GitHub link): [/codex/alta/ct_arknight.codex](https://github.com/Cete
 
 ### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/stardust.png) [[ Eva Nature|Eva-Nature ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png) [[ Eva Nature|Eva-Nature ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Sky Above Us|The-Sky-Above-Us ]]

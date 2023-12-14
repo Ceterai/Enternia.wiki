@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Tastes very similar to gheatsyn jam, just glows much brighter. Which is still pretty nice.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) **Bishyn Jam** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *78* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Since ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals are not very edible, this isn't actually bishyn. It is, however, quite bitter and tingy, exactly what you would expect from it.  
-Due to it being a crystal-based jam, it can easily be used as a substitute for other calin jams in almost any dish.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: This jam is actually very good in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_cookies.png) [[ crystal cookies|Crystal-Cookies ]]. Whenever someone makes [[ bishyn chip cookies|bishyn-chip-cookies ]], you know you'll be first to try them.
-
 ### Crafting
 
 Can be crafted:

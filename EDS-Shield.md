@@ -42,7 +42,7 @@ The basic energy has been increased, which also allowed for new, heavier systems
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **Security Shield ★** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
 Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A shield used by some security guards. They have been deprecated since altas were able to find a way to co-exists with slimes.  
-They were the most prominent "visitors" of [[ alta cities|alta-cities ]], and had to be gotten rid of somehow. These shields are taller than most slimes' jump height, and thus are perfect for containing them.  
+They were the most prominent "visitors" of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]], and had to be gotten rid of somehow. These shields are taller than most slimes' jump height, and thus are perfect for containing them.  
 
 Race descriptions:
 
@@ -80,7 +80,9 @@ Can be crafted:
 
 Can be found as loot in:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
 
 ### Technical Information

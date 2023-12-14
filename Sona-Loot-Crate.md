@@ -37,7 +37,8 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 0.03)
 - `snowflakeshuriken` x*2* (weight: 0.03)
 - `snowflakeshuriken` x*3* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]] x*1* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>

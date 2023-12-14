@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This looks like it was synthesysed in a lab, even if it was made on accident.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) **Miko Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A direct extract from [[ miko koywa|miko-koywa ]] petals. Active components in its fibres tend to positively impact inner workings of different organisms.  
-Aspiring [[ alta artists|alta-artists ]] often drink these in search of muse and inspiration, as miko flower dishes tend to have culturally positive connotations to them.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Aww, this is so sweet and inspiring! Kinda like [[ miko honey|miko-honey ]].
-
 ### Crafting
 
 Can be crafted:

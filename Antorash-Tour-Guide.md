@@ -10,7 +10,7 @@ Also called The Underworld, this is a surface-like place, located in the depths 
   
 Enjoy your time traversing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ antorash plains|Antorash-Plains ]], or relaxing among the crystals of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ starforests|Starforest ]].  
   
-If you stumble upon an [[ alta city|alta-city ]], be sure to check in with a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guard|Security-Set ]] to register your visit.
+If you stumble upon an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta city|Alta-Cities ]], be sure to check in with a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ security guard|Security-Set ]] to register your visit.
 
 Also, stay away from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ warped forests|Warped-Forest ]]. These places have been proven to be somewhat dangerous to [[ altas|Alta ]].
 

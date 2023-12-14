@@ -1,4 +1,4 @@
-The mod adds a total of 465 items.
+The mod adds a total of 476 items.
 
 ## Navigation
 
@@ -47,4 +47,4 @@ The mod adds a total of 465 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Backwears|clothing#backwears ]] (8 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Epps|clothing#EPPs ]] (9 items)
 - [[ Codexes|codexes ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Codex Items|codexes#codex-items ]] (76 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Codex Items|codexes#codex-items ]] (87 items)

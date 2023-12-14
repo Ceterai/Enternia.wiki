@@ -2,7 +2,11 @@
 Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A head of a heavy android prototype for the [[ Dreamer Android Set|Dreamer-Android-Set ]] series.  
 
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]]  
+Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], 
+
+- Stat: `breathProtection`  
+- Amount: 1.0  
+  
 
 ### Loot
 

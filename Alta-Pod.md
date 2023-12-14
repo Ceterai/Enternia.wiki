@@ -42,8 +42,11 @@ Contains following `ct_alta_pod_tier1` treasure:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
     - loot pool `ct_alta_pod_loot` x*1* (weight: always present):
         - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
-        - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.24)
-        - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage) x*1* (weight: 0.04)
+        - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
+        - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage) x*1* (weight: 0.02)
+        - `ct_alta_med_mimic` x*1* (weight: 0.12)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]] x*1* (weight: 0.06)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Catalyst ★★★|Catalyst-★★★ ]] x*1* (weight: 0.04)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) [[ Tsay-Cola|Tsay-Cola ]] x*1* (weight: 0.12)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) [[ Ayoda|Ayoda ]] x*1* (weight: 0.12)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ct_gheanade.png) [[ Gheanade|Gheanade ]] x*1* (weight: 0.12)
@@ -80,8 +83,8 @@ Contains following `ct_alta_pod_tier1` treasure:
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.08)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ CEN-7 Reapplication Request|CEN-7-Reapplication-Request ]] x*1* (weight: 0.06)
             - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Evacuation Notes|Evacuation-Notes ]] x*1* (weight: 0.06)
-        - [[ Pet Ball|Pet-Ball ]] x*1* (weight: 0.01)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.01)
+        - [[ Pet Ball|Pet-Ball ]] x*1* (weight: 0.015)
+        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.015)
         - <img src="https://starbounder.org/mediawiki/images/5/5c/Space_Synth.png" width="18" height="15"/> [Space Synth](https://starbounder.org/Space_Synth) x*1* (weight: 0.005)
         - <img src="https://starbounder.org/mediawiki/images/1/1b/Square_Wave.png" width="18" height="15"/> [Square Wave](https://starbounder.org/Square_Wave) x*1* (weight: 0.005)
     - <img src="https://starbounder.org/mediawiki/images/d/d3/Throwing_Block.png" width="10" height="10"/> [Throwing Block](https://starbounder.org/Throwing_Block) x*2* (weight: 0.2)

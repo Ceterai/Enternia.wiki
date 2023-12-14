@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I wonder if the bubbles in it are electric too.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) **Party Fresh** is a common lvl.2 [[ drink|consumable-items#drinks ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A multifruit mix of energetic goodness that will keep a party going! Please don't spill it out on your friends, that's not how it works.  
-Another, more formal name of this drink is "Multifruit Fresh Mix", but it's not as popular given where you can find it the most frequently.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Let's throw a party! I know what drink to bring!!
-
 ### Crafting
 
 Can be crafted:

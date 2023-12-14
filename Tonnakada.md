@@ -18,15 +18,6 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I think I will need a napkin for this one.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) **Virmakada** is a common lvl.2 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A kada made out of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] ivy. Tastes nice until you realise that it fooled you. Again.  
-Soury virma cream and succulent juices make this an especially interesting dish to taste, including the tentacle parts.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: But why though? I mean, it's tasty and everything, but, like, what if it comes alive?
-
 ### Crafting
 
 Can be crafted:

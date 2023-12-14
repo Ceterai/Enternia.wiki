@@ -9,18 +9,35 @@ Race descriptions:
 
 Contains following information:
 
-By astera, [[ altas|Alta ]] usually mean a cosmic area surrounding any [[ Io structs|Io-structs ]], most commonly ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
+"I want to go on an adventure!.." - an eepy alta thought, as she went to sleep early to spend as much time as possible in the realm of dreams, miracles, and pure magic.  
   
-More often than not such spaces are filled with asteroids rich on minerals, <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], and alien life forms.  
-  
-That's why it's not uncommon to find different alta industries scattered throughout astera.
+She pushed a bag of moondust she found on the beach under her pillow full of eva clouds, and fell asleep, holding on tightly to her favourite poi plushie, gifted to her by her caretaker.
 
-These industries include [[ alta space stations|alta-space-stations ]] for bypassing ships, mining facilities that gather the minerals and crystals from all around, and research labs where altas perform cosmos-related studies and experiments.  
-This is where a lot of stardust-related research comes from, as well as research about astera itself, the Io structs and the moon-like nature of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] planets.
-
-Since performing research and other work in such environments is not particularly easy, many astera-based organizations and teams have formed an alliance meant for sharing resources and providing technological help to each other.  
+As she fell deeper into slumber, a tiny speck of stardust began to glow from inside the plushie, creating a dim, cozy light around her.  
   
-This alliance is currently known as Astera Industries, or **Astera Ordis** for short.
+...She found herself stranded in the middle of astera, with no other alta in sight. Thankfully, she had nothing to fear - she was brave, had her full gear with her, and was ready for absolutely anything!
+
+Her trusty helmet was shyning brighly, reflecting the light of a nearby star, her sturdy heavy equipment was designed to let her breathe in space, and to help her get around by jumping, using the trusty thrusters.  
+  
+Lastly, her reactive, super-heavy super-functional mech shield, protector of altas, was calling out to her.
+
+"Go forth, little hero", it whispered, "the stars await you!"  
+  
+"Is th-this what it's like to be a spacedrifter?" - silly alta wondered in awe.  
+  
+There was nothing holding her back. The vasts of cosmos were lying under her feet like a magical, infinite stardust carpet.
+
+...And before long, she was sliding through space, jumping from asteroid to asteroid, from ship to ship, from planet to planet.  
+  
+She saw many worlds, many weird plants, alien creatures, making new friends along the way.  
+  
+The thrill of the travel, the fight, the treasure - she felt it all, following the whispers of her magical shield, until the very moment the adventure had to come to an end.
+
+She sad goodbye to all of her new friends, and layed on small pile of moondust in the middle of a pretty garden.  
+  
+Then she closed her eyes...  
+  
+And woke up in her bed, with her plushie still in her hands. Excited for the brand new day, she got up, still thinking of what it's like to be a spacedrifter...
 
 ### Crafting
 
@@ -28,10 +45,17 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/astera.png) A Spacedrifter's Adventure x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]] x*1*
+
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera Loot Crate|Astera-Loot-Crate ]]
 
 ### Technical Information
 
-Tags: `alta` `astera` `data_source` `datamass` `legendary`  
+Tags: `alta` `astera` `data_source` `ebook` `legendary`  
 Level: 6  
 In-game ID: `ct_spacedrifter-codex`  
 File path (GitHub link): [/codex/alta/ct_spacedrifter.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_spacedrifter.codex)  
@@ -42,6 +66,4 @@ File path (GitHub link): [/codex/alta/ct_spacedrifter.codex](https://github.com/
 
 ### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]]
