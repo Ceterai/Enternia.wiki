@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: You do feel quite safe in stuff like this, especially with all the life support systems.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+
+</details>
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_module.png) [[ Life Support Module|Life-Support-Module ]]  
 
 ### Item Variants

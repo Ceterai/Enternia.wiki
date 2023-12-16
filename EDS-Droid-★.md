@@ -3,6 +3,15 @@ Can be sold for *156* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Tier 3.5 Droid.  
 An advanced armored droid operated by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Has additional armor layers.  
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **EDS Battle Machine**: Will fire semi-auto bursts of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ionic Charges|Ionic-Charge ]] when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  

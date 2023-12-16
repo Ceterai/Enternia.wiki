@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A very useful thing to have one you when its exceptionally hot outside. Like right now.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Cryo Blast**: Phosicore of this weapon can produce sona energy.  

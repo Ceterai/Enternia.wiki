@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This seems a bit hazardous. I should probably consult with a coordinator first, just in case. Viona anomalies can be pretty dangerous.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 #### Miazma
 
 A small viona anomaly of certain types, that can often be recognized by crimson-colored wavy optical distortions in the air. These areas can change in sizes, and can be dangerous without proper protection.

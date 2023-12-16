@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: There are Radioactive Hazards markings on this one. I don't think I'm supposed to touch it. Better leave it to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ arco researchers|Enviro-Set ]] instead.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

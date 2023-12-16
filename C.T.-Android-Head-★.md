@@ -2,6 +2,13 @@
 Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A head of a heavy android prototype for the [[ C.T. Android Set|C.T.-Android-Set ]] series.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've got a hold of a level [[ 6+|6+ ]] alta head armor piece. Among usual protection and a special effect, these usually have an in-built [[ breath protection|breath-protection ]], meaning you no longer have to use a [[ Breathing EPP|Breathing-EPP ]] in places where you couldn't breath.
+
+</details>
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], 
 
 - Stat: `breathProtection`  

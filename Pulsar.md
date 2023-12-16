@@ -2,6 +2,13 @@
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) cannon made for heavy defensive combat. Covers the area in pulse blasts or charges up an Impulse Bomb.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Pulsar Charge**: Creates semiauto bursts of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Impulse Charges|Impulse-Charge ]] using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]] energy.  

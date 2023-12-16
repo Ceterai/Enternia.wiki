@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Seems like this blaster spent a bit too much time in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionia|Enchanted-Datamass ]]. Oh well. Wobblies!!
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Wobblenaut**: Weird enchanted innards make this weapon shoot bursts or <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) plasma on the button press, and launch weird wobbly <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) spheres on hold.  

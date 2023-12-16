@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Oh wow, I love these! You can almost fly with them, with just a proper swing of an arm! ..Better be mindful of landing though. Preferably in advance.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Protocharge**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to launch yourself into the air.  

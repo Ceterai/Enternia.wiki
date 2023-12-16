@@ -21,6 +21,7 @@ class Page:
         self.price = get_price(self.objs, self.level or 1)
         self.element = get_element(self.obj)
         self.tags = get_tags(self.objs, self.rarity, self.element)
+        self.pickup = get_pickup_msgs(self.obj.get('radioMessagesOnPickup', []), self.tags)
         self.loot_uids = self.get_loot_uids()
         self.pit = lib_cp.weather.get(self.uid, {}) if self.ext == 'weather' else {}
         self.chest = lib_cl.get_pools_by_obj(self.uid)
@@ -186,3 +187,19 @@ def get_aliases(name: str, name_wiki: str, icon: str, obj: dict, upgrades: list[
         else:
             aliases.update({a: (name_wiki + anchor, (md.icon(get_icon_link(icn, dirp)) if icn else icon))})
     return aliases
+
+def get_pickup_msgs(msgs: list=[], tags: list=[]):
+    for v in tags:
+        if v == 'gsr': msgs.append('ct_gsr_msg')
+        if v == 'set': msgs.append('ct_set_msg')
+        if v == 'loot': msgs.append('ct_loot_crate_msg')
+        if v == 'datamass': msgs.append('ct_datamass_msg')
+        if v == 'faradea': msgs.append('ct_faradea_msg')
+        if v == 'haven': msgs.append('ct_haven_msg')
+        if v == 'warped': msgs.append('ct_warped_msg')
+        if v == 'eds': msgs.append('ct_eds_msg')
+        if v == 'shield': msgs.append('ct_alta_shield_msg')
+        if v == 'weapon': msgs.append('ct_alta_weapon_msg')
+        if v == 'energy_shielder': msgs.append('ct_energy_shielder_msg')
+        if v == 'drone' or v == 'droid': msgs.append('ct_robot_spawner_msg')
+    return sorted(set(msgs))

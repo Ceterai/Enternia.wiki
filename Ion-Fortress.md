@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I heard these shields actually belong to the fallen, but I'm not sure how they end up so deep below surface level. Did they have cities underground?
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
+
+</details>
+
 Shield parameters:
 
 - health: 64

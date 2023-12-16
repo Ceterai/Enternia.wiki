@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A yaara pad full of live yaara matter. I think it acts as a mini ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ eco chamber|Alta-Sapling ]], in order to keep it alive.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

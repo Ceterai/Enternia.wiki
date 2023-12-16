@@ -9,6 +9,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's small enough and has a keychain ring slot. Very convenient. I can use these almost anywhere, the only problem is to find the right data.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by [[ alta crafting stations|alta-crafting-stations ]] to unlock various blueprints.  
+These can either be crafted or found in random [[ alta pods|alta-pods ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

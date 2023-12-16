@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I hope I can't get ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ hevikai|Hevikai ]] just from touching this. Probably not, but still a little scary.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

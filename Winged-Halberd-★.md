@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's so easy to hold and swing with! Better not hurt anyone on accident.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Ark Flight**: [[ WIP|WIP ]]. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  

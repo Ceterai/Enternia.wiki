@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Okay, NOW we're talking.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 #### Zeta Charges
 
 Phase charges, or zeta charges, are a special type of radiation causing certain targets to enter a **phase corruption**. This corruption is a form of a space-time distortion around and inside the target. These distortions might be extremely harmful to most things with a structured consistence. It's not as effective against less structured matter, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].

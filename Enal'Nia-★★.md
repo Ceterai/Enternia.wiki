@@ -2,6 +2,13 @@
 Can be sold for *616* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Made from an advanced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compound|Bion-Compound ]] - bionix - this tool combines both alternia and enternia into a deadly flow of energy.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Nia Blast**: Generates powerful blasts of plasma with accelerated ions.

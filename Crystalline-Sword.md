@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Doesn't seem to be a registered alta product. Maybe it's a semi-fresh prototype of sorts. Judging by its looks, that seems highly probable.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Calline Blade**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.

@@ -3,6 +3,14 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A description of some kind of tech company. Seems like most of the data is encrypted.  
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] promo message with attached encrypted research and documentation. It looks like this is an official authorship request, backed up by studies and fully explained. Unfortunatelly, only specific software designed for this can decrypt it.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by [[ alta crafting stations|alta-crafting-stations ]] to unlock various blueprints.  
+These can either be crafted or found in random [[ alta pods|alta-pods ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 A.R.C.O. RESEARCH COMPILATION  

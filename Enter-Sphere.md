@@ -11,6 +11,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: One of a few enternia-filled things that isn't trying to get into your head. Still, better be cautious. I wonder how ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ dreamers|Dreamer-Set ]] can have so many of these on them and stay conscious.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- What you just accquired is an alta energy sphere, a powerful energy generator that produces energy of one of three types - ceternia, alternia and enternia. These spheres are powered by crystals and pure energy essence that you can find scattered accross [[ stardust|stardust ]]-type planets like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]].  
+Use them sparingly as they're generally hard to come by.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

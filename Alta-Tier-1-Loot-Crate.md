@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Once I open this T1 pad, I won't be able to put the stuff inside back in, so better be resourceful. You know, usually there's a content label on these to tell you what's inside, but I can't seem to find one.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

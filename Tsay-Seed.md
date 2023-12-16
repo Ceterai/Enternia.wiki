@@ -16,6 +16,13 @@ Grows bitter-sour tsay fruits that when cooked properly can taste like meat.
 
 </details>
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- `pickupseed`
+
+</details>
+
 ### Crafting
 
 Can be crafted:

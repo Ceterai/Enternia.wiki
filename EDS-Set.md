@@ -8,6 +8,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A full-on EDS soldier look and feel... Extra protection from every little creature in existance. Why not?
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Looks like you have acquired a set of alta equipment. These usually contain a full set of armor with corresponding documentation. Due to being created in bulk, sets are often much cheaper to craft than it is to craft their components separately.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

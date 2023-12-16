@@ -9,6 +9,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's full of poisonous insects. If'll throw it, I better make sure it lands somewhere far away from me.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+
+</details>
+
 #### Cooking
 
 **Warped Honey**, that is often extracted from the hive, is a very thick, honey-like substance, that can vary in taste from blend to sweet to slightly sour. Altas usually pick the sweetest and thickest types for cooking and leave the rest for other purposes.

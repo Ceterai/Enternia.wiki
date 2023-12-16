@@ -2,6 +2,13 @@
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This custom-made ion rocket launcher was used to suppress constant avalanches on Iceterion. No one knows how it got here.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Inzhiva Suppressor**: Launches stabilizing Ion Rockets that deal electric damage.  

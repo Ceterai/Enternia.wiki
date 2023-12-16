@@ -2,6 +2,14 @@
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A heavy ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) sniper rifle that accelerates its projectiles with electric impulses. Often carried by heavy ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] mercs.  
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+- Seems like the item you just picked up belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] - an independant alta mercenary faction. Let's hope you don't find the previous owner of this item.
+
+</details>
+
 ### Primary Ability
 
 **Monster Hunter**: This blaster fires rare, powerful blasts. Perfect for hunting down a huge monster.  

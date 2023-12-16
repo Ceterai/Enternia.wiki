@@ -5,6 +5,15 @@ This bastion of EDS defence is a basic combat tool usually carried by EDS mechs 
 
 **Elerune CDR** is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.  
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+
+</details>
+
 ### Primary Ability
 
 **Bastion Strike**: A sequence of **3** heavy strikes. Hold to perform a [[ Rising Slash|Rising-Slash ]]. Hold in air to [[ Downstab|Downstab ]].  

@@ -2,6 +2,13 @@
 Can be sold for *1800* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An EPP module that makes you periodically burst with ionic clouds.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

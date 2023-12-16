@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: The secret to playing a stardust lira is obviously having some stardust on you.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Octavia's Wrath**: [[ WIP|WIP ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  

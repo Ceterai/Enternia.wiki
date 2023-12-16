@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's always important to adhere to safety rules and protocols, so nice to see this in an easy-to-read form.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by [[ alta crafting stations|alta-crafting-stations ]] to unlock various blueprints.  
+These can either be crafted or found in random [[ alta pods|alta-pods ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 The following protocol is designed to help with and regulate any excavation processes in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ gheatorn|Gheatorn ]] areas, but is also applicable to some extent for areas with similar ground density and [[ crystallic|World#crystallic ]] climate, like [[ gheaprism|gheaprism ]] surfaces and certain [[ mical|mical ]] areas.  

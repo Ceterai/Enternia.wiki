@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] report on the stability of an ion core. The anomaly bit in the end makes me a little cautious.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by [[ alta crafting stations|alta-crafting-stations ]] to unlock various blueprints.  
+These can either be crafted or found in random [[ alta pods|alta-pods ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 The core stability has regular fluctuations as usual, and the ion radiation seems to be still so far.  

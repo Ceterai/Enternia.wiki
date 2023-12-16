@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It says "MECA" on the side, similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR pods|GSR-Pod-★★★ ]]. I wonder what this means.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

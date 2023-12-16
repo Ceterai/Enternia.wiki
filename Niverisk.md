@@ -7,6 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I don't think I should touch this. But I kinda want to... Nope! I might prick a finger, and it seems slightly poisonous.
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+
+</details>
+
 ### Primary Ability
 
 **Estria's Wrath**: [[ WIP|WIP ]]. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.

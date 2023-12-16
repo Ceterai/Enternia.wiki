@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This infomass shares a little of the history behind forming of such a massive alta allience, which I find both fascinating and insightful.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by [[ alta crafting stations|alta-crafting-stations ]] to unlock various blueprints.  
+These can either be crafted or found in random [[ alta pods|alta-pods ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 By astera, [[ altas|Alta ]] usually mean a cosmic area surrounding any [[ Io structs|Io-structs ]], most commonly ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  

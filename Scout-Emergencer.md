@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A trusty lifesaver. I can also bully random unsuspecting drois with this, so double points for that.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Emergency**: A set of emergency tools to save a scout's life. Press the button to create a discharge that will stun a monster, or hold it to launch an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ Emergencer Signal|Emergencer-Signal ]].  

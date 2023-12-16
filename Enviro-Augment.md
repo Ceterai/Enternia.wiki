@@ -2,6 +2,13 @@
 Can be sold for *1680* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An EPP module that slightly boosts your <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) and <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) resistance by 15%.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

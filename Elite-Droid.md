@@ -3,6 +3,13 @@ Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Tier 4 Droid.  
 A mechanical minitank that can stick to surfaces.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.  

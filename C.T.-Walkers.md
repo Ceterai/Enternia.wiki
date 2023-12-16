@@ -2,6 +2,13 @@
 Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This alternia-enhanced legwear provides additional energy to its wearer.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've got a hold of a level [[ 6+|6+ ]] alta legs armor piece. Among usual protection and a special effect, these usually have in-built proto-enhancers, increasing knockback threshold by 3 and decreasing falldamage by 15%.
+
+</details>
+
 Status effects: `maxenergyboostaugment3`, 
 
 - Stat: `fallDamageMultiplier`  

@@ -2,6 +2,13 @@
 Can be sold for *1280* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Electric, Enternia and Void status immunity. +20% electric resistance. Made by Ceterai to safely travel to stardust planets.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You Obtained An Enviro Protection Pack (Epp). These Specialised Devices Enable The User To Survive In Otherwise Inhospitable Environments. You Can Also Enhance Epps With Augments.
+
+</details>
+
 Status effects: 
 
 - Stat: `enterniaStatusImmunity`  

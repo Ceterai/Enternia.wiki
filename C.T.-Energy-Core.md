@@ -2,6 +2,13 @@
 Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This back part of the [[ C.T. Set|C.T.-Set ]] generates additional energy for the wearer. Has an augment slot.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've got a hold of a level [[ 6+|6+ ]] alta back armor piece. Aside from providing special effects, these usually have an augment slot, allowing you to enhance them with an augment of your choice.
+
+</details>
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionoblockade|Ionoblockade ]]  
 
 ### Crafting

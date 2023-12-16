@@ -2,6 +2,13 @@
 Can be sold for *336* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This tiny wrist rocket launcher holds the power equal to that of a whole magmataur, hence the name. These impenetrable lava giants can rarely be found on enterash prime.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Magmablast**: Instead of storing rockets, this tool generates and launches actual fireballs instead.  

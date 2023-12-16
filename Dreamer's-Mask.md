@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It looks so beautiful, yet I know what consequences lie behind wearing it.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've got a hold of a level [[ 6+|6+ ]] alta head armor piece. Among usual protection and a special effect, these usually have an in-built [[ breath protection|breath-protection ]], meaning you no longer have to use a [[ Breathing EPP|Breathing-EPP ]] in places where you couldn't breath.
+
+</details>
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]], 
 
 - Stat: `breathProtection`  

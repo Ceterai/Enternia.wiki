@@ -2,6 +2,13 @@
 Can be sold for *960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A collar that causes your pet to periodically spray poison clouds around it.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You Discovered A Collar. When Worn By A Tamed Monster, These Collars Can Provide A Wide Range Of Benefits. You Can Add Them To A Filled Capture Pod With A Right-Click.
+
+</details>
+
 ### Loot
 
 Can be found as loot in:

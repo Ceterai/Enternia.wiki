@@ -3,6 +3,13 @@ Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Tier 3 Drone.  
 An armored drone with an alarm system that attracts protective units.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **Careful**: Will avoid the battle if confronted. Will charge at enemy and explode on destruction.  

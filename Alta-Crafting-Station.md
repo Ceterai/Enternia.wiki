@@ -17,6 +17,13 @@ Upgrades: T3, T3+, T4, T4+, T5, T5+, T6, T6+, Ultimate.
 
 </details>
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you have built an [[ alta crafting station|alta-crafting-station ]]. It contains various alta technology, including armor, weapons and other equipment. If you want to upgrade it (by expanding its database), I'd suggest searching for desired datamasses around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 ### Crafting
 
 <details>

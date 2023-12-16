@@ -2,6 +2,13 @@
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A techno wand able to manipulate orbs of pure magma. Some think wands are obsolete, but this one is a good argument otherwise.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Energy Controller**: Intergrated tech that allows you to take control of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorbs|Magmorb ]].

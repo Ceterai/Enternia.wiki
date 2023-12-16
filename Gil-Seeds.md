@@ -16,6 +16,13 @@ A natural source of salt, wow.
 
 </details>
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- `pickupseed`
+
+</details>
+
 ### Crafting
 
 Can be crafted:

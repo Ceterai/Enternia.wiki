@@ -3,6 +3,13 @@ Can be sold for *182* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Tier 4.5 Droid.  
 This hightech droid has an integrated invisibility tech prototype. Can teleport, slightly giving away its location.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **Silent Hunter**: Will launch <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) charges at targets from the distance. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  

@@ -5,7 +5,7 @@ def img(i: str, w: int = 16, h: int = 16):
     return f'<img src="{i}" width="{w}" height="{h}"/>'
 
 def link(name: str, url: str, i: str, w: int = 16, h: int = 16):
-    return f'{img(i, w, h)} [{name}]({url})'
+    return f'{img(i, w, h)} [{name}]({url})' if url else name
 
 RECIPE_SOURCES = {
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]': [
@@ -441,6 +441,17 @@ WIKI_LINKS = {
     'testflower5-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
     'testflower6-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
     'testflower7-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
+
+    # Radio
+    'pickupflag': ("I am able to reconfigure the ship's teleporter to teleport directly to the location marked by this flag. Place and interact with the flag to establish a name.", None, 0, 0),
+    'pickupcoal': ("You discovered coal! You can turn coal into torches to light your way. The chance of fatal incidents is dramatically increased in the dark. Explore the crafting menu.", None, 0, 0),
+    'pickupore': ("You discovered some ore. Ore can be turned into bars using a furnace, bars are useful for crafting a wide range of equipment that may increase your life expectancy.", None, 0, 0),
+    'pickupcorefrag': ("You discovered a core fragment! These are useful objects. I estimate that you will require at least 20 of them.", None, 0, 0),
+    'pickupplantfibre': ("You discovered some plant fibre. This can be woven into useful fabrics at a spinning wheel.", None, 0, 0),
+    'pickupdye': ("You discovered dye. With these you can colour your attire to your liking. You can apply one to any piece of armour or clothing with a right-click.", None, 0, 0),
+    'pickupepp': ("You obtained an Enviro Protection Pack (EPP). These specialised devices enable the user to survive in otherwise inhospitable environments. You can also enhance EPPs with augments.", None, 0, 0),
+    'pickupaugment': ("You obtained an augment. These modules can provide a wide range of benefits. Install them to an Enviro Protection Pack (EPP) with a right-click.", None, 0, 0),
+    'pickupcollar': ("You discovered a collar. When worn by a tamed monster, these collars can provide a wide range of benefits. You can add them to a filled capture pod with a right-click.", None, 0, 0),
 }
 
 WIKI_ICONS = {

@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: The inner workings of this tool are beyond my understanding, but it can definitely be used as a shield.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
+
+</details>
+
 Shield parameters:
 
 - health: 72

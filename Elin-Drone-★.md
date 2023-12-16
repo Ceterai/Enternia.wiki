@@ -2,6 +2,13 @@
 Can be sold for *130* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An armored drone originally created to patrol and protect [[ Elin Gardens|Elin-Gardens ]]. It has partially overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]]  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **Careful**: Will avoid the battle if confronted. Will charge at enemy and explode on destruction.  

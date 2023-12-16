@@ -11,6 +11,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through [[ titanium|titanium ]] and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayakut|Ayaka-Wood ]]!
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 4 combo hits, with the last 2 applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]. Hold in air to [[ Downstab|Downstab ]].  

@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can feel safer under the frotective aura of this thing.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've got a hold of a level [[ 6+|6+ ]] alta back armor piece. Aside from providing special effects, these usually have an augment slot, allowing you to enhance them with an augment of your choice.
+
+</details>
+
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png) [[ Life Support System|Life-Support-System ]]  
 
 ### Item Variants

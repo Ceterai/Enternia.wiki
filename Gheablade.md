@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Seems very handy. Not sure what exact geological purposes this was made for, but is pretty powerful anyway, so I'm not complaining.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Gheaflux**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Heavy Slash.

@@ -16,6 +16,14 @@ A nivera bush that reminds of a coral with its shape and overall hardness.
 
 </details>
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+
+</details>
+
 This object **doesn't drop itself** when broken.  
 
 Health: 3.0  

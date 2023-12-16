@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: The handle is so smooth, yet it grips quite nicely too, that's very cool! Not a lot of uses to it though. I know that these are sometimes used to manually carve different weaker crystals, like gheatsyn, but I don't think I plan on doing anything like that.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Bishyn Blade**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Hold Strike.

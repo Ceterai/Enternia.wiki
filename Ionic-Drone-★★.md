@@ -3,6 +3,13 @@ Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 Tier 3.5 Drone.  
 An advanced armored drone filled with enternia energy. Has ranged attacks and spreads ionized clouds.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+
+</details>
+
 ### Primary Ability
 
 **Ion Discharger**: Can fire a rapid semi-auto ion burst of 6 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]]. Periodically disperses <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) clouds around it. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  

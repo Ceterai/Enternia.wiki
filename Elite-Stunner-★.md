@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Exceptionally good for keeping poi and silly dreys at bay! And also for looking cool while holding it.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Elite Formation**: [[ WIP|WIP ]]. Hold to hold out the stunner.  

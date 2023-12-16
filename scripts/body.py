@@ -88,7 +88,7 @@ def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, original_wp: wiki.Pag
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
     price = f'Can be sold for *{int(wp.price/5)}* {db.link("pixels", *db.WIKI_LINKS["money"][1:])}.  \n' if wp.price else ''
-    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}{get_races(wp, lib, original_wp)}'
+    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}{get_races(wp, lib, original_wp)}{get_pickup(wp, lib, original_wp)}'
 
 def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.  \n'):
     body = ''
@@ -104,6 +104,13 @@ def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
     if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
         body = get_expand(''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races), 'Race descriptions:', len(races))
         if not original_wp or get_races(original_wp, lib) != body:
+            return body
+    return ''
+
+def get_pickup(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
+    if msgs := wp.pickup:
+        body = get_expand(''.join(f'- {md.replace(m, lib.uids, True, True, lib.radios)}\n' for m in msgs), 'Pickup Messages:', len(msgs), 0)
+        if not original_wp:
             return body
     return ''
 

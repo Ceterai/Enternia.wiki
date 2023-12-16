@@ -8,6 +8,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: The moral of the story is that you should be wary of tricky evil sentias, and to not fall for their love tricks, so you don't end up a plaything to treat their loneliness, and that there are good sentias too, who try to make friends in a less forceful way.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+
+</details>
+
 Contains following information:
 
 Once upon a time, a little nivera sentia named Kria, was growing herself a beautiful nivera garden. She put a lot of effort into it, into decorating everything and looking after it the most she could.  

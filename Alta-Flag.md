@@ -16,6 +16,13 @@ An [[ alta|Alta ]] flag. The symbol of Alliana. Use **[E]** to bookmark a telepo
 
 </details>
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- I Am Able To Reconfigure The Ship'S Teleporter To Teleport Directly To The Location Marked By This Flag. Place And Interact With The Flag To Establish A Name.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

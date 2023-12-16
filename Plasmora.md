@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can shower things with plasma without getting a G2 certification, like with [[ NG5s|NG5s ]]!
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Plasmic Barrage**: Cover your target in plasma! Press the button for a 4-shot semiauto burst of plasma, hold to wind a Plasmar - a powerful plasma charge.  

@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can cover my enemies with plasmic fire! How would you like that, night shifts and cold tea?!
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+- Seems like the item you just picked up belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] - an independant alta mercenary faction. Let's hope you don't find the previous owner of this item.
+
+</details>
+
 ### Primary Ability
 
 **Mission Clear**: Instructions are simple - just hold the trigger until mission is clear! For an experienced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc this is the only outcome.  

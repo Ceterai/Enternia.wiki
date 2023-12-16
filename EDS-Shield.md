@@ -7,6 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A very sturdy shield, it's a shame it only protects your front. Although, I guess you could put another one on your back...
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+
+</details>
+
 Shield parameters:
 
 - health: 60

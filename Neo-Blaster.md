@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This is interesting. Although I'm not sure if I would want to lauch something that painful at someone.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 #### Neo Tools
 
 This blaster is presumably a part of a neo-series called [Neo Laser Weapons](https://starbounder.org/Unique_Weapon#Neo_Laser_Black_Market_Arms).

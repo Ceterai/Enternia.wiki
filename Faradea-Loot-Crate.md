@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I'm going on a true merc adventure with this! Anywhere, anytime! "To Our Own Path"!
 
+<details>
+<summary>Pickup Messages: (Expand 2 items)</summary>
+
+- Seems like the item you just picked up belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] - an independant alta mercenary faction. Let's hope you don't find the previous owner of this item.
+- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+
+</details>
+
 ### Loot
 
 <details>

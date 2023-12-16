@@ -2,6 +2,13 @@
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A unique wrist device lost in the midst of nowhere. How did it get here? Is it... looking at you?  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Plasmastrains**: The core of this blaster is able to generate Plasmic Strains able to change their form.  

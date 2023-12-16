@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Just holding it makes me want to protect others. As a child of stars, I accept this Io gift. I hope I can make it worth.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Celestial Strike**: [[ WIP|WIP ]]. A combo of 6 strikes. Hold in air to [[ Downstab|Downstab ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  

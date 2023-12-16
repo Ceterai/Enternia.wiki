@@ -8,6 +8,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A full set of prime armor. Maximum defense! All that's left is to step aboard [[ Al'deron|Al'deron ]] in this.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Looks like you have acquired a set of alta equipment. These usually contain a full set of armor with corresponding documentation. Due to being created in bulk, sets are often much cheaper to craft than it is to craft their components separately.
+
+</details>
+
 ### Crafting
 
 Can be crafted:

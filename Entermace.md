@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've never seen an enternia ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick.png) [[ niaton|Stun-Stick ]] before, but I guess this is it. Seems to be much heavier than usual, but I guess this is because of materials.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+</details>
+
 ### Primary Ability
 
 **Jinix-AU**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Heavy Slash.

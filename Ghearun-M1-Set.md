@@ -8,6 +8,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This looks quite safe and reliable. Although I'm not entirely sure how to operate it - apparently ghearun equipment comes with custom geology-related system, and I'm not really a ghearun geologist, unfortunately.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- Looks like you have acquired a set of alta equipment. These usually contain a full set of armor with corresponding documentation. Due to being created in bulk, sets are often much cheaper to craft than it is to craft their components separately.
+
+</details>
+
 ### Loot
 
 <details>
