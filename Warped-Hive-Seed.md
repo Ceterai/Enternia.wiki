@@ -20,7 +20,7 @@ Warped plant with hive growing atop of it.
 
 - Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
-- `pickupseed`
+- I See That You'Ve Discovered Some Seeds. I Suggest Planting Them In Some Tilled Soil, And Watering Them Until They Grow. The Tools You Need Can Be Built At A Foraging Table.
 
 </details>
 

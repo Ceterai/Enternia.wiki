@@ -443,6 +443,7 @@ WIKI_LINKS = {
     'testflower7-grass': ('Grass', 'https://starbounder.org/Grass', 'https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png', 9, 12),
 
     # Radio
+    'pickupseed': ("I see that you've discovered some seeds. I suggest planting them in some tilled soil, and watering them until they grow. The tools you need can be built at a foraging table.", None, 0, 0),
     'pickupflag': ("I am able to reconfigure the ship's teleporter to teleport directly to the location marked by this flag. Place and interact with the flag to establish a name.", None, 0, 0),
     'pickupcoal': ("You discovered coal! You can turn coal into torches to light your way. The chance of fatal incidents is dramatically increased in the dark. Explore the crafting menu.", None, 0, 0),
     'pickupore': ("You discovered some ore. Ore can be turned into bars using a furnace, bars are useful for crafting a wide range of equipment that may increase your life expectancy.", None, 0, 0),

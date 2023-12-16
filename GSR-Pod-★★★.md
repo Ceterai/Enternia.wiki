@@ -10,7 +10,7 @@ Race descriptions:
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I'm detecting a [[ GSR Pod|GSR-Pod ]] in your inventory. These mysterious alta containers usually contain a random weapon or a piece of equipment. The level range is [[ 3|3 ]] to [[ 6★★★|6★★★ ]], so you might get something good from it. Might.
+- I'm detecting a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod|GSR-Pod-★★★ ]] in your inventory. These mysterious alta containers usually contain a random weapon or a piece of equipment. The level range is [[ 3|3 ]] to [[ 6★★★|6★★★ ]], so you might get something good from it. Might.
 
 </details>
 

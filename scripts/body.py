@@ -109,7 +109,7 @@ def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
 
 def get_pickup(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
     if msgs := wp.pickup:
-        body = get_expand(''.join(f'- {md.replace(m, lib.uids, True, True, lib.radios)}\n' for m in msgs), 'Pickup Messages:', len(msgs), 0)
+        body = get_expand(''.join(f'- {md.replace(m, {**lib.uids, **lib.names}, True, True, lib.radios)}\n' for m in msgs), 'Pickup Messages:', len(msgs), 0)
         if not original_wp:
             return body
     return ''

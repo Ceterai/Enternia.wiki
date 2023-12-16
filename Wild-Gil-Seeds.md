@@ -19,7 +19,7 @@ A natural source of salt, wow.
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 
-- `pickupseed`
+- I See That You'Ve Discovered Some Seeds. I Suggest Planting Them In Some Tilled Soil, And Watering Them Until They Grow. The Tools You Need Can Be Built At A Foraging Table.
 
 </details>
 
