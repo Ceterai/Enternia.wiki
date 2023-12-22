@@ -18,7 +18,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `augment` `bishyn` `enhancement` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_augment`  

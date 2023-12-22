@@ -20,7 +20,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 4 combo hits, with the last 2 applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]. Hold in air to [[ Downstab|Downstab ]].  
+**Plasmic Razor**: The rim of this tool is made out of plasma. Can provide up to 4 combo hits, with the last 2 applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 The combo itself is very familiar to any alta soldier as it follows standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ combat protocols|Combat-Protocol-Datamass ]].  
 
 ### Alt Ability
@@ -38,7 +38,7 @@ These rare devices were secretly developed specifically as part of the [[ projec
 
 #### Upgraded Primary Ability
 
-**Plasmic Overlock**: Can provide up to 5 (+1) combo hits, with 3rd & 4th applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]], and the last one - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]. Hold in air to [[ Downstab|Downstab ]].  
+**Plasmic Overlock**: Can provide up to 5 (+1) combo hits, with 3rd & 4th applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Plasma Burn|Plasma-Burn ]], and the last one - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) [[ Overcharged Air|Overcharged-Air ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 The combo itself is very familiar to any alta soldier as it follows standard ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ combat protocols|Combat-Protocol-Datamass ]].  
 
 #### Upgraded Alt Ability

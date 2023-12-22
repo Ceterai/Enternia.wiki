@@ -22,7 +22,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `legendary`  
+Tags: `alta` `augment` `ceternia` `enhancement` `legendary`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceternia_augment`  

@@ -33,9 +33,9 @@ Can be used to craft:
 
 Unlocks following blueprints/recipes on pickup:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_gil_pie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png) [[ Fival'do Salad|Fival'do-Salad ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_gharus_spice.png) [[ Gharus Spice|Gharus-Spice ]]
-- `ctpie`
 
 ### Technical Information
 

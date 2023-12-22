@@ -34,7 +34,7 @@ Can be used to craft:
 
 Unlocks following blueprints/recipes on pickup:
 
-- `ctassorti`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ Assorti|Assorti ]]
 
 ### Technical Information
 

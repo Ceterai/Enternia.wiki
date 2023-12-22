@@ -18,7 +18,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `uncommon`  
+Tags: `collar` `enhancement` `uncommon` `yaara`  
 Level: 4  
 In-game ID: `ct_yaaracollar`  
 File path (GitHub link): [/items/augments/pet/ct_yaaracollar.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_yaaracollar.augment)  

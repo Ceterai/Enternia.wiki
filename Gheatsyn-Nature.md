@@ -59,4 +59,4 @@ File path (GitHub link): [/codex/alta/ct_gheatsyn.codex](https://github.com/Cete
 
 ### [[ Codexes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gheatsyn.png) [[ Gheatsyn Nature|Gheatsyn-Nature ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]]

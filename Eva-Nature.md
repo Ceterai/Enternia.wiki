@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've yet to see it myself, but judging how specific the conditions are, I think I'm better off traveling to an [[ arknight|arknight ]] station for that.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
+These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 Believe it or not, eva areas do have a whole variety of life, with its own light and tangly cosmic flora, and its own aviary and ethereal fauna.  
@@ -42,7 +50,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `eva` `rare`  
+Tags: `alta` `data_source` `datamass` `eva` `rare`  
 Level: 5  
 In-game ID: `ct_eva-codex`  
 File path (GitHub link): [/codex/alta/ct_eva.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_eva.codex)  

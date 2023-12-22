@@ -32,7 +32,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `bion` `bionid` `data_source` `ebook` `rare`  
+Tags: `alta` `bion` `bionid` `data_source` `docs` `rare`  
 Level: 5  
 In-game ID: `ct_bionid-codex`  
 File path (GitHub link): [/codex/alta/ct_bionid.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_bionid.codex)  

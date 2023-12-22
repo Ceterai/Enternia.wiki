@@ -11,7 +11,7 @@ This <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width
 
 ### Technical Information
 
-Tags: `rare`  
+Tags: `augment` `enhancement` `ion_core` `rare`  
 Level: 5  
 In-game ID: `ct_ion_core_augment`  
 File path (GitHub link): [/items/augments/back/ct_ion_core_augment.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_ion_core_augment.augment)  

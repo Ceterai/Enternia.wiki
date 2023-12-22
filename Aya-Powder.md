@@ -35,7 +35,7 @@ Can be crafted:
 Unlocks following blueprints/recipes on pickup:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]]
-- `ctayaboiled`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) [[ Boiled Ayas|Boiled-Ayas ]]
 
 ### Loot
 

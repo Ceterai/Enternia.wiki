@@ -7,6 +7,10 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This seems a bit hazardous. I should probably consult with a coordinator first, just in case. Viona anomalies can be pretty dangerous.
 
+#### Miazma
+
+A small viona anomaly of certain types, that can often be recognized by crimson-colored wavy optical distortions in the air. These areas can change in sizes, and can be dangerous without proper protection.
+
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 
@@ -14,13 +18,9 @@ Race descriptions:
 
 </details>
 
-#### Miazma
-
-A small viona anomaly of certain types, that can often be recognized by crimson-colored wavy optical distortions in the air. These areas can change in sizes, and can be dangerous without proper protection.
-
 ### Primary Ability
 
-**Viona Resonation**: A sequence of 3 heavy strikes. Hold to perform a [[ Blade Charge|Blade-Charge ]]. Hold in air to [[ Downstab|Downstab ]].  
+**Viona Resonation**: A sequence of 3 heavy strikes. Hold to perform a [[ Blade Charge|Weapons#Blade-Charge ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 The special resonation creates slight energy vibrations between the twins, providing additional power to each hit.  
 
 ### Alt Ability
@@ -37,7 +37,7 @@ You can feel slight pressure if you put your hand between the blades. If you mov
 
 #### Upgraded Primary Ability
 
-**Dual Resonation**: A sequence of 4 (+1) heavy strikes. Hold to perform a [[ Blade Charge|Blade-Charge ]]. Hold in air to [[ Downstab|Downstab ]]  
+**Dual Resonation**: A sequence of 4 (+1) heavy strikes. Hold to perform a [[ Blade Charge|Weapons#Blade-Charge ]]. Hold in air to [[ Downstab|Weapons#Downstab ]]  
 Full resonation engaged! A perfect viona anomaly to rule them all.  
 
 #### Upgraded Alt Ability

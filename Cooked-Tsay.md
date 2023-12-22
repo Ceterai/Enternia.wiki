@@ -34,9 +34,9 @@ Can be used to craft:
 
 Unlocks following blueprints/recipes on pickup:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ Assorti|Assorti ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
-- `ctassorti`
-- `cttsayicecream`
 
 ### Technical Information
 

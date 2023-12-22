@@ -17,7 +17,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `rare`  
+Tags: `aric` `collar` `enhancement` `rare`  
 Level: 5  
 In-game ID: `ct_aric_collar`  
 File path (GitHub link): [/items/augments/pet/ct_aric_collar.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_aric_collar.augment)  

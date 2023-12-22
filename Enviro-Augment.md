@@ -21,7 +21,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `arco` `augment` `enhancement` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_arco_augment`  

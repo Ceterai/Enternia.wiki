@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I never actually new this side of tavriya nature, if you could call it that. While tavriya does often have different plant-looking growth, most of is usually revealed to be of a different origin.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
+These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 This report provides further insight into specifics of certain types and variations of tavriya climate, as well as the discovery of Izo-Algae, as part of the Cryocoral Project.  
@@ -37,7 +45,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `docs` `rare` `sona`  
+Tags: `alta` `data_source` `datamass` `rare` `sona`  
 Level: 5  
 In-game ID: `ct_tavriya-codex`  
 File path (GitHub link): [/codex/alta/ct_tavriya.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_tavriya.codex)  

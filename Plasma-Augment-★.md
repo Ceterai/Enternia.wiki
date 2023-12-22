@@ -21,7 +21,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `augment` `enhancement` `plasma` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasma_augment`  

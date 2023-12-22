@@ -25,7 +25,7 @@ Race descriptions:
 
 Unlocks following blueprints/recipes on pickup:
 
-- `cttsaycooked`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tsay_cooked.png) [[ Cooked Tsay|Cooked-Tsay ]]
 
 ### Loot
 

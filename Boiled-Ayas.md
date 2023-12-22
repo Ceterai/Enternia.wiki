@@ -34,7 +34,7 @@ Can be used to craft:
 
 Unlocks following blueprints/recipes on pickup:
 
-- `ctayajam`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_jam.png) [[ Aya Jam|Aya-Jam ]]
 
 ### Technical Information
 

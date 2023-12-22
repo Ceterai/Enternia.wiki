@@ -21,7 +21,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `augment` `enhancement` `ionic` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ionic_augment`  

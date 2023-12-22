@@ -21,7 +21,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `augment` `combat` `enhancement` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_combat_power_augment`  

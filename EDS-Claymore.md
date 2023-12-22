@@ -16,7 +16,7 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 ### Primary Ability
 
-**Bastion Strike**: A sequence of **3** heavy strikes. Hold to perform a [[ Rising Slash|Rising-Slash ]]. Hold in air to [[ Downstab|Downstab ]].  
+**Bastion Strike**: A sequence of **3** heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 
 ### Alt Ability
 
@@ -33,7 +33,7 @@ The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at
 
 #### Upgraded Primary Ability
 
-**Bastion Stand**: A sequence of 4 **(+1)** heavy strikes. Hold to perform a [[ Rising Slash|Rising-Slash ]]. Hold in air to [[ Downstab|Downstab ]].  
+**Bastion Stand**: A sequence of 4 **(+1)** heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 
 #### Upgraded Alt Ability
 

@@ -7,6 +7,14 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] report about miazmas - very dangerous clashes of different types of energies. I heard they can result in explosions, and sometimes even climate micro disasters.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
+These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+
+</details>
+
 Contains following information:
 
 Regional sensors have detected an increase in incidents, with most miazmas growing up to the G2 standard size, which is an acceptable size for single miazmas.  
@@ -50,7 +58,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `uncommon` `viona`  
+Tags: `alta` `data_source` `datamass` `uncommon` `viona`  
 Level: 4  
 In-game ID: `ct_miazma-codex`  
 File path (GitHub link): [/codex/alta/ct_miazma.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_miazma.codex)  

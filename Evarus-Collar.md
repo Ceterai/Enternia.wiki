@@ -17,7 +17,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `rare`  
+Tags: `collar` `enhancement` `eva` `rare`  
 Level: 5  
 In-game ID: `ct_eva_collar`  
 File path (GitHub link): [/items/augments/pet/ct_eva_collar.augment](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_eva_collar.augment)  

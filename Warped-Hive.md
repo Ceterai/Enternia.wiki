@@ -9,6 +9,10 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It's full of poisonous insects. If'll throw it, I better make sure it lands somewhere far away from me.
 
+#### Cooking
+
+**Warped Honey**, that is often extracted from the hive, is a very thick, honey-like substance, that can vary in taste from blend to sweet to slightly sour. Altas usually pick the sweetest and thickest types for cooking and leave the rest for other purposes.
+
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 
@@ -16,10 +20,6 @@ Race descriptions:
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
 
 </details>
-
-#### Cooking
-
-**Warped Honey**, that is often extracted from the hive, is a very thick, honey-like substance, that can vary in taste from blend to sweet to slightly sour. Altas usually pick the sweetest and thickest types for cooking and leave the rest for other purposes.
 
 ### Crafting
 

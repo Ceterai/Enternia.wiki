@@ -8,7 +8,6 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     wp.body = get_headline(wp, cat, lib)
     if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
     if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body
-    if custom := wp.wiki.get('md'): wp.body = wp.body + ''.join(tuple(f'\n{section}\n\n{md.enrich(custom[section], lib.names)}\n' for section in custom))
     if wp.smashable: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
     if (shield := [wp.obj.get('baseShieldHealth', 0), wp.obj.get('minActiveTime', 0.0), wp.obj.get('cooldownTime', 0.0), wp.obj.get('knockback', 0)])[0]:
         wp.body = wp.body + f'\nShield parameters:\n\n- health: {shield[0]}\n- min time: {shield[1]}\n- cooldown: {shield[2]}\n- knockback: {shield[3]}\n'
@@ -81,14 +80,15 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
             wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
     return wp.body
 
-def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, original_wp: wiki.Page = None) -> str:
+def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, parent_wp: wiki.Page = None) -> str:
     element = db.ELEMENTS[e] + ' ' if (e := wp.element) else ''
     hand = '' if (h := wp.obj.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
     rarity = db.RARITIES[wp.rarity] if wp.rarity else 'a'
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
     price = f'Can be sold for *{int(wp.price/5)}* {db.link("pixels", *db.WIKI_LINKS["money"][1:])}.  \n' if wp.price else ''
-    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}{get_races(wp, lib, original_wp)}{get_pickup(wp, lib, original_wp)}'
+    mds = ''.join(tuple(f'\n{h}\n\n{md.enrich(wp.cmd[h], lib.names)}\n' for h in wp.cmd)) if wp.cmd and (not parent_wp or parent_wp.cmd != wp.cmd) else ''
+    return f'{headline}{price}{md.enrich(wp.desc, lib.names)}{get_races(wp, lib, parent_wp)}{mds}{get_pickup(wp, lib, parent_wp)}'
 
 def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_desc: str = 'This ability has no description.  \n'):
     body = ''

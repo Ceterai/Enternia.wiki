@@ -29,9 +29,9 @@ Can be used to craft:
 
 Unlocks following blueprints/recipes on pickup:
 
-- `ctayacandy`
-- `ctayaicecream`
-- `cttsayicecream`
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_candy.png) [[ Aya Candy|Aya-Candy ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
 
 ### Technical Information
 

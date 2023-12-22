@@ -91,7 +91,7 @@ This works for [[ shields|Weapons#shields ]] as well, and even for some [[ armor
 
 After upgrade they will have:
 
-- level 6 and a start next to their name (★);
+- level 6 and a star next to their name (★);
 - increased firepower to match level 6 damage multiplier;
 - some weapons will get an [[ attachment|Weapons#attachments ]] or an additional feature;
 - upgraded abilities and their names & descriptions;
@@ -239,7 +239,7 @@ Checkout full item list here: [[ Items: Active Items|Active-Items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ioncore Tower ★|Ion-Fortress ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Energy Blockade ★|Kinetic-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]]
 
 ### Armor

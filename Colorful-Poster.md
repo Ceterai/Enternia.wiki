@@ -43,7 +43,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `ebook` `uncommon` `viona`  
+Tags: `alta` `data_source` `docs` `uncommon` `viona`  
 Level: 4  
 In-game ID: `ct_viona-codex`  
 File path (GitHub link): [/codex/alta/ct_viona.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_viona.codex)  

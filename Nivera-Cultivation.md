@@ -8,10 +8,8 @@ Race descriptions:
 - [[ Alta|Alta ]]: While I'm a bit cautious, nivera plants can be quite useful in medicine I think, so these kinds of things are definitely worth the effort.
 
 <details>
-<summary>Pickup Messages: (Expand 2 items)</summary>
+<summary>Pickup Messages: (Expand 1 items)</summary>
 
-- You've found an [[ alta datamass|alta-datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
-These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
 - Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
 
@@ -49,7 +47,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `data_source` `datamass` `uncommon` `warped`  
+Tags: `alta` `data_source` `docs` `uncommon` `warped`  
 Level: 4  
 In-game ID: `ct_nivera-codex`  
 File path (GitHub link): [/codex/alta/ct_nivera.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_nivera.codex)  

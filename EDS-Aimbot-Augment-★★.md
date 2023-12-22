@@ -3,8 +3,10 @@ Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/P
 An EPP module that slightly boosts your physical and electric protection.  
 
 <details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<summary>Pickup Messages: (Expand 2 items)</summary>
 
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
 - You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
 
 </details>
@@ -27,7 +29,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `rare`  
+Tags: `alta` `augment` `eds` `enhancement` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_aimbot_augment`  

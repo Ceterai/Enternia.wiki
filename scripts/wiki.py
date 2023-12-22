@@ -44,6 +44,7 @@ class Page:
         self.upgrades = get_upgrades(self.obj.copy(), self.file_path_full, lib_cp, lib_cl)
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.upgrades]
         self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, self.upgrades, self.wiki, self.dir_path)
+        self.cmd = self.wiki.get('md', '')
         self.body = ''
 
     def get_loot_uids(self):
