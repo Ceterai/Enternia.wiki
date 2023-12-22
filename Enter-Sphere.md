@@ -13,7 +13,7 @@ Race descriptions:
 
 You can read more about this catalyst here: **[Ceterai's Set - Enter-Sphere](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
 
-<table><thead><tr><td width=128>
+<table><thead><tr><td width=96>
 
 ![ ](https://www.hiveworkshop.com/data/ratory-images/272/272292-377efc0ed3ae8dcf1658d34f32d3dc33.png)
 </td><td>
