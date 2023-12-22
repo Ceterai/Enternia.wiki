@@ -11,6 +11,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: One of a few enternia-filled things that isn't trying to get into your head. Still, better be cautious. I wonder how ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ dreamers|Dreamer-Set ]] can have so many of these on them and stay conscious.
 
+You can read more about this catalyst here: **[Ceterai's Set - Enter-Sphere](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
+
+<table><thead><tr><td width=64>
+
+![ ](https://www.hiveworkshop.com/data/ratory-images/272/272292-377efc0ed3ae8dcf1658d34f32d3dc33.png)
+</td><td>
+
+**Enter-Sphere**<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) <span style="color:#2C82C9"><span style="font-weight:bold">Memories:</span> An electric anomaly, waiting for something to happen.</span><br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) <span style="color:#9365B8"><span style="font-weight:bold">Dreams:</span> Vague memories of things that happened someplace else. Strange, yet familiar. What are you?</span></td></tr></thead></table>
+
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 

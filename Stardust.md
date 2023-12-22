@@ -7,6 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Some precious staris. Io's gift of life. I hope I can do it some justice.
 
+You can find more lore here: **[Ceterai's Set - Stardust](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
+
+<table><thead><tr><td width=64>
+
+![ ](https://www.hiveworkshop.com/data/ratory-images/272/272304-d3c49969f8075a573e72fda0492776c5.png)
+</td><td>
+
+**Stardust**<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) Thoughts: Where does it come from? Is it you? 💚<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) Memories: Moondust of stars, colour of dreams. 💙<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) Dreams: Is this really who you are? Broken, miserable star? 💜<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) Stardust: Each and every single speck - is just a tiny, miniscule, almost non-existent beautiful new life, with its own thoughts, memories and dreams...</td></tr></thead></table>
+
 ### Crafting
 
 <details>

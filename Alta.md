@@ -395,7 +395,7 @@ Crafting
 </th> </tr>
 <tr><td>
 
-See according section:
+See according section:  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Objects|EDS#objects ]]
 
 </td><td>
@@ -430,22 +430,22 @@ See according section:
 </th> </tr>
 <tr><td>
 
-See according section:
+See according section:  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) [[ Calin Decor|Calin#decorative ]]
 
 </td><td>
 
-See according section:
+See according section:  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) [[ Bishyn Decor|Bishyn#decorative ]]
 
 </td><td>
 
-See according section:
+See according section:  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) [[ Hevika Decor|Hevika#decorative ]]
 
 </td><td>
 
-See according section:
+See according section:  
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png) [[ Gheatsyn Decor|Gheatsyn#decorative ]]
 
 </td></tr>
