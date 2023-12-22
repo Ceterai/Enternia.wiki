@@ -9,7 +9,7 @@ Race descriptions:
 
 You can find more lore here: **[Ceterai's Set - Stardust](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
 
-<table><thead><tr><td width=64>
+<table><thead><tr><td width=128>
 
 ![ ](https://www.hiveworkshop.com/data/ratory-images/272/272304-d3c49969f8075a573e72fda0492776c5.png)
 </td><td>

@@ -8,7 +8,7 @@ Race descriptions:
 
 You can read more about this mysterious spear here: **[Ceterai's Set - Asirai](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
 
-<table><thead><tr><td width=64>
+<table><thead><tr><td width=128>
 
 ![ ](https://www.hiveworkshop.com/data/ratory-images/272/272280-f1c6ea1c7e5aac25781dab8c5798361e.png)
 </td><td>
@@ -38,9 +38,9 @@ This process creates special energy circulation dynamic that fills the air aroun
 A heavy, huge instrument, filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] energy.  
 One side is blunt, one is sharp. All sides are charged with dangerous amounts of electricity.  
 
-You can read more about this mysterious weapon here: **[Ceterai's Set - Ammerax](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
+You can read more about this weapon here: **[Ceterai's Set - Ammerax](https://www.hiveworkshop.com/threads/ceterais-set.351976/)**
 
-<table><thead><tr><td width=64>
+<table><thead><tr><td width=128>
 
 ![ ](https://www.hiveworkshop.com/data/ratory-images/272/272286-ac775bb38a77ac20171b0714d5b3f21f.png)
 </td><td>
