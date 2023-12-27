@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Reading this gives you a pretty good understanding of just how protected capitals are.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 The capital ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]] are massive metropolises, where the a tall ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) [[ alta citadel|Alta-Citadels-★★ ]] serves as the administrative center.  

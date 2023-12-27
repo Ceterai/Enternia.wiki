@@ -5,6 +5,13 @@ This [[ ebook|ebook ]] describes different runeva recipes and the [[ alta cultur
 
 Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 [[ Runeva cuisine|Alta#runeva ]] is based on the triad of commonly found alta fruits - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ aya|Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ gil|Gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ tsay|Tsay ]]. Together, these three ingredients are able to produce a vast variety of tastes and textures.  

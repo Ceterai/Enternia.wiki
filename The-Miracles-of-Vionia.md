@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've heard this book is often being read to newcomers to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ viona corfals|Colorful-Poster ]], who weren't wary about viona's negative consequences.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Viona energy, or vionia for short, is a magical whyrlpool of energies, that comes together to create a miracle. Each miracle is a surprise, and can be pretty unpredictable, if you're not very careful.  

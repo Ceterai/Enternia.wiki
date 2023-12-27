@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've heard that all of the most powerful altas are indeed named after flowers... Is this story true?!
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 "I want to be a beautiful orchid, I want to travel around Io, have adventures, and make a lot of interesting friends!" - the little star dreamed joyfully.  

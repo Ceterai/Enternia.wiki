@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Safety is important, so I'm glad that desicions around modular ship parts are being given this much thought.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Altas are proud of their space construction industry. Spaceships of all sizes and purposes, divided by categories, models and types.  

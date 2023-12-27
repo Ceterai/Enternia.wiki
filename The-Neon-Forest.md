@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A pretty magical read, and strongly reminds me of the "Glowing Kingdom", written about yonnur-filled warped forests. I guess similar concepts draw to each other, huh.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 A bright neon-like cold glow lightens up some parts of esetera. Its massive columns are sometimes covered in a carpet of gigantic spirals with pretty bright bulbs, making it look like the columns are covered in glowing dots.  

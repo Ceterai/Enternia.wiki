@@ -9,6 +9,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've seen some of the compounds discussed in this having a closer look taken at then in some popular alta studies, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ CNOB|Complicated-Nature-of-Bion ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ ECOC-FIOC|Complicated-Nature-of-Bion ]].
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Bionics, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ bion|Bionics ]]-based materials, including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], are a family of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]]-related variations used mainly by [[ altas|Alta ]] as armor plating and protective clothing.  

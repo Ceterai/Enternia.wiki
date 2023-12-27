@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This document gives you a good perspective into the safety approach around research bases, and how each safety protocol set is tailored specifically for its lab.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Access codes to most of alta laboratories operate according to standardized protocols and principles.  

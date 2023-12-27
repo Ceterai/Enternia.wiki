@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Ah, a citadel brochure... The information inside of it is taken directly from the General Alta Knowledge Datacenter, like with most post-design brochures about infrastructure.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 At the center of every ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ alta capital|Alta-Capitals ]] stands a massive citadel. It houses security complexes, main offices of the city administration, the control and order support department, warehouses for city equipment and emergency supplies and generators in case of crisis situations.  

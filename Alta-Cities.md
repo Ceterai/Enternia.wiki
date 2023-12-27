@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This seems like a brochure for an extra-terrestrial visitor, but as far as I know, these are sometimes being given to altas in some gardens "just in case".
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Alta cities are relatively small but highly urbanized settlements that can occasionally be found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets. Despite their size and short buildings, such cities have fairly large populations.  

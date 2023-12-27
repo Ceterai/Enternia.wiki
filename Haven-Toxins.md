@@ -4,8 +4,9 @@ The information in this [[ ebook|ebook ]] contains descriptions of [[ haven|have
 According to this data, the nature on stardust planets appears to be on a toxicity spectrum, with regular nature being at the lowest, and haven nature being somewhere in the middle.  
 
 <details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<summary>Pickup Messages: (Expand 2 items)</summary>
 
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 - The item you just got seems to have come for alterash [[ haven|haven ]] - flowery areas on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets that tend to have higher levels of toxicity than surrounding nature. Although it equals to toxicity levels on most green planets, it's not a usual sight here, so I would reccomend being careful.
 
 </details>

@@ -3,6 +3,13 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 This guide describes main [[ alta cuisines|Alta#food ]] and is designed to help inexperienced altas learn how to cook! (Unlocks tier 2 recipes)  
 This ebook was written by a grand alta chef named Miara, a very caring alta looking forward to educate less experienced altas how to cook!  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Hi there, fellow [[ alta|Alta ]]! I, Miara, am a grand chef at one of [[ Alta-1|Alta-1 ]] biggest restaurants and I'm here to get you accustomed with the basics of [[ alta kitchen|alta-kitchen ]] and culture around it!  

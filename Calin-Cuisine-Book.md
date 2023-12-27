@@ -3,6 +3,13 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An ebook containing various crystal-based [[ alta|Alta ]] recipes and their history. (Unlocks some calin recipes)  
 [[ Alta culture|Alta#culture ]] revolves heavily around crystals and their utilization. This [[ ebook|ebook ]] describes different calin recipes and the culture around them.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 [[ Calin cuisine|Alta#calin ]], as the name suggests, is based on edible <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) and [[ crystallic|World#crystallic ]] ingredients.  

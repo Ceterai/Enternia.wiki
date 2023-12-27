@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Gheatsyn became an important part of alta tech due to its amazing abilities, so its nature and origins are definitely worth studying.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Beautiful green crystals hang from the ceiling, slowly dripping onto the ground, creating new formations with each crystal drip.  

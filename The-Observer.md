@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Time drifters are mysterious creatures, beyond our comprehension... Answering the question - no idea, what I would do with this kind of power. I don't think I need it in the first place.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 Have you ever wondered what it would be like to be a powerful being?  

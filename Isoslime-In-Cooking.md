@@ -7,6 +7,13 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Love poi-based desserts, and also icy stuff like ice creams and iced desserts. Though disturbing actual live poi for this is a bad idea, so I'm glad there are other ways to do this instead.
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Izopoi|Isoslime ]], or isoslime, is a generally inedible material that, with proper preparation, can become a great cooking ingredient.  

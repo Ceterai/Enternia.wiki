@@ -3,6 +3,13 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An ebook containing various energy-based [[ alta|Alta ]] recipes and their history. (Unlocks some nia recipes)  
 This [[ ebook|ebook ]] describes different nia recipes and the culture around them.  
 
+<details>
+<summary>Pickup Messages: (Expand 1 items)</summary>
+
+- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+
+</details>
+
 Contains following information:
 
 [[ Nia cuisine|Alta#nia ]], or energy cuisine, is popular among sporty altas and makes up a big part of the [[ Enia Diet|Nia-Cuisine-Book ]].  

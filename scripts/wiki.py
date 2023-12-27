@@ -196,6 +196,7 @@ def get_pickup_msgs(msgs: list=[], tags: list=[]):
         if v == 'set': msgs.append('ct_set_msg')
         if v == 'loot': msgs.append('ct_loot_crate_msg')
         if v == 'datamass': msgs.append('ct_datamass_msg')
+        if v == 'ebook': msgs.append('ct_ebook_msg')
         if v == 'faradea': msgs.append('ct_faradea_msg')
         if v == 'haven': msgs.append('ct_haven_msg')
         if v == 'warped': msgs.append('ct_warped_msg')

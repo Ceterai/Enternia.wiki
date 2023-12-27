@@ -5,7 +5,7 @@ These gardens are [[ alta|Alta ]] nature preservation parks, nice areas created 
 Other than that, this biome mostly consists of imported fruitless ayakas prime and rare benches and street lamps.  
 The underground area is mostly filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ ayaka roots|Ayaka-Roots ]] and stardust crystals.
 
-These preservation parks vere created by the initiative of [[ Iora Gyera Ordis|Iora-Gyera-Ordis ]] to transfer prime nature specimens from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets elsewhere with suitable yet safe conditions for their existance.  
+These preservation parks were created by the initiative of [[ Iora Gyera Ordis|Iora-Gyera-Ordis ]] to transfer prime nature specimens from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets elsewhere with suitable yet safe conditions for their existance.  
 Check out our official ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gyera Park Guide|Gyera-Park-Guide ]] for more!  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
