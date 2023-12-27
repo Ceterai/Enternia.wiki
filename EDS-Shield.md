@@ -48,34 +48,6 @@ The basic energy has been increased, which also allowed for new, heavier systems
 
 **Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **Security Shield ★** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
-Can be sold for *260* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A shield used by some security guards. They have been deprecated since altas were able to find a way to co-exists with slimes.  
-They were the most prominent "visitors" of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]], and had to be gotten rid of somehow. These shields are taller than most slimes' jump height, and thus are perfect for containing them.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Long and sturdy, perfect for snowboarding! Although an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ arknight's shield|Arknight's-Shield ]] might be a better fit.
-
-#### Upgraded Primary Ability
-
-**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.  
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) **Faradea Shield** is a rare lvl.5 1-handed [[ shield|active-items#shields ]].  
-Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: 
-
-#### Upgraded Primary Ability
-
-**Armored Shield**: Activate block fast enough (parry time) to perform a perfect block.  
-
-#### Upgraded Passive Ability
-
-**Protection Module**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]] status effect.  
-
 ### Crafting
 
 Can be crafted:

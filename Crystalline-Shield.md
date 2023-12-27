@@ -48,44 +48,6 @@ Activate block fast enough (parry time) to perform a perfect block.
 
 **Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]] status effect.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Bishyn Shield ★** is a rare lvl.5 1-handed [[ shield|active-items#shields ]].  
-Can be sold for *312* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This simple shield is hiding some secret poison-related powers that you might want to explore.  
-It has a special device attached to the handle that is meant to adapt your body to the nature of bishyn crystal poison.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: I've never felt so safe near a poison crystal before.
-
-#### Upgraded Primary Ability
-
-**Redistribution**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]] status effect when raised.  
-Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ Crystal-Poisoned|Crystal-Poisoned ]] on hit.  
-Activate block fast enough (parry time) to perform a perfect block.  
-
-#### Upgraded Passive Ability
-
-**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]] status effect.  
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) **Crystal Plant Shield** is an uncommon lvl.4 1-handed [[ shield|active-items#shields ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contrary to popular opinion, you cannot eat this shield. You can try, but I wouldn't recommend.  
-It's not entirely known whether these crystal shields are forming naturally, but so far there has been no evidence of alta assistance in the process.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: I know I shouldn't try to bite it, but it's very tempting.
-
-#### Upgraded Primary Ability
-
-**Redistribution**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Enviro Protection|Enviro-Protection ]] status effect when raised.  
-Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ Crystal-Poisoned|Crystal-Poisoned ]] on hit.  
-Activate block fast enough (parry time) to perform a perfect block.  
-
-#### Upgraded Passive Ability
-
-**Energy Source**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]] status effect.  
-
 ### Loot
 
 Can be found as loot in:

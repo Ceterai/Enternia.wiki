@@ -17,17 +17,6 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]]  
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) **Thermo Helmet ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
-Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A power ranger helmet often used by riverside alta scouts.  
-Similar to the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ thermoscreen|Combat-MKII-Mask-★★ ]], this helmet is equipped with thermodetective technology.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: You can look like a camouflaging EDS soldier with this helmet.
-
 ### Crafting
 
 Can be crafted:

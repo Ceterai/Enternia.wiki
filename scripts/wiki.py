@@ -7,10 +7,10 @@ import db
 class Page:
 
     def __init__(self, file_path: str, lib_cp: load.CockpitLib, lib_cl: load.ChestLib, obj: dict = None):
-        self.obj = obj if obj else load.get_obj(file_path)
+        self.obj = obj.copy() if obj else load.get_obj(file_path)
+        self.obj2 = obj.copy() if obj else load.get_obj(file_path)  # backup
         self.objs = ((load.get_obj(config.ROOT_SOURCE + ast) if (ast := self.obj.get('asset')) else {}), self.obj, self.obj.get('itemConfig', {}),)
         self.wiki: dict[str] = dict(get_attr(self.objs, ('wiki',), {}) or {})
-        if self.wiki.get('skip'): return None
         self.ext = file_path.split('.')[-1]
 
         self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
@@ -27,7 +27,7 @@ class Page:
         self.chest = lib_cl.get_pools_by_obj(self.uid)
         self.smashable = get_attr(self.objs, ('smashable', 'smashOnBreak', 'breakDropOptions'))
 
-        self.name = get_name(self.objs) or self.pit.get('displayName') or md.uid_to_name(self.uid + '_' + self.cat)
+        self.name = get_name(self.objs) or self.pit.get('displayName') or md.uid_to_name(str(self.uid) + '_' + str(self.cat or ''))
         self.desc = get_desc(self.objs)
         self.name_wiki = md.urlf(self.name)
 
@@ -43,7 +43,8 @@ class Page:
         self.abils = {abil: obj.copy() for abil in ('primary', 'alt', 'passive',) if (obj := get_attr(self.objs, (abil + 'Ability',)))}
         self.upgrades = get_upgrades(self.obj.copy(), self.file_path_full, lib_cp, lib_cl)
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.upgrades]
-        self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, self.upgrades, self.wiki, self.dir_path)
+        upgs = get_upgrades(self.obj2.copy(), self.file_path_full, lib_cp, lib_cl, False)
+        self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, upgs, self.wiki, self.dir_path)
         self.cmd = self.wiki.get('md', '')
         self.body = ''
 
@@ -116,13 +117,13 @@ def get_icon_link(icon: str, file_path_relative: str) -> str:
     icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
     return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
 
-def get_upgrades(obj: dict, path: str, cp, cl):
-    return get_children('upgradeParameters', obj, path, cp, cl) + get_children('presets', obj, path, cp, cl, True)
+def get_upgrades(obj: dict, path: str, cp, cl, skip=True):
+    return get_children('upgradeParameters', obj, path, cp, cl, skip=skip) + get_children('presets', obj, path, cp, cl, True, skip=skip)
 
-def get_children(key: str, obj: dict, path: str, lib_cp, lib_cl, multi = False):
+def get_children(key: str, obj: dict, path: str, lib_cp, lib_cl, multi = False, skip = True):
     presets = obj.get(key, {}) if multi else ({'0': upg} if (upg := obj.get(key)) else {})
     cs = [get_child(obj, path, key, presets[p], lib_cp, lib_cl) for p in presets]
-    return [c for c in cs if not c.wiki.get('skip')]
+    return [c for c in cs if not skip or not c.wiki.get('skip')]
 
 def get_child(obj: dict, file_path: str, child_params: str, child_params_obj: dict, lib_cp: load.CockpitLib, lib_cl: load.ChestLib):
     new_obj = {**(obj.copy())}

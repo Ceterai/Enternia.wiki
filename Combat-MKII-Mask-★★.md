@@ -9,26 +9,6 @@ Race descriptions:
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png) [[ Life Support System|Life-Support-System ]]  
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) **Thermoscreen ★** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
-Can be sold for *530* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An advanced armored mask with a thermoscanner. What does it do? Nobody knows.  
-These masks are often worn by riverside scouts and are used to detect any small fire spreads in sight.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Looks very battle-esque, with the camo paint and everything, although altas don't really use these palettes.
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) **Faceless Mask ★** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
-Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A mask of an unknown alta, presumably a spacedrifter, one of many who used stardust to fuel their artifacts such as this one.  
-This unique model of a combat mask is made from a different composite of materials, and has a tiny visor opening for better defence.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: That small, tiny point of a vir, can see and capture your every move...
-
 ### Technical Information
 
 Tags: `alta` `alta_combat` `rare` `tier5armour`  

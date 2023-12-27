@@ -20,17 +20,6 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 - Amount: 1.0  
   
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) **Space Helmet** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
-Can be sold for *700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A piece of equipment worn by alta researchers and workers in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Ordis|Astera-Industries ]]. Can sometimes be found on a spacedrifter as well.  
-Its special built-in visor protects your eyes from direct light from nearby stars and disperces it, allowing you to see better in the dark spots.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Looks exactly how it tastes. Why would you taste a helmet? No idea.
-
 ### Crafting
 
 Can be crafted:

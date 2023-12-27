@@ -9,17 +9,6 @@ Race descriptions:
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energizer.png) [[ Energizer|Energizer ]]  
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png) **GR "Animus" ★** is a legendary lvl.6 [[ head armor|clothing#head-armors ]].  
-Can be sold for *742* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A high-tech enternia artifact that hides unknown power. And your face with it.  
-Its energy transceptors fuel your systems with enternia, resulting in a centralized protosystem.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: It looks very mysterious, but no more mysterious than the person wearing it.
-
 ### Crafting
 
 Can be crafted:

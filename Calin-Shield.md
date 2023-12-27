@@ -38,20 +38,6 @@ It's barely visible cosmic shimmer is almost hypnotizing.
 **Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
 Activate block fast enough (parry time) to perform a perfect block.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystallite** is an uncommon lvl.3 1-handed [[ shield|active-items#shields ]].  
-Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A rare amethyst crystal formation with good protective capabilities. Quite pretty as well.  
-This variation of a regular gemstone is much more resistant than usual, however, not nearly as resistant as some other crystals.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: I've heard that these grow naturally in special geodes, and then researchers cut them out in proper shapes.
-
-#### Upgraded Primary Ability
-
-**Power Activation**: Provides an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_energy_generator.png) [[ Energy Generator|Energy-Generator ]] status effect when raised.
-Activate block fast enough (parry time) to perform a perfect block.  
-
 ### Loot
 
 Can be found as loot in:

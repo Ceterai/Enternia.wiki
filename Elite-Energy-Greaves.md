@@ -24,17 +24,6 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 - Amount: 3.0  
   
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) **Imperial Greaves** is a legendary lvl.6 [[ leg armor|clothing#leg-armors ]].  
-Can be sold for *490* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Worn by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]] protecting different ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ alta capitals|Alta-Capitals ]] around Io.  
-While similar in characteristics to the original model, this one has alternative markings to signify its belonging.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Full protection to every alta. I hope someday we're able to give this equipment to evry varda out there.
-
 ### Crafting
 
 Can be crafted:

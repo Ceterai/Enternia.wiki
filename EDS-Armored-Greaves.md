@@ -17,17 +17,6 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_eds_protection_module.png) [[ EDS Protection Module|EDS-Protection-Module ]]  
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) **Thermoleggings ★** is an uncommon lvl.4 [[ leg armor|clothing#leg-armors ]].  
-Can be sold for *380* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A power ranger legwear often used by riverside alta scouts.  
-It provides additional armor and step extendings to protect the legs and add weight to them.  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: These leggings make you slightly taller, or so I've heard. Would be neat to try, since we're all the same height.
-
 ### Crafting
 
 Can be crafted:

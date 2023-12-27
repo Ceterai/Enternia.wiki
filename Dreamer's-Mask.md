@@ -20,17 +20,6 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 - Amount: 1.0  
   
 
-### Item Variants
-
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/helmet/icon.png) **Sunset Heart** is an uncommon lvl.4 [[ head armor|clothing#head-armors ]].  
-Can be sold for *500* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Some fashionable altas like to wear this stylish safety helmet when riding scouting and traveling hoverbikes, and so can you!  
-Designed by... Wait, what? This helment wasn't designed by Perizhad. Wow. Well, thanks to "Viona's Surprize Shop" for such a find!  
-
-Race descriptions:
-
-- [[ Alta|Alta ]]: Smells like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ blossoming ayaka leaves|Blossoming-Ayaka-Leaves ]]. Very romantic.
-
 ### Crafting
 
 Can be crafted:
