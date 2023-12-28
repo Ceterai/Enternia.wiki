@@ -74,6 +74,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if wp.loot_uids: wp.body = wp.body + f'Loot table ID(s): `{"` `".join(wp.loot_uids.values())}`  \n'
     wp.body = wp.body + f'In-game ID: `{wp.uid}`  \n'
     wp.body = wp.body + f'File path (GitHub link): [/{wp.file_path}]({wp.file_link})  \n'
+    if wp.trivia: wp.body = wp.body + '\n### Trivia\n\n' + ';\n'.join(['- ' + md.enrich(t, lib.names) for t in wp.trivia]) + '.\n'
     if rel := wp.wiki.get('related', {}):
         wp.body = wp.body + '\n---\n\n## Related Resources\n'
         for item in rel:

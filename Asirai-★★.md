@@ -67,3 +67,9 @@ Tags: `electric` `melee` `rare` `spear` `upgradeableweapon` `weapon`
 Level: 5  
 In-game ID: `ct_asirai`  
 File path (GitHub link): [/items/active/weapons/other/asirai/asirai.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/other/asirai/asirai.activeitem)  
+
+### Trivia
+
+- This spear is an alternate version of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png) [[ Alternia Spear|Alternia-Spear ]];
+- Both items mentioned are unobtainable through normal gameplay;
+- This is the earliest melee weapon of the mod, and funtions via its own dedicated scripts as opposed to the ones used by the rest.

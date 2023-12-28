@@ -46,6 +46,7 @@ class Page:
         upgs = get_upgrades(self.obj2.copy(), self.file_path_full, lib_cp, lib_cl, False)
         self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, upgs, self.wiki, self.dir_path)
         self.cmd = self.wiki.get('md', '')
+        self.trivia = self.wiki.get('trivia', [])
         self.body = ''
 
     def get_loot_uids(self):
