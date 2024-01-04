@@ -1,6 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) **Orchid Drone ★★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This [[ alta|Alta ]] drone is very special! She's also extremely shy, so please handle her with care. Likes orchids!  
+This [[ alta drone|alta-drone ]] is very special! She's also extremely shy, so please handle her with care. Likes orchids!  
+She also likes stardust and gazing at the sky once in awhile, bewildered by its beauty, wondering and dreaming of stars and infinity.  
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>

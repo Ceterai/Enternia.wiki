@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle.png) **Impulse Rifle NG4** is an uncommon lvl.4 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A rifled ceternia impulse blaster, mostly used by [[ alta|Alta ]] security to suppress threats. Relatively harmless.  
+This long-range high-precision energy instrument can generate long-lasting impulses, able to travel without losing height.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: What a classic. You can see a lot of these held by vardas guarding ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ alta cities|Alta-Cities ]].
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -25,6 +30,11 @@ Hold - change firemodes.
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_2.png) **Impulse Rifle NG4X ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An NG4 with added laser pointer and scope, as well as increased firerate and precision due to the use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
+This long-range high-precision energy instrument can generate long-lasting impulses, able to travel without losing height.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I don't think I've ever seen this model before. I assume it's custom made.
 
 #### Upgraded Primary Ability
 

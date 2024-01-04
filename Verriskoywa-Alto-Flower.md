@@ -1,10 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) **Verriskoywa Alto Flower** is a common lvl.1 [[ breakable|Breakables ]].  
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, blue reed flower.  
-
-#### Veraltai
-
-Veraltai is a spice extracted from the petals of this flower. It is often used in various [[ alta foods|Alta#food ]].  
+It stands out among seemingly endless vasts of koywa reeds.  
 
 <details>
 <summary>Race descriptions: (Expand 8 items)</summary>
@@ -19,6 +16,10 @@ Veraltai is a spice extracted from the petals of this flower. It is often used i
 - [Novakid](https://starbounder.org/Novakid): It's just some reeds.
 
 </details>
+
+#### Veraltai
+
+Veraltai is a spice extracted from the petals of this flower. It is often used in various [[ alta foods|Alta#food ]].
 
 This object **doesn't drop itself** when broken.  
 

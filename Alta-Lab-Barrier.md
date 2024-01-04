@@ -1,6 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon lvl.4 [[ door|Doors ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) **Alta Lab Barrier** is an uncommon lvl.4 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ door|Doors ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It's some sort of electrical barrier. Looks dangerous...  
+This simple, yet effective alta version of a tesla gate can consume quite a lot of energy when active, so should only be used when necessary.  
 
 <details>
 <summary>Race descriptions: (Expand 8 items)</summary>
@@ -30,7 +31,7 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `door` `electronic` `hazard` `trap` `uncommon` `wired`  
+Tags: `alta` `alta_lab` `door` `electric` `electronic` `hazard` `trap` `uncommon` `wired`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_barrier`  

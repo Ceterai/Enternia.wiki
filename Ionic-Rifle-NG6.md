@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png) **Ionic Rifle NG6** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A rifled enternia ion blaster, mostly used by [[ alta|Alta ]] dreamers and heavy units.  
+It was created as part of a Neiteru-1 project researching enternia and ways to utilize it to create combative power. Although the results were quite effective, this tool is not used by main security and defensive alta forces.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I know that reworked replicas of these are used in poiball in some areas. Instead of discharging ions, they cover everything in poi. Neat.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>

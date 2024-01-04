@@ -1,6 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Prime Roots** is a rare lvl.1 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) **Yaara Prime Roots** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some spiked roots, but instead of spikes it's electric crystlas. This one's more blue then usual.  
+Those crystals grow naturally from the root endings, although this process is a result of heavy alternia influence on the plant, as well as overall external electric aspect of it.  
 
 <details>
 <summary>Race descriptions: (Expand 8 items)</summary>
@@ -62,8 +63,8 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `electric` `generic` `nature` `rare` `yaara`  
-Level: 1  
+Tags: `alterash` `electric` `generic` `nature` `uncommon` `yaara`  
+Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_thorns1`  
 File path (GitHub link): [/objects/biome/alterash/yaara/ct_yaara_thorns/ct_yaara_thorns1.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/ct_yaara_thorns/ct_yaara_thorns1.object)  

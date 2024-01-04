@@ -1,11 +1,12 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare lvl.1 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
-Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) **Yaara Heart** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
+Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A gigantic flower surrounded by ionized thorns. Looks like it's somehow important.  
+These mysterious yet beautiful flower crowns hold a lot of concentrated ceternia energy. Although due to surrounding spikes gathering it might be a tricky process...  
 
 <details>
 <summary>Race descriptions: (Expand 8 items)</summary>
 
-- [[ Alta|Alta ]]: This is one of the hearts of the surrounding yaara. I can gather living yaara root from it.
+- [[ Alta|Alta ]]: This is one of the hearts of the surrounding yaara. I can gather ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ ceternia cores|Ceternia-Core ]] from it.
 - [Apex](https://starbounder.org/Apex): A big flower with sharp vines around it. Better not tuch them.
 - [Avian](https://starbounder.org/Avian): This flower is so magnificent!! Better be careful though, those spikes are sharp.
 - [Floran](https://starbounder.org/Floran): Thisss big flower isss the heart of this place. Connected to everything. Floran show ressspect.
@@ -56,7 +57,7 @@ Contains following **drop option 3** loot:
 ### Technical Information
 
 Tags: `alterash` `electric` `generic` `nature` `rare` `yaara`  
-Level: 1  
+Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_yaara_heart`  
 File path (GitHub link): [/objects/biome/alterash/yaara/ct_yaara_heart/ct_yaara_heart.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/ct_yaara_heart/ct_yaara_heart.object)  

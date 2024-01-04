@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_verriskoywa_grass/6.png) **Verriskoywa Grass** is a [[ bush|plants ]].  
-Some alien reeds.  
+Some blueish reeds with no fruits on them.  
+These often grow near rivers in hude amounts, with rare extra-healthy ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ verriskoywa prime grass|Verriskoywa-Prime-Grass ]], as well as distinct koywa flowers.  
 
 Race descriptions:
 

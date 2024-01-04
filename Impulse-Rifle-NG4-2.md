@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2.png) **Impulse Rifle NG4-2** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An upgraded model of the NG4 rifle, with a new set of fire modes and a stabilizer as a mod option.  
+This model introduces rail technology with an accelerator is meant to increase the speed and power of every charge.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: An early railgun prototype. I heard these were once pretty common.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -25,6 +30,11 @@ Hold - change firemodes.
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2_2.png) **Pulse Railgun ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An already improved ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) rifle with additional ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] enhancements.  
+Powerful rail technology turns piece of work into a tool of electric destruction.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A real railgun! Neat!
 
 #### Upgraded Primary Ability
 

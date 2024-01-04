@@ -1,5 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_warped/5.png) **Warped Plant** is a [[ bush|plants ]].  
-A bunch of curling plants.  
+A bunch of red curling plants with various appendages.  
+These plants encompass a whole spectrum of warped mutations and can come in many different shapes and sizes.  
 
 Race descriptions:
 

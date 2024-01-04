@@ -1,6 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This drone is now your personal companion! Treat it with care and support.  
+It reminds you of a something, but you can't quite put your finger on it...  
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
