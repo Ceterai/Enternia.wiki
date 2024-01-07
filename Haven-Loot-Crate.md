@@ -20,7 +20,6 @@ Race descriptions:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):

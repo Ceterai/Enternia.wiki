@@ -11,7 +11,7 @@ All of those styling requirements can be achieved with Unika Office Furniture - 
 If you're worried about getting any amount of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ crystal poisoning|Crystal-Poisoned ]] - don't!  
 The crystals are properly refined and desaturated, and contain safe levels of energy.  
 All extracted poison particles are used as a polish material for the surface parts, giving them pretty gloss and making them nice to the touch!  
-  
+
 Current set is accomplished in a modern-esc maxi-mini style called [[ Seturna|Bishyn#visual-style ]] and provides proper wholesome, finished look to a space of almost any size.
 
 If you're interested or have any questions - contact us at ---undecodable code string---

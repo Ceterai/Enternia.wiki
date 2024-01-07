@@ -9,7 +9,7 @@ Electric, Enternia and Void status immunity. +20% electric resistance. Made by C
 
 </details>
 
-Status effects: 
+Status effects:
 
 - Stat: `enterniaStatusImmunity`  
 - Amount: 1.0  
@@ -25,7 +25,6 @@ Status effects:
 
 - Stat: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Resistance](https://starbounder.org/Electric_Resistance)  
 - Amount: 0.2  
-  
 
 ### Technical Information
 

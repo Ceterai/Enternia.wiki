@@ -20,15 +20,15 @@ At the center of every ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/m
 The citadel itself is equipped with autonomous power supplies and control systems, as well as several energy shield generators. Beneath the citadel is most often the main civilian refuge.
 
 In addition to energy shields and security systems, the citadel is protected by advanced [[ alta robotics|Alta#robotics ]], such as [[ defensive drones|defensive-drones ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ stalker droids|Stalker-Droid-★ ]], and even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ frigate drones|Frigate-Drone-★★★ ]].  
-  
+
 The walls of the citadel consist of several layers of composite armor, consisting mostly of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS armor|EDS-Armor-Unit ]], with some levels being partially air-tight.
 
 While the upper levels of the citadel are dedicated to technical control and communications center, the main entrance levels are the administrative palace, often housing the main staff of the administration, including the city's top commander.  
-  
+
 Receptions and city events take place here, and organizational issues are resolved. [[ Alta palaces|Alta-palaces ]] look like large high-tech mansions, either extending into the citadel or being a part of it.
 
 Sometimes such palaces are located at the very top of the citadel in form of penthouses overlooking the city. Citadels with palaces of this type can reach particularly big heights, and also allow for greater attention to be paid to defense on the lower floors.  
-  
+
 Such citadels are usually located in capitals on planets and continents of high danger, for example on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.
 
 ### Crafting

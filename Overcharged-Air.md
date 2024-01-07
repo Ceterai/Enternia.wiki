@@ -4,18 +4,18 @@ Having <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_R
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Directives: `fade=5000c0=0.25`  
   - Particles: `sparks`, `ember`  
-  
-- Movement modifiers: 
+
+- Movement modifiers:
 
   - Speed modifier: 0.6  
   - Air jump modifier: 0.6  
-  
+
 - Cooldown: 2.0  
 - Energy cost: 40  
 - Damage: 80  
@@ -24,7 +24,6 @@ Effect parameters:
 - Radio message immune: The atmosphere around you is [[ extremely overcharged|extremely-overcharged ]]. **Thankfully, your [[ immunity to electricity|immunity-to-electricity ]] should minimize the negative effects.**  
 - Poison resistance: -0.1  
 - Electric resistance: -0.2  
-  
 
 ### Technical Information
 

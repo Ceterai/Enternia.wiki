@@ -2,11 +2,10 @@
 Decreases your electric and poison resistance by 15%.  
 
 Default duration: 30s  
-Effect parameters: 
+Effect parameters:
 
 - Electric resistance: -0.15  
 - Poison resistance: -0.15  
-  
 
 ### Technical Information
 

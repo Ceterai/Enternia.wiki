@@ -2,13 +2,12 @@
 Periodically burst with poisonous clouds.  
 
 Default duration: 60s  
-Effect parameters: 
+Effect parameters:
 
 - Range: 3  
 - Type: `smallpoisoncloud`  
 - Damage multiplier: 1  
 - Cooldown: 3.0  
-  
 
 ### Technical Information
 

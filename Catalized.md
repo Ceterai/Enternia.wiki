@@ -2,9 +2,8 @@
 Completely removes all effects from an entity. Useful for debugging.  
 
 Default duration: 1s  
-Effect parameters: 
+Effect parameters:
 
-  
 
 ### Technical Information
 

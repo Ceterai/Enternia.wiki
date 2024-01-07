@@ -13,7 +13,6 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 - Stat: `breathProtection`  
 - Amount: 1.0  
-  
 
 ### Loot
 

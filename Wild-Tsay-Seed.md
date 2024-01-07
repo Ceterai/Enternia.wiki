@@ -30,7 +30,6 @@ This object **doesn't drop itself** when broken.
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **harvest** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):

@@ -2,13 +2,12 @@
 Periodically burst with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ pure plasma|Pure-Plasma ]].  
 
 Default duration: 60s  
-Effect parameters: 
+Effect parameters:
 
 - Range: 3  
 - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Pure Plasma|Pure-Plasma ]]  
 - Damage multiplier: 1  
 - Cooldown: 4.0  
-  
 
 ### Technical Information
 

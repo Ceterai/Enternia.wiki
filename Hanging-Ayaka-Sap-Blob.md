@@ -23,7 +23,6 @@ This object **doesn't drop itself** when broken.
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.5), x*1* (weight: 0.5)):

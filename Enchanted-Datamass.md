@@ -18,13 +18,13 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ vionostera|Enchanted-Meadows ]] without special equipment.  
-  
+
 The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the are, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
 
 If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia.  
-  
+
 Vionia has a potential to be an efficient power source, and thus is a frequent subject of interest for research for groups like [[ Neiteru-1|Neiteru-1 ]].  
-  
+
 Many scientific groups are also interested in developing means to either resist, or even "de-enchant" viona, although so far few attempts have been completely succesful.
 
 This is why, in its current state, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion cores|Alterash-Prime#ion-core ]] of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] plantes still require constant monitoring - rare explosions of vionia activity put the core's stability in danger, and fully getting rid of such cases is a priority for many safety and research teams.

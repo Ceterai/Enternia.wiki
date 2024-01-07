@@ -1,5 +1,3 @@
-# Alta
-
 An artifical species of humanoids, primarily found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets and their [[ subtypes|Alterash#difficulty ]]. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
 
 Due to their partial resistance to electricity, altas mainly reside on planets with highly ionized atmosphere to avoid unwanted conflicts with other races and be able to do their research in peace and privacy.
@@ -239,7 +237,6 @@ Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 Most alta technology runs on [[ crystals|Alta#crystals ]] and is made out of following materials:
 
-
 <table> <tbody valign="top">
 <tr valign="middle"><th>
 
@@ -408,19 +405,11 @@ Ruins
 </th> </tr>
 <tr><td>
 
-
+</td><td>
 
 </td><td>
 
-
-
 </td><td>
-
-
-
-</td><td>
-
-
 
 </td></tr>
 <tr valign="middle"><th>
@@ -442,8 +431,6 @@ See according section:
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/terminal/icon.png) [[ EDS Objects|EDS#objects ]]
 
 </td><td>
-
-
 
 </td><td>
 

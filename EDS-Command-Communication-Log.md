@@ -15,13 +15,13 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 Contains following information:
 
 Strangely enough, this message history doesn't contain any plain written messages at all.  
-  
+
 Instead, this just looks like a complete back-and-forth of different technical commands that you would usually see in a programming code.  
-  
+
 Why would command centers with real people communicate with each other this way?
 
 ...Is there no one there? Just... machines talking to each other?..  
-  
+
 What happened?..
 
 ### Crafting

@@ -26,7 +26,6 @@ Deals physical damage on touch.
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **default** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):

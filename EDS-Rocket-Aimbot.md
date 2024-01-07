@@ -2,7 +2,7 @@
 Attacks nearby enemies with self-correcting rockets every 4 seconds.  
 
 Default duration: 0s  
-Effect parameters: 
+Effect parameters:
 
 - Play sound: `False`  
 - Bolt interval: 4.0  
@@ -10,7 +10,6 @@ Effect parameters:
 - Projectile: `homingrocket`  
 - Speed: 40  
 - Damage base: 64  
-  
 
 ### Technical Information
 

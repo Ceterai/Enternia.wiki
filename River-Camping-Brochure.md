@@ -6,13 +6,13 @@ This invitation is to a riverside resort called **Auroza**. Seems like it's the 
 Contains following information:
 
 This season we're hosting a special event at our party camp!  
-  
+
 Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]], one biggest thing to have is... swimming attire! Especially now that an official beach resort "Auroza" is finally open!!!  
-  
+
 Come to the grand opening and recieve gifts for participating in the party events!
 
 Grab your ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ waterblaster|Waterblaster ]], your floatie and your [[ snorkel|snorkel ]], and don't forget your [[ bikini top|bikini-top ]]! ..And [[ bikini bottom|bikini-bottom ]] too, obviously. Your choice.  
-  
+
 The fun starts now!
 
 ### Crafting

@@ -84,6 +84,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         wp.body = wp.body + '\n---\n\n## Related Resources\n'
         for item in rel:
             wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
+    wp.body = wp.body.replace('\n\n\n\n', '\n\n').replace('\n  \n', '\n\n').replace('\n\n\n', '\n\n').replace(': \n', ':\n')
     return wp.body
 
 def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, parent_wp: wiki.Page = None) -> str:

@@ -30,7 +30,7 @@ System software overhaul . . .
 Preliminary preparation . . .
 
 Reboot unsuccessful. Will perform a retry #2016533 in 60 seconds.  
-  
+
 Continuing autopilot mode until successful connection is established.
 
 ### Crafting

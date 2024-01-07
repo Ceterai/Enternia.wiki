@@ -3,17 +3,16 @@ Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effec
 
 Blocking stat: `emiJam`  
 Default duration: 10s  
-Effect parameters: 
+Effect parameters:
 
-- Effect config: 
+- Effect config:
 
   - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) [[ Emergency Heal|Emergency-Heal ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) [[ Emergency Heal|Emergency-Heal ]]  
   - Duration: 2  
-  
+
 - Cooldown: 60  
 - Energy usage: 40  
-  
 
 ### Technical Information
 

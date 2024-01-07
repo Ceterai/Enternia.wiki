@@ -3,10 +3,9 @@ Constantly heals you by 0.5% each second.
 
 Blocking stat: `emiJam`  
 Default duration: 1s  
-Effect parameters: 
+Effect parameters:
 
 - Heal time: 1  
-  
 
 ### Technical Information
 

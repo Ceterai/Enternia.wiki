@@ -3,9 +3,8 @@ Creates a slight beam of special blue light in front of you. Acts as a head lamp
 
 Blocking stat: `emiJam`  
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
-  
 
 ### Technical Information
 

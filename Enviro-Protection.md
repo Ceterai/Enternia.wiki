@@ -2,11 +2,10 @@
 Increases your <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) and <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) resistance by 15%.  
 
 Default duration: 30s  
-Effect parameters: 
+Effect parameters:
 
 - Fire resistance: 0.15  
 - Poison resistance: 0.15  
-  
 
 ### Technical Information
 

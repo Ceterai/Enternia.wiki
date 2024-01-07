@@ -2,7 +2,7 @@
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]]  
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
 - Initial charge: 12  
 - Max charge: 50  
@@ -11,7 +11,6 @@ Effect parameters:
 - Damage interval: 0.5  
 - Fade factor: 0.03  
 - Emission rate factor: 0.75  
-  
 
 ### Technical Information
 

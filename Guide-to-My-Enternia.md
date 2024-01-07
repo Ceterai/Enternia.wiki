@@ -12,85 +12,84 @@ Contains a small list of things you can get/do to consider the 'My Enternia' mod
 Contains following information:
 
   
+
   
+
   
+
   
+
   
-  
-  
-  
-  
-  
-  
+
  MY ENTERNIA  
+
   
+
   
+
   
+
   
+
   
-  
-  
-  
-  
-  
-  
+
  A MOD GUIDE  
-  
+
 Here's a list of stuff you could try to achieve!  
-  
+
 - [ ] Craft the Alta Crafting Station! Need to start with something, and this neat little table will give you a way around it! *Can be found in tier 1 Inventor's Table.*  
 - [ ] *Max it out!* Welp, not so easy now, huh. Might want to explore? *Datamasses can be found in random chests or in Alta Datacenter.*
 
 EXPLORE: ALTERASH (T3-4)  
-  
+
 - [ ] Reach and explore an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash planet|Alterash ]]! This is where the mod progression starts! *Can be found near Temperate Stars.*  
-  
+
 - [ ] Dig deep and explore ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ antorash|Alterash#antorash ]]! An underworld deep in alterash caves, with secret labs and bunkers! *Or... Should you try and reach the asteroids?..*
 
 EXPLORE: ALTERASH PRIME (T4-5)  
-  
+
 - [ ] Reach and explore an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime planet|Alterash-Prime ]]! Is it me, or is it getting cold in here?.. *Can be found near Frozen Stars.*  
-  
+
 - [ ] Explore the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]]. SO MANY CRYSTALS!! AND COLORS!!! *Be careful not to fall too deep though...*  
-  
+
 - [ ] Reach the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]]. Tier 5 materials, lots of treasure... Wait, what's this? *Some things are yet to be understood.*
 
 CRAFT YOURSELF T6 ARMOR!  
-  
+
 - [ ] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] fills Elite Set with protective energy! *Can be found in Yaara Groves on alterash planets.*  
-  
+
 - [ ] Those Alternia Set parts require some potent ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shards|Alternia-Shard ]]! *Can be found in Hevika Caves on alterash prime planets.*  
-  
+
 - [ ] Let all that ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] send you to sleep, Dreamer! *Can be found on asteroids of alterash prime planets.*
 
 MOD CONCEPTS AND FACTIONS  
-  
+
 [[ Alta|Alta ]]  
 Altas are an artificial humanoid species that can commonly be found around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets. These bionic creatures are primarily focused on crystal-related research.  
-  
+
 [[ Io|Io ]]  
 Io is a type of celestial environments high on electric charges and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. This is where planets like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] are usually forming. Altas consider Io to be a its own being, rather than a vague area in space.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]]  
 Yaara Groves are huge underground megaplants, that spread into large disctances and form their own microclimate with different plants and creatures inside.  
-  
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]]  
 A constantly spreading plant-like matter, that "warps" the surroundings it contaminates. Can often be quite poisonous, and, in some cases, bioluminescent.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted|Enchanted-Meadows ]]  
 Also known as Viona, enchanted areas are anomalous places where different types of energy merge and combine, creating a highly unstable environment.  
-  
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]  
 A militaristic alta faction centered around protecting altas against various threats. Lately, something went wrong with their command centers, leading to defensive technology going rogue.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]  
 A freedom-loving faction of mercenaries, rarely found in the wild. Unlike most altas, faradea mercs' lifestyle revolves around roaming the plannet, scavenging for treasure.  
-  
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]  
 The rare asteroids beyond the stardust eva sky, that hide rare, yet powerful treasure.
 
 Since altas are a very research-centered species, you will find many scientific alta factions along the way. For example:  
-  
+
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]  
@@ -98,7 +97,6 @@ Since altas are a very research-centered species, you will find many scientific 
 - [[ Neiteru-1|Neiteru-1 ]]  
 - [[ Yava Gyera Ordis|Yava-Gyera-Ordis ]]  
 - [[ Project C.T.|Project-C.T. ]]  
-
 
 ### Crafting
 

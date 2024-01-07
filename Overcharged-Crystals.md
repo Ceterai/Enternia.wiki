@@ -2,18 +2,17 @@
 Repeatedly damages enemies around you with rapid ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]].  
 
 Default duration: 0s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `sparks`  
-  
+
 - Bolt interval: 1.0  
 - Jump distance: 2  
 - Projectile: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsing|Pulsing ]]  
 - Damage base: 10  
 - Damage clamp: `True`  
-  
 
 ### Technical Information
 

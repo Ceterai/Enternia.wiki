@@ -2,10 +2,9 @@
 Prevents or cures existing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]].  
 
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
 - Hevikai status immunity: `True`  
-  
 
 ### Technical Information
 

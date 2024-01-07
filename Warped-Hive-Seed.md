@@ -29,7 +29,6 @@ Warped things can be bioluminescent, but they also tend to be quite venomous too
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **harvest** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 0.9), x*2* (weight: 0.1)):

@@ -2,18 +2,17 @@
 If your health is lower than 50%, repeatedly damages enemies around you with electricity. The lower your health is, the more frequent the strikes are.  
 
 Default duration: 0s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `sparks`  
-  
+
 - Bolt interval: -1  
 - Jump distance: 2  
 - Damage from max health: `True`  
 - Damage from max health percent: 0.05  
 - Damage clamp: `True`  
-  
 
 ### Technical Information
 

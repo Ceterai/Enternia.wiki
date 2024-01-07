@@ -17,7 +17,6 @@ Status effects: `maxenergyboostaugment3`,
 
 - Stat: `knockbackThreshold`  
 - Amount: 3.0  
-  
 
 ### Crafting
 

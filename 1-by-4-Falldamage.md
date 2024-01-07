@@ -2,10 +2,9 @@
 Decreases fall damage by 75%.  
 
 Default duration: 1.0s  
-Effect parameters: 
+Effect parameters:
 
 - Fall damage multiplier: 0.25  
-  
 
 ### Technical Information
 

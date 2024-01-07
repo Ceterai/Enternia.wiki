@@ -4,9 +4,9 @@ This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/
 Contains following information:
 
 ...To put it simply - it seems like ET14 just doesn't hold enough energy under CEN-7.  
-  
+
 As if even the power of Enternia is not enough to make this work!  
-  
+
 Maybe if we could pass it under CEN-6, or even... no protocol? - C.M.
 
 ### Loot

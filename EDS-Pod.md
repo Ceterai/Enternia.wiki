@@ -42,7 +42,6 @@ Can be crafted:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following `ct_elin_pod` treasure:
 
 - for planet level **0+**:

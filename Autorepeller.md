@@ -3,13 +3,12 @@ Launches an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/
 
 Blocking stat: `emiJam`  
 Default duration: 60s  
-Effect parameters: 
+Effect parameters:
 
 - Range: 3  
 - Damage projectile type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Impulse Wave Blast Projectile|Impulse-Wave-Blast-Projectile ]]  
 - Damage multiplier: 1  
 - Cooldown: 1  
-  
 
 ### Technical Information
 

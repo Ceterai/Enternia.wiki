@@ -15,17 +15,16 @@ This effect can be artificially induced using a ![ ](https://raw.githubuserconte
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai_block.png) [[ Hevikai Status Immunity|Hevikai-Block ]]  
 Default duration: 600s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `ember`  
-  
+
 - Semi immunity: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
 - Radio message: Highly charged plasmic signals were detected all over your body. This is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]]. All electric immunity has been significantly decreased. If you don't cure this in time, it might not end well.  
 - Electric resistance: -0.2  
 - Remove electric status immunity: `True`  
-  
 
 ### Technical Information
 

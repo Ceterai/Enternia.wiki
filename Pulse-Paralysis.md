@@ -3,14 +3,13 @@ Stuns you for 1.75 seconds. Having <img src="https://starbounder.org/mediawiki/i
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_impulse_block.png) [[ Impulse Status Immunity|Ceternia#immunity ]]  
 Default duration: 1.75s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `sparks`  
-  
+
 - Mini immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
-  
 
 ### Technical Information
 

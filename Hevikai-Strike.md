@@ -4,7 +4,7 @@ If you stay in it for too long, you will get a so-called ![ ](https://raw.github
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
 Default duration: 15s  
-Effect parameters: 
+Effect parameters:
 
 - Decease effect: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]]  
 - Decease stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai_strike.png) [[ Hevikai Strike|Hevikai-Strike ]]  
@@ -12,7 +12,6 @@ Effect parameters:
 - Electric resistance: -0.2  
 - Poison resistance: -0.2  
 - Remove electric status immunity: `True`  
-  
 
 ### Technical Information
 

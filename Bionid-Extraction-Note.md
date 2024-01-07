@@ -10,11 +10,11 @@ Race descriptions:
 Contains following information:
 
 Local bionid subtype is increasingly reactive to sunlight and general radiation. Given the environment, some of the area is already exposed to rich phospholion deposits in the upper layers of esetera.  
-  
+
 There is noticable visual difference between safe state bioned and unstable one, exposed to the deposits.
 
 This implies that this specific bionid variation could be used to determine radioactive presence in the are, but it also means that the extraction should be done in radio-low areas, with further refinement process.  
-  
+
 This bionid variation cannot be used as a direct building material due to its unstable abilities.
 
 ### Crafting

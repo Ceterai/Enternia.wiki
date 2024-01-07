@@ -17,11 +17,11 @@ Race descriptions:
 Contains following information:
 
 A bright neon-like cold glow lightens up some parts of esetera. Its massive columns are sometimes covered in a carpet of gigantic spirals with pretty bright bulbs, making it look like the columns are covered in glowing dots.  
-  
+
 Although they look very soft and dense from a distance, as you get closer you realise that this is not the case. These huge, biocrystallic tonnovas are stemming from the hard moonrock covering the space.
 
 Its rare spring will guide you along the way to the sacred ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]] treasure, hidden among the luminous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ tonnova groves|Tonnova-Grove ]].  
-  
+
 Be careful while raveling among all the tonnova springs and trees, and watch out for falling ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnas|Tonna ]]!
 
 ### Crafting

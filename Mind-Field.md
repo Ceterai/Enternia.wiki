@@ -3,12 +3,12 @@ Repeatedly damages enemies around you with ![ ](https://raw.githubusercontent.co
 
 Blocking stat: `emiJam`  
 Default duration: 0s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `sparks`  
-  
+
 - Bolt interval: 0.5  
 - Jump distance: 8  
 - Projectile: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ion|Ion ]]  
@@ -17,7 +17,6 @@ Effect parameters:
 - Damage from max energy percent: 0.05  
 - Damage clamp: `True`  
 - Damage clamp range: 1, 15  
-  
 
 ### Technical Information
 

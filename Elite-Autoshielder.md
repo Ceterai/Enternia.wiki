@@ -3,16 +3,15 @@ Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effec
 
 Blocking stat: `emiJam`  
 Default duration: 10s  
-Effect parameters: 
+Effect parameters:
 
-- Effect config: 
+- Effect config:
 
   - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_energy_shield/ct_static_shield.png) [[ Static Shield|Static-Shield ]]  
   - Duration: 16  
-  
+
 - Energy usage: 20  
-  
 
 ### Technical Information
 

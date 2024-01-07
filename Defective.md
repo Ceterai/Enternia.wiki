@@ -2,18 +2,17 @@
 Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.  
 
 Default duration: 0s  
-Effect parameters: 
+Effect parameters:
 
-- Animation: 
+- Animation:
 
   - Particles: `sparks`  
-  
+
 - Bolt interval: 1.0  
 - Jump distance: 2  
 - Damage from max health: `True`  
 - Damage from max health percent: 0.05  
 - Damage clamp: `True`  
-  
 
 ### Technical Information
 

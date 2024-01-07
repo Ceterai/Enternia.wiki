@@ -17,9 +17,9 @@ Race descriptions:
 Contains following information:
 
 Access codes to most of alta laboratories operate according to standardized protocols and principles.  
-  
+
 Most often they depend on the direction of the laboratory and the research group using it.  
-  
+
 Laboratories focused on the study and production of energy very often have many [[ energy locks|Alter-Sphere ]] in addition to the usual protocols, especially if they are locally produced.
 
 Such labs, in addition to the usual equipment such as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ alta lab capsules|Alta-Lab-Capsule ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ alta lab terminals|Alta-Lab-Terminal ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) [[ alta lab servers|Alta-Lab-Server ]], are usually filled with special energy equipment such as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ alta lab amplifiers|Alta-Lab-Amplifier ]], most often used in the development of terraformers, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ alta lab capsules|Alta-Lab-Capsule ]], the main purpose of which is most often either to simply contain energy fuel or synthesis of energy in vacuum space.
@@ -28,13 +28,13 @@ Medical laboratories, on the other hand, most often have a large number of advan
 Similar equipment, but for plants, can be found in botanical research gardens - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ alta lab eco chambers|Alta-Lab-Sapling ]] designed to support life for specimens that require non-standard conditions.
 
 Thus, complexes with similar equipment can be easily found in places where the research industry is concentrated - on the islands of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]], among ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ astera|Astera ]] asteroids and occasionally near the moderate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion cores|Alterash-Prime#ion-core ]] of planets.  
-  
+
 Occasionally, general laboratories and research centers can be found on the surface, but such complexes more often than not use other types of equipment.
 
 Some scientific companies and organizations use their own developed equipment, such as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]].  
-  
+
 In such cases, access and security technologies are based on the company's own protocols, in addition to the mandatory ones.  
-  
+
 The calling card of alta labs is considered to be the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ alta lab pod|Alta-Lab-Pod ]] - a standard model used almost everywhere due to its properties.
 
 ### Crafting

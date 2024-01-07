@@ -2,11 +2,10 @@
 Adds 10% electric resistance and 2 defense.  
 
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
 - Electric resistance: 0.1  
 - Protection: 2  
-  
 
 ### Technical Information
 

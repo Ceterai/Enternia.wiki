@@ -2,7 +2,7 @@
 Damages nearby enemies with electricity and gives you 20% electric resistance.  
 
 Default duration: 12.0s  
-Effect parameters: 
+Effect parameters:
 
 - Electric resistance modifier: 0.2  
 - Bolt interval: 0.5  
@@ -10,7 +10,6 @@ Effect parameters:
 - Health damage factor: 0.05  
 - Damage clamp range: 5, 15  
 - Animate aura: `True`  
-  
 
 ### Technical Information
 

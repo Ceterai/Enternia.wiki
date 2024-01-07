@@ -25,7 +25,6 @@ Health: 12
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.3), x*1* (weight: 0.6), x*2* (weight: 0.1)):

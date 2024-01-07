@@ -17,7 +17,6 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 - Stat: `knockbackThreshold`  
 - Amount: 3.0  
-  
 
 ### Crafting
 

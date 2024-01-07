@@ -18,7 +18,7 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 This report provides further insight into specifics of certain types and variations of tavriya climate, as well as the discovery of Izo-Algae, as part of the Cryocoral Project.  
-  
+
 We're continuing to look into ways of possible ways of accquiring cryonic extract from the discovered specimens, and ways to cultivate them to make the process more efficient and scalable.
 
 Pure cryonic exctract has proven to be more efficient at certain tasks than another, much more available cryonic - izon.  
@@ -26,7 +26,7 @@ While doesn't seem to be universally better than izon, the tests and experiments
 However, izon continues to be better at warped containment, general cooling and organic usages, such as in cooking. Unlike pure cryonic extract, izon is alta-safe, which would be a priority in most cases.
 
 Currently, the most prominent location of natural habitat for Izo-Algae seems to be in warmer areas of tavriya, where temperature tends to raise just below the melting point of snow during seasonal temperature peaks.  
-  
+
 This might deem "warm tavriya" zones as uniquely valuable because of this currently precious resource.
 
 ### Crafting

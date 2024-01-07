@@ -3,15 +3,15 @@ Applies ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effec
 
 Blocking stat: `emiJam`  
 Default duration: 10s  
-Effect parameters: 
+Effect parameters:
 
-- Effect config: 
+- Effect config:
 
   - Name: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]  
   - Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoprotection.png) [[ Autoprotection|Autoprotection ]]  
   - Min health percent: 0.3  
   - Duration: 10  
-  
+
   
 
 ### Technical Information

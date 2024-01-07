@@ -18,17 +18,17 @@ Warped things can be bioluminescent, but they also tend to be quite venomous too
 Contains following information:
 
 "Why would you cultivate a nivera plant?" you might ask, dear sister.  
-  
+
 The answer to thatis relatively simple - to expand our knowledge of the warped phenomenon, but most importantly - to improve our medicine in the process!  
-  
+
 Nivera plants are a valuable resource as they are already, with their venom in tiny doses being used in many technical products.
 
 It also shows huge potential for usage in various medicine, an as such, nivera cultivation should lead to new discoverings and research, as well as developing safe variations of nivera, full on medical ingredients!  
-  
+
 If you wish to be a part of this new initiative, sign up for free nivera samples and join our nivera cultivation master class!
 
 And if you want to proceed on your own, please find appropriate instructions and protocol references on the back of the poster.  
-  
+
 For Alliana!
 
 ### Crafting

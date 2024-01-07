@@ -18,17 +18,17 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 It is still unclear how to properly categorize bion as a material because of its origins and a complicated nature.  
-  
+
 On one hand, it shows strong metal qualities, while having a crystallic molecular structure, and reacts to electricity in a similar way to a lot of specific crystal families.  
-  
+
 On the other hand, bion molecules often form in otherwise organic lifeforms, the best example being natural biocrystals - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]] plants.
 
 Tonnovas themselves are quite interesting in their biology too, as biocrystals and biocrystallic connections are incredibly rare in nature and are mostly found in cold highly-ionized environments, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.  
-  
+
 So far most prominent known biocrystal species of plants and creatures are tonnovas, [[ hevaltors|hevaltors ]], [[ bionflies|bionflies ]], *excriduras* and rare organic crystal deposits.
 
 The most prominent example of this will always be us - altas, us our bionic nature mostly consists of biocrystallic and biometallic nature.  
-  
+
 The concept of bionic creatures, or bionicas, is one of the most common ones in researched subjects, and is the best source of data for said research.
 
 ### Crafting

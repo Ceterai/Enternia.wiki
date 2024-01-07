@@ -7,11 +7,11 @@ Contains following information:
 Dreamers are energy-enhanced alta travelers, drowned in enternia, not really consious but not unconsious either, stuck in their on dreams.
 
 Dreamer's Mask - Mask worn by the one who's able to withstand the consuming power of enternia. WIP - has Omniblue Vision.  
-  
+
 Dreamer's Plating - Will protect you with ionic bursts whenever you receive damage. WIP - includes Life Support Module.  
-  
+
 Dreamer's Footwear - This energy legwear refills your energy when you loose your health. WIP - has Longfall (-75% fall damage).  
-  
+
 [[ Enter|Enter ]]-EPP - Provides full immunity to ionic and electric statuses, gives +20% electric resist (WIP). Allows walking safely on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] planets.
 
 > Note: be cautious, since effects like Energiser, Autorepeller, Life Support System, Autoprotector, Autoanalyzer, Omniblue Light and Energy Support System can be blocked by EMI attacks.

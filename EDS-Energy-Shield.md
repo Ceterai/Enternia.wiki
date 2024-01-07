@@ -3,12 +3,11 @@ An energy shield that will expire once broken or overtime.
 
 Blocking stat: `emiJam`  
 Default duration: 20s  
-Effect parameters: 
+Effect parameters:
 
 - Shield base: 100.0  
 - Shield from health percent: 0.35  
 - Visuals: `border=2;b8182499;b81824ff`  
-  
 
 ### Technical Information
 

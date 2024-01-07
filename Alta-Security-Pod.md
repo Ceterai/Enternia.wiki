@@ -34,7 +34,6 @@ Can be crafted:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following `ct_alta_pod_tier2` treasure:
 
 - for planet level **0+**:

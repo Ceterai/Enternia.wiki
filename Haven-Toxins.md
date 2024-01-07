@@ -14,7 +14,7 @@ According to this data, the nature on stardust planets appears to be on a toxici
 Contains following information:
 
 While [[ haven|haven ]] nature looks a lot like regular flowery fields, all of those flowers are based on organic materials that are comparably more toxic than regular ionic iora nature.  
-  
+
 That's the main reason why haven growth is never mentioned in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gyera Park Guides|Gyera-Park-Guide ]] - it is simply incompatible with the usual contents.
 
 It needs to be mentioned that haven toxins are far less powerful or harmful compared to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] toxins, even when compared to edible ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ aric sporelings|Aric-Sporelings ]].

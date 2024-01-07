@@ -34,7 +34,6 @@ Can be used to craft:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **treasure** loot:
 
 - for level **1+**:

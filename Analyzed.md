@@ -2,13 +2,13 @@
 Decreases your defense by 3.  
 
 Default duration: 10s  
-Effect parameters: 
+Effect parameters:
 
 - Protection: -3  
-- Animation: 
+- Animation:
 
   - States: `shield`  
-  
+
   
 
 ### Technical Information

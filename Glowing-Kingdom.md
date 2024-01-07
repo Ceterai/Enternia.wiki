@@ -19,7 +19,7 @@ Warped things can be bioluminescent, but they also tend to be quite venomous too
 Contains following information:
 
 Once upon a time, there was a very colorful kingdom. It was deep under the ground, where no light reaches from the surface.  
-  
+
 But it wasn't dark in the kingdom. If anything, it was quite the opposite - the glow that was coming from it was illuminating everything around it, sometimes reaching as far as the ceiling of the cave.
 
 There was no one living in that kingdom, too. No altas that is. The creatures that lived there were very colorful too, just like the rest of it!  
@@ -28,7 +28,7 @@ The sap was making them glow too, and they were glowing together with everything
 This way, some of the creatures learned how to have their own glowing essence, and stopped taking it from plants around them.
 
 No longer relied on the kingdom, they have spread into the wapred forests around them, filling them with beatiful glow, and guarding it from intruders.  
-  
+
 So be careful, silly altas, and don't go alone to a warped forest, its inhabitors don't really like starnge, lonely visitors...
 
 ### Crafting

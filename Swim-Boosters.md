@@ -2,17 +2,16 @@
 Increases mobility when submerged in a liquid.  
 
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
-- Movement parameters: 
+- Movement parameters:
 
   - Liquid impedance: 0.1  
   - Liquid force: 150  
-  - Liquid jump profile: 
+  - Liquid jump profile:
 
   - Jump speed: 150.0  
-  
-  
+
   
 
 ### Technical Information

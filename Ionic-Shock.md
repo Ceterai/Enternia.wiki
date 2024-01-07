@@ -3,22 +3,21 @@ Repeatedly damages you with ![ ](https://raw.githubusercontent.com/Ceterai/Enter
 
 Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) [[ Ionic Status Immunity|Enternia#immunity ]]  
 Default duration: 2.5s  
-Effect parameters: 
+Effect parameters:
 
 - Interval: 1.4  
 - Jump distance: 8  
 - Health percentage: 0.04  
 - Damage clamp range: 2, 8  
 - Damage kind: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png" width="16" height="16"/> [Ionic](Enternia#damage)  
-- Animation: 
+- Animation:
 
   - Directives: `fade=5000c0=0.25`  
   - Particles: `sparks_dense`  
   - Lights: `dim`  
-  
+
 - Semi immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
 - Vulnerability: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]]  
-  
 
 ### Technical Information
 

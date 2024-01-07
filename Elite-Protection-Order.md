@@ -13,11 +13,11 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 MOTHERSHIP 'ALDERON' > Comm Center > Handle F9-A3BA12F9 > Order #231042  
-  
+
 The order for: 'Elite Set Battalion Equipment' has been completed successfully. Please check in with the attached details for final confirmation.  
-  
+
 Source: Alliana Citadel  
-  
+
 - the rest of the data is encrypted -
 
 ### Crafting

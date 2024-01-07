@@ -3,11 +3,10 @@ Heals you up almost immediately.
 
 Blocking stat: `emiJam`  
 Default duration: 2s  
-Effect parameters: 
+Effect parameters:
 
 - Heal base: 0.025  
 - Heal time: 0.05  
-  
 
 ### Technical Information
 

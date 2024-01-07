@@ -1,7 +1,7 @@
 <img src="https://starbounder.org/mediawiki/images/6/65/Status_Nova.png" width="16" height="16"/> **Thorn Burst** is a [[ status effect|status-effects ]].  
 
 Default duration: 60s  
-Effect parameters: 
+Effect parameters:
 
 - Min range: 0.5  
 - Visual projectile count: 8  
@@ -15,7 +15,6 @@ Effect parameters:
 - Cooldown: 1  
 - Min trigger damage: -1  
 - Remove in water: `True`  
-  
 
 ### Technical Information
 

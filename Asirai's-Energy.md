@@ -2,13 +2,12 @@
 Damages nearby enemies with electricity.  
 
 Default duration: 0.8s  
-Effect parameters: 
+Effect parameters:
 
 - Bolt interval: 0.5  
 - Jump distance: 10  
 - Health damage factor: 0.1  
 - Damage clamp range: 5, 15  
-  
 
 ### Technical Information
 

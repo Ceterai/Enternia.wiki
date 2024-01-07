@@ -17,14 +17,14 @@ Race descriptions:
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ Izopoi|Isoslime ]], or isoslime, is a generally inedible material that, with proper preparation, can become a great cooking ingredient.  
-  
+
 To be clear, even unprepared, izopoi is not inedible in its true sense; instead, it just passes the system with no damage to it whatsoever, but doesn't get properly digested either.  
-  
+
 For this reason, this book will explain ways to cook with izopoi to make it as edible and tasty as possible.
 
 The easiest way to cook izopoi is to turn it into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_iso_jam.png) [[ Izo Jam|Izo-Jam ]].  
 To do this, you'll need to separate the izo (cryo) layer of the slime from its poi (slime) layer first. This way adding and mixing proper proportions will become much easier.  
-  
+
 Izo Jam is a popular cooking ingredient in itself, used in many different cold desserts, for example in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_biomix_icecream.png) [[ Biomix Ice Cream|Biomix-Ice-Cream ]].
 
 ### Crafting

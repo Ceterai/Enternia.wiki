@@ -12,25 +12,25 @@ A compact [[ ebook|ebook ]] that contains several pages describing ![ ](https://
 Contains following information:
 
 Primification is the process of amplifying the energy or power within an entity by releasing its capabilities.  
+
   
+
   
-  
-  
-  
+
 Altas call certain things "Prime" whenever they enter their true or enhanced form.  
+
   
+
   
-  
-  
-  
+
 Thus, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime|Crystalline-Prime ]] is an energy-enhanced <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline) environment, full of charged crystalline bushes.
 
 This phenomenon can occur naturally on terraformed moonlike planets, or on similar Io structs like alterash prime planets.  
+
   
+
   
-  
-  
-  
+
 More information is available in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Altas & Crystals|Altas-&-Crystals ]] database, since crystalline is a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ calin|Calin ]] subtype.
 
 ### Crafting

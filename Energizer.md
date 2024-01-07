@@ -3,11 +3,10 @@ Constantly replenishes your energy by 0.5% each second.
 
 Blocking stat: `emiJam`  
 Default duration: 1s  
-Effect parameters: 
+Effect parameters:
 
 - Heal stat: [[ Energy|World#energy ]]  
 - Heal time: 1  
-  
 
 ### Technical Information
 

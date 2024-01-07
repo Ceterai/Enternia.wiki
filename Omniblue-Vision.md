@@ -3,9 +3,8 @@ Creates a strong beam of blue light in front of you as well as slightly lights u
 
 Blocking stat: `emiJam`  
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
-  
 
 ### Technical Information
 

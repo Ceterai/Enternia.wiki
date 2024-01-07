@@ -18,16 +18,16 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 By astera, [[ altas|Alta ]] usually mean a cosmic area surrounding any [[ Io structs|Io-structs ]], most commonly ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
-  
+
 More often than not such spaces are filled with asteroids rich on minerals, <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], and alien life forms.  
-  
+
 That's why it's not uncommon to find different alta industries scattered throughout astera.
 
 These industries include [[ alta space stations|alta-space-stations ]] for bypassing ships, mining facilities that gather the minerals and crystals from all around, and research labs where altas perform cosmos-related studies and experiments.  
 This is where a lot of stardust-related research comes from, as well as research about astera itself, the Io structs and the moon-like nature of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] planets.
 
 Since performing research and other work in such environments is not particularly easy, many astera-based organizations and teams have formed an alliance meant for sharing resources and providing technological help to each other.  
-  
+
 This alliance is currently known as Astera Industries, or *Astera Ordis* for short.
 
 ### Crafting

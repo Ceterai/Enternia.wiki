@@ -7,9 +7,9 @@ Contains following information:
 Researchers of one of the most advanced alta projects use special equipment that allows them to enhance their energy usage and use highly electric environments to their advantage.
 
 [[ C.T. Alternia|C.T.-Alternia ]] Visor - A C.T. series helmet. Has a built-in Omniblue Vision device. This is the first model in the helmet series.  
-  
+
 [[ C.T. Alternia|C.T.-Alternia ]] Suit - A high-capacity energy suit with advanced Energy Support System integrated into its front side.  
-  
+
 [[ C.T. Alternia|C.T.-Alternia ]] Walkers - Mechanical legwear with additional energy capasitors providing Max Energy Boost.
 
 > Note: be cautious, since effects like Omniblue Vision and Energy Support System can be blocked by EMI attacks.

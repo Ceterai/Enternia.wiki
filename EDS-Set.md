@@ -30,7 +30,6 @@ Can be crafted:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **treasure** loot:
 
 - for level **1+**:

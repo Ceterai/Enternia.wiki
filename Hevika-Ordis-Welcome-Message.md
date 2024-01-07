@@ -13,23 +13,23 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 < HEVIKA ORDIS, Confidential >  
-  
+
 Welcome to your new workplace, Saya! We're glad to have you as part of the team.  
-  
+
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] is a Technological Advances Company focused on <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystal](https://starbounder.org/Crystal)-related research. Its primary goal is studying and utilizing ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]]-charged and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] crystals, plasmic overcharges, as well as the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ hevikai|Hevikai ]] fenomen.
 
 Currently, our products are the only [[ alta|Alta ]] technology able to safely extract and generate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) energy using ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]] instead of natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] sources.  
-  
+
 Your current designation is Farros-III HO3a, Sight 1.  
-  
+
 The reception, lobby and cafeteria are located at the first (top) floor. Your personal labcab is 117 (floor 2), main lab is 112 (same floor).
 
 Please receive your access datamass at the reception, then the rest of equipment at the ecab on the same floor as your labcab.  
-  
+
 I hope you'll enjoy your time with us.  
-  
+
 Feel free to ask any questions!  
-  
+
 - Unia, Hevika Ordis Coordinator at Farros-III HO3a-12
 
 ### Crafting

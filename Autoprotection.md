@@ -2,10 +2,9 @@
 Temporary increases your defense by 4.  
 
 Default duration: 30s  
-Effect parameters: 
+Effect parameters:
 
 - Protection: 4  
-  
 
 ### Technical Information
 

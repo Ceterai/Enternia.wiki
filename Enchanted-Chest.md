@@ -25,7 +25,6 @@ Health: 1.5
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following `ct_enchanted_chest` treasure:
 
 - for planet level **0+**:

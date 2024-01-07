@@ -14,15 +14,15 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 A.R.C.O. RESEARCH COMPILATION  
-  
+
 Welcome to A.R.C.O. - one of the biggest and efficient alta research and exploration compounds!  
-  
+
 Found in Alliana, A.R.C.O. laboratories have expanded throughout many ionic systems since then and are now covering a great number of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.
 
 The latest goals of the company were exploring and researching the nature of different [[ crystallic|World#crystallic ]] systems found in alterash prime undergrounds.  
 Since most types of <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]] and below exist in hazardous environments, A.R.C.O. presents a new protective gear set - the A.R.C.O. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Envirosuit|Enviro-Set ]]!  
 Please see appropriate research, descriptions and instructions below.  
-  
+
 - the rest of the data is encrypted -
 
 ### Crafting

@@ -14,13 +14,13 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara|Yaara ]] megaplants grow to sizes so big, they tend to develop their own small ecosystem with its own flora and fauna.  
-  
+
 This way, some yaara groves tend to get inhabitated by what altas call Yaara Keepers - primitive and aggressive humanoid plant creatures making the grove their home and protecting it from threats.  
-  
+
 The two biggest threats here being [[ altas|Alta ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]].
 
 Yaara keepers consider altas a threat because altas try to utilize and "invade" ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]], sometimes saturating them with "blue fire" - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]].  
-  
+
 Obviously, yaara keepers are also hostile towards warped, since warped expansion is a serious threat to yaara existance.  
 This is why one of the main points of negotiation between altas and yaara keepers is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ warped containment|Warped-Containment ]].
 

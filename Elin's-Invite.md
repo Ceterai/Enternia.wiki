@@ -14,11 +14,11 @@ Contains following information:
 
 Hi! Welcome to your life, dear [[ alta|Alta ]].  
 It's a shame I can't meet you directly, my little, but don't worry - all energy inside my gardens contains my presence, it runs through every fibre you see around you.  
-  
+
 Soon you'll find your way to a happy little corfal, where my caretakers will nurture you until you're ready to venture outside and face the world in all its beauty and wonder!
 
 I'm very excited for you, my little, and I hope you're excited too.  
-  
+
 With love, [[ Elin|Elin-Gardens ]]. ❤
 
 ### Crafting

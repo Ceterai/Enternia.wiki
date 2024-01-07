@@ -18,26 +18,26 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 Regional sensors have detected an increase in incidents, with most miazmas growing up to the G2 standard size, which is an acceptable size for single miazmas.  
-  
+
 However, the readings show that with the amount and frequency of appearance, some of the anomalies are starting to appear in dangerously close provimity of each other.  
-  
+
 In better cases, some anomalies ended up merging into a bigger size class miazma.
 
 In worse cases, explosions and frostblasts have been reported in the area by the monitoring team.  
-  
+
 Monitoring equipment:  
-  
+
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]] ID: AIN-ndr29fd6  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]] ID: AIC-cr6bnb30  
-  
+
 Responsible team: A.R.C.O. RS-68 "Santia"
 
 Further report:  
-  
+
 A [[ Neiteru|Neiteru ]] research group got involved, and proceeded to collect samples for their recent [[ "Neviona"|"Neviona" ]] project.  
-  
+
 They have also provided help in finding proper samples for uor cause, including capturing a live anomaly using their experimental equipment.  
-  
+
 The sample should be held under the High Containment Protocol, according to their documentation. This should significantly boost our research.
 
 As far as we're aware, Neiteru were already able to successfully use a live miazma before, in a project called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png) [[ "Vionos Twins"|Vionos-Twins ]], so let's keep our hopes up.

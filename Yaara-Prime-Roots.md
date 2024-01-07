@@ -35,7 +35,6 @@ Can be used to craft:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following **drop option 1** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 1.0)):

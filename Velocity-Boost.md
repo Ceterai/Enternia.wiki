@@ -2,10 +2,9 @@
 Increases jump height by 50%.  
 
 Default duration: 5s  
-Effect parameters: 
+Effect parameters:
 
 - Add jump: 0.5  
-  
 
 ### Technical Information
 

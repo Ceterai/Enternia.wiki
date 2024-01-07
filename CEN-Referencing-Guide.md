@@ -5,21 +5,21 @@ An old document with lots of complicated words.
 Contains following information:
 
 Any descriptive document classified as CEN should fall under and is required to only be used as an instance of one of the following categories:  
-  
+
 - instructions;  
-  
+
 - protocols;  
-  
+
 - blueprints;  
-  
+
 - documentation.
 
 ...unsafe compounds.  
-  
+
 CEN-6 - Low Safety Protocol. Provides security standards to ensure safe working conditions and is meant for use in regular environments.  
-  
+
 CEN-7 - High Safety Protocol. Provides maximum security measures and rules to ensure safe conditions during dangerous experiments, emergencies and lockdowns.  
-  
+
 CEN-8 - Voltage Handling Protocol...
 
 ### Crafting

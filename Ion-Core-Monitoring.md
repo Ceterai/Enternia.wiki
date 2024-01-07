@@ -18,24 +18,24 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 The core stability has regular fluctuations as usual, and the ion radiation seems to be still so far.  
-  
+
 All readings are stable, the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]] energy will by at its peak in approx. 14 hours.  
-  
+
 Monitoring equipment:  
-  
+
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]] ID: AIN-35af1f20  
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]] ID: AIC-f4f1904c  
-  
+
 Responsible team: A.R.C.O. RS-17 "Vera"
 
 Further report:  
-  
+
 An energy device found during scouting by an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] scout, codename ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ "Ion Fortress"|Ion-Fortress ]], as well as a deprecated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ plasma chakram|Plasma-Chakram ]].  
-  
+
 All findings went to the coordination center.  
-  
+
 No anomalies detected during the scouting, as well as no ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ viona|Enchanted-Datamass ]] energy this time.  
-  
+
 Last time an enchanted item was found, along with a small-size anomaly, which could be a potential threat to the core's stability.
 
 ### Crafting

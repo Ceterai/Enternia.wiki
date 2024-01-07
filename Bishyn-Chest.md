@@ -33,7 +33,6 @@ Can be crafted:
 <details>
 <summary>Full list of possible loot: (Expand many items)</summary>
 
-
 Contains following `ct_bishynChest` treasure:
 
 - for planet level **0+**:

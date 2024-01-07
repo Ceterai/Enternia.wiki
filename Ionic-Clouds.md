@@ -2,13 +2,12 @@
 Periodically burst with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) clouds.  
 
 Default duration: 60s  
-Effect parameters: 
+Effect parameters:
 
 - Range: 3  
 - Type: `smallelectriccloud`  
 - Damage multiplier: 1  
 - Cooldown: 4.0  
-  
 
 ### Technical Information
 

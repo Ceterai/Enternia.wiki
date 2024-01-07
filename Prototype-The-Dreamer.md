@@ -13,9 +13,9 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 Contains following information:
 
 H i, 3h th i s y0Our gift. Sleep well, dreamer.  
-  
+
 !-20-ae-/I_+-11-8o-AM THE=LORD OF THE FALLEN. thE EdGe OF TOmMORoW IS COMMING.  
-  
+
 - the rest of the data is seemingly corrupted -
 
 ### Crafting
