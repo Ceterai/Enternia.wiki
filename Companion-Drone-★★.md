@@ -13,11 +13,13 @@ It reminds you of a something, but you can't quite put your finger on it...
 ### Primary Ability
 
 **Likes Cake (fool)**: Will swoop at enemies when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+All smart drones know for sure that cake is a lie, but this one isn't convinced.  
 
 ### Passive Ability
 
 **Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]].
 Deals physical damage on touch.  
+This set of functions is often attributed to scouting drones, as well as personal drones, although not as often.  
 
 ### Loot
 

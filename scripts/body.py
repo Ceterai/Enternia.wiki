@@ -5,6 +5,11 @@ import db
 
 
 def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
+    if wp.wiki.get('raw'):
+        with open(wiki.config.ROOT_SOURCE + wp.wiki.get('raw'), 'r', encoding='utf-8') as f:
+            tp = wp.obj.get('charCreationTooltip', {})
+            wp.body = md.enrich(''.join(f.readlines()).replace('<%%%subTitle%%%>', tp['subTitle']).replace('<%%%description%%%>', tp['description']), lib.names)
+            return wp.body
     wp.body = get_headline(wp, cat, lib)
     if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
     if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body

@@ -23,7 +23,7 @@ These two groups are not necessarily interconnected, and seem to mostly have dif
   
 Therefore, each group is often researched separately unless for study-specific reasons.
 
-**Eva Flora** mostly consists of alien grass types, **lumena pods**, [[ arch-lilies|Eva-Nature ]] and other small [[ alien growth|alien-growth ]], with its main origin being meteorites with preserved microlife.  
+**Eva Flora** mostly consists of alien grass types, *lumena pods*, [[ arch-lilies|Eva-Nature ]] and other small [[ alien growth|alien-growth ]], with its main origin being meteorites with preserved microlife.  
   
 These meteorites are coming in from beyond the asteroid layer of the planet, with the majority burning down in the atmosphere. Some, however, get practicly stuck in eva clouds, breaking the fall.
 

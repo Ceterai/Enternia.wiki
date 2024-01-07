@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png) **Protospear** is an uncommon lvl.4 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *360* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. A scouting tool used by [[ altas|Alta ]] for travel. It doesn't have a sharp side, because the purpose of this instrument is not combat-related.  
+**WIP**. A scouting tool used by [[ altas|Alta ]] for travel. It doesn't have a sharp side, because the purpose of this instrument is not combat-related.  
 Protospears are used to gather energy and covert it into kinetic force, allowing scouts to traverse the harshest terrain.  
 
 Race descriptions:
@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Protocharge**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to launch yourself into the air.  
+**Protocharge**: **WIP**. A sequence of 3 light strikes. Hold to launch yourself into the air.  
 This set of strikes was taught to most altas by Protea herself. It combines speed and proper attacking directions, compensating for a lack of sharpness.  
 
 ### Alt Ability
@@ -51,7 +51,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `electric` `melee` `plasma` `protogear` `spear` `uncommon` `weapon`  
+Tags: `alta` `electric` `melee` `plasma` `protogear` `spear` `uncommon` `upgradeableweapon` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_protospear`  

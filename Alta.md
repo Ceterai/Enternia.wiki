@@ -1,10 +1,50 @@
-An artifical species of humanoids, primarily found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash ]] planets and their [[ subtypes|Alterash#difficulty ]]. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
+# Alta
+
+An artifical species of humanoids, primarily found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets and their [[ subtypes|Alterash#difficulty ]]. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
 
 Due to their partial resistance to electricity, altas mainly reside on planets with highly ionized atmosphere to avoid unwanted conflicts with other races and be able to do their research in peace and privacy.
 Unfortunately, a failed series of experiments that led to creation of **kaiters** and other threats caused altas to invest into development of a number of combat and security technology, and in some cases even relocate their numerous laboratories and entire facilities away from surface.
 
-Most of the alta research is based on studying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust ]] and the types of energy it provides - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia ]].
+Most of the alta research is based on studying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] and the types of energy it provides - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ alternia|Alternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]].
 The second one being most common energy source on alterash planets, and the most balanced in terms of power and safety, altas often use alternia energy as their main source of electricity and power (see [[ alta technology|Alta#technology ]]).
+
+## In-Game
+
+<details>
+<summary>Species description: (Expand)</summary>
+
+Element: H2
+
+An artifical species of humanoids. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
+
+If you have Frakin' Universe/Frakin' Races/Race Traits installed:  
+    **Attributes**  
+Max Health: **-20%**  
+Max Energy: **+10%**  
+Energy Regen: **+5%**  
+    **Resistances**  
+Fire Resistance: **-10%**  
+Electric Resistance: **+20%**  
+Poison Resistance: **+5%**  
+Ice Resistance: **+5%**  
+Cosmic Resistance: **+10%** *(FU/FR only)*  
+Radioactive Resistance: **-25%** *(FU/FR only)*  
+Shadow Resistance: **-15%** *(FU/FR only)*  
+    **Immunities**  
+<img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified)  
+    **Extra Stats**  
+Hunger Slowness *(Race Traits)*/Max Food *(FU/FR)*: **+10%**  
+Jump Height: **+5%**  
+Charisma: **+15%** *(FU/FR only)*  
+Mental Protection: **+15%** *(FU/FR only)*
+
+Diet: Herbivore *(FU/FR only)*  
+Environment: None *(FU/FR only)*  
+Weapons: None *(FU/FR only)*
+
+</details>
+
+## Lore
 
 For more information on the history of altas as a species, check out an Alta History series of codexes:
 
@@ -29,11 +69,11 @@ Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 The lives of altas revolve heavily around <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [[ crystals|Calin#crystals ]]. It's unknown exactly why, but the main theories is that since altas were created with the help of stardust, an inherently crystallic material, or simply because crystals are an abundant resource available to altas in all shapes and sizes.
 
-There's a codex that describes this connection in-depth: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Altas & Crystals ]]
+There's a codex that describes this connection in-depth: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Altas & Crystals|Altas-&-Crystals ]]
 
 #### Food
 
-> Main pages: [[ Food ]]
+> Main pages: [[ Food|Food ]]
 
 Mostly plant-based meals, made from fruits, crops and spices that can be found on alterash planets. Although limited in choice of ingridients, altas have created a giant number of recipes with great variety of flavors and aethtetics.
 
@@ -42,44 +82,47 @@ The most common types of dishes and drinks are **tea**, **freshes**, non-alcohol
 There are four main **cuisines** that are prominent among altas.
 Mostly dependant on the choice of ingredients, dishes of the same cuisine often have similar effects.
 
-Check out the ultimate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Culinary Guide ]] for more information on the cooking culture of altas.
+Check out the ultimate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Culinary Guide|Alta-Culinary-Guide ]] for more information on the cooking culture of altas.
 
-There's also an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide ]] for advanced recipes, that provides an insight into alta cooking history.
+There's also an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide|Alta-Chef's-Guide ]] for advanced recipes, that provides an insight into alta cooking history.
 
 ##### Runeva
 
-A cuisine mostly based on three ingredients found in great abundance all over alterash planets - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ tsay ]].  
+A cuisine mostly based on three ingredients found in great abundance all over alterash planets - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ aya|Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ gil|Gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ tsay|Tsay ]].  
 These dishes often improve **movement and stamina** and other related parameters.
 
-Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book ]] for more information.
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]] for more information.
 
 ##### Calin
 
-A crystal-based cuisine consisting primarily of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ gheatsyn ]] crystals and different rare edible <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [crystal plants](https://starbounder.org/Crystal_Plant).
+A crystal-based cuisine consisting primarily of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystals and different rare edible <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [crystal plants](https://starbounder.org/Crystal_Plant).
 The effects of these dishes often include slight **luminescence and thorns**, but can also cause brief ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_crystal_poison.png) [[ crystal poison|Crystal-Poisoned ]] if underprepared.
 
-Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book ]] for more information.
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]] for more information.
 
 ##### Nia
 
-Produce full of ionic energy makes up most of nia cuisine ingredients, like [[ tonna ]], [[ ionic ferment ]], etc.
+Produce full of ionic energy makes up most of nia cuisine ingredients, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonna|Tonna ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]], etc.
 The effects are as expected - increased **energy and energy regen** and the like.
 
-Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book ]] for more information.
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]] for more information.
 
 ##### Yava
 
-A purely herb-based cuisine that takes advantage of numerous vitamin-high plants that grow on alterash planets, like [[ yaara ]] and [[ koywa ]].
+A purely herb-based cuisine that takes advantage of numerous vitamin-high plants that grow on alterash planets, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ koywa|Koywa ]].
 Main effects are **health improvement and regeneration**.
 
-Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book ]] for more information.
+Check out the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]] for more information.
 
 <!--
+\[\[ ([^\[\]#\|]*)\|([^\[\]\|]*) \]\]
+[[ $1|$1 ]]
+
 ### Subspecies
 
 All these are considered to be species of the alta race.
 - [[ #Altaya ]]
-- [[ Kaiter ]]
+- [[ Kaiter|Kaiter ]]
 - [[ Kaiter#Kaitera ]]
 Altari
 Alter
@@ -90,14 +133,14 @@ Altayas are the main alta species and compile the majority of their population. 
 
 ### Factions
 
-> Main pages: [[ Factions ]]
+> Main pages: [[ Factions|Factions ]]
 
 #### Militaristic Factions
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]
 <!--
-- [[ Arknight Protocol ]]
+- [[ Arknight Protocol|Arknight-Protocol ]]
 -->
 
 Altas are a relatively peaceful species, so most militaristic factions and combat-related ordises are focused on either protection or helping other altas.
@@ -107,21 +150,21 @@ Altas are a relatively peaceful species, so most militaristic factions and comba
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Neiteru-1|Alta#neiteru-1 ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Neiteru-1|Neiteru-1 ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Tserera|Alta#tserera ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ Project C.T.|Project Ceterai ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ceterai_set.png) [[ Project C.T.|Project-C.T. ]]
 
-Most alta laboratories are located underground, often hidden in [[ esetera|Alterash Prime#esetera ]] spaces.  
+Most alta laboratories are located underground, often hidden in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]] spaces.  
 The equipment is mostly made from bion compounds and powered by energy cells.  
 Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Decorations|Alta#objects ]]
 
 ##### Tserera
 
-General technology developments company that researches and produces common devices for everyday uses, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ laptops|Alta Laptop ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ energy cells|Energy Cell ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamasses|Datamass ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR headsets|VR Headset ]].
+General technology developments company that researches and produces common devices for everyday uses, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ alta laptops|Alta-Laptop ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ energy cells|Energy-Cell ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamasses|Datamass ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR headsets|VR-Headset ]].
 
 ##### Neiteru-1
 
-A secret network of lab compounds that develop powerful energy tools far beyond standardized usage. Their most powerful development to date, which also became their last, is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png) [[ NGX-000 ★★ ]].
+A secret network of lab compounds that develop powerful energy tools far beyond standardized usage. Their most powerful development to date, which also became their last, is ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]].
 
 #### Alliana
 
@@ -129,7 +172,7 @@ Alliana is the main governing force of altas. This gigantic capital located on t
 
 The empress lives in a citadel in the middle of the city, guarded by the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite forces|Elite-Set ]].
 
-The city itself, including the citadel, is protected by a special [[ Imperial Aura|Status Effects#Imperial Aura ]], making in all that more impenetrable.
+The city itself, including the citadel, is protected by a special [[ Imperial Aura|Imperial-Aura ]], making in all that more impenetrable.
 
 Full list of decor: [[ Alta Capital Decorations|Alta#objects ]], [[ Alta Citadel Decorations|Alta#objects ]]
 
@@ -140,7 +183,7 @@ Alta cities are generally protected an monitored by the security forces, consist
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocops|Metrocop-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ Security Guards|Security-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) [[ Security Captains ★|Security-Captain-Set-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Androids ★|Security-Droid-Set-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Androids ★|Security-Android-Set-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Guards ★|Advanced-Security-Set-★ ]]
 
 Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta City Decorations|Alta#objects ]]
@@ -155,8 +198,8 @@ Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 #### Other Factions
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Yava Gyera Ordis ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Gardens|Elin-Gardens ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Yava Gyera Ordis|Yava-Gyera-Ordis ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Perizhad|Alta#perizhad ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Unika|Alta#unika ]]
 
@@ -167,9 +210,9 @@ A fasion company. You'll find that most clothing items in the mod mention this n
 ##### Unika
 
 A furniture company that focuses both on interior and exterior decor. A lot of alta decoration styles were created by this company.  
-In-game, you can find mentions of it in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative ]].
+In-game, you can find mentions of it in the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/bishyn.png) [[ Unika Offices Initiative|Unika-Offices-Initiative ]].
 
-Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_sample/icon.png) [[ Bishyn Decorations|Bishyn#decorative ]]
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_terminal/icon.png) [[ Bishyn Decor|Bishyn#decorative ]]
 
 <!--
 ### Lore
@@ -217,32 +260,32 @@ Tier 0
 <tr><td>
 
 - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]]
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Starshard](https://starbounder.org/Prism_Shard)
 - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium](https://starbounder.org/Titanium_Bar)
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]]
 - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk)
 - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel](https://starbounder.org/Durasteel_Bar)
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere|Enter-Sphere ]]
 
 </td></tr></table>
 
@@ -250,7 +293,7 @@ Tier 0
 
 ### Objects
 
-> Main page: [[ Objects ]]
+> Main page: [[ Objects|Objects ]]
 
 <table> <tbody valign="top">
 <tr valign="middle"><th>
@@ -268,91 +311,91 @@ Tier 0
 </th> </tr>
 <tr><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) [[ Alta Cabinet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) [[ Alta Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) [[ Alta Door ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Alta Drone Station ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) [[ Alta Flag ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) [[ Alta Lamp ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ Alta Laptop ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/light/icon.png) [[ Alta Light ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/monitor/icon.png) [[ Alta Monitor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) [[ Alta Shelf ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/speaker/icon.png) [[ Alta Speaker ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) [[ Alta Table ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) [[ Alta Terminal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed|Alta-Bed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) [[ Alta Cabinet|Alta-Cabinet ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) [[ Alta Chair|Alta-Chair ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png) [[ Alta Door|Alta-Door ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/drone_spawner/icon.png) [[ Alta Drone Station|Alta-Drone-Station ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [[ Alta Energy Source|Alta-Energy-Source ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) [[ Alta Flag|Alta-Flag ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/lamp/icon.png) [[ Alta Lamp|Alta-Lamp ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/laptop/icon.png) [[ Alta Laptop|Alta-Laptop ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/light/icon.png) [[ Alta Light|Alta-Light ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/monitor/icon.png) [[ Alta Monitor|Alta-Monitor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/shelf/icon.png) [[ Alta Shelf|Alta-Shelf ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/speaker/icon.png) [[ Alta Speaker|Alta-Speaker ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/table/icon.png) [[ Alta Table|Alta-Table ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/terminal/icon.png) [[ Alta Terminal|Alta-Terminal ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) [[ Alta Bench ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) [[ Alta Crystal Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) [[ Alta Gateway ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) [[ Alta Lamppost ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) [[ Alta Decorative Plant ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta Pyramid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) [[ Alta Security Aid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_stand/icon.png) [[ Alta Security Stand ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) [[ Alta Security Terminal ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_agitate/icon.png) [[ Alta Agitational Stand ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) [[ Alta Promo Stand ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/icon.png) [[ Alta Statue ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) [[ Alta Teleporter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/bench/icon.png) [[ Alta Bench|Alta-Bench ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/crystal_bed/icon.png) [[ Alta Crystal Bed|Alta-Crystal-Bed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed|Alta-Flower-Bed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png) [[ Alta Gateway|Alta-Gateway ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/lamppost/icon.png) [[ Alta Lamppost|Alta-Lamppost ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/plant/icon.png) [[ Alta Decorative Plant|Alta-Decorative-Plant ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pyramid/icon.png) [[ Alta Pyramid|Alta-Pyramid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png) [[ Alta Sapling|Alta-Sapling ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) [[ Alta Security Aid|Alta-Security-Aid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_stand/icon.png) [[ Alta Security Stand|Alta-Security-Stand ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_terminal/icon.png) [[ Alta Security Terminal|Alta-Security-Terminal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_agitate/icon.png) [[ Alta Agitational Stand|Alta-Agitational-Stand ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_promo/icon.png) [[ Alta Promo Stand|Alta-Promo-Stand ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/statue/icon.png) [[ Alta Statue|Alta-Statue ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/teleporter/icon.png) [[ Alta Teleporter|Alta-Teleporter ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Alta Lab Backdoor|Unknown Device ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) [[ Alta Lab Barrier ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png) [[ Alta Lab Capsule With Alcal ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) [[ Alta Lab Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) [[ Alta Lab Console ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) [[ Alta Lab Gateway ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) [[ Alta Lab Server ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png) [[ Alta Lab Table ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) [[ Alta Lab Tanks ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/teleporter/icon.png) [[ Alta Lab Teleporter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/amplifier/icon.png) [[ Alta Lab Amplifier|Alta-Lab-Amplifier ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Alta Lab Backdoor|Unknown-Device ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png) [[ Alta Lab Barrier|Alta-Lab-Barrier ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Bed|Alta-Lab-Bed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png) [[ Alta Lab Capsule With Alcal|Alta-Lab-Capsule-With-Alcal ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) [[ Alta Lab Chair|Alta-Lab-Chair ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) [[ Alta Lab Console|Alta-Lab-Console ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) [[ Alta Lab Gateway|Alta-Lab-Gateway ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) [[ Alta Lab Server|Alta-Lab-Server ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png) [[ Alta Lab Table|Alta-Lab-Table ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) [[ Alta Lab Tanks|Alta-Lab-Tanks ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/teleporter/icon.png) [[ Alta Lab Teleporter|Alta-Lab-Teleporter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/terminal/icon.png) [[ Alta Lab Terminal|Alta-Lab-Terminal ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) [[ Alta Ship Container G2 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) [[ Alta Ship Container G3 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Gateway ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) [[ Alta Ship Light ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) [[ Alta Ship Monitor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png) [[ Alta Ship Sapling ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) [[ Alta Ship Shelf ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/storage/icon.png) [[ Alta Ship Storage ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) [[ Alta Ship Table ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) [[ Alta Ship Terminal ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Alta Ship Teleporter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) [[ Alta Ship Captain's Chair ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Alta Ship Locker ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair|Alta-Ship-Chair ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_medium/icon.png) [[ Alta Ship Container G2|Alta-Ship-Container-G2 ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container_large/icon.png) [[ Alta Ship Container G3|Alta-Ship-Container-G3 ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png) [[ Alta Ship Gateway|Alta-Ship-Gateway ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png) [[ Alta Ship Hatch|Alta-Ship-Hatch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/light/icon.png) [[ Alta Ship Light|Alta-Ship-Light ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/monitor/icon.png) [[ Alta Ship Monitor|Alta-Ship-Monitor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png) [[ Alta Ship Sapling|Alta-Ship-Sapling ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/shelf/icon.png) [[ Alta Ship Shelf|Alta-Ship-Shelf ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/storage/icon.png) [[ Alta Ship Storage|Alta-Ship-Storage ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) [[ Alta Ship Table|Alta-Ship-Table ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) [[ Alta Ship Terminal|Alta-Ship-Terminal ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/teleporter/icon.png) [[ Alta Ship Teleporter|Alta-Ship-Teleporter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) [[ Alta Ship Captain's Chair|Alta-Ship-Captain's-Chair ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch|Alta-Ship-FTL-Fuel-Hatch ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) [[ Alta Ship Locker|Alta-Ship-Locker ]]
 
 </td></tr>
 <tr valign="middle"><th>
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Gardens ]] (Tier 2)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Gardens|Elin-Gardens ]] (Tier 2)
 </th> <th>
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Capital|Alta-Capitals ]] (Tier 3)
@@ -382,10 +425,10 @@ Ruins
 </td></tr>
 <tr valign="middle"><th>
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] (Tier 3)
 </th> <th>
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] (Tier 3)
 </th> <th>
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) Special
@@ -404,15 +447,15 @@ See according section:
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) [[ Time Drifter Figurine ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/figure_time_drifter/icon.png) [[ Time Drifter Figurine|Time-Drifter-Figurine ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue|Alta-Lenn-Statue ]]
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]
 
 </td></tr>
 <tr valign="middle"><th>
@@ -426,7 +469,7 @@ See according section:
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] (Tier 3)
 </th> <th>
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Ghearun|Gheatsyn#ghearun ]] (Tier 3)
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]] (Tier 3)
 </th> </tr>
 <tr><td>
 
@@ -466,56 +509,56 @@ Some of the drones, like scout or security ones, are peaceful by default.
 
 ##### Small Drones
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone ]] - Tier 1, Peaceful
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone ]] - Tier 2, Peaceful
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone ]] - Tier 3, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) [[ Ionic Drone ★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone ]] - Tier 4, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★ ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrone ]] - Tier 0, Aggressive
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] - Tier 1, Peaceful
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) [[ Crystallized Scout Drone ★|Crystallized-Scout-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) [[ Orchid Drone ★★|Orchid-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]] - Tier 2, Peaceful
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [[ Companion Drone ★★|Companion-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]] - Tier 3, Aggressive
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) [[ Ionic Drone ★★|Ionic-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]] - Tier 4, Aggressive
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ Defensive Drone R300 ★|Defensive-Drone-R300-★ ]]
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrone|Minidrone ]] - Tier 0, Aggressive
 
 ##### Miniboss Drones
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★ ]] - Tier 1, Peaceful
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★ ]] - Tier 2, Peaceful
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_engineer_drone.png) [[ Engineer Drone ★★★ ]] - Tier 3, Aggressive
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ Frigate Drone ★★★ ]] - Tier 4, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) [[ Shieldrone ★★★|Shieldrone-★★★ ]] - Tier 1, Peaceful
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) [[ Sentry Drone ★★★|Sentry-Drone-★★★ ]] - Tier 2, Peaceful
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_engineer_drone.png) [[ Engineer Drone ★★★|Engineer-Drone-★★★ ]] - Tier 3, Aggressive
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ Frigate Drone ★★★|Frigate-Drone-★★★ ]] - Tier 4, Aggressive
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ Empty Frigate Drone ★★★|Empty-Frigate-Drone-★★★ ]]
 
 #### Droids
 
 ##### Small Droids
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid ]] - Tier 3, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid ]] - Tier 4, Aggressive
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]] - Tier 3, Aggressive
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]] - Tier 4, Aggressive
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
 
 ##### Miniboss Droids
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★ ]] - Tier 3, Aggressive
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]] - Tier 4, Aggressive
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★|Defensive-Droid-★★★ ]] - Tier 3, Aggressive
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]] - Tier 4, Aggressive
 
 #### Androids
 
 These are humanoid drones resemling altas themselves. Ar often used as direct companions to an alta squad.
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Android ★|Security-Droid-Head-★ ]] - Tier 2
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android ★|Enviro Android Head ★ ]] - Tier 3
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android ★|Combat Android Head ★ ]] - Tier 3
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android ★|EDS Android Head ★ ]] - Tier 3
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android ★|Elite Android Head ★ ]] - Tier 4
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android ★|C.T. Android Head ★ ]] - Tier 4
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android ★|Dreamer Android Head ★ ]] - Tier 4
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Android ★|Security-Android-Set-★ ]] - Tier 2
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android ★|Enviro-Android-Head-★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android ★|Combat-Android-Head-★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android ★|EDS-Android-Head-★ ]] - Tier 3
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android ★|Elite-Android-Head-★ ]] - Tier 4
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android ★|C.T.-Android-Head-★ ]] - Tier 4
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android ★|Dreamer-Android-Head-★ ]] - Tier 4
 
 > Note: these are technically not mosters, but rather NPC equipment.
 
 ### Equipment
 
-> Main page: [[ Items ]]
+> Main page: [[ Items|Items ]]

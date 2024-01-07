@@ -34,7 +34,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `common`  
+Tags: `common` `yaara`  
 Level: 1  
 In-game ID: `ct_yaara_eye`  
 File path (GitHub link): [/items/generic/produce/ct_yaara_eye.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_eye.consumable)  

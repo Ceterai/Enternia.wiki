@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) **Enal'Nia ★★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *616* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Made from an advanced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compound|Bion-Compound ]] - bionix - this tool combines both alternia and enternia into a deadly flow of energy.  
+This power-rifle has a set of moving parts and mechanical acceleration, unusual for regular energy rifles.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I can feel it respond to my inputs, what a weird feeling... Of power, mua-ha-ha!!~
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle.png) **Plasma Rifle NG5** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A rifled alternia ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) blaster, mostly used by combat and elite [[ alta|Alta ]] forces.  
+Its heavy casing contains a lot of isolation and enough space for a proper *rapid plasma generator*.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Remember when main NG models went plasmic? I remember. I think.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -25,6 +30,11 @@ Hold - change firemodes.
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) **Plasma Rifle NG5X ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This improved NG5 model has enhanced energy capacity due to the use of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
+The integrated crystal acts as an energy booster, and the updated rapid generator allows for longer high loads.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These are sometimes attached to heavy machinery as an in-place defence mechanism.
 
 #### Upgraded Primary Ability
 

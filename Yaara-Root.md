@@ -87,7 +87,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `uncommon`  
+Tags: `uncommon` `yaara`  
 Level: 3  
 In-game ID: `ct_yaara_root`  
 File path (GitHub link): [/items/generic/produce/ct_yaara_root.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_root.item)  

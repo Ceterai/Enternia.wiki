@@ -8,7 +8,7 @@ Race descriptions:
 
 #### Canyons
 
-Quite often you can find sizeable canyons around tavriya, going as deep as to reach the numerous subsurface passages underneath. Sona alta squads are often tasked with building bridges over the canyons to ensure safe travel points. An instance of this is mentioned in ^#e8e8ff;Sona Soldier's Notes^reset.
+Quite often you can find sizeable canyons around tavriya, going as deep as to reach the numerous subsurface passages underneath. Sona alta squads are often tasked with building bridges over the canyons to ensure safe travel points. An instance of this is mentioned in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]].
 
 #### Frozen Energy
 

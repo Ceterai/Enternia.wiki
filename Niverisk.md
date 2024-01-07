@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk.png) **Niverisk** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. A venomous spear made of nivera thorns. Strange scars on its bone handle look similar to a signature.  
+**WIP**. A venomous spear made of nivera thorns. Strange scars on its bone handle look similar to a signature.  
 It's unknown who's bone exactly this is, or if it's even a bone to begin with. If you examine it real closely, you might sense a slight pleasant smell of parfumes.  
 
 Race descriptions:
@@ -18,7 +18,7 @@ Warped things can be bioluminescent, but they also tend to be quite venomous too
 
 ### Primary Ability
 
-**Estria's Wrath**: [[ WIP|WIP ]]. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
+**Estria's Wrath**: **WIP**. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
 Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
 Seems like its previous owner could handle it with ease, but numerous spikes might not make it as easy for someone less experienced.  
 
@@ -32,7 +32,7 @@ Moderately poisonous, its main purpose is to immobilize its victims.
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk_2.png) **Estria's Kiss ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This nivera spear gives off a strong scent of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] and unknown pheromones. Holding it somehow feels a little wrong...  
-It belongs to **Estria**, one of the [[ queens of thorns|queens-of-thorns ]]. She used this spear to lure in and capture unsuspecting altas, in order to try and make friends. The venom isn't meant to be harmful to altas, as much as restrict their movement, preventing them from running away easily.  
+It belongs to *Estria*, one of the [[ queens of thorns|queens-of-thorns ]]. She used this spear to lure in and capture unsuspecting altas, in order to try and make friends. The venom isn't meant to be harmful to altas, as much as restrict their movement, preventing them from running away easily.  
 
 #### Upgraded Primary Ability
 
@@ -54,7 +54,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `melee` `nivera` `poison` `rare` `spear` `warped` `weapon`  
+Tags: `melee` `nivera` `poison` `rare` `spear` `upgradeableweapon` `warped` `weapon`  
 Level: 5  
 In-game ID: `ct_niverisk`  
 File path (GitHub link): [/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem)  

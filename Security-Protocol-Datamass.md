@@ -42,10 +42,10 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Advanced Security Set ★|Advanced-Security-Set-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Android Set ★|Security-Android-Set-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain's-Helmet-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_captain_set.png) [[ Security Captain Set ★|Security-Captain-Set-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ Security Droid Set ★|Security-Droid-Set-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png) [[ Security Helmet|Security-Helmet ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet_mk2/icon.png) [[ Security MkII Helmet ★|Security-MkII-Helmet-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_set.png) [[ Security Set|Security-Set ]]

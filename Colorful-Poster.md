@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) **Colorful Poster** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A poster written in pink and purple colors, with lots of drawings on each page. Signed by a "Magician Girl".  
-The poster mentions an **Alta Viona Corfal** - a correctional facility, or a daycare hospital, for altas severely affected by viona anomalies. Here, they get treatment, care, entertainment and support, to help them deal with the disease.  
+The poster mentions an *Alta Viona Corfal* - a correctional facility, or a daycare hospital, for altas severely affected by viona anomalies. Here, they get treatment, care, entertainment and support, to help them deal with the disease.  
 
 Race descriptions:
 

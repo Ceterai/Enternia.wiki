@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png) **Bipolaris ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tool of presicion that doesn't choose sides, but is able to switch between them. Some call it a weapon, and some... a work of art.  
+Its wiring and energy flow is close to perfection, at least as much as possible for an alta.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: The colors are pretty cool on this one. Need to get lights in similar colors in my room some day.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>

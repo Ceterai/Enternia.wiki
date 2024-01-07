@@ -1,11 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) **Complicated Nature of Bion** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A datamass containing explanations of complex concepts behind alta biology.  
-This datamass is covered in ongrown bionid clumps - **nidias**. It might not fit well into some sockets.  
+This datamass is covered in ongrown bionid clumps - *nidias*. It might not fit well into some sockets.  
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: The information inside is pretty insightful. Although we are usually created with that knowledge, or at list its general outlines, this can be exceptionally useful to someone else, or maybe as a part of a more global study, like the "Environmental Causes Of Crystallic Formations In Organic Creatures" one, or **"ECOC-FIOC"**. Quite popular.
+- [[ Alta|Alta ]]: The information inside is pretty insightful. Although we are usually created with that knowledge, or at list its general outlines, this can be exceptionally useful to someone else, or maybe as a part of a more global study, like the "Environmental Causes Of Crystallic Formations In Organic Creatures" one, or *"ECOC-FIOC"*. Quite popular.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -25,7 +25,7 @@ On the other hand, bion molecules often form in otherwise organic lifeforms, the
 
 Tonnovas themselves are quite interesting in their biology too, as biocrystals and biocrystallic connections are incredibly rare in nature and are mostly found in cold highly-ionized environments, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] planets.  
   
-So far most prominent known biocrystal species of plants and creatures are tonnovas, [[ hevaltors|hevaltors ]], [[ bionflies|bionflies ]], **excriduras** and rare organic crystal deposits.
+So far most prominent known biocrystal species of plants and creatures are tonnovas, [[ hevaltors|hevaltors ]], [[ bionflies|bionflies ]], *excriduras* and rare organic crystal deposits.
 
 The most prominent example of this will always be us - altas, us our bionic nature mostly consists of biocrystallic and biometallic nature.  
   

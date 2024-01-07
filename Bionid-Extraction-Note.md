@@ -5,7 +5,7 @@ The material in question - bionid - has differing methods of extractiong dependi
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: Some of the aspects described in the document are very similar to **Bionid-C2-Prias-7**, which I think was the most common variety in my area. Both of these are classified as corrosive, so lots of similarities. I think these are all called **"Nerigid"** for short?
+- [[ Alta|Alta ]]: Some of the aspects described in the document are very similar to *Bionid-C2-Prias-7*, which I think was the most common variety in my area. Both of these are classified as corrosive, so lots of similarities. I think these are all called *"Nerigid"* for short?
 
 Contains following information:
 

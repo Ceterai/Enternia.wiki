@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) **Gheablade** is a rare lvl.5 1-handed [physical](https://starbounder.org/Damage) [[ axe|active-items#axes ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. The blade of this axe is made from layered ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]]. There are electronic compensators on the handle made from the same crystals.  
+**WIP**. The blade of this axe is made from layered ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]]. There are electronic compensators on the handle made from the same crystals.  
 These compensators, or gheafluxers, are meant to engage the energy from cimilar crystals nearby, creating a barely visible resonation, that ultimately accelerates ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ tsyntex|Tsyntex ]].  
 
 Race descriptions:
@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Gheaflux**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Heavy Slash.
+**Gheaflux**: **WIP**. A sequence of 3 light strikes. Hold to perform a Heavy Slash.
 Enters a charged state every 10 seconds, making next 4 hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
 Each piece of gheatsyn in proximity starts to slowly resonate with the blade of the tool...  
 

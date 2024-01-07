@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png) **Bishyn Spear** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. Be careful - the blade of this spear is made out of poisonous crystals.  
+**WIP**. Be careful - the blade of this spear is made out of poisonous crystals.  
 In the hands of a professional, it can become both very useful and quite versatile. Made by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] enthusiasts, it has a couple of unfinished features that could unravel its true potential.  
 
 Race descriptions:
@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Bishyn Blade**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Hold Strike.
+**Bishyn Blade**: **WIP**. A sequence of 3 light strikes. Hold to perform a Hold Strike.
 Enters a charged state every 10 seconds, making next 4 hits deal bonus <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) damage.  
 The crystallic mix used as rim cover is harder then a lot of crystals. The only things able to significantly overshadow it are <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> [diamonds](https://starbounder.org/Diamond) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] crystals.  
 
@@ -52,7 +52,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `bishyn` `crystal` `melee` `poison` `rare` `spear` `weapon`  
+Tags: `bishyn` `crystal` `melee` `poison` `rare` `spear` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_bishyn_spear`  
 File path (GitHub link): [/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem)  

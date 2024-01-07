@@ -66,10 +66,10 @@ def get_attr(objs: list[dict], attr_names: list[str], default = None):
     return default
 
 def get_uid(objs: list[dict]) -> str:
-    return get_attr(objs, ('itemName', 'objectName', 'name', 'type', 'projectileName',), '')
+    return get_attr(objs, ('itemName', 'objectName', 'name', 'type', 'projectileName', 'kind',), '')
 
 def get_name(objs: list[dict]) -> str:
-    return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName',), ''))
+    return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName', 'kind',), ''))
 
 def get_desc(objs: list[dict]) -> str:
     return ''.join(tuple((f'{d}  \n' if (d := get_attr(objs, (key,), '')) else d) for key in ('description', 'longdescription',)))
@@ -91,6 +91,7 @@ def get_cat(ext: str, cat: str, obj: dict) -> str:
     if ext == 'modularfoliage': return 'treetop'
     if ext == 'bush': return 'bush'
     if ext == 'grass': return 'grass'
+    if ext == 'species': return 'species'
     else: return cat
 
 def get_price(objs: list[dict], level: int):

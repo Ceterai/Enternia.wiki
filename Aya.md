@@ -55,7 +55,7 @@ Unlocks following blueprints/recipes on pickup:
 
 ### Technical Information
 
-Tags: `common`  
+Tags: `ayaka` `common`  
 Level: 1  
 In-game ID: `ctaya`  
 File path (GitHub link): [/items/generic/produce/ctaya.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ctaya.consumable)  

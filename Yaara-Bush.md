@@ -14,11 +14,11 @@ Beautiful thin thorny flowers often with red petals. Sometimes, you might find a
 
 #### Bayun
 
-These wide-growing ferns have wide flower endings with tiny recepticles growing out of them. These recepticles, also called **bayos** react to electricity, and are often used in different alta recipes.
+These wide-growing ferns have wide flower endings with tiny recepticles growing out of them. These recepticles, also called *bayos* react to electricity, and are often used in different alta recipes.
 
 #### Caloya
 
-Jungle-like big bushes with very thick stems and crystals growing at their end. Often instead of crystals they will have various yaara fruits growing there too, with **irriya** being the most prominent example.
+Jungle-like big bushes with very thick stems and crystals growing at their end. Often instead of crystals they will have various yaara fruits growing there too, with *irriya* being the most prominent example.
 
 ### Found In Biomes
 

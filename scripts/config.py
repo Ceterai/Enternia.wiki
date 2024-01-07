@@ -127,6 +127,11 @@ CATEGORIES = {
             'weather': 'weather type',
         },
     },
+    'species': {
+        'species list': {
+            'species': 'specie',
+        },
+    },
 }
 flat_cats: dict[str, str] = {}
 for m in CATEGORIES:
@@ -143,6 +148,7 @@ PATHS = [
     'weather',
     'objects',
     'items',
+    'species',
 ]
 
 LOOT_PATHS = [

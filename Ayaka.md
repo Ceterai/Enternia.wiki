@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Ayaka** is a common lvl.1 [[ sapling|Saplings ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A regular **ayaka tree**, as you will find it in most alterash gardens and forests. It's stem cosists of soft yet very useful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayaka wood|Ayaka-Wood ]].  
+A regular *ayaka tree*, as you will find it in most alterash gardens and forests. It's stem cosists of soft yet very useful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayaka wood|Ayaka-Wood ]].  
 In general, ayaka is a family of growth, commonly found in form of [[ trees|Plants#saplings ]].
 
 More information on ayakas, their nature and how they're maintained, can be found here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  

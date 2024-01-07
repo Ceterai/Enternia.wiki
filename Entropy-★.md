@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_entropy.png) **Entropy ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ shotgun|active-items#shotguns ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This thermoelectric pulsating pressure is all you need to unleash the nuclear power of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
+Powered by multiple ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ ceter-spheres|Ceter-Sphere ]], it gives a powerful output with a relatively low tool weight.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: I like its name! It sounds a little alien to me, but I guess that's part of the point~
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>

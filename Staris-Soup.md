@@ -5,7 +5,7 @@ This recipe includes many cooked crystal plants, which gives a somewhat unusual 
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: A nice calin soup that might just suit your taste.
+- [[ Alta|Alta ]]: Some nice calin soup that might just suit your taste.
 
 ### Item Variants
 

@@ -28,7 +28,7 @@ This is where a lot of stardust-related research comes from, as well as research
 
 Since performing research and other work in such environments is not particularly easy, many astera-based organizations and teams have formed an alliance meant for sharing resources and providing technological help to each other.  
   
-This alliance is currently known as Astera Industries, or **Astera Ordis** for short.
+This alliance is currently known as Astera Industries, or *Astera Ordis* for short.
 
 ### Crafting
 

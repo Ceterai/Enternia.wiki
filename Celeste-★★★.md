@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Celestial Strike**: [[ WIP|WIP ]]. A combo of 6 strikes. Hold in air to [[ Downstab|Weapons#Downstab ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  
+**Celestial Strike**: **WIP**. A combo of 6 strikes. Hold in air to [[ Downstab|Weapons#Downstab ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  
 It feels its connection to the sword, as it feels its connection to Io herself. This is a celestial level of power.  
 
 ### Alt Ability

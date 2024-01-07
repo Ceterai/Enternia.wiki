@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png) **Entermace** is a legendary lvl.6 1-handed [physical](https://starbounder.org/Damage) [[ axe|active-items#axes ]].  
 Can be sold for *336* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. A strange weapon covered in rough, dark ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] soil. Is this a golden shine or mystical glow of the void?..  
+**WIP**. A strange weapon covered in rough, dark ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ enterash|Enterash ]] soil. Is this a golden shine or mystical glow of the void?..  
 Forged from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] materials, it might be rare find outside of enterash planets. Still, some alta adventurers in proper gear might find a proper use for this enternia-saturated tool of combat.  
 
 Race descriptions:
@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Jinix-AU**: [[ WIP|WIP ]]. A sequence of 3 light strikes. Hold to perform a Heavy Slash.
+**Jinix-AU**: **WIP**. A sequence of 3 light strikes. Hold to perform a Heavy Slash.
 Enters a charged state every 10 seconds, making next 4 hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
 Mysterious markings on the handle reference a unique combat system, or rather a less-known variation of it.  
 

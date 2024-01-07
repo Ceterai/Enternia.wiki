@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png) **Lira ★★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ spear|active-items#spears ]].  
 Can be sold for *616* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]]. Each attack of this spear replenishes your energy.  
+**WIP**. Each attack of this spear replenishes your energy.  
 This instrument was made as part of a skylight orchestra, an interplanetary music concert performed by arknights. But as with many things, the wielder determines its purpose.  
 
 Race descriptions:
@@ -16,7 +16,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Octavia's Wrath**: [[ WIP|WIP ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  
+**Octavia's Wrath**: **WIP**. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  
 You can hear harmonical humming coming from this instrument.  
 
 ### Alt Ability

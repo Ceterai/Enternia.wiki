@@ -23,6 +23,7 @@ def is_obj_file(name: str) -> bool:
         and name[-4:] != '.png'
         and name[-4:] != '.lua'
         and name[-4:] != '.txt'
+        and name[-11:] != '.raceeffect'
         and '.' in name
     )
 

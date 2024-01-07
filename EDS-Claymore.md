@@ -1,9 +1,9 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png) **EDS Claymore** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-[[ WIP|WIP ]] A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
+**WIP** A massive defensive tool created by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Perfect for close combat.  
 This bastion of EDS defence is a basic combat tool usually carried by EDS mechs or by EDS [[ arcanas|Plasmasword-★ ]].
 
-**Elerune CDR** is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.  
+*Elerune CDR* is an integrated blast system, an inherent part of an EDS Claymore, and provides blaster-like abilities to the tool, making it addtionally effective in middle-range combat too.  
 
 <details>
 <summary>Pickup Messages: (Expand 2 items)</summary>
@@ -16,7 +16,7 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 ### Primary Ability
 
-**Bastion Strike**: A sequence of **3** heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
+**Bastion Strike**: A sequence of *3* heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 
 ### Alt Ability
 
@@ -27,17 +27,17 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore_2.png) **EDS Cannonsword ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This weapon is now a powerful device that can hold any threat back, no matter how far away it is.  
-The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at the targets. Packed with the **Litera-7** homing system, it's able to find it target after a charge.
+The enhanced CDR is now able to launch powerful [[ EDS rockets|EDS-rockets ]] at the targets. Packed with the *Litera-7* homing system, it's able to find it target after a charge.
 
-**Centar Thruster** is what causing the weapon to propell forward, with the use of mentioned rockets as push charges.  
+*Centar Thruster* is what causing the weapon to propell forward, with the use of mentioned rockets as push charges.  
 
 #### Upgraded Primary Ability
 
-**Bastion Stand**: A sequence of 4 **(+1)** heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
+**Bastion Stand**: A sequence of 4 *(+1)* heavy strikes. Hold to perform a [[ Rising Slash|Weapons#Rising-Slash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
 
 #### Upgraded Alt Ability
 
-**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage. **Press for 1 or hold for 3.**  
+**Elerune CDR Barrage**: Launches stabilizing Ion Rockets that deal electric damage. *Press for 1 or hold for 3.*  
 
 ### Crafting
 

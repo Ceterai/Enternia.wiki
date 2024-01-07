@@ -18,7 +18,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Jaw Strike**: A sequence of 3 heavy strikes. Hold to perform a **Fang Discharge**.  
+**Jaw Strike**: A sequence of 3 heavy strikes. Hold to perform a *Fang Discharge*.  
 The fin is pretty heavy, so any of this might take some additional effort.  
 
 ### Alt Ability
@@ -35,7 +35,7 @@ The only things left are the most necessary ones - the hard, refined **pillar bo
 
 #### Upgraded Primary Ability
 
-**Perfect Strike**: A sequence of 4 **(+1)** heavy strikes. Hold to perform an **Fang Discharge**.  
+**Perfect Strike**: A sequence of 4 *(+1)* heavy strikes. Hold to perform an *Fang Discharge*.  
 The fin is pretty heavy, so any of this might take some additional effort.  
 
 #### Upgraded Alt Ability

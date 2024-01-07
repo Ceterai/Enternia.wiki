@@ -60,11 +60,19 @@ def clean(s: str, l: str = '', r: str = '') -> str:
     return safe(re.sub(r'(\^[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', l + r'\2' + r, s))
 
 def enrich(s: str, link_lib: dict) -> str:
-    segments = re.sub(r'(\^(?!reset|#ff8888|#88ff88|gray|green)[^\s\;\^]*\;)([^\;\^]*)(\^(?=reset|#ff8888|#88ff88|gray|green)[^\s\;\^]*\;)', r'^!sep;\2^!end;^!sep;', s).split('^!sep;')
+    segments = re.sub(
+        r'(\^(?!reset|#ff8888|#88ff88|gray|green|orange|yellow|cyan|red)[^\s\;\^]*\;)([^\;\^]*)(\^(?=reset|#ff8888|#88ff88|gray|green|orange|yellow|cyan|red)[^\s\;\^]*\;)',
+        r'^!sep;\2^!end;^!sep;',
+        s
+    ).split('^!sep;')
     for i in range(len(segments)):
         if '^!end;' in segments[i]:
             segments[i] = replace(segments[i][:-6], link_lib)
-    return re.sub(r'(\^(?=#ff8888|#88ff88|gray|green)[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'**\2**', star(''.join(segments)))
+    s = star(''.join(segments))
+    s = re.sub(r'(\^(?=#ff8888|#88ff88|green|yellow|red)[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'**\2**', s)
+    s = re.sub(r'(\^(?=gray)[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'*\2*', s)
+    s = re.sub(r'(\^(?=orange|cyan)[^\s\;\^]*\;)([^\;\^]*)(\^reset\;)', r'\2', s)
+    return re.sub(r'(\^[^\s\;\^]*\;)', '', s)
 
 def replace(s: str, link_lib: dict, uid=False, no_dmg=False, custom=None) -> str:
     l = lambda s1, s2: s1.title() if uid else s2
