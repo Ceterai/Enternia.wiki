@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) **Spider Droid** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 3 Droid.  
 This [[ alta|Alta ]] droid is fast and small, a patch of these can swarm you in seconds.  
+Their leg-like appendages are able to easily stick to uneven surfaces, making them able to climb walls and ceilings.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Spider-droid, spider-droid, does whatever a spider... No, I've got nothing.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ This [[ alta|Alta ]] droid is fast and small, a patch of these can swarm you in 
 ### Primary Ability
 
 **Crawler**: Will charge at the target with high speed. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Having no energy accelerators allows this machine to be much lighter in weight.  
 
 ### Passive Ability
 
 **Basic Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
 Deals physical damage on touch.  
+Basic drones and droids usually don't have any kind of energy shields or armor regeneration, and cannot see targets through liquids.  
 
 ### Crafting
 

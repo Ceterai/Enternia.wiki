@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) **Stalker Droid ★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *182* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 4.5 Droid.  
 This hightech droid has an integrated invisibility tech prototype. Can teleport, slightly giving away its location.  
+Many stalker droids are used as a safe surveillance for the research of various wild creatures.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Likes to jumpscare innocent alta researchers trying to do their job. This is how you get grounded as a droid.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ This hightech droid has an integrated invisibility tech prototype. Can teleport,
 ### Primary Ability
 
 **Silent Hunter**: Will launch <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) charges at targets from the distance. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+The launch process of charges is muffled to increase the stealth effect of the machine.  
 
 ### Passive Ability
 
 **Camouflager**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Camouflage 50%.
 Deals physical damage on touch.  
+While the technology behind this isn't perfect, making these droids completely invisible could have unexpected sideffects for its allies.  
 
 ### Loot
 

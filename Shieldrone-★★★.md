@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_shield_drone.png) **Shieldrone ★★★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *160* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 1 MegaDrone.  
 This drone model may not put up a fight, but it will definitely put up a shield.  
+Being one of the first drone models with an integrated energy shield, this drone is considered a staple of alta technology.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It's very stylish. You know, in addition to also being pretty safe to interact with.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -12,12 +16,14 @@ This drone model may not put up a fight, but it will definitely put up a shield.
 
 ### Primary Ability
 
-**Sentry**: Will launch a big cloud of <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) gas at targets. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+**Chill**: Will launch a big cloud of <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) gas at targets. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Its freezing capabilities don't make it enough to act as a fridge, but definitely enough to give your targets some freezing cool.  
 
 ### Passive Ability
 
 **Shielded Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]].
 Deals physical damage on touch.  
+While energy shields are common among alta technology, these ones in particular are extra good.  
 
 ### Loot
 

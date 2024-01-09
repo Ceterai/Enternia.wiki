@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/icon.png) **Sharp Bishyn Crystal** is a common lvl.1 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Breakables ]].  
-Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/icon.png) **Sharp Bishyn Crystal** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Breakables ]].  
+Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This crystal deposit is full of very sharp edges. Seems like special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals.  
 These form naturally in highly crystallic environments and tend to grow in patches on relatively plateau areas.  
 
@@ -40,8 +40,8 @@ Contains following **drop option 1** loot:
 
 ### Technical Information
 
-Tags: `alterash_prime` `bishyn` `common` `crystal` `generic` `poison`  
-Level: 1  
+Tags: `alterash_prime` `bishyn` `crystal` `generic` `poison` `uncommon`  
+Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_poison_crystal3`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object)  

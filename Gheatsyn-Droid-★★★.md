@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) **Gheatsyn Droid ★★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 4 Droid.  
 A robotic giant that could take on an army. Runs on liquid crystal energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
+Any and all tech and mechanisms equipped on this droid are initially meant for geological purposes, but leave room for creative use.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: They're gigantic! And very, very sleepy. Very relatable.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,6 +17,7 @@ A robotic giant that could take on an army. Runs on liquid crystal energy from !
 ### Primary Ability
 
 **EDS Protector**: Has an arsenal of weaponry on itself. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Anything to protect an alta.  
 
 ### Passive Ability
 

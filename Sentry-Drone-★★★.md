@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_sentry_drone.png) **Sentry Drone ★★★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *220* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 2 MegaDrone.  
 This defensive drone activates its battle functions when under direct threat.  
+Its rapid plasmic generator starts to rotate, accelerating, spewing small plasma balls at its target from a relatively long distance.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A security drone taken to the max. Anyone would feel safe protected by such a thing.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ This defensive drone activates its battle functions when under direct threat.
 ### Primary Ability
 
 **Sentry**: Will perform a long semi-auto attack consisting of 30 accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ Plasma Balls|Plasma-Ball ]]. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Extreme vigilance is primary to this mechanism's objectives.  
 
 ### Passive Ability
 
 **Shielded Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_force.png) [[ Force Field Autoshielder|Force-Field-Autoshielder ]].
 Deals physical damage on touch.  
+While energy shields are common among alta technology, these ones in particular are extra good.  
 
 ### Loot
 

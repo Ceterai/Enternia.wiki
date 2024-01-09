@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) **Security Drone** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 2 Drone.  
 An observer drone equipped with suppression tools.  
+These security helpers can usually be found assisting a security team or patrolling relatively smal areas.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It likes to ram its targets instead of actually listening to your commands. And sometimes it likes to ram its teammates. For fun. Oh well...
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ An observer drone equipped with suppression tools.
 ### Primary Ability
 
 **Unarmed**: Will swoop at enemies when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Having no energy accelerators allows this machine to be much lighter in weight.  
 
 ### Passive Ability
 
 **Protected Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoprotector.png) [[ Autoprotector|Autoprotector ]].
 Deals physical damage on touch.  
+Has medium armor mostly made from titanium, and thus might appear slightly bulkier in size.  
 
 ### Crafting
 

@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_crystal_drone.png) **Crystallized Scout Drone ★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *104* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 1.5 Drone.  
-A damaged [[ alta|Alta ]] drone, overgrown with electric crystals.  
+A damaged [[ alta|Alta ]] drone, overgrown with ionized crystals.  
+A falling star can be noticeably dangerous if you're not careful enough. Or if you're a drone. During a [[ starfall|starfall ]].  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Poor thing! This silly drei got into quite a predicament... I wonder if those malfunctions are fixable.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ A damaged [[ alta|Alta ]] drone, overgrown with electric crystals.
 ### Primary Ability
 
 **Crystal-Covered**: Will swoop at enemies when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Be careful not to poke your finger on one of the crystals! If you have fingers, that is.  
 
 ### Passive Ability
 
 **Defective Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_defective.png) [[ Defective|Defective ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_light.png) [[ Omniblue Light|Omniblue-Light ]].
 Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]].  
+Don't stand too close to it or else you might get "stung".  
 
 ### Loot
 

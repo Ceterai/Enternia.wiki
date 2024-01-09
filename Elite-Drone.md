@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) **Elite Drone** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 4 Drone.  
 A reinforced drone with enhanced attack arsenal.  
+This model is lighter than the droid version, but can still pack quite a punch.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: A beautiful example of [[ Al'deron|Al'deron ]] technology.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ A reinforced drone with enhanced attack arsenal.
 ### Primary Ability
 
 **Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.  
+Such arsenal was designed to work under most environmental conditions.  
 
 ### Passive Ability
 
 **Elite Armor**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]].
 Deals physical damage on touch.  
+Heavy armor comes with increased overall mass, as well as higher armor rates.  
 
 ### Crafting
 

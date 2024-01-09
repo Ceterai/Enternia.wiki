@@ -8,7 +8,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if wp.wiki.get('raw'):
         with open(wiki.config.ROOT_SOURCE + wp.wiki.get('raw'), 'r', encoding='utf-8') as f:
             tp = wp.obj.get('charCreationTooltip', {})
-            wp.body = md.enrich(''.join(f.readlines()).replace('<%%%subTitle%%%>', tp['subTitle']).replace('<%%%description%%%>', tp['description']), lib.names)
+            wp.body = md.enrich(''.join(f.readlines()).replace('<%%subTitle%%>', tp['subTitle']).replace('<%%description%%>', tp['description']), lib.names)
             return wp.body
     wp.body = get_headline(wp, cat, lib)
     if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
@@ -80,10 +80,14 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     wp.body = wp.body + f'In-game ID: `{wp.uid}`  \n'
     wp.body = wp.body + f'File path (GitHub link): [/{wp.file_path}]({wp.file_link})  \n'
     if wp.trivia: wp.body = wp.body + '\n### Trivia\n\n' + ';\n'.join(['- ' + md.enrich(t, lib.names) for t in wp.trivia]) + '.\n'
+    if wp.wiki.get('related') or wp.wiki.get('images'):
+        wp.body = wp.body + '\n---\n'
     if rel := wp.wiki.get('related', {}):
-        wp.body = wp.body + '\n---\n\n## Related Resources\n'
+        wp.body = wp.body + '\n## Related Resources\n'
         for item in rel:
             wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
+    if imgs := wp.wiki.get('images', []):
+        wp.body = wp.body + '\n## Related Images\n\n' + ' '.join([f'![ ]({img})' for img in imgs]) + '\n'
     wp.body = wp.body.replace('\n\n\n\n', '\n\n').replace('\n  \n', '\n\n').replace('\n\n\n', '\n\n').replace(': \n', ':\n')
     return wp.body
 
@@ -108,7 +112,9 @@ def get_related(l, lib: rs.Library):
     return '\n' + ''.join(tuple((md_any(i, lib) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib) for j in i))) for i in l))
 
 def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
-    if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), wp.obj[key]) for key in wp.obj if 'Description' in key] if k1 in db.RACES]:
+    obj: dict[str] = {}
+    for o in wp.objs: obj.update(o)
+    if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), obj[key]) for key in obj if 'Description' in key] if k1 in db.RACES]:
         body = get_expand(''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races), 'Race descriptions:', len(races))
         if not original_wp or get_races(original_wp, lib) != body:
             return body

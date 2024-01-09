@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) **Empty Frigate Drone ★★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 4 MegaDrone.  
 This huge combat machine is able to construct new drones on the fly.  
+Conveniently packed with a relatively powerful mical charge generator for self-defense, it will reserve to it in a dire situation.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Even mostly emptied out, it still can pose quite a threat. Very powerful.
 
 <details>
 <summary>Pickup Messages: (Expand 2 items)</summary>
@@ -14,12 +18,14 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 ### Primary Ability
 
-**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ Minidrones|Minidrone ]] when unaggroed. Can shoot Torpedos made from Red Plasma. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ minidrones|Minidrone ]] when unaggroed. Can shoot Torpedos made from Red Plasma. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+It's hard to imagine all these tiny drones are being constructed on the fly.  
 
 ### Passive Ability
 
 **EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]].
 Deals physical damage on touch.  
+Its heavy armored structure was designed and manufactured by EDS.  
 
 ### Loot
 

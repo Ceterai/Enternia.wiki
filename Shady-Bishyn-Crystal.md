@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) **Shady Bishyn Crystal** is a common lvl.1 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Breakables ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/icon.png) **Shady Bishyn Crystal** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Breakables ]].  
+Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal deposit. Seems a bit shady. Looks much bigger compared to other ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] deposits.  
 It takes quite some time for a bishyn crystal to grow to its regular size margins, so deposits like these can somewhat be considered ancient, or at least very-very old.  
 
@@ -45,8 +45,8 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash_prime` `bishyn` `common` `crystal` `generic` `poison`  
-Level: 1  
+Tags: `alterash_prime` `bishyn` `crystal` `generic` `poison` `uncommon`  
+Level: 3  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_poison_crystal4`  
 File path (GitHub link): [/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/ct_poison_crystal4.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal4/ct_poison_crystal4.object)  

@@ -1,6 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) **Minidrone** is a common 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Small armored [[ alta|Alta ]] drone. Usually nests inside larger drones.  
+These compact flying robots are not that much smaller than a rebular alta drone, but enough to be able to fit in much smaller spaces.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: So small, so cute~ ❤
 
 <details>
 <summary>Pickup Messages: (Expand 2 items)</summary>
@@ -14,11 +19,13 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 ### Primary Ability
 
 **Mini Swoops**: Can try to swoop at its targets. Will try to charge at the target on destruction.  
+Having no energy accelerators or discharges allows this machine to be much smaller and lighter compared to other models.  
 
 ### Passive Ability
 
 **Basic Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
 Deals physical damage on touch.  
+Basic drones and droids usually don't have any kind of energy shields or armor regeneration, and cannot see targets through liquids.  
 
 ### Loot
 

@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) **Lava Drone ★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *196* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 4.5 Drone.  
 This drone likes to swim in lava. Made out of a highly resistant material.  
+Based on the once infamous R200 model, for what it lacks in attacking power it compensates in protection.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Its armor can withstand actual lava!
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ This drone likes to swim in lava. Made out of a highly resistant material.
 ### Primary Ability
 
 **Fire Cannon**: Can charge up a powerful <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) rocket. Periodically disperses <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) clouds around it. Will explode with <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Using the heat from outside environment, it can generate according charges with a set of properly configured ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ phosicores|Phosicore ]].  
 
 ### Passive Ability
 
 **Magma-Robot**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]].
 Deals <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) damage on touch, applying [[ Burning|Burning ]].  
+Due to used materials and airtight design, it's almost completely resistant to lava.  
 
 ### Loot
 
@@ -64,3 +70,9 @@ Race: [[ Alta|Alta ]]
 Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  
 In-game ID: `ct_lava_drone`  
 File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_lava_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.activeitem)  
+
+---
+
+## Related Images
+
+![ ](images/tooltips/ct_lava_drone.png) ![ ](images/tooltips/ct_defensive_drone_old.png)

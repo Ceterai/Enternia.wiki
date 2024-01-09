@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) **Watcher Drone** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *144* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 3 Drone.  
 An armored drone with an alarm system that attracts protective units.  
+Its main purpose is observation duty, for which it has an enhanced visor that acts as a projector.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: It surveys you, closely... Only to turn on its visor light and blind you for, like, 5 seconds. Annoying dreis.
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ An armored drone with an alarm system that attracts protective units.
 ### Primary Ability
 
 **Careful**: Will avoid the battle if confronted. Will charge at enemy and explode on destruction.  
+It's not cowardous to be able to properly assess the situation.  
 
 ### Passive Ability
 
 **Alert Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Bright Visor.
 Deals physical damage on touch.  
+Will call in reinforcements on alert.  
 
 ### Crafting
 

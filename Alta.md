@@ -11,7 +11,7 @@ The second one being most common energy source on alterash planets, and the most
 <details>
 <summary>Species description: (Expand)</summary>
 
-Element: H2
+Nature: **H2**
 
 An artifical species of humanoids. The main focus of their decentralized society is research and exploration with purpose of technological advancement, as well as entertainment and quality of life improvement.
 

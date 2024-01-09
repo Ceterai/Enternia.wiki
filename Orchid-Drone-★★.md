@@ -3,6 +3,10 @@ Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 This [[ alta drone|alta-drone ]] is very special! She's also extremely shy, so please handle her with care. Likes orchids!  
 She also likes stardust and gazing at the sky once in awhile, bewildered by its beauty, wondering and dreaming of stars and infinity.  
 
+Race descriptions:
+
+- [[ Alta|Alta ]]: Who's a pretty little drei?~~ You are! ❤
+
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
 
@@ -13,11 +17,13 @@ She also likes stardust and gazing at the sky once in awhile, bewildered by its 
 ### Primary Ability
 
 **Reincarnation**: Will swoop at enemies when in range. Will turn into a [[ Crystal Drone ★|Crystal-Drone-★ ]] on destruction.  
+This isn't a pre-built function of the drone, and is a mistery to some... Although true stardust orchids are known to be able to crystallize, so maybe no surprise here.  
 
 ### Passive Ability
 
 **Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]] and a bit of love.
 Deals physical damage on touch.  
+This set of functions is often attributed to scouting drones, as well as personal drones, although not as often.  
 
 ### Loot
 

@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) **Defensive Droid ★★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 3 Droid.  
 A protective machine that could take on a tank.  
+Packed with an arsenal of different energy generators and missile launchers, it's unable to fly and thus has to walk on the ground.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: These usually guard EDS stations and camps. Mostly just stand around and play lazers with other dreis and drons.
 
 <details>
 <summary>Pickup Messages: (Expand 2 items)</summary>
@@ -15,11 +19,13 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 ### Primary Ability
 
 **EDS Protector**: Has an arsenal of weaponry on itself. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Anything to protect an alta.  
 
 ### Passive Ability
 
 **EDS Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.png) [[ EDS Autoshielder|EDS-Autoshielder ]].
 Deals physical damage on touch.  
+Its heavy armored structure was designed and manufactured by EDS.  
 
 ### Loot
 

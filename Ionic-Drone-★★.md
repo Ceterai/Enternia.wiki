@@ -1,7 +1,11 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) **Ionic Drone ★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tier 3.5 Drone.  
 An advanced armored drone filled with enternia energy. Has ranged attacks and spreads ionized clouds.  
+This model is a direct upgrade to a once commonplace alta battle drone.  
+
+Race descriptions:
+
+- [[ Alta|Alta ]]: Enternia power unleashed!
 
 <details>
 <summary>Pickup Messages: (Expand 1 items)</summary>
@@ -13,11 +17,13 @@ An advanced armored drone filled with enternia energy. Has ranged attacks and sp
 ### Primary Ability
 
 **Ion Discharger**: Can fire a rapid semi-auto ion burst of 6 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ Ions|Ion ]]. Periodically disperses <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) clouds around it. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
+Ion discharges can be very dangerous to other types of machinery, since they jumble the elecricity in its wiring, but not for this one.  
 
 ### Passive Ability
 
 **Supercharged Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png) [[ Mind Field|Mind-Field ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_clouds.png) [[ Ionic Clouds|Ionic-Clouds ]].
 Deals ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) damage on touch, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock|Ionic-Shock ]].  
+Warning: very high voltage!  
 
 ### Loot
 
@@ -57,3 +63,9 @@ Race: [[ Alta|Alta ]]
 Loot table ID(s): `ct_alta_tier3_class1` `ct_alta_tier3_class2`  
 In-game ID: `ct_ionic_drone`  
 File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.activeitem)  
+
+---
+
+## Related Images
+
+![ ](images/tooltips/ct_ionic_drone.png) ![ ](images/tooltips/ct_battle_drone.png)
