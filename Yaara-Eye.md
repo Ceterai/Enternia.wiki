@@ -9,14 +9,14 @@ Race descriptions:
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 5 items)</summary>
+<details><summary>Can be used to craft: (Expand 6 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ Eyed Yaara Node|Eyed-Yaara-Node ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack|Impulse-Stim-Pack ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_mohitava_cocktail.png) [[ Mohitava|Mohitava ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) [[ Yaarings|Yaarings ]]
+- `orangedye`
 
 </details>
 

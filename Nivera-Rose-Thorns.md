@@ -3,8 +3,7 @@ Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Rose-colored vines with sharp poisonous thorns. This bush looks pretty stylish while being quite venomous.  
 These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]], thorny ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ nivera|Nivera ]] sprouts are not very picky when it comes to existence.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A premature nivera bush. You can tell that by the color of the vines. Still very dangerous.
 - [Apex](https://starbounder.org/Apex): Sharp. I'd better avoid them.
@@ -17,8 +16,7 @@ These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwab
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
@@ -31,8 +29,7 @@ Health: 2.5
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

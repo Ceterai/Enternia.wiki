@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: So small, so cute~ ❤
 
-<details>
-<summary>Pickup Messages: (Expand 2 items)</summary>
+<details><summary>Pickup Messages: (Expand 2 items)</summary>
 
 - The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
@@ -29,8 +28,7 @@ Basic drones and droids usually don't have any kind of energy shields or armor r
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **bow** loot:
 

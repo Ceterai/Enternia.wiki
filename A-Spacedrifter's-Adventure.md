@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Some altas can't help but wonder what it's like to traverse Io on your own and what kinds of things can happen, so on one hand I'm glad that books like this one exist, on the other I think they might be the reason why so many altas think about this in the first place.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

@@ -2,8 +2,7 @@
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A tool of many [[ arknights|arknights ]] - the peacekeeping watchers of the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] sky, eager to keep other [[ altas|Alta ]] safe from dangers and injustice.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

@@ -3,8 +3,7 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A description of some kind of tech company. Seems like most of the data is encrypted.  
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ Arco|A.R.C.O. Research ]] promo message with attached encrypted research and documentation. It looks like this is an official authorship request, backed up by studies and fully explained. Unfortunatelly, only specific software designed for this can decrypt it.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
 These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
@@ -33,8 +32,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 11 items)</summary>
+<details><summary>Can be used to craft: (Expand 11 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android Head ★|Enviro-Android-Head-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_arco_augment.png) [[ Enviro Augment|Enviro-Augment ]]
@@ -46,7 +44,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/rebreather/icon.png) [[ Envirosuit Rebreather ★|Envirosuit-Rebreather-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_impulse_augment.png) [[ Impulse Augment ★|Impulse-Augment-★ ]]
-- `ct_alta_active_mimic`
+- `ct_tool_mimic`
 
 </details>
 

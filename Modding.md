@@ -10,6 +10,6 @@ You can also see what this mod does to provide support for other mods.
   - [[ Objects|Modding-Items#Objects ]]
   - [[ Consumable Items|Modding-Items#Consumable-Items ]]
     - [[ Food Variants & Perfectly Cooked Food|Modding-Items#Variants ]] (Scripts)
-  - [[ Monster Spawners|Modding-Items#Monster Spawners ]]
+  - [[ Monster Spawners|Modding-Items#Monster-Spawners ]]
 - [[ Monsters|Modding-Monsters ]]
   - [[ Ship Pets|Modding-Monsters#Ship Pets ]]

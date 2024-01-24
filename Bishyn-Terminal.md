@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] terminal.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A regular terminal in bishyn style. Anything is better then a console.
 - [Apex](https://starbounder.org/Apex): An easy-to-use control panel.

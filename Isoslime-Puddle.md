@@ -2,8 +2,7 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glob of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This tiny blob of isoslime hasn't fermented yet. I don't think it contains anything useful.
 - [Apex](https://starbounder.org/Apex): A putrid mound of slime. How am I meant to store this?
@@ -20,8 +19,7 @@ This object **doesn't drop itself** when broken.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

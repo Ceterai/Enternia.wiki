@@ -2,8 +2,7 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A control console.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Although considered an outdated tech by altas, these consoles can still be found in some labs.
 - [Apex](https://starbounder.org/Apex): A control console for some unknown thing.

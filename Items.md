@@ -4,12 +4,12 @@ The mod adds a total of 476 items.
 
 - [[ Generic Items|generic-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Crafting Materials|generic-items#crafting-materials ]] (15 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Cooking Ingredients|generic-items#cooking-ingredients ]] (6 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Cooking Ingredients|generic-items#cooking-ingredients ]] (6 items)
 - [[ Enhancement Items|enhancement-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_alternia_augment.png) [[ EPP Augments|enhancement-items#EPP-augments ]] (22 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [[ Pet Collars|enhancement-items#pet-collars ]] (6 items)
 - [[ Consumable Items|consumable-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Food Items|consumable-items#food-items ]] (5 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Food Items|consumable-items#food-items ]] (5 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Medicine Items|consumable-items#medicine-items ]] (7 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Prepared Food Items|consumable-items#prepared-food-items ]] (43 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Drinks|consumable-items#drinks ]] (22 items)

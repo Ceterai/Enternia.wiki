@@ -3,8 +3,7 @@ Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixe
 Tall, blue reed flower.  
 It stands out among seemingly endless vasts of koywa reeds.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Blue 'skoywa flowers can be used as spices in some alta dishes. Nifty!
 - [Apex](https://starbounder.org/Apex): Reeds.
@@ -32,8 +31,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) Verriskoywa Alto Flower x*2*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]] x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 15 items)</summary>
+<details><summary>Can be used to craft: (Expand 15 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/flower_bed/icon.png) [[ Alta Flower Bed|Alta-Flower-Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png) [[ Fival'do Salad|Fival'do-Salad ]]
@@ -55,8 +53,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 
@@ -87,7 +84,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `common` `generic` `nature` `verriskoywa`  
+Tags: `alterash` `common` `generic` `koywa` `nature`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_alto`  

@@ -2,8 +2,7 @@
 Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A bulb of irradiated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This phospholion deposit collected too much radiation. Better be careful.
 - [Apex](https://starbounder.org/Apex): This seems lie it's about to burst, better be careful.

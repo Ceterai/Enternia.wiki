@@ -3,8 +3,7 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Wires from an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] G3 Haulter. <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
 These were created to trap small creatures inplace, as well as rogue or hostile machinery.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Some electrified haulter wires.
 - [Apex](https://starbounder.org/Apex): Wires from an alta 'haulter'. It's electrified, better be careful.
@@ -17,8 +16,7 @@ These were created to trap small creatures inplace, as well as rogue or hostile 
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
@@ -34,7 +32,7 @@ Health: 4
 Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) EDS Haulter Wires x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 
 ### Loot

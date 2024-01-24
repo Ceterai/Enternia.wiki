@@ -2,8 +2,7 @@
 Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A powerful launcher that forms [[ haven|haven ]] toxins into a poisonous energy ball.  
 
-<details>
-<summary>Pickup Messages: (Expand 2 items)</summary>
+<details><summary>Pickup Messages: (Expand 2 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 - The item you just got seems to have come for alterash [[ haven|haven ]] - flowery areas on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets that tend to have higher levels of toxicity than surrounding nature. Although it equals to toxicity levels on most green planets, it's not a usual sight here, so I would reccomend being careful.

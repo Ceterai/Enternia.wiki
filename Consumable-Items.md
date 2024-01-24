@@ -6,11 +6,11 @@ The mod adds a total of 77 consumable items.
 
 The mod adds a total of 5 food items:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) [[ Canned Altasoup|Canned-Altasoup ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) [[ Canned Altasoup Extra Size|Canned-Altasoup ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil|Gil ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ Gil|Gil ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_eye.png) [[ Yaara Eye|Yaara-Eye ]]
 
 ## Medicine Items

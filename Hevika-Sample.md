@@ -2,8 +2,7 @@
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A hevika sample. The stand is powered by the crystal itself. An exhibit of knowledge.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Charged crystals filled with pure alternia energy are divided into hevikal and altecal, this one is the former.
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.

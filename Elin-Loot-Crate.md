@@ -7,17 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Sometimes you can find elin furniture here. Not exactly sure why, but I'm sure it is important.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
@@ -38,7 +36,7 @@ Contains following **treasure** loot:
 - <img src="https://starbounder.org/mediawiki/images/6/6c/Virorb_Plushie.png" width="12" height="10"/> [Virorb Plushie](https://starbounder.org/Virorb_Plushie) x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.06)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.03)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate|Elin-Loot-Crate ]] x*1* (weight: 0.02)

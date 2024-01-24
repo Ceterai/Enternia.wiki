@@ -2,8 +2,7 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] sprout that grows into a hyolic.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: The shroom sprout in this eco chamber looks like it came from hyolic spores.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

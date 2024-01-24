@@ -13,8 +13,7 @@ I hope we still have a chance. - C.T.
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 5 items)</summary>
+<details><summary>Can be found as loot in: (Expand 5 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]

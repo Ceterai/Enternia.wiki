@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An easy-to-clean bion table with plenty of space both on and under it. Perfect for experiments!  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A spacey bion table, can often be found in alta labs. It's pretty strong.
 - [Apex](https://starbounder.org/Apex): A one-legged table with hanging down crystals.

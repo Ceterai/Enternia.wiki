@@ -2,8 +2,7 @@
 Can be sold for *250* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Get rewards for deprecated or lost items from Enternia mod.  
 
-<details>
-<summary>Race descriptions: (Expand 7 items)</summary>
+<details><summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): I can create equipment to use for wiring here.
 - [Avian](https://starbounder.org/Avian): It's a workstation for crafting equipment to use for wiring.

@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) **Ayoda** is a common lvl.1 [[ drink|consumable-items#drinks ]].  
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 What a sweet drink this is.  
-In fact, in order to not blend the natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ aya|Aya ]] sweetness, this drink contains lesser amounts of fizziness, so you can focus on the taste.  
+In fact, in order to not blend the natural ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ aya|Aya ]] sweetness, this drink contains lesser amounts of fizziness, so you can focus on the taste.  
 
 Race descriptions:
 
@@ -16,8 +16,7 @@ You might think that the point is kinda lost with a zero sugar aya, but that's n
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 5 items)</summary>
+<details><summary>Can be found as loot in: (Expand 5 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]

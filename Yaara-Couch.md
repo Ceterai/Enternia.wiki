@@ -2,8 +2,7 @@
 Can be sold for *28* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A couch made of plant fibre hide and large vines. Would a floran hurt a plant?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A couch made by some alta-like sentient plants that live in yaara growth. We call them Yaara Keepers.
 - [Apex](https://starbounder.org/Apex): A sofa decorated with plants on its sides.

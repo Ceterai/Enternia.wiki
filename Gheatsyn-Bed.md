@@ -2,8 +2,7 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A sturdy bed with a shiny ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal below it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A metal bed with a giant gheatsyn crystal as a base. It's quite high up, so the ladder helps a lot.
 - [Apex](https://starbounder.org/Apex): A gheatsyn bed with a simple little ladder.

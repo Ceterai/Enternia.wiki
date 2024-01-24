@@ -2,8 +2,7 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Some red vines with glowing bits entangled into a lamp-like form. Are they alive?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
 - [Apex](https://starbounder.org/Apex): A plant with glowing elements.
@@ -16,8 +15,7 @@ Some red vines with glowing bits entangled into a lamp-like form. Are they alive
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.

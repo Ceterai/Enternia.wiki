@@ -1,8 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric3.png) **Tiny Kodorric Shroom** is a common [[ light|Lights ]].  
 A toxic glowing oshroom.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This kodorric is so tiny!
 - [Apex](https://starbounder.org/Apex): This is a gently lit oshroom.

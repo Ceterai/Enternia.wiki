@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Wearing these feels like you're operating a mini-mech of sorts.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've got a hold of a level [[ 6+|6+ ]] alta legs armor piece. Among usual protection and a special effect, these usually have in-built proto-enhancers, increasing knockback threshold by 3 and decreasing falldamage by 15%.
 

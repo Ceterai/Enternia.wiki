@@ -2,8 +2,7 @@
 Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A broken FTL fuel hatch for some [[ alta|Alta ]] machinery. This won't do!  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A broken piece of acquired tech. Lets you power up the ship using erchius fuel.
 - [Apex](https://starbounder.org/Apex): Converts fuel into freedom.

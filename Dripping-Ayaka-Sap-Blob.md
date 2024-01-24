@@ -2,8 +2,7 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glob of dripping sap that got stuck in the ceiling.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A blob of ionic sap. I could gather it for cooking, or even crafting.
 - [Apex](https://starbounder.org/Apex): A resin deposit. It appears to be dripping.
@@ -20,13 +19,12 @@ This object **doesn't drop itself** when broken.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds: x*1* (weight: 0.2), x*2* (weight: 0.6), x*3* (weight: 0.2)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
 
 </details>
 

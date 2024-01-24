@@ -17,7 +17,7 @@
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png) [Decorative](Clothing#chestwears)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [Armor Sets](Loot-Items#equipment-sets)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_staris_soup.png) [[ Food ]]
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [Produce](Food#produce)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [Produce](Food#produce)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [Cooking](Food#cooking)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) [Shop](Food#Shop)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [Ingredients](Food#ingredients)

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) **Aya** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) **Aya** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A very juicy, sweet fruit, that can be boiled, baked, squished, powdered and even canned.  
 Widely used by [[ altas|Alta ]] for all sorts of recipes.  
@@ -14,14 +14,13 @@ Race descriptions:
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 12 items)</summary>
+<details><summary>Can be used to craft: (Expand 12 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ Assorti|Assorti ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Aya Fresh|Aya-Fresh ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya-Pile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ Baked Aya|Baked-Aya ]]
@@ -36,15 +35,15 @@ Unlocks following blueprints/recipes on pickup:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_fresh.png) [[ Aya Fresh|Aya-Fresh ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_jam.png) [[ Aya Jam|Aya-Jam ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ Baked Aya|Baked-Aya ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_boiled.png) [[ Boiled Ayas|Boiled-Ayas ]]
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 5 items)</summary>
+<details><summary>Can be found as loot in: (Expand 6 items)</summary>
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya-Pile ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
@@ -53,9 +52,13 @@ Unlocks following blueprints/recipes on pickup:
 
 </details>
 
+### Found In Biomes
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+
 ### Technical Information
 
 Tags: `ayaka` `common`  
 Level: 1  
-In-game ID: `ctaya`  
-File path (GitHub link): [/items/generic/produce/ctaya.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ctaya.consumable)  
+In-game ID: `ct_aya`  
+File path (GitHub link): [/items/generic/produce/ct_aya.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_aya.consumable)  

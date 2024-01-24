@@ -2,8 +2,7 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Pure crystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be used as light/energy source or destroyed to extract the stardust.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: If only I could find a way to extract stardust from this...
 - [Apex](https://starbounder.org/Apex): A well-made light source.

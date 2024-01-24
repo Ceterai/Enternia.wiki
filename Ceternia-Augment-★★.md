@@ -3,8 +3,7 @@ Can be sold for *2240* <img src="https://starbounder.org/mediawiki/images/2/21/P
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia/epp/icon.png) [[ Ceter-EPP|Ceter-EPP ]], condenced into an augment.
 Adds 20% <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance), <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_impulse_block.png) [[ Impulse Status Immunity|Ceternia#immunity ]].  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
 

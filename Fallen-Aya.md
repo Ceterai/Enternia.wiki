@@ -2,8 +2,7 @@
 Can be sold for *9* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A fallen fruit from a nearby ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]], partly smashed from the impact. Could still be edible.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Ayakas usually grow pretty tall, especially the fruitful ones, but usually ayas survive a fall that high.
 - [Apex](https://starbounder.org/Apex): A fruit. Not sure if I can eat it.
@@ -20,13 +19,12 @@ This object **doesn't drop itself** when broken.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.8), x*1* (weight: 0.2)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 1.0)
 
 </details>
 

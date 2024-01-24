@@ -2,8 +2,7 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An un-twisted variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_vyralic/saplingicon.png) [[ vyralic shroom|Vyralic-Shroom ]]. Still very wonky.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: There's a vyralic growing in this eco chamber. Seems like its stipe doesn't have any usual twists.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

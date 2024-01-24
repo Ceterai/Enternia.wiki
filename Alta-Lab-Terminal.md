@@ -2,8 +2,7 @@
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A holographic terminal on a metal stand.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A lab terminal on a slim bion stand. I can use this to control something.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) **Gil** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) **Gil** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Salty! At least on the outside.  
 If you peel off it's tasty coat you'll reveal sweet insides filled with small nutty seeds that are thankfully fully okay to swallow.  
@@ -13,8 +13,7 @@ Race descriptions:
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 9 items)</summary>
+<details><summary>Can be used to craft: (Expand 9 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_gil_pie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
@@ -44,5 +43,5 @@ Can be found as loot in:
 
 Tags: `common` `gil`  
 Level: 1  
-In-game ID: `ctgil`  
-File path (GitHub link): [/items/generic/produce/ctgil.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ctgil.consumable)  
+In-game ID: `ct_gil`  
+File path (GitHub link): [/items/generic/produce/ct_gil.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_gil.consumable)  

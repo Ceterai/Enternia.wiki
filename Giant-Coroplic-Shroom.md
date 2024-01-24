@@ -2,8 +2,7 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This [[ corplic shroom|corplic-shroom ]] has grown to enormous sizes.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This eco chamber contains a giant coroplic sprout.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

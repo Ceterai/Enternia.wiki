@@ -7,24 +7,22 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I heard these are packed by [[ arknights|arknights ]] as safety measures for [[ astera scouts|Astera's-Tear ]]. Both [[ eva|eva ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ astera|Astera ]] are filled with stardust, so I can only imagine what treasure lies inside...
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
 - <img src="https://starbounder.org/mediawiki/images/d/d5/Durasteel_Ore.png" width="16" height="16"/> [Durasteel](https://starbounder.org/Durasteel_Ore) x*2* (weight: 0.2)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Astera's Tear|Astera's-Tear ]] x*1* (weight: 0.1)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*2* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowstick|Ceterteal-Glowstick ]] x*2* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick|Ionic-Glowstick ]] x*2* (weight: 0.05)
 - `astrostoragelocker` x*1* (weight: 0.02)
 - `astrocabinet` x*1* (weight: 0.025)

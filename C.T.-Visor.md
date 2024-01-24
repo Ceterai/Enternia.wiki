@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Many Project Ceterai associates used to wear this on-field. Now I could be the one utilizing it to the fullest.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've got a hold of a level [[ 6+|6+ ]] alta head armor piece. Among usual protection and a special effect, these usually have an in-built [[ breath protection|breath-protection ]], meaning you no longer have to use a [[ Breathing EPP|Breathing-EPP ]] in places where you couldn't breath.
 
@@ -28,7 +27,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
   - <img src="https://starbounder.org/mediawiki/images/8/82/Refined_Ferozium.png" width="14" height="14"/> [Refined Ferozium](https://starbounder.org/Refined_Ferozium) x*6*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) C.T. Visor x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) C.T. Visor x*1*):
   - `cthead` x*1*
 
 Can be used to craft:

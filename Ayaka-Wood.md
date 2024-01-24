@@ -1,7 +1,7 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) **Ayaka Wood** is a common lvl.1 [[ crafting material|generic-items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) **Ayaka Wood** is a common lvl.1 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A piece of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] wood. Can be converted into regular wood or used as a crafting material due to good energy isolation.  
-This wood type is pretty soft and is full of ions and other useful materials, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]], which acts as sap for this wood.  
+This wood type is pretty soft and is full of ions and other useful materials, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ ionic ferment|Ionic-Ferment ]], which acts as sap for this wood.  
 Read more about this: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  
 
 Race descriptions:
@@ -10,8 +10,7 @@ Race descriptions:
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 53 items)</summary>
+<details><summary>Can be used to craft: (Expand 53 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/stand_agitate/icon.png) [[ Alta Agitational Stand|Alta-Agitational-Stand ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed|Alta-Bed ]]
@@ -49,7 +48,7 @@ Race descriptions:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare|Hevika-Flare ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) [[ Overgrown Ayaka Sap Blob|Overgrown-Ayaka-Sap-Blob ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png) [[ Oxygen Mask|Oxygen-Mask ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]]
@@ -71,8 +70,7 @@ Race descriptions:
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 9 items)</summary>
+<details><summary>Can be found as loot in: (Expand 9 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant Stem|Ayaka-Giant-Stem ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
@@ -90,5 +88,5 @@ Race descriptions:
 
 Tags: `common` `nature` `plant` `reagent`  
 Level: 1  
-In-game ID: `ctwood`  
-File path (GitHub link): [/items/generic/crafting/ctwood.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ctwood.item)  
+In-game ID: `ct_ayaka_wood`  
+File path (GitHub link): [/items/generic/crafting/ct_ayaka_wood.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_ayaka_wood.item)  

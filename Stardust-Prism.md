@@ -2,8 +2,7 @@
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This prism is packed with uncrystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be destroyed to extract it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: That large prism in the middle contains pure stardust. I can just break it to get it.
 - [Apex](https://starbounder.org/Apex): Light is refracted as it passes through this prism.
@@ -22,8 +21,7 @@ Health: 20
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

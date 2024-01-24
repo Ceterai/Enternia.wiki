@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A special yonnur mixture that's supposed to illuminate the space around it. Not sure how effective it is.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
@@ -23,8 +22,7 @@ Can be crafted:
   - `glowbomb` x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*12*
 
-<details>
-<summary>Can be used to craft: (Expand 5 items)</summary>
+<details><summary>Can be used to craft: (Expand 5 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_door/icon.png) [[ Warped Door|Warped-Door ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_drainer/icon.png) [[ Warped Drainer|Warped-Drainer ]]
@@ -42,7 +40,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `light` `reagent` `uncommon` `warped`  
+Tags: `light` `uncommon` `warped`  
 Level: 3  
 In-game ID: `ct_warped_glowbomb`  
 File path (GitHub link): [/items/throwables/ct_warped_glowbomb.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_warped_glowbomb.thrownitem)  

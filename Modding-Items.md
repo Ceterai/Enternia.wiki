@@ -2,23 +2,21 @@
 
 This page contains modding information about [[ items ]] added by this mod, including item builders, item scripts, weapon abilities, etc.
 
-## Navigation
+- [Items](#items)
+  - [Supported Item Parameters](#supported-item-parameters)
+- [Weapons](#weapons)
+  - [Supported Weapon Parameters](#supported-weapon-parameters)
+  - [Abilities](#abilities)
+- [Objects](#objects)
+  - [Supported Object Parameters](#supported-object-parameters)
+- [Consumable Items](#consumable-items)
+  - [Supported Consumable Parameters](#supported-consumable-parameters)
+  - [Variants](#variants)
+- [Monster Spawners](#monster-spawners)
+  - [Supported Spawner Parameters](#supported-spawner-parameters)
+  - [Monster Spawner Logic](#monster-spawner-logic)
 
-- [[ Items|Modding-Items#Items ]]
-  - [[ Supported Item Parameters|Modding-Items#Supported Item Parameters ]] (Buildscript)
-- [[ Weapons & Shields|Modding-Items#Weapons ]]
-  - [[ Supported Weapon/Shield Parameters|Modding-Items#Supported Weapon Parameters ]] (Buildscript)
-  - [[ Abilities|Modding-Items#Abilities ]] (Scripts)
-- [[ Objects|Modding-Items#Objects ]]
-  - [[ Supported Object Parameters|Modding-Items#Supported Object Parameters ]] (Buildscript)
-- [[ Consumable Items|Modding-Items#Consumable-Items ]]
-  - [[ Supported Consumable Parameters|Modding-Items#Supported Consumable Parameters ]] (Buildscript)
-  - [[ Food Variants & Perfectly Cooked Food|Modding-Items#Variants ]] (Scripts)
-- [[ Monster Spawners|Modding-Items#Monster Spawners ]]
-  - [[ Supported Spawner Parameters|Modding-Items#Supported Spawner Parameters ]] (Buildscript)
-  - [[ Monster Spawner Logic|Modding-Items#Monster Spawner Logic ]] (Scripts)
-
-### Items
+## Items
 
 Most items in this mod use a custom item builder. It extracts as much information as possible from an asset and calculates params and tooltips based on them.
 
@@ -32,7 +30,9 @@ It is currently used for:
 
 The builder is located here: [/items/buildscripts/ct_alta_item_builder.lua](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_item_builder.lua)
 
-#### Supported Item Parameters
+Refer to the builder file for more documentation.
+
+### Supported Item Parameters
 
 All listed parameters are optional.
 
@@ -71,7 +71,7 @@ All listed parameters are optional.
 | `upgradeParameters` | `nil` | For upgrades: [Weapons: Upgrades](Weapons#Upgrades).
 | `upgradeParameters.shortdescription` | `nil` | Upgrade name for tooltips.
 
-### Weapons
+## Weapons
 
 > Main page: [[ Weapons ]]
 
@@ -79,11 +79,11 @@ Most [[ weapons and shields|Active-Items ]] in this mod use a custom item builde
 
 The builder used is the same mentioned in the previous section.
 
-#### Supported Weapon Parameters
+### Supported Weapon Parameters
 
 Weapons and shields support the same parameters as in [[ Supported Item Parameters|Modding-Items#Supported Item Parameters ]].
 
-#### Abilities
+### Abilities
 
 Used custom weapon scripts and abilities can be found here:
 
@@ -110,13 +110,13 @@ Special Ranged Abilities:
 
 Read more about supported weapon abilities: [[ Weapon Mechanics|Weapons#Mechanics ]]
 
-### Objects
+## Objects
 
 Most [[ objects ]] in this mod use a custom item builder. It enhances the item builder mantioned above.
 
 The builder is located here: [/items/buildscripts/ct_alta_object_builder.lua](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_object_builder.lua)
 
-#### Supported Object Parameters
+### Supported Object Parameters
 
 All listed parameters are optional.
 
@@ -134,21 +134,20 @@ All listed parameters are optional.
 | `touchDamage.energyUsage` or `energyUsage` | `nil` | If set, displays in a tooltip.
 | `touchDamage.knockback` or `knockback` | `nil` | If set, displays in a tooltip.
 
-### Consumable Items
+## Consumable Items
 
 [[ Consumable items like Food, Medicine, etc.|Consumable-Items ]] in this mod use a custom item builder. It enhances the original **buildfood.lua**.
 
 The builder is located here: [/items/buildscripts/ct_alta_food_builder.lua](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_food_builder.lua)
 
-#### Supported Consumable Parameters
+### Supported Consumable Parameters
 
 All listed parameters are optional.
 
 | Parameter | Default | Description |
 | - | - | - |
-| `level` | 1 | Item level. Will not be overridden by custom levels if `fixedLevel` is set to `true`.
-| `price` | 0 | Can be fixed if `fixedPrice` is `true`, or level-dependant.
-| `race` | `nil` | Will be displayed in a tooltip if set.
+| Item Builder Params | - | All parameters mentioned in the **Supported Item Parameters** section.
+| `fixedPrice` | `true` | Unlike for other items, this value is true by default.
 |   |   |   |
 | `rotConfig` | `"/items/generic/food/ct_ionic_rotting.config"` | Path to rotting config, if used.
 | `timeToRotMax` or `timeToRot` | `nil` | If set, sets fixed max rotting time without multipliers.
@@ -157,8 +156,31 @@ All listed parameters are optional.
 |   |   |   |
 | `variants` | `[]` | If set, displays in a tooltip. If the item has an aging spript attached, this might be used to turn the item into one of possible variants.
 
-#### Variants
+### Variants
 
 Consumable items that have a `variants` parameter set and use an aging scripted called [/items/generic/food/ct_food_aging.lua](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/ct_food_aging.lua) have a chance to turn into one of the variants shortly after crafting.
 
 This is mainly used for the [[ Perfectly Cooked Food|Food#Perfectly-Cooked-Food ]] mechanic.
+
+## Monster Spawners
+
+[[ Monster Spawners|Throwable-Items#monster-spawners ]] in this mod use a custom item builder.
+
+The builder is located here: [/items/active/unsorted/ct_alta_spawner/ct_monster_spawner_builder.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_monster_spawner_builder.lua)
+
+### Supported Spawner Parameters
+
+All listed parameters are optional except for `asset`.
+
+| Parameter | Default | Description |
+| - | - | - |
+| Item Builder Params | - | All parameters mentioned in the **Supported Item Parameters** section.
+|   |   |   |
+| `asset` | `nil` | Path to the `.monstertype` file to load config from.
+| `subtitle` | `Tool` | An item subtitle displayed in the tooltip.
+| `pets` | `nil` | If set, a random monster is selected from this list.
+
+### Monster Spawner Logic
+
+The logic is similar to how [Capture Pods](https://starbounder.org/Capture_Pod) work - on use, a monster spawner releases a creature contained within it.  
+The file with the logic is located here: [/items/active/unsorted/ct_alta_spawner/monster_spawn.lua](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/monster_spawn.lua)

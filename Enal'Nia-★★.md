@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can feel it respond to my inputs, what a weird feeling... Of power, mua-ha-ha!!~
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

@@ -3,8 +3,7 @@ Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Some spiked roots, but instead of spikes it's electric crystlas. This one's more blue then usual.  
 Those crystals grow naturally from the root endings, although this process is a result of heavy alternia influence on the plant, as well as overall external electric aspect of it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These yaara roots are overflowing with alternia, hense the blueish tint and ionized crystals.
 - [Apex](https://starbounder.org/Apex): Are those spikes... crystals? Never thought a plant could grow ones.
@@ -32,8 +31,7 @@ Can be used to craft:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

@@ -2,8 +2,7 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A twisted ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]] spike of growth full of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This eco chamber contains a quickly growing tonnova.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A very-very-very heavy evia-tier tech shield worn by spacedrifters. I think the either use exoskeletons, or attach these to their mechs.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
 

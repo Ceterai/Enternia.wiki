@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: A precious ceterfaa, I better be careful not to drop it. Wonderful how something so smal can actually generate ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ ceternia|Ceternia ]].
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - What you just accquired is an alta energy sphere, a powerful energy generator that produces energy of one of three types - ceternia, alternia and enternia. These spheres are powered by crystals and pure energy essence that you can find scattered accross ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-type planets like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]].  
 Use them sparingly as they're generally hard to come by.
@@ -24,8 +23,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack|Impulse-Stim-Pack ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Ceternia Core|Ceternia-Core ]] x*4*
 
-<details>
-<summary>Can be used to craft: (Expand 33 items)</summary>
+<details><summary>Can be used to craft: (Expand 33 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_alistraza.png) [[ Alistraza Projectile|Alistraza-Projectile ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/captains_chair/icon.png) [[ Alta Ship Captain's Chair|Alta-Ship-Captain's-Chair ]]
@@ -36,7 +34,6 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia/epp/icon.png) [[ Ceter-EPP|Ceter-EPP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_ceternia_augment.png) [[ Ceternia Augment ★★|Ceternia-Augment-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Alta Protector|Elite-Alta-Protector ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_elite_augment.png) [[ Elite Augment ★★|Elite-Augment-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) [[ Elite Ceter-Helm|Elite-Ceter-Helm ]]
@@ -46,6 +43,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Generator ★|Elite-Generator-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Protector|Elite-Protector ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ Elite Set|Elite-Set ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png) [[ Elite Stunner ★|Elite-Stunner-★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_engineer_drone.png) [[ Engineer Drone ★★★|Engineer-Drone-★★★ ]]

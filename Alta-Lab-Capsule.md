@@ -2,8 +2,7 @@
 Can be sold for *10* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly empty bionid capsule.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A lab storage capsule. There's always something useful inside.
 - [Apex](https://starbounder.org/Apex): This object looks empty, but maybe it contains pixels.

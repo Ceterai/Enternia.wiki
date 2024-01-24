@@ -2,8 +2,7 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A green glowing rock formation in a shape of an arc. It's a result of a slow ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] crystal growth process. [[ Alta|Alta ]]-scan for more.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: When rocks form gheatsyn on the inside, it continues growing slowly forcing the rock to burst or expand, resulting in gheatorn.
 - [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
@@ -22,8 +21,7 @@ Health: 12
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

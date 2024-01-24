@@ -7,24 +7,22 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I think these are either packed by the general security systems, or directly by [[ arknights|arknights ]]. Both options make a lot of sense actually.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
 - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
 - <img src="https://starbounder.org/mediawiki/images/d/d2/Cloud.png" width="16" height="16"/> [Cloud](https://starbounder.org/Cloud) x*4* (weight: 0.15)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2* (weight: 0.15)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*2* (weight: 0.05)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowstick|Ceterteal-Glowstick ]] x*2* (weight: 0.05)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]] x*2* (weight: 0.05)
 - `rainbowbed` x*1* (weight: 0.06)
 - `rainbowchair` x*1* (weight: 0.07)
@@ -40,7 +38,7 @@ Contains following **treasure** loot:
 - `unicornplush` x*1* (weight: 0.015)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png) [[ Sky Lance|Sky-Lance ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Glowstick Ceterteal Projectile|Glowstick-Ceterteal-Projectile ]] x*4* (weight: 0.04)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ceterteal.png) [[ Ceterteal Glowstick|Ceterteal-Glowstick ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_omniblue.png) [[ Omniblue Glowstick|Omniblue-Glowstick ]] x*4* (weight: 0.04)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_eva_collar.png) [[ Evarus Collar|Evarus-Collar ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Arknight's Handbook|Arknight's-Handbook ]] x*1* (weight: 0.0134)

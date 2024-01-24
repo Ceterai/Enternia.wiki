@@ -3,8 +3,7 @@ Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 These roots are covered in dense electro-crystallic thorns.  
 Those crystals grow naturally from the root endings, although this process is a result of heavy alternia influence on the plant, as well as overall external electric aspect of it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Yaara is a ceternia plant, but an overflow of alternia energy makes it grow crystals like this.
 - [Apex](https://starbounder.org/Apex): So many sharp crystals. The electric buzzing is most frightening.
@@ -23,8 +22,7 @@ Health: 4.5
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

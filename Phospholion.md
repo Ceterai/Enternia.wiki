@@ -23,8 +23,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 21 items)</summary>
+<details><summary>Can be used to craft: (Expand 22 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
@@ -40,6 +39,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
 - <img src="https://starbounder.org/mediawiki/images/f/fd/Green_Lamp_Pod.png" width="8" height="8"/> [Green Lamp Pod](https://starbounder.org/Green_Lamp_Pod)
 - <img src="https://starbounder.org/mediawiki/images/c/cf/Cheap_Light.png" width="6" height="9"/> [Cheap Light](https://starbounder.org/Cheap_Light)
+- `greydye`
 - <img src="https://starbounder.org/mediawiki/images/3/35/Hive_Bed.png" width="18.5" height="5.5"/> [Hive Bed](https://starbounder.org/Hive_Bed)
 - <img src="https://starbounder.org/mediawiki/images/2/2d/Hive_Chair.png" width="11.25" height="7.5"/> [Hive Chair](https://starbounder.org/Hive_Chair)
 - `hivechest`
@@ -52,8 +52,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 9 items)</summary>
+<details><summary>Can be found as loot in: (Expand 9 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]

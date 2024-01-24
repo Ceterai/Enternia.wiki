@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protective bionid blast door.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Airtight blast door, used mainly in alta labs.
 - [Apex](https://starbounder.org/Apex): This door is entirely secure.

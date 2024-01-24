@@ -17,8 +17,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 7 items)</summary>
+<details><summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_gil_tsay_stew.png) [[ Gil-Tsay Stew|Gil-Tsay-Stew ]]
@@ -42,7 +41,8 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_gharus_spice`  
 File path (GitHub link): [/items/generic/food/other/ct_gharus_spice.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_gharus_spice.item)  

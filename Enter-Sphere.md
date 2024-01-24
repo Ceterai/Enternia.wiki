@@ -20,8 +20,7 @@ You can read more about this catalyst here: **[Ceterai's Set - Enter-Sphere](htt
 
 **Enter-Sphere**<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) <span style="color:#2C82C9"><span style="font-weight:bold">Memories:</span> An electric anomaly, waiting for something to happen.</span><br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) <span style="color:#9365B8"><span style="font-weight:bold">Dreams:</span> Vague memories of things that happened someplace else. Strange, yet familiar. What are you?</span></td></tr></thead></table>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - What you just accquired is an alta energy sphere, a powerful energy generator that produces energy of one of three types - ceternia, alternia and enternia. These spheres are powered by crystals and pure energy essence that you can find scattered accross ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]-type planets like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]].  
 Use them sparingly as they're generally hard to come by.
@@ -36,11 +35,10 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] x*4*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) Enter-Sphere x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) Enter-Sphere x*1*):
   - `ctsphere2` x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 39 items)</summary>
+<details><summary>Can be used to craft: (Expand 39 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/fuel_hatch/icon.png) [[ Alta Ship FTL Fuel Hatch|Alta-Ship-FTL-Fuel-Hatch ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/ai/icon.png) [[ Alta Ship S.A.I.L|Alta-Ship-S.A.I.L ]]
@@ -80,7 +78,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png) [[ Tsentarish ★ WIP|Tsentarish-★-WIP ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
-- `ct_alta_active_mimic`
+- `ct_tool_mimic`
 
 </details>
 

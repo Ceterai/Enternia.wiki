@@ -170,6 +170,12 @@ def generate(subdirs=False):
                                     cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
         print(f'Created all {main_cat}...')
+    # Pasting manually written pages on top of generated ones
+    pages = load.os.path.join(config.ROOT_TARGET, 'pages', 'manual')
+    mds = [load.os.path.join(pages, f) for f in load.os.listdir(pages) if f[-3:] == '.md']
+    for f in mds:
+        shutil.copy(f, config.ROOT_TARGET)
+    print(f'Copied manual pages ({len(mds)})...')
     """
     print(f'Creating homepage...')
     with load.open_page('', 'Home.md') as home:

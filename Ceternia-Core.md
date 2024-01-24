@@ -16,8 +16,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/5/51/Phase_Matter.png" width="13" height="13"/> [Phase Matter](https://starbounder.org/Phase_Matter) x*1*
   - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 6 items)</summary>
+<details><summary>Can be used to craft: (Expand 6 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]]

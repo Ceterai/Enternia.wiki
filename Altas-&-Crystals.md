@@ -3,8 +3,7 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An small ebook containing some <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystal](https://starbounder.org/Crystal)-related information and classification. Seems to do with how [[ altas|Alta ]] utilize various crystals in their culture.  
 This classification also explains the terms and alternative names of certain crystal types, giving additional clarity. The ebook itself is a good navigation point for learning about alta crystals.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

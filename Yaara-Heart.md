@@ -3,8 +3,7 @@ Can be sold for *120* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 A gigantic flower surrounded by ionized thorns. Looks like it's somehow important.  
 These mysterious yet beautiful flower crowns hold a lot of concentrated ceternia energy. Although due to surrounding spikes gathering it might be a tricky process...  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This is one of the hearts of the surrounding yaara. I can gather ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ ceternia cores|Ceternia-Core ]] from it.
 - [Apex](https://starbounder.org/Apex): A big flower with sharp vines around it. Better not tuch them.
@@ -23,8 +22,7 @@ Health: 50
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

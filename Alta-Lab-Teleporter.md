@@ -2,8 +2,7 @@
 Can be sold for *595* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A personal teleporter, connects to bookmarked locations. Since when do [[ altas|Alta ]] have teleporters?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A piece of acquired tech. Lets you beam in and out pretty quickly.
 - [Apex](https://starbounder.org/Apex): A personal teleporter. A functional but fun piece of equipment.

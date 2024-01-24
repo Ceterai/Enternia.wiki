@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I can shower things with plasma without getting a G2 certification, like with [[ NG5s|NG5s ]]!
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

@@ -16,8 +16,7 @@ Full focus on health, this drink was meant with sprot-related activities in mind
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 6 items)</summary>
+<details><summary>Can be found as loot in: (Expand 6 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_aid/icon.png) [[ Alta Security Aid|Alta-Security-Aid ]]

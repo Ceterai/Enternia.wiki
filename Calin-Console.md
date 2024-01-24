@@ -2,8 +2,7 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A console on a crystal rack.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A console with an uncharged crystal as a stand. I'd prefer a terminal instead, much easier to interact with.
 - [Apex](https://starbounder.org/Apex): This sure comes handy.

@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This seems like a brochure for an extra-terrestrial visitor, but as far as I know, these are sometimes being given to altas in some gardens "just in case".
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

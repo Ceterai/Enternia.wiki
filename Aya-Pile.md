@@ -1,8 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Aya Pile** is a common [[ breakable|Breakables ]].  
 A pile of blue ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ ayaka|Ayaka ]] fruits. Probably not in the best condition.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Freshly fallen ripe ayas from nearby ayakas. Even a smashed aya is a nice source of aya powder.
 - [Apex](https://starbounder.org/Apex): A small mound of fruits. How am I meant to store this?
@@ -19,14 +18,13 @@ This object **doesn't drop itself** when broken.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **smash** loot:
 
 - for level **1+** (pool rounds: x*1* (weight: 0.7), x*2* (weight: 0.3)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ctayapowder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 0.75)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya|Aya ]] x*1* (weight: 0.25)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 0.75)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 0.25)
 
 </details>
 

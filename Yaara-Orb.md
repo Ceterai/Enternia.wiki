@@ -2,8 +2,7 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A glowing orb. It looks like there's room to store things inside.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Yaara orbs are hollow on the inside, and if found in the wild you might just find something inside.
 - [Apex](https://starbounder.org/Apex): This round plant emits a blueish glow. I think I can see something inside.
@@ -30,8 +29,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following `ct_yaaraChest` treasure:
 
@@ -61,19 +59,19 @@ Contains following `ct_yaaraChest` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_watcher/icon.png) [[ Yaara Watcher|Yaara-Watcher ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_icon.png) [[ Yaara Flower|Yaara-Flower ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_lamp/ct_yaara_lamp_crystal_icon.png) [[ Yaara Crystal Flower|Yaara-Crystal-Flower ]] x*1* (weight: 0.03)
-    - `ct_alta_head_mimic` x*1* (weight: 0.006)
-    - `ct_alta_head_mimic` x*1* (weight: 0.004)
-    - `ct_alta_head_mimic` x*1* (weight: 0.002)
-    - `ct_alta_chest_mimic` x*1* (weight: 0.01)
-    - `ct_alta_head_mimic` x*1* (weight: 0.006)
-    - `ct_alta_chest_mimic` x*1* (weight: 0.006)
-    - `ct_alta_legs_mimic` x*1* (weight: 0.006)
-    - `ct_alta_head_mimic` x*1* (weight: 0.005)
-    - `ct_alta_chest_mimic` x*1* (weight: 0.005)
-    - `ct_alta_legs_mimic` x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar|Conscious-Collar ]] x*1* (weight: 0.015)
+    - `ct_head_mimic` x*1* (weight: 0.006)
+    - `ct_head_mimic` x*1* (weight: 0.004)
+    - `ct_head_mimic` x*1* (weight: 0.002)
+    - `ct_body_mimic` x*1* (weight: 0.01)
+    - `ct_head_mimic` x*1* (weight: 0.006)
+    - `ct_body_mimic` x*1* (weight: 0.006)
+    - `ct_legs_mimic` x*1* (weight: 0.006)
+    - `ct_head_mimic` x*1* (weight: 0.005)
+    - `ct_body_mimic` x*1* (weight: 0.005)
+    - `ct_legs_mimic` x*1* (weight: 0.005)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaara_collar.png) [[ Conscious Collar|Conscious-Collar ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.06)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_lifespring.png) [[ Lifespring|Lifespring ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_yaarings.png) [[ Yaarings|Yaarings ]] x*1* (weight: 0.015)

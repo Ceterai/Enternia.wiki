@@ -2,8 +2,7 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ crystal ayaka|Crystal-Ayaka ]] has overgrown with <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) saturated with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This chamber contains a sapling of a staris ayaka. What color will it be?
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

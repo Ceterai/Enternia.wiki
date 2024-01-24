@@ -2,8 +2,7 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A metal chair with bion plates and silk cushioning. Very comfortable and doesn't get in the way of work.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A bion chair, often found in alta labs. Comfortable and small enough to leave room for thought.
 - [Apex](https://starbounder.org/Apex): An enormously stylish chair.

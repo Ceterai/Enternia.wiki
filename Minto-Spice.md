@@ -15,8 +15,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1*
   - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 9 items)</summary>
+<details><summary>Can be used to craft: (Expand 9 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_caliopa.png) [[ Caliopa Slice|Caliopa-Slice ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_risotto.png) [[ Ion Risotto|Ion-Risotto ]]
@@ -42,7 +41,8 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `uncommon`  
+Tags: `alta` `uncommon`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_minto_spice`  
 File path (GitHub link): [/items/generic/food/other/ct_minto_spice.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/other/ct_minto_spice.item)  

@@ -2,8 +2,7 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A beautiful bed with crystals on the corners. Well-balanced and light.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Although not as rich on energy, calin crystals look nice and are often used as lounge and party decor.
 - [Apex](https://starbounder.org/Apex): A pretty charming bed.

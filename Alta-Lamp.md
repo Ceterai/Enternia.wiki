@@ -2,8 +2,7 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small titanium lamp. Could be put on a matching [[ alta|Alta ]] table!  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Very useful and lightweight lamp. I can put it on the floor, on a table or a shelf.
 - [Apex](https://starbounder.org/Apex): A lamp made from a blue crystal.

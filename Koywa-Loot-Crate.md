@@ -7,17 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Oh, oh, I hope it has a floatie in it! With a staris poi on it! Or a firin! Or both!
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
@@ -45,10 +43,10 @@ Contains following **treasure** loot:
 - `snorkelhead` x*1* (weight: 0.01)
 - `oxygentank` x*1* (weight: 0.01)
 - `divingmaskhead` x*1* (weight: 0.01)
-- `ct_alta_head_mimic` x*1* (weight: 0.016)
+- `ct_head_mimic` x*1* (weight: 0.016)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]] x*1* (weight: 0.015)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Barracuda's Fin|Barracuda's-Fin ]] x*1* (weight: 0.015)
-- `ct_alta_object_mimic` x*1* (weight: 0.01)
+- `ct_tool_mimic` x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) [[ Vizhus Worm Plushie|Vizhus-Worm-Plushie ]] x*1* (weight: 0.02)

@@ -2,8 +2,7 @@
 Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A healing station made by [[ altas|Alta ]]. Provides additional positive effects.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Ah, a checkpoint! I can rest here.
 - [Apex](https://starbounder.org/Apex): Devices like these look out of place in the middle of nowhere.
@@ -32,8 +31,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **smash** loot:
 
@@ -71,7 +69,7 @@ Contains following **smash** loot:
 
 ### Technical Information
 
-Tags: `alta` `alta_lab` `light` `rare`  
+Tags: `aid` `alta` `alta_lab` `light` `rare`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_glow_smashables`  

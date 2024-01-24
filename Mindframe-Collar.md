@@ -2,8 +2,7 @@
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A collar that causes your pet to damage nearby enemies with electricity and protects it with a force shield when low on health.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You Discovered A Collar. When Worn By A Tamed Monster, These Collars Can Provide A Wide Range Of Benefits. You Can Add Them To A Filled Capture Pod With A Right-Click.
 

@@ -11,8 +11,7 @@ Race descriptions:
 
 This blaster is presumably a part of a neo-series called [Neo Laser Weapons](https://starbounder.org/Unique_Weapon#Neo_Laser_Black_Market_Arms).
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
@@ -22,6 +21,14 @@ This blaster is presumably a part of a neo-series called [Neo Laser Weapons](htt
 
 **Neoload**: A standard neo arsenal feature - press the button for short semiauto bursts of plasma, hold for a charged shotgun shot.  
 The imported mechanisms used in this blaster are able to concentrate energy and then separate it into physical pellets.  
+
+### Crafting
+
+Can be crafted:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_neoblaster.png) Neo Blaster x*1*):
+  - `neopistol` x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1780*
 
 ### Loot
 

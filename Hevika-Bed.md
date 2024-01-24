@@ -2,8 +2,7 @@
 Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium bedding on a reinforced stand with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_alternia_crystal/icon.png) [[ alternia crystals|Alternia-Crystal ]] under the top.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Beds like this one can often be found in labs and tech clinics. It has life support tech, hence the power source.
 - [Apex](https://starbounder.org/Apex): A pretty crystal bed, solid and very comfy.

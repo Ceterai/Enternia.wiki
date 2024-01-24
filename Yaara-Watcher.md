@@ -2,8 +2,7 @@
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A seemingly sentient plant-based contraption that detects movement in big area and can be wired.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This watcher is supposedly semi-sentient. Yaara Keepers often use it as a defence mechanism.
 - [Apex](https://starbounder.org/Apex): Be on alert, this thing is watching our movements.

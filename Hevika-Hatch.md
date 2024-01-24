@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vertical hatch doorway with multiple reinforced layers, providing additional protection.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These hatches are often used as protection doorways in elevator shafts in underground alta labs.
 - [Apex](https://starbounder.org/Apex): This door looks bulky, but indeed it gives a proper protection for everything on the other side.

@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This calming, yet nightmarish glow... This tool belongs to a dreamer, doesn't it?..
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

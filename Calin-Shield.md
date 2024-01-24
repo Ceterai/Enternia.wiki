@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Its made entirely out of crystals! Like... a crystal? I bet I could make some cute bracelets out of it.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
 

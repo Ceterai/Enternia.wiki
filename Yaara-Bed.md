@@ -2,8 +2,7 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A plant bedroll covered with a blanket and some growth. The small light over the head shines dimly.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A pretty overgrown yaara bed mat with a cute night light for bed readers. Not an elin flower, but still cozy.
 - [Apex](https://starbounder.org/Apex): A soft plant bed.

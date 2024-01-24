@@ -2,8 +2,7 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This ball of lightning got frozen. How is that even possible?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A frozen plasma charge. A lot of these can form in cold ionic environments.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
@@ -22,8 +21,7 @@ Health: 8
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

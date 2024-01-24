@@ -212,7 +212,7 @@ def get_loot_sources(loot_sources: list, loot_sources_obj: list, lib: rs.Library
     return tuple(get_list_item(uid, prefix='') for uid in sorted(uids)) + tuple(get_list_item('', obj, prefix='') for obj in rs.sort(rs.unique(objs)))
 
 def get_expand(body: str, head: str, n: int, min_n=5):
-    return f'\n{head}\n\n{body}' if n < min_n else f'\n<details>\n<summary>{head} (Expand {n or "many"} items)</summary>\n\n{body}\n</details>\n'
+    return f'\n{head}\n\n{body}' if n < min_n else f'\n<details><summary>{head} (Expand {n or "many"} items)</summary>\n\n{body}\n</details>\n'
 
 def empty(val, non_empty: bool):
     return bool(val) if non_empty else (val != None)

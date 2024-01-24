@@ -2,8 +2,7 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A vile bubble of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]]. There's something stuck inside.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A giant isoslime blob. Things tend to get stuck in isoslime, resulting in pods like this one. I wonder what's inside.
 - [Apex](https://starbounder.org/Apex): A putrid mound of slime. How am I meant to store this?
@@ -22,8 +21,7 @@ Health: 16
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **smash** loot:
 

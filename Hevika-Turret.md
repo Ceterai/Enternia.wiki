@@ -2,8 +2,7 @@
 Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An automated security turret powered by hevika crystals.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A protective peace of technology designed to keep alta labs safe.
 - [Apex](https://starbounder.org/Apex): It's an automated sentry gun.

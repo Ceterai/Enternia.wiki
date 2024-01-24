@@ -2,8 +2,7 @@
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems suspicious.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A bunch of moonrock filled with enternia dream gas.
 - [Apex](https://starbounder.org/Apex): A fascinating rock formation! Seems like a great place to rest nearby...
@@ -22,8 +21,7 @@ Health: 10
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

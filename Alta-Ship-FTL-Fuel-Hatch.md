@@ -2,8 +2,7 @@
 Can be sold for *476* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Accepts Liquid Erchius as fuel for the [[ alta|Alta ]] ship's FTL drive.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A piece of acquired tech. Lets you power up the ship using erchius fuel.
 - [Apex](https://starbounder.org/Apex): The FTL drive fuel hatch. Converts fuel into freedom.

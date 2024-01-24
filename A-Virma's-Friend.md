@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Wouldn't it be cool to become a virma tamer some day? And have a tentacle monster plant to protect you from all the silly poi?
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

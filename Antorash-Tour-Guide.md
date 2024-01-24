@@ -3,8 +3,7 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A small tour ebook that guides you through the hollow areas deep underneath ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
 There's an encrypted note at the end with exact coordinates that don't work, and a signature that says [[ "C.T."|Project-Ceterai ]].  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

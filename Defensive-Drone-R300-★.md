@@ -11,8 +11,7 @@ Race descriptions:
 
 R200, or **PDR200**, is an older model of defensive drone, that was developed before altas were able to fully understand ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] and void energy. It used [[ mical|mical ]] crystals, found on asteroids on relatively safe distances from their ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] planet origins, as energy concentrators, and had a much smoother armor structure compared to R300, similar to that of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ lava drone|Lava-Drone-★★ ]].
 
-<details>
-<summary>Pickup Messages: (Expand 2 items)</summary>
+<details><summary>Pickup Messages: (Expand 2 items)</summary>
 
 - The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
@@ -33,15 +32,14 @@ Its heavy armored structure was designed and manufactured by EDS.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **default** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: 0.995):
     - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]] x*1* (weight: 0.005)
 
 Contains following **bow** loot:
@@ -49,11 +47,11 @@ Contains following **bow** loot:
 - for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_eds` x*1* (weight: always present):
     - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
 - loot pool `ct_alta_eds` x*1* (weight: always present):
     - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.995)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.995)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png) [[ EDS Android Defensystem ★|EDS-Android-Defensystem-★ ]] x*1* (weight: 0.005)
 
 </details>

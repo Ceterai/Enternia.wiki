@@ -1,14 +1,13 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) **Elin Drone ★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *130* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An armored drone originally created to patrol and protect [[ Elin Gardens|Elin-Gardens ]]. It has partially overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]]  
+An armored drone originally created to patrol and protect [[ Elin Gardens|Elin-Gardens ]]. It has partially overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara roots|Yaara-Root ]].  
 In its nature, this drone is a direct analogy of the security drone, with slight adjustments to better fit its new specific goals.  
 
 Race descriptions:
 
 - [[ Alta|Alta ]]: This cutie is any caretaker's little helper! Slightly overprotective one at that, too.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
@@ -27,8 +26,7 @@ Has medium armor mostly made from titanium, and thus might appear slightly bulki
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **default** loot:
 

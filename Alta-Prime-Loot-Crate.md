@@ -7,17 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: It says "MECA" on the side, similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR pods|GSR-Pod-★★★ ]]. I wonder what this means.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
@@ -26,7 +24,7 @@ Contains following **treasure** loot:
     - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
     - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
     - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage) x*1* (weight: 0.02)
-    - `ct_alta_med_mimic` x*1* (weight: 0.12)
+    - `ct_aid_mimic` x*1* (weight: 0.12)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]] x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Catalyst ★★★|Catalyst-★★★ ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) [[ Tsay-Cola|Tsay-Cola ]] x*1* (weight: 0.12)

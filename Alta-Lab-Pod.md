@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protected bionid pod with isolated airtight space that can be used for storage.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A high-tech containment pod with isolated environment. Used in alta labs for special equipment.
 - [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
@@ -32,8 +31,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following `ct_alta_pod_tier3` treasure:
 
@@ -44,7 +42,7 @@ Contains following `ct_alta_pod_tier3` treasure:
         - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
         - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
         - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage) x*1* (weight: 0.02)
-        - `ct_alta_med_mimic` x*1* (weight: 0.12)
+        - `ct_aid_mimic` x*1* (weight: 0.12)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]] x*1* (weight: 0.06)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Catalyst ★★★|Catalyst-★★★ ]] x*1* (weight: 0.04)
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) [[ Tsay-Cola|Tsay-Cola ]] x*1* (weight: 0.12)
@@ -87,7 +85,7 @@ Contains following `ct_alta_pod_tier3` treasure:
         - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.015)
         - <img src="https://starbounder.org/mediawiki/images/5/5c/Space_Synth.png" width="18" height="15"/> [Space Synth](https://starbounder.org/Space_Synth) x*1* (weight: 0.005)
         - <img src="https://starbounder.org/mediawiki/images/1/1b/Square_Wave.png" width="18" height="15"/> [Square Wave](https://starbounder.org/Square_Wave) x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.15)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.15)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1* (weight: 0.15)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.15)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]] x*1* (weight: 0.05)

@@ -2,8 +2,7 @@
 Can be sold for *1* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A patch of tall grass. Be sure to check for critters!  
 
-<details>
-<summary>Race descriptions: (Expand 7 items)</summary>
+<details><summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): Tall grass. It rustles gently in the breeze.
 - [Avian](https://starbounder.org/Avian): Tall, feathery grass.
@@ -25,8 +24,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*8*
 
-<details>
-<summary>Can be used to craft: (Expand 7 items)</summary>
+<details><summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
@@ -40,8 +38,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 
@@ -54,8 +51,7 @@ Contains following **drop option 2** loot:
 
 </details>
 
-<details>
-<summary>Can be found as loot in: (Expand 11 items)</summary>
+<details><summary>Can be found as loot in: (Expand 11 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]]
@@ -77,7 +73,7 @@ Contains following **drop option 2** loot:
 
 ### Technical Information
 
-Tags: `alterash` `common` `generic` `nature` `verriskoywa`  
+Tags: `alterash` `common` `generic` `koywa` `nature`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_grass4`  

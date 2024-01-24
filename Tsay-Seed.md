@@ -2,8 +2,7 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Grows bitter-sour tsay fruits that when cooked properly can taste like meat.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Tsay is probably the most vibrant tasting fruit out there.
 - [Apex](https://starbounder.org/Apex): If I cook this fruit, it'll taste like chicken.
@@ -16,8 +15,7 @@ Grows bitter-sour tsay fruits that when cooked properly can taste like meat.
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - I See That You'Ve Discovered Some Seeds. I Suggest Planting Them In Some Tilled Soil, And Watering Them Until They Grow. The Tools You Need Can Be Built At A Foraging Table.
 
@@ -27,7 +25,7 @@ Grows bitter-sour tsay fruits that when cooked properly can taste like meat.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) Tsay Seed x*1*):
   - `cttsayseed` x*1*
 
 Can be used to craft:
@@ -36,15 +34,14 @@ Can be used to craft:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **harvest** loot:
 
 - for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.89)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.89)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 0.1)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 0.1)
 
 </details>
 

@@ -2,8 +2,7 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A very weary ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) [[ mooplic shroom|Mooplic-Shroom ]] with a lot of holes in its stipe.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: The worn down looks of the mooplic in this eco chamber are actually a common occurance.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

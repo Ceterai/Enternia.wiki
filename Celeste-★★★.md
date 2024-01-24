@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Just holding it makes me want to protect others. As a child of stars, I accept this Io gift. I hope I can make it worth.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

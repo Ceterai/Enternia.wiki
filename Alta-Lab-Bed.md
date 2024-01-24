@@ -2,8 +2,7 @@
 Can be sold for *55* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced bed with a life support system.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These beds are good for ensuring one's safety. They are also very comfortable.
 - [Apex](https://starbounder.org/Apex): The most comfortable bed in the universe.

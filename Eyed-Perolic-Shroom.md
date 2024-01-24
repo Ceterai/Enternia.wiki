@@ -2,8 +2,7 @@
 Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This unedible-looking shroom is a variation of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_perolic/saplingicon.png) [[ perolic shrooms|Perolic-Shroom ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An eco chamber containing an eyed perolic.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

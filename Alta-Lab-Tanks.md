@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Empty interconnected tanks. The glass seems to be made out of crystals.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An energy filter. This is probably used to exctract ions from certain materials.
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.

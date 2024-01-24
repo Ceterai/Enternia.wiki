@@ -11,8 +11,7 @@ Race descriptions:
 
 A small viona anomaly of certain types, that can often be recognized by crimson-colored wavy optical distortions in the air. These areas can change in sizes, and can be dangerous without proper protection.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
@@ -54,7 +53,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alta` `broadsword` `enchanted` `ice` `melee` `sword` `twinblade` `uncommon` `upgradeableweapon` `vionos` `weapon`  
+Tags: `alta` `broadsword` `enchanted` `ice` `melee` `sword` `twinblade` `uncommon` `upgradeableweapon` `viona` `weapon`  
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_enchanted_twins`  

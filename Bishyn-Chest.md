@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A scary looking crystal chest.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Probably the most compact peace of bishyn furniture. Holds quite a lot for its size aswell.
 - [Apex](https://starbounder.org/Apex): Yeah, a poisonous chest... Really?
@@ -30,8 +29,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following `ct_bishynChest` treasure:
 

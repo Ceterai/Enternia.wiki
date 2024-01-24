@@ -7,17 +7,15 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I better watch out spores. I'm sure these pads are designed by professional altas, but additional safety is always advised by them too.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- I detected an alta loot crate in your inventory. These mini-pods contain random loot, found in a corresponding chest or pod. Altas use these for quick and compact transportation, and thus everything inside is packed tighly. You won't be able to put things back after you open one.
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
 
 </details>
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **treasure** loot:
 
@@ -50,7 +48,7 @@ Contains following **treasure** loot:
 - `hazmatchest` x*1* (weight: 0.005)
 - `hazmatlegs` x*1* (weight: 0.005)
 - `hazmatback` x*1* (weight: 0.005)
-- `ct_alta_head_mimic` x*1* (weight: 0.01)
+- `ct_head_mimic` x*1* (weight: 0.01)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png) [[ Ararang Projectile|Ararang-Projectile ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_aric_collar.png) [[ Toxic Spores Collar ★★|Toxic-Spores-Collar-★★ ]] x*1* (weight: 0.02)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.04)

@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The cabinet made of plant fibre stretched between four large vines.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This furniture is mainly made by a sentient plant-based species that often live in yaara caves and valleys.
 - [Apex](https://starbounder.org/Apex): A big cabinet. Looks like it was made from some plants.

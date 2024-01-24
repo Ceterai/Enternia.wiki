@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A wall mounted titanium monitor. Doesn't really show anything. May need configuring first.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This monitor only accepts encrypted alta signals and should be configured, but I don't have access.
 - [Apex](https://starbounder.org/Apex): A monitor. It shows only a couple of lines, nothing more.

@@ -2,8 +2,7 @@
 Can be sold for *320* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An ultimate [[ alta|Alta ]] database. Used for storing [[ alta|Alta ]] information, documents, codexes and datamasses in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] crystals.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: I can create equipment to use for wiring here.
 - [Apex](https://starbounder.org/Apex): Some sort of an alta mainframe. Might contain useful information.

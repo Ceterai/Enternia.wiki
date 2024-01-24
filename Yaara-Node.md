@@ -2,8 +2,7 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ yaara|Yaara ]] "trees" are actually nodes of intertwined yaara growth. Though they look like trees, technically they're more like bushes.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A yaara node will grow from this eco chamber. Wonderful!
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

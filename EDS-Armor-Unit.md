@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) **EDS Armor Unit** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) **EDS Armor Unit** is a rare lvl.5 [[ crafting material|generic-items#crafting-materials ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Dark metal compound plate made out of multiple layers of deffirent materials. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]-approved.  
 Unlike ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bion compounds|Bion-Compound ]], the EDS Armor Unit is a composite compound mostly made from different metals. It has a similar shine to it, but is much harder then any ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) [[ bionic|Bionics ]].  
@@ -8,8 +8,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: This compound guarantees protection. One of the better things that came from EDS...
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
@@ -20,13 +19,12 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) EDS Armor Unit x*1*):
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) EDS Armor Unit x*1*):
   - <img src="https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png" width="14" height="13"/> [Durasteel Bar](https://starbounder.org/Durasteel_Bar) x*1*
   - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*8*
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
 
-<details>
-<summary>Can be used to craft: (Expand 105 items)</summary>
+<details><summary>Can be used to craft: (Expand 105 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ Alta Ship Bed|Alta-Ship-Bed ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) [[ Alta Ship Chair|Alta-Ship-Chair ]]
@@ -130,7 +128,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
 - <img src="https://starbounder.org/mediawiki/images/f/f9/Blue_Light.png" width="6" height="0.75"/> [Blue Light](https://starbounder.org/Blue_Light)
-- `ct_alta_active_mimic`
+- `ct_tool_mimic`
 - <img src="https://starbounder.org/mediawiki/images/d/d3/Electrical_Barrier.gif" width="3" height="15"/> [Electrical Barrier](https://starbounder.org/Electrical_Barrier)
 - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
 
@@ -138,8 +136,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 12 items)</summary>
+<details><summary>Can be found as loot in: (Expand 12 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) [[ Defensive Droid ★★★|Defensive-Droid-★★★ ]]
@@ -161,5 +158,5 @@ Can be crafted:
 Tags: `alta` `armor` `compound` `eds` `rare` `reagent`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
-In-game ID: `ct_edsarmor`  
-File path (GitHub link): [/items/generic/crafting/ct_edsarmor.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_edsarmor.item)  
+In-game ID: `ct_eds_armor`  
+File path (GitHub link): [/items/generic/crafting/ct_eds_armor.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_eds_armor.item)  

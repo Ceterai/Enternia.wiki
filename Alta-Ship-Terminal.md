@@ -2,8 +2,7 @@
 Can be sold for *84* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A reinforced terminal. Seems like it'll keep working under any conditions.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This terminal was made to work even in worst environments. It even has its own backup energy source.
 - [Apex](https://starbounder.org/Apex): This console offers a large degree of control.

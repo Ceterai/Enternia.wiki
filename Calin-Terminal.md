@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A pretty blue terminal. The calin is used both as a stand and autonomous energy source.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A neat and stylish terminal, the best way to provide user interface in public places.
 - [Apex](https://starbounder.org/Apex): This control panel looks really great.

@@ -2,8 +2,7 @@
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium table with crystals and a reinforced stand. Spacey and functional.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Usually hevika crystals can be dangerous and are kept away and discharged, or are powering something.
 - [Apex](https://starbounder.org/Apex): A one-legged table with hanging down crystals.

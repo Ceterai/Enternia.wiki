@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Ah, a citadel brochure... The information inside of it is taken directly from the General Alta Knowledge Datacenter, like with most post-design brochures about infrastructure.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 
@@ -21,7 +20,7 @@ The citadel itself is equipped with autonomous power supplies and control system
 
 In addition to energy shields and security systems, the citadel is protected by advanced [[ alta robotics|Alta#robotics ]], such as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ defensive drones|Defensive-Drone-R300-★ ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_stalker_droid.png) [[ stalker droids|Stalker-Droid-★ ]], and even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) [[ frigate drones|Frigate-Drone-★★★ ]].  
 
-The walls of the citadel consist of several layers of composite armor, consisting mostly of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_edsarmor.png) [[ EDS armor|EDS-Armor-Unit ]], with some levels being partially air-tight.
+The walls of the citadel consist of several layers of composite armor, consisting mostly of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS armor|EDS-Armor-Unit ]], with some levels being partially air-tight.
 
 While the upper levels of the citadel are dedicated to technical control and communications center, the main entrance levels are the administrative palace, often housing the main staff of the administration, including the city's top commander.  
 

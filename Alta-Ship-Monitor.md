@@ -2,8 +2,7 @@
 Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A small monitor. But what does it display?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A small monitor that only accepts encrypted connections. Airtight so can work in any environment.
 - [Apex](https://starbounder.org/Apex): I can't read this.

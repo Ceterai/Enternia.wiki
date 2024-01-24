@@ -1,8 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/kodorric/ct_kodorric4.png) **Gloopy Kodorric Shroom** is a common [[ light|Lights ]].  
 A toxic glowing oshroom.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Kodorrics are shrooms full on useful biosamples. Great for making different types of medicine.
 - [Apex](https://starbounder.org/Apex): This is a gently lit oshroom.
@@ -19,8 +18,7 @@ This object **doesn't drop itself** when broken.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

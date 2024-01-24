@@ -2,8 +2,7 @@
 Can be sold for *72* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A minifridge that seems to be running on crystal energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This minifridge uses charged gheatchyn crystals as a subcoolant and discharged ones as a battery. Creative and useful.
 - [Apex](https://starbounder.org/Apex): A compact fridge. It seems like it is fueled by crystals.

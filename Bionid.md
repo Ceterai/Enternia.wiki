@@ -24,8 +24,7 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 11 items)</summary>
+<details><summary>Can be used to craft: (Expand 11 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_bionid_augment.png) [[ Bionid Augment|Bionid-Augment ]]
@@ -43,8 +42,7 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 7 items)</summary>
+<details><summary>Can be found as loot in: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) [[ Bulbonid|Bulbonid ]]

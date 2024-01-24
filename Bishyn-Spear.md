@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: The handle is so smooth, yet it grips quite nicely too, that's very cool! Not a lot of uses to it though. I know that these are sometimes used to manually carve different weaker crystals, like gheatsyn, but I don't think I plan on doing anything like that.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
@@ -52,7 +51,8 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `bishyn` `crystal` `melee` `poison` `rare` `spear` `upgradeableweapon` `weapon`  
+Tags: `alta` `bishyn` `crystal` `melee` `poison` `rare` `spear` `upgradeableweapon` `weapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_bishyn_spear`  
 File path (GitHub link): [/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.activeitem)  

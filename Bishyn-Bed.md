@@ -2,8 +2,7 @@
 Can be sold for *35* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A stunningly clean bed on a crystal base.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: In actuality refined bishyn is harmless, so sleeping on a bed like this one shouldn't cause any issues.
 - [Apex](https://starbounder.org/Apex): I refuse to sleep here. These crystals are poisonous.

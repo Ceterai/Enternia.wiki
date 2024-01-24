@@ -3,8 +3,7 @@ Can be sold for *36* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]] depths and in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]], this blueish crystal deposit is highly ionized. [[ Alta|Alta ]]-scan for more.  
 At its core, this crystal is filled with plasma, while usually safe to outside touch, the ionization brings the energy outside, making any contact potentially dangerous.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A crystal full of alternia energy. So powerful! I can break it to get some fully-charged alternia shards.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
@@ -27,8 +26,7 @@ Health: 16
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

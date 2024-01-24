@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Those three glowing circles are the multi-state visor of the helmet. I heard it can change polarities and types of vision and even blends them together. Neat.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've got a hold of a level [[ 6+|6+ ]] alta head armor piece. Among usual protection and a special effect, these usually have an in-built [[ breath protection|breath-protection ]], meaning you no longer have to use a [[ Breathing EPP|Breathing-EPP ]] in places where you couldn't breath.
 

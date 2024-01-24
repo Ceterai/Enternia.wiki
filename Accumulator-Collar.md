@@ -2,8 +2,7 @@
 Can be sold for *1120* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A collar that makes your pet immune to electric effects and repell enemies with energy waves when attacked. Made from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You Discovered A Collar. When Worn By A Tamed Monster, These Collars Can Provide A Wide Range Of Benefits. You Can Add Them To A Filled Capture Pod With A Right-Click.
 

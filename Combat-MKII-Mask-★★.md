@@ -11,7 +11,7 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 ### Technical Information
 
-Tags: `alta` `alta_combat` `rare` `tier5armour`  
+Tags: `alta` `combat` `rare` `tier5armour`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_combat_mask_mk2`  

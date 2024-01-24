@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I like this nice visor shape, as well as these friendly colors! ❤ Can I keep it? Pleeease!..
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
@@ -27,8 +26,7 @@ This set of functions is often attributed to scouting drones, as well as persona
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **default** loot:
 

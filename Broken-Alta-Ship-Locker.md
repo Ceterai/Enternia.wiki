@@ -2,8 +2,7 @@
 Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A locker. Store some stuff, why don't you?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A broken storage system designed for a ship.
 - [Apex](https://starbounder.org/Apex): A broken storage system.

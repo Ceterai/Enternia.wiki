@@ -2,8 +2,7 @@
 Can be sold for *224* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A material dispensing pod.  
 
-<details>
-<summary>Race descriptions: (Expand 6 items)</summary>
+<details><summary>Race descriptions: (Expand 6 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): This pod dispenses materials for crafting.
 - [Avian](https://starbounder.org/Avian): Free crafting materials. Nice.
@@ -14,8 +13,7 @@ A material dispensing pod.
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.

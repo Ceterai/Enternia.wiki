@@ -3,8 +3,7 @@ Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 It's some sort of electrical barrier. Looks dangerous...  
 This simple, yet effective alta version of a tesla gate can consume quite a lot of energy when active, so should only be used when necessary.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Technically you could pass through this barrier... but I wouldn't recommend.
 - [Apex](https://starbounder.org/Apex): This current forms a shield to keep things from passing through.

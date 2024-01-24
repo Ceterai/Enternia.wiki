@@ -2,8 +2,7 @@
 Can be sold for *1680* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This luminous EPP module gives you electric protection and makes you highly illuminated.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
 

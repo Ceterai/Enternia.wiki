@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) **Tsay** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) **Tsay** is a common lvl.1 [[ food item|consumable-items#food-items ]].  
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A very sour, slightly bitter, sometimes sweet fruit. What a mix.  
 A well-balanced flavor great for soury products. For example, altas often substitute lemons with tsays in their lemonades and sodas as a more common and thus more affordable alterative.  
@@ -10,8 +10,7 @@ Race descriptions:
 
 ### Crafting
 
-<details>
-<summary>Can be used to craft: (Expand 7 items)</summary>
+<details><summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ Assorti|Assorti ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tsay_cooked.png) [[ Cooked Tsay|Cooked-Tsay ]]
@@ -40,5 +39,5 @@ Can be found as loot in:
 
 Tags: `common` `tsay`  
 Level: 1  
-In-game ID: `cttsay`  
-File path (GitHub link): [/items/generic/produce/cttsay.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/cttsay.consumable)  
+In-game ID: `ct_tsay`  
+File path (GitHub link): [/items/generic/produce/ct_tsay.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_tsay.consumable)  

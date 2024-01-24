@@ -2,8 +2,7 @@
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The Captain sits here to fly the ship.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This chair has ship navigation interface integrated. I can control the ship from here.
 - [Apex](https://starbounder.org/Apex): Ahh... Sweet freedom. I can use the ship's navigator from this chair.

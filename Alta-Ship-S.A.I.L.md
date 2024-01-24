@@ -2,8 +2,7 @@
 Can be sold for *600* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Ship-based Artificial Intelligence Lattice, or S.A.I.L for short.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A piece of acquired tech. Lets you talk to an AI assistant.
 - [Apex](https://starbounder.org/Apex): I can talk to SAIL through this console.

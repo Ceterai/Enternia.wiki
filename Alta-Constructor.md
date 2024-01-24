@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 For [[ alta|Alta ]] decorations, furniture, traps and natural objects. [[ Alta|Alta ]]-scan objects crafted here to know more about them!  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: This crafting station contains blueprints for certain alta decorations and small structures.
 - [Apex](https://starbounder.org/Apex): A workbench, presumably for general works with titanium and crystal matters.

@@ -3,8 +3,7 @@ Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A bunch of electrified thorny roots. That big spike on top makes it look like a unicorn's horn.  
 Those crystals grow naturally from the root endings, although this process is a result of heavy alternia influence on the plant, as well as overall external electric aspect of it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: To some extent it's altas fault that these yaara roots are like this. Excessive alternia energy is to blame.
 - [Apex](https://starbounder.org/Apex): I don't really beleive in unicorns, but this bunch of thorns remind me of one.
@@ -23,8 +22,7 @@ Health: 4.5
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

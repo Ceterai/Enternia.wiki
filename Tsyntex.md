@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Let me liquify some annoying drois with this. Or is it liquidate? Liquinade? Yeah, that's it.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
@@ -30,6 +29,14 @@ It feels a little heavier than usual, but part of that can be attributed to a di
 
 **Ultimate Gheablast**: Semiauto ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) bursts on press (+1 blast per burst), or 2x [[ gheatsyn charges|gheatsyn-charges ]] on hold (40% faster charge). The hold damage increases by 0.2% for every ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn shard|Gheatsyn-Shard ]] in inventory (max 300 or 60%).  
 Now packing a special accelerator module ran on stardust, it speeds up tsyntex significantly, improving overall performace of this tool.  
+
+### Crafting
+
+Can be crafted:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) Tsyntex x*1*):
+  - `raygun` x*1*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*940*
 
 ### Loot
 

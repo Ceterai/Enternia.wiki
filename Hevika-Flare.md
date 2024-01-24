@@ -15,8 +15,7 @@ Can be crafted:
   - `flare` x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*16*
 
-<details>
-<summary>Can be used to craft: (Expand 7 items)</summary>
+<details><summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) [[ Hevika Console|Hevika-Console ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_hatch/icon.png) [[ Hevika Hatch|Hevika-Hatch ]]

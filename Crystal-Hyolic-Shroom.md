@@ -2,8 +2,7 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This variation of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) [[ hyolic shroom|Hyolic-Shroom ]] has weird crystal-looking growth on its stipe.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: An eco chamber with a crystallic hyolic in it.
 - [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.

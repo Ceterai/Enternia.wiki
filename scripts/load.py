@@ -53,11 +53,23 @@ def get_objects_flat(paths: list[str]) -> list[dict]:
 def open_page(path: str, filename: str):
     return open(os.path.join(config.ROOT_TARGET, path or '', filename), 'w', encoding="utf-8")
 
+def get_ext(path: str):
+    return path.split('.')[-1]
+
+def get_patches(obj):
+    if len(obj) > 0 and type(obj[0]) == list:
+        return obj[0]
+    return obj
+
+def get_patches_or_records(path):
+    obj = get_obj(path)
+    return get_patches(obj) if get_ext(path) == 'patch' else obj
+
 
 class CockpitLib:
 
     def __init__(self):
-        self.patches = get_obj(config.COCKPIT_CONFIG)
+        self.patches = get_patches(get_obj(config.COCKPIT_CONFIG))
         self.tables = self.get_all_tables()
         self.weather = self.get_weather()
 
@@ -68,9 +80,7 @@ class CockpitLib:
         return patch.get('value', {})
 
     def is_weather(self, path: str):
-        if path[:17] == '/displayWeathers/':
-            return True
-        return False
+        return path[:17] == '/displayWeathers/'
 
     def get_all_tables(self):
         tables: dict[str] = {}
@@ -85,7 +95,7 @@ class CockpitLib:
 class ChestLib:
 
     def __init__(self):
-        self.patches = get_obj(config.CHESTS_CONFIG)
+        self.patches = get_patches(get_obj(config.CHESTS_CONFIG))
         self.tables = self.get_all_tables()
 
     def get_path(self, patch: dict) -> str:
@@ -147,7 +157,7 @@ class ChestLib:
 class RadioLib:
 
     def __init__(self):
-        self.patches = get_obj(config.RADIO_CONFIG)
+        self.patches = get_patches(get_obj(config.RADIO_CONFIG))
         self.tables = self.get_all_tables()
 
     def get_path(self, patch: dict):

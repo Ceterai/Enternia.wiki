@@ -2,8 +2,7 @@
 Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, blue reed flowers.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Blue 'skoywa flowers can be used as spices in some alta dishes. Nifty!
 - [Apex](https://starbounder.org/Apex): Reeds.
@@ -31,8 +30,7 @@ Can be used to craft:
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 
@@ -67,7 +65,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `common` `generic` `nature` `verriskoywa`  
+Tags: `alterash` `common` `generic` `koywa` `nature`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_alto_twin`  

@@ -3,8 +3,7 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A poster covered in yellow markings. It's about a fighting contest.
 The bottom line says "![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]" in capital letters.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Seems like the item you just picked up belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] - an independant alta mercenary faction. Let's hope you don't find the previous owner of this item.
 

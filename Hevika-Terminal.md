@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A crystal-powered terminal. Can be used to control stuff.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A neatly designed terminal with additional segments for visual elements. Powered by alternia.
 - [Apex](https://starbounder.org/Apex): A terminal on a white reinforced stand.

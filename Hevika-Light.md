@@ -2,8 +2,7 @@
 Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A decorative wall light made out of a crystal. Small sparks shine around it from time to time.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Actually a very neat peace of technology - autonomous and safe, while comfortably bright!
 - [Apex](https://starbounder.org/Apex): This light fills the room with atmosphere of peace.

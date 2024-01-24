@@ -2,8 +2,7 @@
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A titanium light fixture on simplistic holders. Has crystals instead of lightbulbs.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A basic ceiling light, you can find these in most alta buildings.
 - [Apex](https://starbounder.org/Apex): A light fixture made from metal.

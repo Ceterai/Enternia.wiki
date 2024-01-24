@@ -22,5 +22,5 @@ Can be found as loot in:
 Tags: `alta` `rare`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_eds_beret`  
-File path (GitHub link): [/items/armors/alta/other/eds_beret/ct_alta_eds_beret.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/other/eds_beret/ct_alta_eds_beret.head)  
+In-game ID: `ct_eds_beret`  
+File path (GitHub link): [/items/armors/alta/other/eds_beret/ct_eds_beret.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/other/eds_beret/ct_eds_beret.head)  

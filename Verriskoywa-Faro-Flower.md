@@ -2,8 +2,7 @@
 Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Tall, yellow reed flower.  
 
-<details>
-<summary>Race descriptions: (Expand 7 items)</summary>
+<details><summary>Race descriptions: (Expand 7 items)</summary>
 
 - [Apex](https://starbounder.org/Apex): Reeds.
 - [Avian](https://starbounder.org/Avian): Just reeds.
@@ -27,12 +26,12 @@ Can be crafted:
 Can be used to craft:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]]
+- `browndye`
 - `yellowdye`
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 
@@ -63,7 +62,7 @@ Can be found as loot in:
 
 ### Technical Information
 
-Tags: `alterash` `common` `generic` `nature` `verriskoywa`  
+Tags: `alterash` `common` `generic` `koywa` `nature`  
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_faro`  

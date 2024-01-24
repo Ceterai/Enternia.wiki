@@ -3,8 +3,7 @@ Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 An extensive culinary [[ ebook|ebook ]] that goes in-depth into alta cooking culture and its meaning to altas in general, as well as provides advanced recipes as examples. (Unlocks tier 3 recipes)  
 This ebook was written by a grand alta chef named Miara, a very caring alta looking forward to educate less experienced altas how to cook!  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

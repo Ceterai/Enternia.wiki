@@ -16,8 +16,7 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
   - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Water](https://starbounder.org/Water) x*1*
 
-<details>
-<summary>Can be used to craft: (Expand 51 items)</summary>
+<details><summary>Can be used to craft: (Expand 52 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/secret/statue_lenn/icon.png) [[ Alta Lenn Statue|Alta-Lenn-Statue ]]
@@ -70,6 +69,7 @@ Can be crafted:
 - <img src="https://starbounder.org/mediawiki/images/4/48/CrystalTable.png" width="15" height="6"/> [Crystal Table](https://starbounder.org/Crystal_Table)
 - `ct_cetereye`
 - `ct_starsteel`
+- `ct_tool_mimic`
 
 </details>
 

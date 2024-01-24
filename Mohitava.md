@@ -5,7 +5,7 @@ While its origins fall outside of alta culture, it got quickly adapted with ingr
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: A very refreshing drink with a pretty simple recipe. I heard it was on of Orchid's favorites!
+- [[ Alta|Alta ]]: A very refreshing drink with a pretty simple recipe. I heard it was one of Orchid's favorites!
 
 ### Item Variants
 

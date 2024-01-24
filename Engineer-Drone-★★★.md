@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: Such an irreplaceable thing when it comes to building esetera labs, as well as astera ones. Huge and amazing!
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
@@ -27,8 +26,7 @@ This drone was developed to operate in unsafe conditions.
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **default** loot:
 

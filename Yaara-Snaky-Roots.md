@@ -3,8 +3,7 @@ Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 Entangled pile of roots that look like some twisted snake. Except with spikes and electricity.  
 Those crystals grow naturally from the root endings, although this process is a result of heavy alternia influence on the plant, as well as overall external electric aspect of it.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These protective measures are arguably good for yaara, especially with nearby warped forests.
 - [Apex](https://starbounder.org/Apex): Snaky sharp vines. They look deadly.
@@ -23,8 +22,7 @@ Health: 4.5
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

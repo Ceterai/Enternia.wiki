@@ -2,8 +2,7 @@
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 The massive calin inside is used both as a protection layer and as an energy source.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: The main reason entertainment places use gates like these is to ensure safety and autonomy in case of emergencies.
 - [Apex](https://starbounder.org/Apex): This door has a crystal mounted inside of it.

@@ -2,8 +2,7 @@
 Can be sold for *14* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An [[ alta|Alta ]] flag. The symbol of Alliana. Use **[E]** to bookmark a teleportation location.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: I can use this flag's locator module as a teleportation waypoint.
 - [Apex](https://starbounder.org/Apex): An Alta flag. I can use this as a waypoint for teleportation.
@@ -16,8 +15,7 @@ An [[ alta|Alta ]] flag. The symbol of Alliana. Use **[E]** to bookmark a telepo
 
 </details>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - I Am Able To Reconfigure The Ship'S Teleporter To Teleport Directly To The Location Marked By This Flag. Place And Interact With The Flag To Establish A Name.
 
@@ -29,7 +27,7 @@ Can be crafted:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) Alta Flag x*1*):
   - <img src="https://starbounder.org/mediawiki/images/d/db/Woven_Fabric.png" width="14" height="12"/> [Woven Fabric](https://starbounder.org/Woven_Fabric) x*20*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*8*
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*8*
 
 ### Technical Information
 

@@ -2,8 +2,7 @@
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A complex device on a small stand. What is it for?  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: These amplifiers are often parts of huge constructions, like esetera labs, mothership, or even terraformers...
 - [Apex](https://starbounder.org/Apex): A crystal sample on the white stand.

@@ -3,8 +3,7 @@ Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pix
 A crystal deposit, a bit shaky to the touch. Seems like special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals.  
 These form naturally in highly crystallic environments and tend to grow in patches on relatively plateau areas.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: Bishyn crystals are poisonous. Better be careful.
 - [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
@@ -23,8 +22,7 @@ Health: 4
 
 ### Loot
 
-<details>
-<summary>Full list of possible loot: (Expand many items)</summary>
+<details><summary>Full list of possible loot: (Expand many items)</summary>
 
 Contains following **drop option 1** loot:
 

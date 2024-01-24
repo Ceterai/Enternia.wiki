@@ -3,8 +3,7 @@ Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pi
 An important part of alta history. For some reason, it reads like... a fairytale?  
 Seems like this is Part 3.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 

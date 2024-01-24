@@ -2,8 +2,7 @@
 Can be sold for *196* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This moonrock formation seems pretty. Pretty suspicious.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A big enterite sample! This stuff can be dangerous in this quantity.
 - [Apex](https://starbounder.org/Apex): A fascinating rock formation! Seems like a great place to rest nearby...

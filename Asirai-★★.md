@@ -18,8 +18,7 @@ You can read more about this mysterious spear here: **[Ceterai's Set - Asirai](h
 
 **Asirai**<br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) <span style="color:#2C82C9"><span style="font-weight:bold">Memories:</span> This sharp double-ended spear fills its targets with electric tension.</span><br>![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) <span style="color:#9365B8"><span style="font-weight:bold">Dreams:</span> It feels like its missing something. Stardust, perhaps?</span></td></tr></thead></table>
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 

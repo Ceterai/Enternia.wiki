@@ -5,8 +5,7 @@ This [[ ebook|ebook ]] describes different runeva recipes and the [[ alta cultur
 
 Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.  
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 
@@ -14,7 +13,7 @@ Though some of the mentioned dishes are not included in this issue, it provides 
 
 Contains following information:
 
-[[ Runeva cuisine|Alta#runeva ]] is based on the triad of commonly found alta fruits - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ aya|Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ gil|Gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ tsay|Tsay ]]. Together, these three ingredients are able to produce a vast variety of tastes and textures.  
+[[ Runeva cuisine|Alta#runeva ]] is based on the triad of commonly found alta fruits - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ aya|Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ gil|Gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ tsay|Tsay ]]. Together, these three ingredients are able to produce a vast variety of tastes and textures.  
 
 Something as simple as a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ runeva assorti|Runeva-Cuisine-Book ]] can have different feelings to it depending on ratios and preparation methods.
 
@@ -26,7 +25,7 @@ More complicated examples, like ![ ](https://raw.githubusercontent.com/Ceterai/E
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Tarts|Runeva-Cuisine-Book ]] are sweet gil desserts, that involve the gil pulp with no seeds. Instead, the seeds are sprinkled on top and mashed to add to the bottom cover. Tarts as a type of desserts were initially brought in by outsiders, but have slowly found their popularity among some altas.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]] is a popular alta dessert that consists of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ baked aya|Baked-Aya ]] & gil powder covered in gil oil and some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctwoodsap.png) [[ ionic ferment|Ionic-Ferment ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]] is a popular alta dessert that consists of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ baked aya|Baked-Aya ]] & gil powder covered in gil oil and some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ ionic ferment|Ionic-Ferment ]].  
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Aya Prime|Runeva-Cuisine-Book ]] is a semi-baked boiled aya, mashed and put back into its cover, creating an illusion of a regular alta. This is often used as a surprise dish or as a party trick.
 
@@ -49,8 +48,7 @@ Can be crafted:
 
 ### Loot
 
-<details>
-<summary>Can be found as loot in: (Expand 5 items)</summary>
+<details><summary>Can be found as loot in: (Expand 5 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]

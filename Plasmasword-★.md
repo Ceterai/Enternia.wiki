@@ -5,14 +5,13 @@ A combat tool used by [[ alta|Alta ]] soldiers in melee fights. The energy power
 
 This **energy tool** is considered a visit card of **alta gladiators**, and is often used by many [[ Faradea legends|Faradea#legends ]].
 
-**Arcanas**, or alta gladiators, are berserk-type combat units, enhanced with a powerful **arcana exoskeleton**, allowing them to move at great speeds and jump much higher that usual, as well as put significatnly more power into each hit of their weapon.  
+**Arkanas**, or alta gladiators, are berserk-type combat units, enhanced with a powerful **arkana exoskeleton**, allowing them to move at great speeds and jump much higher that usual, as well as put significatnly more power into each hit of their weapon.  
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through [[ titanium|titanium ]] and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ ayakut|Ayaka-Wood ]]!
+- [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through [[ titanium|titanium ]] and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ ayakut|Ayaka-Wood ]]!
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
@@ -56,7 +55,8 @@ Can be crafted:
 
 ### Technical Information
 
-Tags: `broadsword` `ceterai` `combat` `electric` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
+Tags: `alta` `broadsword` `ceterai` `combat` `electric` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasmasword`  
 File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem)  

@@ -2,8 +2,7 @@
 Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 It looks like a server. I wonder what kind of games could be hosted on that.  
 
-<details>
-<summary>Race descriptions: (Expand 8 items)</summary>
+<details><summary>Race descriptions: (Expand 8 items)</summary>
 
 - [[ Alta|Alta ]]: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
 - [Apex](https://starbounder.org/Apex): A secure server. Inaccessible.

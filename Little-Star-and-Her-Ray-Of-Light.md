@@ -7,8 +7,7 @@ Race descriptions:
 
 - [[ Alta|Alta ]]: I've heard this story is about a real asta, who once met an actual time drifter, thinking it's a ray of light. Very lovely.
 
-<details>
-<summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
 
