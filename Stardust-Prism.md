@@ -25,7 +25,7 @@ Health: 20
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*2* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*3* (weight: 1.0)
 

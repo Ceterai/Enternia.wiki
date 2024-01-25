@@ -34,9 +34,9 @@ Contains following **bow** loot:
 
 - for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
 - loot pool `ct_alta_tier3` x*1* (weight: 0.95):
-    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
+  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android Head ★|Combat-Android-Head-★ ]] x*1* (weight: 0.01)
 
 </details>

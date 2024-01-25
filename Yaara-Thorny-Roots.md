@@ -26,17 +26,17 @@ Health: 4.5
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*2* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1* (weight: 1.0)
 
 Contains following **drop option 3** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 
 </details>
 

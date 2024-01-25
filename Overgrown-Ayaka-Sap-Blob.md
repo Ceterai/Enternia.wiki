@@ -25,8 +25,8 @@ Contains following **smash** loot:
 
 - for level **1+**:
 - loot pool `ct_smashable_sap_blob` x*1* (weight: always present):
-    - for level **1+** (pool rounds: x*1* (weight: 0.2), x*2* (weight: 0.6), x*3* (weight: 0.2)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
+  - for level **1+** (pool rounds: x*1* (weight: 0.2), x*2* (weight: 0.6), x*3* (weight: 0.2)):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1* (weight: always present)
 
 </details>

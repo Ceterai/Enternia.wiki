@@ -12,7 +12,7 @@ Middle max size: 6
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - <img src="https://starbounder.org/mediawiki/images/9/94/Toxic_Waste.png" width="12" height="13"/> [Toxic Waste](https://starbounder.org/Toxic_Waste) x*1* (weight: 1.0)
 
 </details>

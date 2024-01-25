@@ -12,31 +12,31 @@ Middle max size: 2
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
 
 Contains following **drop option 3** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
 
 Contains following **drop option 4** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]] x*1* (weight: 1.0)
 
 Contains following **drop option 5** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 
 Contains following **drop option 6** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 
 </details>
 

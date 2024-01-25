@@ -36,7 +36,7 @@ Contains following **harvest** loot:
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/ct_warped_hive_seed/icon.png) [[ Warped Hive Seed|Warped-Hive-Seed ]] x*1* (weight: 1.0)
 
 </details>

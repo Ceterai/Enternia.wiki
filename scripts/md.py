@@ -22,23 +22,26 @@ def icon(s: str|list) -> str:
 def qs(s: str) -> str:
     return f'`{s}`' if s else ''
 
+def li(s: str) -> str:
+    return f'- {s}'
+
+def ln(s: str) -> str:
+    return f'{li(s)}\n'
+
 def many(s: str) -> str:
     return '' if not s else (s + 'es' if s[-1] == 's' or s[-1] == 'h' else (s[:-1] + 'ies' if s[-1] == 'y' else s + 's'))
 
 def item(name: str, link: str, icon: str = None) -> str:
     return (f'{icon} ' if icon else '') + (f'[[ {name}|{link} ]]' if link[:8] != 'https://' and link[:7] != 'http://' else f'[{name}]({link})')
 
-def list_item(item: str) -> str:
-    return f'- {item}'
-
 def list_link(name: str, link: str, icon: str = None) -> str:
-    return list_item(item(name, link, icon))
+    return li(item(name, link, icon))
 
 def build_item(name: str, icon: str = None) -> str:
     return item(up(safe(name)), urlf(name), icon)
 
 def build_list_link(name: str, icon: str = None) -> str:
-    return list_item(build_item(name, icon))
+    return li(build_item(name, icon))
 
 def mini(s: str) -> str:
     return safe(s).replace('★', '').replace('❤', '').lower().replace('\'', '').replace(' ', '').replace('-', '').replace('.', '').replace('_', '').replace('"', '')

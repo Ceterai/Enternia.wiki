@@ -25,33 +25,33 @@ Health: 8
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 2** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*1* (weight: 1.0)
 - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 3** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*2* (weight: 1.0)
 
 Contains following **drop option 4** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - <img src="https://starbounder.org/mediawiki/images/b/b4/Smooth_Ice.png" width="12" height="12"/> [Smooth Ice](https://starbounder.org/Smooth_Ice) x*1* (weight: 1.0)
 
 Contains following **drop option 5** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 1.0)
 
 Contains following **drop option 6** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 1.0)
 
 </details>

@@ -42,12 +42,11 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
             if bps:
                 body = ''
                 for bp in bps:
-                    sources = ', '.join(lib.bps.get_crafting_tables(bp))
-                    body = body + f'- {sources} (takes {lib.bps.get_duration(bp)}s, outputs {wp.icon} {wp.name}{nw(lib.bps.get_output_amount(bp))}):\n'
-                    body = body + ''.join([find_list_item(obj.get('item', ''), lib.obj, n=lib.bps.get_amount(obj), prefix='  ') for obj in lib.bps.get_inputs(bp)])
+                    body = body + md.ln(', '.join(bp.sources) + f' (takes {bp.dur}s, outputs {wp.icon} {wp.name}{nw(bp.n)}):')
+                    body = body + ''.join([find_list_item(obj.uid, lib.obj, n=obj.n, prefix='  ') for obj in bp.input])
                 wp.body = wp.body + get_expand(body, 'Can be crafted:', len(bps), 3)
             if uses:
-                body = ''.join(get_item_list(tuple(lib.bps.get_output_uid(use) for use in uses), lib.obj, prefix=''))
+                body = ''.join(get_item_list(tuple(use.uid for use in uses), lib.obj, prefix=''))
                 wp.body = wp.body + get_expand(body, 'Can be used to craft:', len(uses))
         if lbps := wp.obj.get('learnBlueprintsOnPickup', []):
             body = ''.join(get_item_list(lbps, lib.obj, prefix=''))
@@ -122,19 +121,19 @@ def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
 
 def get_pickup(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
     if msgs := wp.pickup:
-        body = get_expand(''.join(f'- {md.replace(m, {**lib.uids, **lib.names}, True, True, lib.radios)}\n' for m in msgs), 'Pickup Messages:', len(msgs), 0)
+        body = get_expand(''.join(md.ln(md.replace(m, {**lib.uids, **lib.names}, True, True, lib.radios)) for m in msgs), 'Pickup Messages:', len(msgs), 0)
         if not original_wp:
             return body
     return ''
 
 def md_any(s, lib: rs.Library):
-    return md.list_item(md.replace(s, lib.full)) + '\n'
+    return md.li(md.replace(s, lib.full)) + '\n'
 
 def nw(n: int = None, w: str = None, p=' '):
     return (f'{p}x*{n}*' if n else '') + (f' (weight: {w})' if w else '')
 
-def get_list_item(uid: str, obj: wiki.Page = None, n: int = None, w: str = None, prefix='  ', suffix='\n', list_md='- '):
-    return prefix + list_md + (obj.link if obj else (db.link(*(db.WIKI_LINKS[uid])) if uid in db.WIKI_LINKS else md.qs(uid))) + nw(n, w) + suffix
+def get_list_item(uid: str, obj: wiki.Page = None, n: int = None, w: str = None, prefix='  '):
+    return prefix + md.ln((obj.link if obj else (db.link(*(db.WIKI_LINKS[uid])) if uid in db.WIKI_LINKS else md.qs(uid))) + nw(n, w))
 
 def find_list_item(uid: str, obj_lib: list[wiki.Page], **kwargs):
     return get_list_item(uid, rs.find_obj(uid, obj_lib), **kwargs)
@@ -145,19 +144,16 @@ def get_item_list(uids: list[str], obj_lib: list[wiki.Page], **kwargs):
     uids = sorted(tuple(item for item in all_results if type(item) == str))
     return tuple(get_list_item(item.uid, item, **kwargs) for item in items) + tuple(get_list_item(uid, **kwargs) for uid in uids)
 
-def get_loot_list(lib: rs.LootLib, obj_lib: list[wiki.Page], loot_tables: list, prefix=''):
+def get_loot_list(lib: rs.LootLib, obj_lib: list[wiki.Page], loot_tables: rs.LootTable, prefix=''):
     result = ''
-    for loot in loot_tables:
-        l = lib.get_loot_values(loot)
-        rounds = ', '.join([nw(f[1], f[0], '') for f in l.get('poolRounds', [])])
-        result = result + prefix + f'- for level **{lib.get_loot_level(loot)}+**' + (f' (pool rounds: {rounds})' if rounds else '') + ':\n'
-        for (f, w) in [(f, 'always present') for f in lib.get_fill_items(l)] + [(f, f.get("weight", 0.0)) for f in lib.get_pool_items(l)]:
-            uid = lib.get_item_uid(f)
-            if lib.is_pool(f) and uid in lib.tables:
-                result = result + prefix + f'- loot pool `{uid}`' + nw(lib.get_item_amount(f), w) + ':\n'
-                result = result + get_loot_list(lib, obj_lib, lib.tables[uid], prefix + '    ')
+    for loot in loot_tables.entries:
+        rounds = ', '.join([nw(f[1], f[0], '') for f in loot.rounds])
+        result = result + prefix + f'- for level **{loot.level}+**' + (f' (pool rounds: {rounds})' if rounds else '') + ':\n'
+        for f in loot.all:
+            if f.is_pool and f.uid in lib.tables:
+                result = result + prefix + f'- loot pool `{f.uid}`{nw(f.n, f.weight)}:\n' + get_loot_list(lib, obj_lib, lib.tables[f.uid], prefix + '  ')
             else:
-                result = result + prefix + get_list_item(uid, rs.find_obj(uid, obj_lib, lib, lib.is_pool(f)), lib.get_item_amount(f), w, '')
+                result = result + prefix + get_list_item(f.uid, rs.find_obj(f.uid, obj_lib, lib, f.is_pool), f.n, f.weight, '')
     return result
 
 def get_stat_val(stat, lib: rs.Library, metric: str = '', no_dmg=False):

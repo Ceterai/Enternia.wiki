@@ -1,4 +1,4 @@
-The mod adds a total of 476 items.
+The mod adds a total of 482 items.
 
 ## Navigation
 
@@ -36,6 +36,7 @@ The mod adds a total of 476 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Tools|active-items#tools ]] (1 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png) [[ Spears|active-items#spears ]] (9 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Broadswords|active-items#broadswords ]] (6 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png) [[ Shortswords|active-items#shortswords ]] (6 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png) [[ Axes|active-items#axes ]] (2 items)
 - [[ Clothing|clothing ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/chest/icon.png) [[ Chest Armors|clothing#chest-armors ]] (9 items)

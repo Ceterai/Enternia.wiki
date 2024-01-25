@@ -66,18 +66,25 @@ def get_patches_or_records(path):
     return get_patches(obj) if get_ext(path) == 'patch' else obj
 
 
-class CockpitLib:
+class AbstractLib:
+
+    def get_path(self, patch: dict) -> str:
+        return patch.get('path', '')
+
+    def get_pathname(self, patch: dict) -> str:
+        return self.get_path(patch).replace('/', '')
+
+    def get_value(self, patch: dict, default={}) -> dict:
+        return patch.get('value', default)
+
+
+class CockpitLib(AbstractLib):
 
     def __init__(self):
         self.patches = get_patches(get_obj(config.COCKPIT_CONFIG))
         self.tables = self.get_all_tables()
         self.weather = self.get_weather()
-
-    def get_path(self, patch: dict):
-        return patch.get('path', '')
-
-    def get_value(self, patch: dict):
-        return patch.get('value', {})
+        print(f'- Generated {len(self.weather)} weather entries')
 
     def is_weather(self, path: str):
         return path[:17] == '/displayWeathers/'
@@ -92,22 +99,17 @@ class CockpitLib:
         return { k.replace('/displayWeathers/', ''): self.tables[k] for k in self.tables if self.is_weather(k)}
 
 
-class ChestLib:
+class ChestLib(AbstractLib):
 
     def __init__(self):
         self.patches = get_patches(get_obj(config.CHESTS_CONFIG))
         self.tables = self.get_all_tables()
-
-    def get_path(self, patch: dict) -> str:
-        return patch.get('path', '')
-
-    def get_value(self, patch: dict) -> dict:
-        return patch.get('value', {})
+        print(f'- Generated {len(self.tables)} chests')
 
     def get_all_tables(self):
         tables: dict[str, list[dict]] = {}
         for patch in self.patches:
-            tables.update({self.get_path(patch).replace('/', ''): self.get_value(patch)})
+            tables.update({self.get_pathname(patch): self.get_value(patch)})
         return tables
 
     def get_loot(self):
@@ -154,17 +156,12 @@ class ChestLib:
         return self.get_pools_per_obj().get(uid, {})
 
 
-class RadioLib:
+class RadioLib(AbstractLib):
 
     def __init__(self):
         self.patches = get_patches(get_obj(config.RADIO_CONFIG))
         self.tables = self.get_all_tables()
-
-    def get_path(self, patch: dict):
-        return patch.get('path', '')[1:]
-
-    def get_value(self, patch: dict) -> dict:
-        return patch.get('value', {})
+        print(f'- Generated {len(self.tables)} radio messages')
 
     def get_all_tables(self):
-        return {self.get_path(patch): self.get_value(patch).get('text') for patch in self.patches}
+        return {self.get_pathname(patch): self.get_value(patch).get('text') for patch in self.patches}

@@ -73,6 +73,7 @@ CATEGORIES = {
 
             'spear': 'spear',
             'broadsword': 'broadsword',
+            'shortsword': 'shortsword',
             'axe': 'axe',
             'whip': 'whip',
         },

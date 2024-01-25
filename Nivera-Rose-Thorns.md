@@ -33,7 +33,7 @@ Health: 2.5
 
 Contains following **drop option 1** loot:
 
-- for level **0+** (pool rounds: x*1* (weight: 1.0)):
+- for level **0+**:
 
 </details>
 

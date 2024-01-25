@@ -26,7 +26,7 @@ def gen_pages_raw(path: str) -> list[Page]:
 def write_objs(cat_objs: list[Page], path: str, cat: str, lib: resources.Library):
     item_list = []
     for obj in cat_objs:
-        item_list.append(md.list_item(obj.link) + '\n')
+        item_list.append(md.ln(obj.link))
         item_list.extend([f'  {link}' for link in obj.list_item_upgrades])
         with load.open_page(path, md.filename(obj.name_wiki)) as save:
             save.writelines(get_body(obj, lib, cat))
@@ -169,7 +169,7 @@ def generate(subdirs=False):
                                     cat_link = md.safe(config.flat_cats[cat])
                                     cat_link = md.item(cat_link, md.up(md.urlf(md.many(cat_link))))
                                     cat_save.writelines(write_objs(cats_objs[cat], main_cat if subdirs else None, cat_link, lib))
-        print(f'Created all {main_cat}...')
+        print(f'Created all {main_cat} ({total})...')
     # Pasting manually written pages on top of generated ones
     pages = load.os.path.join(config.ROOT_TARGET, 'pages', 'manual')
     mds = [load.os.path.join(pages, f) for f in load.os.listdir(pages) if f[-3:] == '.md']
