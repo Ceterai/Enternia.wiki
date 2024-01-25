@@ -10,8 +10,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 **Plants**:
 
 - **[[ Bushes|Plants#bushes ]]**: `algae-bush`, `alien-bush`, `bioroots-bush`, `cone-bush`, `coral-bush`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_tonnova_spring/4.png) [[ Tonnova Spring|Tonnova-Spring ]], `oshroom-bush`, `swampplant-bush`, `toxiccone-bush`, `toxiccoral-bush`, `toxicoshroom-bush`
-- **[[ Foliage|Plants#foliages ]]**: `geometricfoliage`, `icespherefoliage`, `purewhitey`, `snowblank`
-- **[[ Stems|Plants#stems ]]**: `geometricstem`, `icespherestem`, `purewhite`, `snowslimey`, `snowspikey`, `snowtwisted`
+- **[[ Foliage|Plants#foliages ]]**: `geometricfoliage-treetop`, `icespherefoliage-treetop`, `purewhitey-treetop`, `snowblank-treetop`
+- **[[ Stems|Plants#stems ]]**: `geometricstem-treestem`, `icespherestem-treestem`, `purewhite-treestem`, `snowslimey-treestem`, `snowspikey-treestem`, `snowtwisted-treestem`
 
 ### Underground
 

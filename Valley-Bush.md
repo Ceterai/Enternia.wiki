@@ -10,8 +10,10 @@ Race descriptions:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - spawns in the biome
 
 ### Technical Information
 

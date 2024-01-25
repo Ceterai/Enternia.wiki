@@ -10,7 +10,9 @@ Race descriptions:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]]
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - spawns in the biome
 
 ### Technical Information
 

@@ -127,8 +127,10 @@ Contains following `ct_alta_pod_tier4` treasure:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]]
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - spawns in the biome
 
 ### Technical Information
 

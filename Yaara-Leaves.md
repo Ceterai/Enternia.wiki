@@ -16,7 +16,9 @@ Contains following **drop option 1** loot:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]]
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
 
 ### Technical Information
 

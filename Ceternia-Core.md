@@ -29,11 +29,23 @@ Can be crafted:
 
 ### Loot
 
-Can be found as loot in:
+<details><summary>Can be found as loot in: (Expand 5 items)</summary>
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Yaara Orb|Yaara-Orb ]]
+
+</details>
+
+### Found In Biomes
+
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests, drops from objects
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
 
 ### Technical Information
 

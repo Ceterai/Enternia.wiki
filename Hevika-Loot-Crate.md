@@ -48,7 +48,15 @@ Contains following **treasure** loot:
 
 Can be found as loot in:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) [[ Hevika Chest|Hevika-Chest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
+
+### Found In Biomes
+
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
 
 ### Technical Information
 

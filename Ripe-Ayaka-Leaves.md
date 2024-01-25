@@ -16,19 +16,19 @@ Contains following **drop option 2** loot:
 
 - for level **0+**:
 - `sapling` x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
 
 Contains following **drop option 3** loot:
 
 - for level **0+**:
 - `sapling` x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
 
 Contains following **drop option 4** loot:
 
 - for level **0+**:
 - `sapling` x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]] x*1* (weight: 1.0)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]] x*1* (weight: 1.0)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 1.0)
 
 Contains following **drop option 5** loot:
@@ -41,9 +41,11 @@ Contains following **drop option 5** loot:
 
 ### Found In Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] - spawns in the biome
 
 ### Technical Information
 

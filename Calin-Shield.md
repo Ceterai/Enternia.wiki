@@ -41,8 +41,15 @@ Activate block fast enough (parry time) to perform a perfect block.
 
 Can be found as loot in:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+
+### Found In Biomes
+
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
 
 ### Technical Information
 

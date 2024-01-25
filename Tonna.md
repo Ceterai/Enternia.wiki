@@ -42,6 +42,12 @@ Can be found as loot in:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
 
+### Found In Biomes
+
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - drops from objects
+
 ### Technical Information
 
 Tags: `common` `nature` `tonnova`  

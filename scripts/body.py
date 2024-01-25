@@ -53,9 +53,8 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
             wp.body = wp.body + get_expand(body, 'Unlocks following blueprints/recipes on pickup:', len(lbps), 10)
     if lootable(wp.ext):  # Loot
         lts = {**lib.loot.find_loot_of_obj(wp.loot_uids), **lib.loot.find_obj_loot_of_obj(wp.obj)}
-        loot_sources = lib.loot.find_loot_that_drops_obj(wp.uid)
-        loot_sources_objects = lib.loot.find_objs_that_drop_obj(wp.uid, lib.obj)
-        if lts or wp.chest or loot_sources or loot_sources_objects:
+        loot_sources = get_loot_sources(wp.uid, lib)
+        if lts or wp.chest or loot_sources:
             wp.body = wp.body + f'\n### Loot\n'
             if lts or wp.chest:
                 body = ''.join([f'\nContains following **{name}** loot:\n\n' + get_loot_list(lib.loot, lib.obj, lts[name]) for name in lts])
@@ -66,10 +65,10 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
                         for pool in wp.chest[chest][l]:
                             body = body + f'  - loot pool `{pool}`:\n' + get_loot_list(lib.loot, lib.obj, lib.loot.find_loot_of_obj({l: pool})[l], '    ')
                 wp.body = wp.body + get_expand(body, 'Full list of possible loot:', 0, 0)
-            if full := get_loot_sources(loot_sources, loot_sources_objects, lib, [], []):
-                wp.body = wp.body + get_expand(''.join(full), 'Can be found as loot in:', len(full))
-    if found := get_biomes(wp.uid if wp.ext not in ('bush', 'grass') else wp.wid, lib.obj):
-        wp.body = wp.body + '\n### Found In Biomes\n\n- ' + '\n- '.join(found) + '\n'
+            if loot_sources:
+                wp.body = wp.body + get_expand(''.join(loot_sources), 'Can be found as loot in:', len(loot_sources))
+    if found := get_biomes(wp.bid, lib):
+        wp.body = wp.body + '\n### Found In Biomes\n' + get_expand(''.join(found), 'Can be found in following biomes:', len(found))
     # Other
     wp.body = wp.body + f'\n### Technical Information\n\n'
     if craftable(wp.ext): wp.body = wp.body + f'Tags: `{"` `".join(wp.tags)}`  \n'
@@ -86,7 +85,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         for item in rel:
             wp.body = wp.body + f'\n{item}\n' + (get_related(i,lib) if type(i:=rel[item])==list else ''.join(tuple(f'\n{i2}\n{get_related(i[i2],lib)}' for i2 in i)))
     if imgs := wp.wiki.get('images', []):
-        wp.body = wp.body + '\n## Related Images\n\n' + ' '.join([f'![ ]({img})' for img in imgs]) + '\n'
+        wp.body = wp.body + '\n## Related Images\n\n' + ' '.join([md.icon(img) for img in imgs]) + '\n'
     wp.body = wp.body.replace('\n\n\n\n', '\n\n').replace('\n  \n', '\n\n').replace('\n\n\n', '\n\n').replace(': \n', ':\n')
     return wp.body
 
@@ -108,7 +107,7 @@ def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_d
     return body
 
 def get_related(l, lib: rs.Library):
-    return '\n' + ''.join(tuple((md_any(i, lib) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib) for j in i))) for i in l))
+    return '\n' + ''.join(tuple((md_any(i, lib.full) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib.full) for j in i))) for i in l))
 
 def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
     obj: dict[str] = {}
@@ -121,13 +120,13 @@ def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
 
 def get_pickup(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
     if msgs := wp.pickup:
-        body = get_expand(''.join(md.ln(md.replace(m, {**lib.uids, **lib.names}, True, True, lib.radios)) for m in msgs), 'Pickup Messages:', len(msgs), 0)
+        body = get_expand(''.join(md_any(m, {**lib.uids, **lib.names}, True, True, lib.radios) for m in msgs), 'Pickup Messages:', len(msgs), 0)
         if not original_wp:
             return body
     return ''
 
-def md_any(s, lib: rs.Library):
-    return md.li(md.replace(s, lib.full)) + '\n'
+def md_any(s, sources: dict, *args, **kwargs):
+    return md.ln(md.replace(s, sources, *args, **kwargs))
 
 def nw(n: int = None, w: str = None, p=' '):
     return (f'{p}x*{n}*' if n else '') + (f' (weight: {w})' if w else '')
@@ -181,31 +180,47 @@ def get_placeable_desc(items: dict, lib: rs.Library, body=''):
     if objs := items.get('treasure'): body = body + '\n**Treasure**: ' + get_placeable_item(objs, lib) + '  '
     if items.get('bushes') or items.get('grasses') or items.get('treetops') or items.get('treestems'):
         body = body + '\n**Plants**:\n\n'
-        if objs := items.get('bushes'): body = body + '- **[[ Bushes|Plants#bushes ]]**: ' + get_placeable_item(objs, lib) + '\n'
-        if objs := items.get('grasses'): body = body + '- **[[ Grasses|Plants#grasses ]]**: ' + get_placeable_item(objs, lib) + '\n'
-        if objs := items.get('treetops'): body = body + '- **[[ Foliage|Plants#foliages ]]**: ' + get_placeable_item(objs, lib) + '\n'
-        if objs := items.get('treestems'): body = body + '- **[[ Stems|Plants#stems ]]**: ' + get_placeable_item(objs, lib) + '\n'
+        if objs := items.get('bushes'): body = body + md.ln('**[[ Bushes|Plants#bushes ]]**: ' + get_placeable_item(objs, lib))
+        if objs := items.get('grasses'): body = body + md.ln('**[[ Grasses|Plants#grasses ]]**: ' + get_placeable_item(objs, lib))
+        if objs := items.get('treetops'): body = body + md.ln('**[[ Foliage|Plants#foliages ]]**: ' + get_placeable_item(objs, lib))
+        if objs := items.get('treestems'): body = body + md.ln('**[[ Stems|Plants#stems ]]**: ' + get_placeable_item(objs, lib))
     return body
 
 def get_placeable_item(objs: list[str], lib: rs.Library):
     return ', '.join(rs.unique([md.replace(obj, {**lib.wids, **lib.uids}, True) for obj in sorted(set(objs))]))
 
-def get_biomes(uid: str, obj_lib: list[wiki.Page]):
-    biome_objs = rs.sort(tuple(obj for obj in obj_lib if uid in (obj.surface.get('all', []) + obj.caves.get('all', []))))
-    return tuple(obj.link for obj in biome_objs)
+def get_biome_spawns(obj: wiki.Page) -> list[str]:
+    return obj.surface.get('all', []) + obj.caves.get('all', [])
 
-def get_loot_sources(loot_sources: list, loot_sources_obj: list, lib: rs.Library, uids: list, objs: list):
-    for item_uid in set(loot_sources + loot_sources_obj):
-        item_objs = []
-        if item_uid in loot_sources:
-            item_objs.extend(rs.find_objs(item_uid, lib.obj, lib.loot, is_pool=True))
-        if item_uid in loot_sources_obj:
-            item_objs.extend(rs.find_objs(item_uid, lib.obj))
-        if not item_objs:
-            uids.append(item_uid)
-        else:
-            objs.extend(item_objs)
-    return tuple(get_list_item(uid, prefix='') for uid in sorted(uids)) + tuple(get_list_item('', obj, prefix='') for obj in rs.sort(rs.unique(objs)))
+def get_biome_sources(source_types: list[str]):
+    result = []
+    if 'biome' in source_types:
+        result.append('spawns in the biome')
+    if 'chest' in source_types:
+        result.append('found in chests')
+    if 'drop' in source_types or ('loot' in source_types and not 'chest' in source_types):
+        result.append('drops from objects')
+    return result
+
+def get_biomes(uid: str, lib: rs.Library):
+    sources = lib.loot.get_loot_sources(uid, lib.obj, True)
+    sources_per_uid = sources.uid_sources
+    sources_per_uid[uid] = sources_per_uid.get(uid, []) + ['biome']
+    result = []
+    for obj in lib.obj:
+        placeables = get_biome_spawns(obj)
+        if placeables:
+            sources_msg = []
+            for obj_uid in sources.obj_uids + [uid]:
+                if obj_uid in placeables:
+                    sources_msg.extend(get_biome_sources(sources_per_uid[obj_uid]))
+            if sources_msg:
+                result.append(md.ln(obj.link + (' - ' + ', '.join(set(sources_msg))) if sources_msg else ''))
+    return result
+
+def get_loot_sources(uid, lib: rs.Library):
+    sources = lib.loot.get_loot_sources(uid, lib.obj, True)
+    return tuple(get_list_item(uid, prefix='') for uid in sources.uids) + tuple(get_list_item('', obj, prefix='') for obj in sources.all_objs)
 
 def get_expand(body: str, head: str, n: int, min_n=5):
     return f'\n{head}\n\n{body}' if n < min_n else f'\n<details><summary>{head} (Expand {n or "many"} items)</summary>\n\n{body}\n</details>\n'

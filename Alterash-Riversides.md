@@ -17,8 +17,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_verriskoywa_grass/6.png) [[ Verriskoywa Grass|Verriskoywa-Grass ]]
 - **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
-- **[[ Foliage|Plants#foliages ]]**: `willowy`
-- **[[ Stems|Plants#stems ]]**: `skeletal`
+- **[[ Foliage|Plants#foliages ]]**: `willowy-treetop`
+- **[[ Stems|Plants#stems ]]**: `skeletal-treestem`
 
 ### Underground
 

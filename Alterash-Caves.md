@@ -16,8 +16,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 
 - **[[ Bushes|Plants#bushes ]]**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ Alterash Garden Bush|Alterash-Garden-Bush ]]
 - **[[ Grasses|Plants#grasses ]]**: <img src="https://starbounder.org/mediawiki/images/e/ef/Grass_Seeds.png" width="9" height="12"/> [Grass](https://starbounder.org/Grass)
-- **[[ Foliage|Plants#foliages ]]**: `dreamy`, `flowery`, `starry`
-- **[[ Stems|Plants#stems ]]**: `vine`, `vine2`, `vine3`, `vine4`
+- **[[ Foliage|Plants#foliages ]]**: `dreamy-treetop`, `flowery-treetop`, `starry-treetop`
+- **[[ Stems|Plants#stems ]]**: `vine-treestem`, `vine2-treestem`, `vine3-treestem`, `vine4-treestem`
 
 ### Technical Information
 

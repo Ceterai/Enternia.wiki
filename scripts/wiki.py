@@ -16,6 +16,7 @@ class Page:
         self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
         self.cat = self.wiki.get('category') or get_cat(self.ext, self.obj.get('category'), self.obj)
         self.wid = self.uid if '-' in self.uid else (f'{self.uid}-{self.cat}')
+        self.bid = self.uid if self.ext not in ('bush', 'grass', 'modularstem', 'modularfoliage') else self.wid
         self.rarity = get_attr(self.objs, ('rarity',))
         self.level = get_attr(self.objs, ('level',))
         self.price = get_price(self.objs, self.level or 1)
@@ -25,6 +26,7 @@ class Page:
         self.loot_uids = self.get_loot_uids()
         self.pit = lib_cp.weather.get(self.uid, {}) if self.ext == 'weather' else {}
         self.chest = lib_cl.get_pools_by_obj(self.uid)
+        self.chest_loot_uids = lib_cl.get_pools_by_obj_flat(self.uid)
         self.smashable = get_attr(self.objs, ('smashable', 'smashOnBreak', 'breakDropOptions'))
 
         self.name = get_name(self.objs) or self.pit.get('displayName') or md.uid_to_name(str(self.uid) + '_' + str(self.cat or ''))
@@ -160,10 +162,10 @@ def get_placeables(obj: dict, lib_cl: load.ChestLib):
                 if grass: grasses.append(grass + '-grass')
         if 'treeFoliageList' in item:
             for grass in item['treeFoliageList']:
-                if grass: treetops.append(grass)
+                if grass: treetops.append(grass + '-treetop')
         if 'treeStemList' in item:
             for grass in item['treeStemList']:
-                if grass: treestems.append(grass)
+                if grass: treestems.append(grass + '-treestem')
         if 'treasureBoxSets' in item:
             for grass in item['treasureBoxSets']:
                 for chest in lib_cl.get_objs_by_chest(grass):

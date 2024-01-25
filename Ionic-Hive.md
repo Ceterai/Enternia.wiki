@@ -10,8 +10,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 **Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]  
 **Plants**:
 
-- **[[ Foliage|Plants#foliages ]]**: `hive`
-- **[[ Stems|Plants#stems ]]**: `hive`, `podvine`
+- **[[ Foliage|Plants#foliages ]]**: `hive-treetop`
+- **[[ Stems|Plants#stems ]]**: `hive-treestem`, `podvine-treestem`
 
 ### Technical Information
 

@@ -123,7 +123,6 @@ class LootTable:
             raise e
 
 
-
 class LootLib(load.AbstractLib):
 
     def __init__(self):
@@ -136,6 +135,13 @@ class LootLib(load.AbstractLib):
         except Exception as e:
             print(f'Can\'t parse loot library: {self.tables}')
             raise e
+
+    def get_all_tables(self):
+        tables = {}
+        for patch_list in self.patches:
+            for patch in patch_list:
+                tables.update({self.get_pathname(patch): self.get_value(patch, [])})
+        return tables
 
     def find_loot_of_obj(self, loot_uids: dict[str, str]):
         result: dict[str, LootTable] = {}
@@ -165,12 +171,12 @@ class LootLib(load.AbstractLib):
                     break
         return result
 
-    def find_objs_that_drop_obj(self, obj_uid: str, obj_lib: list[wiki.Page]) -> list[str]:
+    def find_objs_that_drop_obj(self, obj_uid: str, obj_lib: list[wiki.Page], use_bid=False) -> list[str]:
         result = []
         for obj in obj_lib:
             for option in self.get_drop_options(obj.obj):
                 if self.find_first_option(obj_uid, option):
-                    result.append(obj.uid)
+                    result.append(obj.bid if use_bid else obj.uid)
                     break
         return result
 
@@ -195,12 +201,58 @@ class LootLib(load.AbstractLib):
     def get_drop_options(self, obj: dict):
         return tuple(tuple(Item(item) for item in option) for option in self.get_drop_options_raw(obj))
 
-    def get_all_tables(self):
-        tables = {}
-        for patch_list in self.patches:
-            for patch in patch_list:
-                tables.update({self.get_pathname(patch): self.get_value(patch, [])})
-        return tables
+    def get_loot_sources(self, uid: str, obj_lib: list[wiki.Page], use_bid=False):
+        loot_sources = self.find_loot_that_drops_obj(uid)
+        loot_sources_objects = self.find_objs_that_drop_obj(uid, obj_lib, use_bid)
+        uids = {'loot': [], 'drop': [], 'chest': [], 'uids': []}
+        for item_uid in set(loot_sources + loot_sources_objects):
+            item_objs = {'loot': [], 'drop': [], 'chest': []}
+            if item_uid in loot_sources:
+                item_objs['loot'].extend(find_objs(item_uid, obj_lib, self, is_pool=True))
+                item_objs['chest'].extend(find_objs(item_uid, obj_lib, self, is_chest=True))
+            if item_uid in loot_sources_objects:
+                item_objs['drop'].extend(find_objs(item_uid, obj_lib))
+            if not item_objs['loot'] and not item_objs['drop'] and not item_objs['chest']:
+                uids['uids'].append(item_uid)
+            else:
+                uids['loot'].extend(item_objs['loot'])
+                uids['chest'].extend(item_objs['chest'])
+                uids['drop'].extend(item_objs['drop'])
+        return FilterResult(uids)
+
+
+class FilterResult:
+
+    def __init__(self, data: dict):
+        self.loot: tuple[wiki.Page] = tuple(data['loot'])
+        self.drop: tuple[wiki.Page] = tuple(data['drop'])
+        self.chest: tuple[wiki.Page] = tuple(data['chest'])
+        self.uids: tuple[str] = tuple(sorted(data['uids']))
+
+    @property
+    def all_objs(self):
+        return sort(unique(self.loot + self.drop + self.chest))
+
+    @property
+    def obj_uids(self) -> list[str]:
+        return sorted(tuple(obj.uid for obj in self.all_objs)) + sorted(tuple(obj.wid for obj in self.all_objs))
+
+    @property
+    def all_uids(self) -> list[str]:
+        return sorted(list(set(self.uids + self.obj_uids)))
+
+    @property
+    def uid_sources(self):
+        sources = {}
+        for page in self.loot:
+            sources.update({page.bid: sources.get(page.bid, []) + ['loot']})
+        for page in self.drop:
+            sources.update({page.bid: sources.get(page.bid, []) + ['drop']})
+        for page in self.chest:
+            sources.update({page.bid: sources.get(page.bid, []) + ['chest']})
+        for s in self.uids:
+            sources.update({s: sources.get(s, []) + ['uids']})
+        return sources
 
 
 class Library:
@@ -231,10 +283,14 @@ class Library:
         # [print(l, self.tags[l]) for l in self.tags]
 
 
-def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False, first=False):
+def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False, first=False, is_chest=False):
     objs = []
     for obj in obj_lib:
-        if (not is_pool and obj.uid == uid) or (is_pool and uid in loot_lib.find_pool_uids_of_obj(list(obj.loot_uids.values()))):
+        if (
+            (not is_pool and obj.bid == uid) or
+            (is_pool and uid in loot_lib.find_pool_uids_of_obj(list(obj.loot_uids.values()))) or
+            (is_chest and uid in loot_lib.find_pool_uids_of_obj(obj.chest_loot_uids))
+        ):
             objs.append(obj)
             if first:
                 break

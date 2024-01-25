@@ -139,7 +139,7 @@ class ChestLib(AbstractLib):
         return result
 
     def get_pools_per_obj(self):
-        result = {}
+        result: dict[str, dict[str, dict[str, list[str]]]] = {}
         for k in self.tables:
             for r in self.tables[k]:
                 for c in r.get('containers'):
@@ -149,11 +149,19 @@ class ChestLib(AbstractLib):
                     result[c][k][r.get('minimumLevel')] = result[c][k][r.get('minimumLevel')] + [r.get('treasurePool')]
         return result
 
-    def get_objs_by_chest(self, chest_uid: str):
+    def get_objs_by_chest(self, chest_uid: str) -> list[str]:
         return self.get_objs_per_chest().get(chest_uid, [])
 
     def get_pools_by_obj(self, uid: str):
         return self.get_pools_per_obj().get(uid, {})
+
+    def get_pools_by_obj_flat(self, uid: str):
+        result: list[str] = []
+        pools = self.get_pools_by_obj(uid)
+        for chest_uid in pools:
+            for level in pools[chest_uid]:
+                result.extend(pools[chest_uid][level])
+        return result
 
 
 class RadioLib(AbstractLib):

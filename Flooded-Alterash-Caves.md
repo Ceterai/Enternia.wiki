@@ -13,8 +13,8 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/f/fc
 **Plants**:
 
 - **[[ Grasses|Plants#grasses ]]**: `corals-grass`, `pebbles-grass`, `seaweed-grass`, `strange-grass`, `waterplant2-grass`, `waterplant3-grass`
-- **[[ Foliage|Plants#foliages ]]**: `flowy`, `kelpy`, `leafy`, `wavy`
-- **[[ Stems|Plants#stems ]]**: `kelp`, `seaweed`
+- **[[ Foliage|Plants#foliages ]]**: `flowy-treetop`, `kelpy-treetop`, `leafy-treetop`, `wavy-treetop`
+- **[[ Stems|Plants#stems ]]**: `kelp-treestem`, `seaweed-treestem`
 
 ### Technical Information
 

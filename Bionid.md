@@ -54,6 +54,12 @@ Read more about bionics here: ![ ](https://raw.githubusercontent.com/Ceterai/Ent
 
 </details>
 
+### Found In Biomes
+
+Can be found in following biomes:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - drops from objects
+
 ### Technical Information
 
 Tags: `armor` `bionid` `reagent` `uncommon`  
