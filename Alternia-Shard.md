@@ -11,7 +11,7 @@ Race descriptions:
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.15s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shard x*1*):
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]] (takes 0.15s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) Alternia Shard x*1*):
   - <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [Cryonic Extract](https://starbounder.org/Cryonic_Extract) x*1*
   - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*1*
   - <img src="https://starbounder.org/mediawiki/images/9/9d/Water.png" width="16" height="16"/> [Water](https://starbounder.org/Water) x*1*

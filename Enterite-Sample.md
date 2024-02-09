@@ -19,7 +19,7 @@ This moonrock formation seems pretty. Pretty suspicious.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) Enterite Sample x*1*):
+- Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) Enterite Sample x*1*):
   - <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite|Enterite ]] x*8*
 

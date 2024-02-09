@@ -6,7 +6,7 @@ An official A.R.C.O. researcher's legwear. Compiled by designers from Pelizhar.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) Researcher Skirt x*1*):
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) Researcher Skirt x*1*):
   - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk) x*20*
 
 ### Loot

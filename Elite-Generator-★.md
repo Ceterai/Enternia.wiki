@@ -19,12 +19,12 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5.75s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) Elite Generator ★ x*1*):
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]] (takes 5.75s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) Elite Generator ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*8*
   - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" width="13" height="13"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*6*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*2*
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) Elite Generator ★ x*1*):
+- Other Crafting Tables (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) Elite Generator ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Protector|Elite-Protector ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*960*
 

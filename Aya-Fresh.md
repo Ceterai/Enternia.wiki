@@ -30,6 +30,12 @@ Unlocks following blueprints/recipes on pickup:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
 
+### Loot
+
+Can be found as loot in:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+
 ### Technical Information
 
 Tags: `alta` `ayaka` `common` `fresh` `runeva_cuisine`  

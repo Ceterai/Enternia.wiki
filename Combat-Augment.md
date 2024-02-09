@@ -12,7 +12,7 @@ An EPP module that slightly boosts your power and movement speed.
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_augment.png) Combat Augment x*1*):
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_combat_augment.png) Combat Augment x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*

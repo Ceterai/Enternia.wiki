@@ -8,7 +8,7 @@ This prototype became popular with ![ ](https://raw.githubusercontent.com/Cetera
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) Hevika Javelin x*1*):
+- Other Crafting Tables (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) Hevika Javelin x*1*):
   - <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin) x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1*
 

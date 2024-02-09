@@ -1,4 +1,4 @@
-The mod adds a total of 482 items.
+The mod adds a total of 483 items.
 
 ## Navigation
 
@@ -33,7 +33,7 @@ The mod adds a total of 482 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_oni_nerus.png) [[ Chakrams|active-items#chakrams ]] (2 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_alistraza.png) [[ Boomerangs|active-items#boomerangs ]] (2 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Toies|active-items#toies ]] (1 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Tools|active-items#tools ]] (1 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/scanner/icon.png) [[ Tools|active-items#tools ]] (2 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png) [[ Spears|active-items#spears ]] (9 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Broadswords|active-items#broadswords ]] (6 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png) [[ Shortswords|active-items#shortswords ]] (6 items)

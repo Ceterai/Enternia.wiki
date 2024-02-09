@@ -13,13 +13,6 @@ Race descriptions:
 
 </details>
 
-### Crafting
-
-Can be crafted:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) Bishyn Loot Crate x*1*):
-  - `ct_byshin_loot` x*1*
-
 ### Loot
 
 <details><summary>Full list of possible loot: (Expand many items)</summary>

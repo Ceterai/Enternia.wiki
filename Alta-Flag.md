@@ -25,7 +25,7 @@ An [[ alta|Alta ]] flag. The symbol of Alliana. Use **[E]** to bookmark a telepo
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) Alta Flag x*1*):
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/flag/icon.png) Alta Flag x*1*):
   - <img src="https://starbounder.org/mediawiki/images/d/db/Woven_Fabric.png" width="14" height="12"/> [Woven Fabric](https://starbounder.org/Woven_Fabric) x*20*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*8*
 

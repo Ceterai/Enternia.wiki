@@ -1,6 +1,6 @@
 > Main page: [[ Items|items ]]
 
-The mod adds a total of 78 active items.
+The mod adds a total of 79 active items.
 
 ## Shields
 
@@ -146,8 +146,9 @@ The mod adds a total of 1 toies:
 
 ## Tools
 
-The mod adds a total of 1 tools:
+The mod adds a total of 2 tools:
 
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/scanner/icon.png) [[ Alta Scanner|Alta-Scanner ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Yaara Wand WIP|Yaara-Wand-WIP ]]
 
 ## Spears

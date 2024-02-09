@@ -8,15 +8,35 @@ def link(name: str, url: str, i: str, w: int = 16, h: int = 16):
     return f'{img(i, w, h)} [{name}]({url})' if url else name
 
 RECIPE_SOURCES = {
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor|Alta-Constructor ]]': [
-        'alta_constructor1', 'alta_constructor2', 'alta_constructor3', 'alta_constructor4', 'alta_constructor5',
+    'Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) [[ Alta Constructor ]]': [
+        'alta_constructor1',
+    ],
+    'Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [[ Alta Constructor ]]': [
+        'alta_constructor2',
+    ],
+    'Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]]': [
+        'alta_constructor3',
+    ],
+    'Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]]': [
+        'alta_constructor4',
+    ],
+    'Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Alta Constructor ]]': [
+        'alta_constructor5',
     ],
     # '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]': [
     'none': [
         'alta_constructor6', 'alta_max',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station|Alta-Crafting-Station ]]': [
-        "alta_t1", "alta_t1+", "alta_t2", "alta_t2+", "alta_t2m", "alta_t3", "alta_t3+", "alta_t3m", "alta_t3mm",
+    'Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]]': [
+        "alta_t1", "alta_t1+",
+    ],
+    'Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon2.png) [[ Alta Crafting Station ]]': [
+        "alta_t2", "alta_t2+", "alta_t2m",
+    ],
+    'Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]]': [
+        "alta_t3", "alta_t3+", "alta_t3m", "alta_t3mm",
+    ],
+    'Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]]': [
         "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm",
     ],
     # '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]': [
@@ -25,11 +45,11 @@ RECIPE_SOURCES = {
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]': [
         'alta_codex',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/deprecation_station/icon.png) [[ Deprecation Station|Deprecation-Station ]]': [
-        'ct_deprecation_station',
+    'Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
+        'ct_alta_upg1',
     ],
-    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
-        'ct_alta_upg1', 'ct_alta_upg2',
+    'Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
+        'ct_alta_upg1',
     ],
     f'{link("Cooking Stations", "https://starbounder.org/Cooking#Meal_Prep_Stations", "https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png", 12, 8)}': [
         'craftingfood',

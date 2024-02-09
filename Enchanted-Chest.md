@@ -61,11 +61,11 @@ Can be found as loot in:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - spawns in the biome, found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests, spawns in the biome
 
 ### Technical Information
 
-Tags: `alterash` `common` `generic` `nature` `storage`  
+Tags: `alterash` `common` `generic` `nature` `storage` `viona`  
 Level: 2  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enchanted_chest`  

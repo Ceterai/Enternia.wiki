@@ -16,8 +16,9 @@ You might think that the point is kinda lost with a zero sugar aya, but that's n
 
 ### Loot
 
-<details><summary>Can be found as loot in: (Expand 10 items)</summary>
+<details><summary>Can be found as loot in: (Expand 11 items)</summary>
 
+- `ct_alta_gift`
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]

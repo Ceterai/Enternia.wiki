@@ -6,6 +6,7 @@
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [Objects](Objects)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_verriskoywa_grass/6.png) [Plants](Plants)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [Monsters](Monsters)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/title/ct_alta_altaya.png" width="16.6" height="16"/> [[ Tenants ]]
 
 #### Gameplay
 
