@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This drone is now your personal companion! Treat it with care and support.  
 It reminds you of something, but you can't quite put your finger on it...  
@@ -65,4 +65,4 @@ Level: 4
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier2_class1` `ct_alta_tier2_class2`  
 In-game ID: `ct_alta_companion_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_companion_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.activeitem)  

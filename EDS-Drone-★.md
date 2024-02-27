@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) **EDS Drone ★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_drone.png) **EDS Drone ★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *156* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced armored drone operated by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]. Has additional armor layers.  
 This is the most common EDS robot model, as it is versatile enough to be used in most types of operations.  
@@ -17,7 +17,7 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 ### Primary Ability
 
-**Transformer**: Will fire semi-auto bursts of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ ionic charges|Ionic-Charge ]] when in range. Will transform into an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS droid|EDS-Droid-★ ]] on low health.  
+**Transformer**: Will fire semi-auto bursts of 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ ionic charges|Ionic-Charge ]] when in range. Will transform into an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_droid.png) [[ EDS droid|EDS-Droid-★ ]] on low health.  
 If one approach wasn't effective enough, it will try a different one...  
 
 ### Passive Ability
@@ -30,8 +30,8 @@ Basic drones and droids usually don't have any kind of energy shields or armor r
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 1.625s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) EDS Drone ★ x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]] x*1*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 1.625s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_drone.png) EDS Drone ★ x*1*):
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/2/2e/Upgrade_Module.png" width="16" height="15"/> [Upgrade Module](https://starbounder.org/Upgrade_Module) x*1*
 
@@ -60,4 +60,4 @@ Tags: `alta` `alta_robotics` `drone` `eds` `rare` `spawner` `throwable`
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_eds_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_eds_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_eds_drone.activeitem)  

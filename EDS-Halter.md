@@ -1,17 +1,17 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Haulter** is an uncommon lvl.4 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) **EDS Halter** is an uncommon lvl.4 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
 Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. Consists of a tanktrap and barbed wires. <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
+A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Halter', or a G3 Halter, for short. Consists of a tanktrap and barbed wires. <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
 These were created to trap small creatures in place, as well as rogue or hostile machinery.  
 
 <details><summary>Race descriptions: (Expand 8 items)</summary>
 
-- [[ Alta|Alta ]]: A haulter, better be careful. This one seems to be electrified.
+- [[ Alta|Alta ]]: A halter, better be careful. This one seems to be electrified.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
 - [Avian](https://starbounder.org/Avian): These nails can stop a tank!
 - [Floran](https://starbounder.org/Floran): Tank trapsss!
 - [Glitch](https://starbounder.org/Glitch): Observant. A jagged metal shape used to trap vehicles.
 - [Human](https://starbounder.org/Human): This could stop a tank! Better be careful about those wires aswell.
-- [Hylotl](https://starbounder.org/Hylotl): An electrified tank trap. I believe altas call these 'haulters'.
+- [Hylotl](https://starbounder.org/Hylotl): An electrified tank trap. I believe altas call these 'halters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
 
 </details>
@@ -31,7 +31,7 @@ Health: 12
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) EDS Haulter x*1*):
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) EDS Halter x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*4*
 

@@ -28,7 +28,7 @@ Often used for protective clothing, like in the ![ ](https://raw.githubuserconte
 Considered a light tier armor.
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionium|Bion-Compound ]] - similar to pure bion in its bending capabilities, it retains strong shape memory to an extent controlled by electricity.  
-Often used for robotics armor plating, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drones|Watcher-Drone ]] or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droids|Spider-Droid ]]. Considered a medium tier armor.  
+Often used for robotics armor plating, like on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_watcher_drone.png) [[ Watcher Drones|Watcher-Drone ]] or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_spider_droid.png) [[ Spider Droids|Spider-Droid ]]. Considered a medium tier armor.  
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bionix|Bion-Compound ]] - a sturdy, less bendable variant, that makes it up in hardness and slight shape memory capabilities.  
 Often used for in-place objects, like alta lab decorations, and combat tools, for example ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]].  

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_monster_spawner.png) **Monster Spawner Projectile** is a [[ projectile|projectiles ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_monster_spawner.png) **Monster Spawner Projectile** is a [[ projectile|projectiles ]].  
 
 ### Technical Information
 

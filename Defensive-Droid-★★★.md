@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.png) **Defensive Droid ★★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_defensive_droid.png) **Defensive Droid ★★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A protective machine that could take on a tank.  
 Packed with an arsenal of different energy generators and missile launchers, it's unable to fly and thus has to walk on the ground.  
@@ -63,4 +63,4 @@ Level: 5
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_class2` `ct_alta_eds_class2`  
 In-game ID: `ct_alta_defensive_droid`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_droid.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_defensive_droid.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_defensive_droid.activeitem)  

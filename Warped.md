@@ -59,8 +59,8 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 
 #### [[ Enhancement Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warpedaugment.png) [[ Warped Augment ★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warpedcollar.png) [[ Poison Cloud Collar ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warped_augment.png) [[ Warped Augment ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_warped_collar.png) [[ Poison Cloud Collar ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 

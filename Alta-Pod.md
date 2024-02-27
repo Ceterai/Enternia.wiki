@@ -40,7 +40,7 @@ Contains following `ct_alta_pod_tier1` treasure:
     - <img src="https://starbounder.org/mediawiki/images/d/d3/Throwing_Block.png" width="10" height="10"/> [Throwing Block](https://starbounder.org/Throwing_Block) x*2* (weight: 0.2)
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.1)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/bed/icon.png) [[ Alta Bed|Alta-Bed ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/cabinet/icon.png) [[ Alta Cabinet|Alta-Cabinet ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/chair/icon.png) [[ Alta Chair|Alta-Chair ]] x*1* (weight: 0.06)
@@ -136,7 +136,7 @@ Contains following `ct_alta_pod_tier1` treasure:
 
 ### Technical Information
 
-Tags: `alta` `alta_scout` `common` `mechanical` `storage` `wired`  
+Tags: `alta` `alta_scout` `common` `mechanical` `storage`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pod`  

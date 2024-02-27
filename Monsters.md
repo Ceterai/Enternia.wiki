@@ -42,6 +42,6 @@ The mod adds a total of 24 robotic monsters:
 
 The mod adds a total of 3 persistent creatures:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Personal Drone|Personal-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Personal Drone|Personal-Drone ]]
 - [[ Pet Ball|Pet-Ball ]]
 - [[ Warpball|Warpball ]]

@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/drone_spawner/icon.png) **EDS Drone Spawner** is a legendary lvl.6 [[ breakable|Breakables ]].  
 Can be sold for *126* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A reinforced device integrated into the walls, able to dispence ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS drones|EDS-Drone-★ ]].  
+A reinforced device integrated into the walls, able to dispence ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_drone.png) [[ EDS drones|EDS-Drone-★ ]].  
 This special drone dispatcher is merely a surface interface, connected to a drone traveling system, which is how they reach the exit.  
 
 <details><summary>Race descriptions: (Expand 8 items)</summary>

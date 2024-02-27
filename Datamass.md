@@ -25,7 +25,7 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1*
 
-<details><summary>Can be used to craft: (Expand 33 items)</summary>
+<details><summary>Can be used to craft: (Expand 35 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ About Yaara Keepers|About-Yaara-Keepers ]]
@@ -44,22 +44,24 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message|Hevika-Ordis-Welcome-Message ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ion Core Monitoring|Ion-Core-Monitoring ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_ionic_drone.png) [[ Ionic Drone ★★|Ionic-Drone-★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocop Set|Metrocop-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_mini_drone.png) [[ Minidrone|Minidrone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png) [[ Scout Emergencer|Scout-Emergencer ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_scout_set.png) [[ Scout Set|Scout-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
 
 </details>
 

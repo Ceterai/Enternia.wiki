@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.png) **Orchid Drone ★★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_trans_drone.png) **Orchid Drone ★★** is an uncommon lvl.3 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *112* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This [[ alta drone|alta-drone ]] is very special! She's also extremely shy, so please handle her with care. Likes orchids!  
 She also likes stardust and gazing at the sky once in awhile, bewildered by its beauty, wondering and dreaming of stars and infinity.  
@@ -60,4 +60,4 @@ Level: 3
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier1_class1` `ct_alta_tier1_class2`  
 In-game ID: `ct_alta_trans_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_trans_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_trans_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_trans_drone.activeitem)  

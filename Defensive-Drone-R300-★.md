@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) **Defensive Drone R300 ★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_defensive_drone.png) **Defensive Drone R300 ★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *182* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Hightech reinforced protective drone. Has powerful ranged attacks and protective shields.  
 Another staple of technological advancement for altas. However, fully relying on unstable energy is rarely a good option, so this model leaves room for improvement.  
@@ -9,7 +9,7 @@ Race descriptions:
 
 #### R200
 
-R200, or **PDR200**, is an older model of defensive drone, that was developed before altas were able to fully understand ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] and void energy. It used [[ mical|mical ]] crystals, found on asteroids on relatively safe distances from their ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] planet origins, as energy concentrators, and had a much smoother armor structure compared to R300, similar to that of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) [[ lava drone|Lava-Drone-★★ ]].
+R200, or **PDR200**, is an older model of defensive drone, that was developed before altas were able to fully understand ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ enternia|Enternia ]] and void energy. It used [[ mical|mical ]] crystals, found on asteroids on relatively safe distances from their ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_prime_planet.png) [[ enterash prime|Enterash Prime ]] planet origins, as energy concentrators, and had a much smoother armor structure compared to R300, similar to that of a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_lava_drone.png) [[ lava drone|Lava-Drone-★★ ]].
 
 <details><summary>Pickup Messages: (Expand 2 items)</summary>
 
@@ -68,7 +68,7 @@ Level: 6
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_eds_class1` `ct_alta_eds_class2`  
 In-game ID: `ct_alta_defensive_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_defensive_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_defensive_drone.activeitem)  
 
 ---
 

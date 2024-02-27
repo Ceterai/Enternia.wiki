@@ -4,7 +4,6 @@
 A cavey land that has once been overgrown with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara ]].
 Somewhere in the depths of these jungles you'll be able to find majestic giant flowers - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Hearts|Yaara#Yaara-Heart ]]. In fact, the entire grove is just a one big yaara plant that has been streching and growing, spreading its roots everywhere. Those giant flowers are the places of concentration of its energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]].
 
-
 ### Resources
 
 <table> <tbody valign="top">
@@ -75,7 +74,7 @@ Somewhere in the depths of these jungles you'll be able to find majestic giant f
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay ]]
 
 </td><td>
 
@@ -104,7 +103,7 @@ Not all creatures from the table below will be present in a single biome at a ti
 <tr><td>
 
 - <img src="https://starbounder.org/mediawiki/images/0/05/Narfin.gif" width="16" height="16"/> [Narfin](https://starbounder.org/Narfin)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Alta Scout Drone ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Alta Scout Drone ]]
 
 </td><td>
 

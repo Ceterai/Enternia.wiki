@@ -2,11 +2,11 @@
 
 The mod adds a total of 17 traps:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Haulter|Broken-EDS-Haulter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Halter|Broken-EDS-Halter ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|EDS-Defense-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|EDS-Haulter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|EDS-Haulter-Wires ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Haulterfence|EDS-Haulterfence ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Halter|EDS-Halter ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Halter Wires|EDS-Halter-Wires ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Halterfence|EDS-Halterfence ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Small Phosphobulb|Irradiated-Small-Phosphobulb ]]

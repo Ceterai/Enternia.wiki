@@ -47,7 +47,7 @@ Contains following `ct_elin_pod` treasure:
     - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.1)
     - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*1* (weight: 0.1)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.05)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Elin Ayaka|Elin-Ayaka ]] x*1* (weight: 0.01)
     - `geometricbed` x*1* (weight: 0.05)
@@ -59,7 +59,7 @@ Contains following `ct_elin_pod` treasure:
     - <img src="https://starbounder.org/mediawiki/images/a/a2/Mindwurm_Plushie.png" width="12" height="12"/> [Mindwurm Plushie](https://starbounder.org/Mindwurm_Plushie) x*1* (weight: 0.02)
     - <img src="https://starbounder.org/mediawiki/images/6/6c/Virorb_Plushie.png" width="12" height="10"/> [Virorb Plushie](https://starbounder.org/Virorb_Plushie) x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]] x*1* (weight: 0.04)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.06)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elin_drone.png) [[ Elin Drone ★|Elin-Drone-★ ]] x*1* (weight: 0.06)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1* (weight: 0.04)
@@ -94,10 +94,10 @@ Contains following `ct_eds_pod` treasure:
     - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.15)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Haulter|EDS-Haulter ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Haulter Wires|EDS-Haulter-Wires ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.05)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Halter|EDS-Halter ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Halter Wires|EDS-Halter-Wires ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) [[ EDS Container|EDS-Container ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/containers/icon.png) [[ EDS Containers|EDS-Containers ]] x*1* (weight: 0.03)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png) [[ EDS Gateway|EDS-Gateway ]] x*1* (weight: 0.04)
@@ -115,8 +115,8 @@ Contains following `ct_eds_pod` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_augment.png) [[ EDS Augment|EDS-Augment ]] x*1* (weight: 0.003)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_eds_aimbot_augment.png) [[ EDS Aimbot Augment ★★|EDS-Aimbot-Augment-★★ ]] x*1* (weight: 0.0015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]] x*1* (weight: 0.0005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.04)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_drone.png) [[ EDS Drone ★|EDS-Drone-★ ]] x*1* (weight: 0.04)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_eds_droid.png) [[ EDS Droid ★|EDS-Droid-★ ]] x*1* (weight: 0.04)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Server Connector Log|EDS-Server-Connector-Log ]] x*1* (weight: 0.02)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.02)
@@ -138,7 +138,7 @@ Contains following `ct_eds_pod` treasure:
 
 ### Technical Information
 
-Tags: `alta` `eds` `mechanical` `rare` `storage` `wired`  
+Tags: `alta` `eds` `mechanical` `rare` `storage`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_pod`  

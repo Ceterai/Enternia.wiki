@@ -71,7 +71,7 @@ A rare lone crop called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ Gil ]]
 - <img src="https://starbounder.org/mediawiki/images/2/2d/Blue_Petal.png" width="12" height="12"/> [Blue Petal](https://starbounder.org/Blue_Petal)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard)
 
@@ -104,7 +104,7 @@ Not all creatures from the table below will be present in a single biome at a ti
 - <img src="https://starbounder.org/mediawiki/images/a/ae/Albino_Poptop.png" width="16" height="16"/> [Albino Poptop](https://starbounder.org/Poptop#Rare_Form)
 - <img src="https://starbounder.org/mediawiki/images/a/a3/Adult_Poptop.gif" width="16" height="16"/> [Adult Poptop](https://starbounder.org/Adult_Poptop)
 - <img src="https://starbounder.org/mediawiki/images/2/2a/Albino_Adult_Poptop_Full.png" width="16" height="16"/> [Albino Adult Poptop](https://starbounder.org/Adult_Poptop#Rare_Form)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [[ Valley Poptop ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Valley Poptop ]]
 
 </td><td>
 

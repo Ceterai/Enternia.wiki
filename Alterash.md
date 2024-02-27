@@ -12,7 +12,7 @@ The planet territory is covered with different [[ alta ]] technology, like [[ dr
 - Threat levels: [Dangerous (Tier 4)](https://starbounder.org/Planets#Planet_Types)
 - Star types: <img src="https://starbounder.org/mediawiki/images/3/3a/Eccentric_Star.png" width="16" height="16"/> [Temperate](https://starbounder.org/Stars#Temperate)
 - [EPP](https://starbounder.org/Protection_Pack) Required: None
-- [EPP](https://starbounder.org/Protection_Pack) Recommended: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
+- [EPP](https://starbounder.org/Protection_Pack) Recommended: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
 - Planetary effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air ]]
 - Prominent damage types: <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage)
 - Ores: <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="12" height="12"/> <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/3/34/Titanium_Ore.png" width="16" height="16"/> [[ (more...)|Alterash#resources ]]
@@ -68,9 +68,9 @@ Wild [Crops](https://starbounder.org/Crops)
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctgil.png) [[ Gil ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/cttsay.png) [[ Tsay ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ Gil ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay ]]
 - <img src="https://starbounder.org/mediawiki/images/e/ec/Beakseed.png" width="16" height="16"/> [Beakseed](https://starbounder.org/Beakseed)
 
 </td><td>
@@ -210,7 +210,6 @@ These electrified planets are the primary and only home of [[ altas|Alta ]]. Rum
 - spawns only as a planet and not as a satellite;
 - in early versions had ID `ctforest` and was called Enternia. It contained only one surface biome with the same name and ID;
 - its body mostly consists of the same blocks that can usually be only found on moons.
-
 
 ### Technical Info
 

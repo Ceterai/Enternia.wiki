@@ -66,6 +66,7 @@ class RecipeLib:
         result: list[Recipe] = []
         for recipe in self.recipes:
             if recipe.sources != ['none'] and obj_uid == recipe.uid:
+                recipe.sources = [s for s in recipe.sources if s != 'none']
                 result.append(recipe)
         return result
 

@@ -211,19 +211,19 @@ Checkout full item list here: [[ Items: Active Items|Active-Items ]]
 
 #### Light Melee
 
-
+<!-- -->
 
 #### Heavy Melee
 
-
+<!-- -->
 
 #### Spears
 
-
+<!-- -->
 
 #### Unique Melee
 
-
+<!-- -->
 
 ### Shields
 

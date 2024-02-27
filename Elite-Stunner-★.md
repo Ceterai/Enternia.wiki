@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png) **Elite Stunner ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
 Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 **WIP**. An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) spear used by elite [[ alta|Alta ]] forces to deal with threats.  
-This is an advanced form of a standard alta ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick.png) [[ haulter stick|Stun-Stick ]], with enhanced energy capabilities and additional range in exchange for the original special abilities.  
+This is an advanced form of a standard alta ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick.png) [[ halter stick|Stun-Stick ]], with enhanced energy capabilities and additional range in exchange for the original special abilities.  
 
 Race descriptions:
 
@@ -20,7 +20,7 @@ All elite guards operating a stunner are trained in a way to get the most of thi
 
 ### Alt Ability
 
-**Stunnerhault**: Creates an electric barrier in front of you.  
+**Stunnerhalt**: Creates an electric barrier in front of you.  
 A function designed to set up a line of defense and protection whenever needed.  
 
 ### Crafting

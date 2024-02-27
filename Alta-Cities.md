@@ -22,7 +22,7 @@ Autotrains are the main way to quickly travel around such cities. Not very fast,
 
 In such small cities there is usually a relaxed, homely atmosphere, and it is not so easy to find an alta in a hurry, because all the necessary places are always nearby.
 
-Order and protection in alta cities are maintained by special [[ alta guards|alta-guards ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ alta metrocops|Metrocop-Set ]], as well as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_security_drone.png) [[ security drones|Security-Drone ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ security androids|Security-Android-Set-★ ]].  
+Order and protection in alta cities are maintained by special [[ alta guards|alta-guards ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ alta metrocops|Metrocop-Set ]], as well as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_security_drone.png) [[ security drones|Security-Drone ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_droid_set.png) [[ security androids|Security-Android-Set-★ ]].  
 Metrocops keep order, and guards and robots guard and protect the city.  
 
 And to maintain cleanliness in the cities, regular cleaning events are carried out, to which [[ alta volunteers|alta-volunteers ]] and [[ alta social workers|alta-social-workers ]] are invited.

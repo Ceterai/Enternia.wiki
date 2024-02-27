@@ -1,17 +1,17 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_marker/icon.png) **EDS Marker** is an uncommon lvl.3 [[ other|Others ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Haulter', or a G3 Haulter, for short. This one was repurposed to mark a nearby threat.  
+A defensive ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] structure called 'Size-3 Grounded Halter', or a G3 Halter, for short. This one was repurposed to mark a nearby threat.  
 Initially, these were created to trap small creatures in place, as well as rogue or hostile machinery.  
 
 <details><summary>Race descriptions: (Expand 8 items)</summary>
 
-- [[ Alta|Alta ]]: This haulter was turned into a harmless danger marker. Thanks for caring, EDS.
+- [[ Alta|Alta ]]: This halter was turned into a harmless danger marker. Thanks for caring, EDS.
 - [Apex](https://starbounder.org/Apex): An alta defensive structure used to trap vehicles and creatures.
 - [Avian](https://starbounder.org/Avian): These nails can stop a tank!
 - [Floran](https://starbounder.org/Floran): Tank trapsss!
 - [Glitch](https://starbounder.org/Glitch): Observant. A jagged metal shape used to trap vehicles.
 - [Human](https://starbounder.org/Human): This could stop a tank! Better be careful about those wires aswell.
-- [Hylotl](https://starbounder.org/Hylotl): A marked tank trap. I believe altas call these 'haulters'.
+- [Hylotl](https://starbounder.org/Hylotl): A marked tank trap. I believe altas call these 'halters'.
 - [Novakid](https://starbounder.org/Novakid): These nails could halt any ride. Classic.
 
 </details>

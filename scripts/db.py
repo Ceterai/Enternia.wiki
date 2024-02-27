@@ -60,9 +60,9 @@ RECIPE_SOURCES = {
     f'{link("Refinery", "https://starbounder.org/Refinery", "https://starbounder.org/mediawiki/images/2/2a/Refinery.gif", 12, 12)}': [
         'refinery',
     ],
-    f'{link("Tabula Rasa", "https://community.playstarbound.com/resources/the-tabula-rasa.3222/", "https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/", 8, 12)}': [
-        'mod',
-    ],
+    # f'{link("Tabula Rasa", "https://community.playstarbound.com/resources/the-tabula-rasa.3222/", "https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/", 8, 12)}': [
+    #     'mod',
+    # ],
     f'{link("Treasured Trophies", "https://starbounder.org/Treasured_Trophies", "https://starbounder.org/mediawiki/images/2/2b/Treasured_Trophies.gif", 17, 9)}': [
         'treasuredtrophies',
     ],

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.png) **Lava Drone ★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_lava_drone.png) **Lava Drone ★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *196* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This drone likes to swim in lava. Made out of a highly resistant material.  
 Based on the once infamous R200 model, for what it lacks in attacking power it compensates in protection.  
@@ -67,7 +67,7 @@ Level: 6
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  
 In-game ID: `ct_lava_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_lava_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_lava_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_lava_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_lava_drone.activeitem)  
 
 ---
 

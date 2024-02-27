@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.png) **Ionic Drone ★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_ionic_drone.png) **Ionic Drone ★★** is a rare lvl.5 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 An advanced armored drone filled with enternia energy. Has ranged attacks and spreads ionized clouds.  
 This model is a direct upgrade to a once commonplace alta battle drone.  
@@ -60,7 +60,7 @@ Level: 5
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier3_class1` `ct_alta_tier3_class2`  
 In-game ID: `ct_ionic_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_ionic_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_ionic_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_ionic_drone.activeitem)  
 
 ---
 

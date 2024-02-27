@@ -72,7 +72,7 @@ What awaits you in the distance? What lies beneath the surface? What hides up hi
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya ]]
 - <img src="https://starbounder.org/mediawiki/images/2/2d/Blue_Petal.png" width="12" height="12"/> [Blue Petal](https://starbounder.org/Blue_Petal)
 - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard)
 

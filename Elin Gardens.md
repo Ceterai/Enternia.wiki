@@ -8,7 +8,7 @@ Related codex: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/code
 
 As the name suggests, the governing entity of these places is considered alta by the name of **Elin**, also known as "**Mother of Altas**", and is one of the four main governing entities for altas, together with Alliana, Mira and Celestia.
 
-Elin gardens are often heavily guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drones|Elin Drone ★ ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guards|Elin Guard Helmet ★ ]].
+Elin gardens are often heavily guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elin_drone.png) [[ Elin Drones|Elin Drone ★ ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guards|Elin Guard Helmet ★ ]].
 
 Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Decorations|Alta#objects ]]
 
@@ -34,7 +34,7 @@ Mostly peaceful. Please don't disturbe this place. These creatures have done not
 
 #### [[ Throwable Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_elin_drone.png) [[ Elin Drone ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elin_drone.png) [[ Elin Drone ★ ]]
 
 #### [[ Materials|Generic Items#crafting-materials ]]
 

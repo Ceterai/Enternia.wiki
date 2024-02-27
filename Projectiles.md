@@ -49,7 +49,7 @@ The mod adds a total of 88 projectiles.
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/ct_isoslime_ball/icon.png) [[ Isosquirt|Isosquirt ]]
 - [[ Lunar Chakram|Lunar-Chakram ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/charge/other/orb/ct_magmorb.png) [[ Magmorb|Magmorb ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_monster_spawner.png) [[ Monster Spawner Projectile|Monster-Spawner-Projectile ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_monster_spawner.png) [[ Monster Spawner Projectile|Monster-Spawner-Projectile ]]
 - [[ Munris Ash Black Projectile|Munris-Ash-Black-Projectile ]]
 - [[ Munris Ash Projectile|Munris-Ash-Projectile ]]
 - [[ Munris Meteor Projectile|Munris-Meteor-Projectile ]]

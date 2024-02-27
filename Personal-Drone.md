@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) **Personal Drone** is a [[ persistent creature|monsters ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) **Personal Drone** is a [[ persistent creature|monsters ]].  
 This drone is your personal companion, and is always waiting for you on your ship. Treat it with care and support, and don't forget to play with it and feed it!  
 When happy, it likes to sing familiar songs.  
 While it doesn't have a model reference, it comes in different shapes and sizes depending on an orderer's request. Due to high customization, they can be made to look similar to other drone or droid models.  

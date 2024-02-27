@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.png) **Frigate Drone ★★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_frigate_drone.png) **Frigate Drone ★★★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This huge combat machine is able to construct new drones on the fly.  
 Its body is designed to be able to act as a protected carrier, with lots of compactly placed minidrones and an additional defensive drone.  
@@ -17,7 +17,7 @@ Unfortunately, it seems like EDS's automated defence system went out of control 
 
 ### Primary Ability
 
-**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) [[ minidrones|Minidrone ]] when aggroed. Will turn into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone_empty.png) [[ empty frigate drone|Empty-Frigate-Drone-★★★ ]] on low health by releasing a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_defensive_drone.png) [[ defensive drone|Defensive-Drone-R300-★ ]].  
+**Drone Spawner**: Constantly spawns ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_mini_drone.png) [[ minidrones|Minidrone ]] when aggroed. Will turn into ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_frigate_drone_empty.png) [[ empty frigate drone|Empty-Frigate-Drone-★★★ ]] on low health by releasing a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_defensive_drone.png) [[ defensive drone|Defensive-Drone-R300-★ ]].  
 It's hard to imagine all these tiny drones are being constructed on the fly.  
 
 ### Passive Ability
@@ -32,4 +32,4 @@ Tags: `alta` `alta_citadel` `alta_robotics` `droid` `eds` `legendary` `spawner` 
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_frigate_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_frigate_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_frigate_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_frigate_drone.activeitem)  

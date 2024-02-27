@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.png) **Minidrone** is a common 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_mini_drone.png) **Minidrone** is a common 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Small armored [[ alta|Alta ]] drone. Usually nests inside larger drones.  
 These compact flying robots are not that much smaller than a rebular alta drone, but enough to be able to fit in much smaller spaces.  
@@ -47,4 +47,4 @@ Tags: `alta` `alta_robotics` `common` `drone` `eds` `spawner` `throwable`
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `empty` `ct_alta_tier3_class1`  
 In-game ID: `ct_alta_mini_drone`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_spawner/ct_alta_mini_drone.activeitem)  
+File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_mini_drone.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_mini_drone.activeitem)  

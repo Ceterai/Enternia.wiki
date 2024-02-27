@@ -71,7 +71,7 @@ Some exceptionally big of powerful yaara growth is often inhabitated by [[ Yaara
 
 #### [[ Enhancement Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaaracollar.png) [[ Conscious Collar ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaara_collar.png) [[ Conscious Collar ]]
 
 #### [[ Codexes ]]
 

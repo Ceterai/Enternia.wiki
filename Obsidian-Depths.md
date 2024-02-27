@@ -7,7 +7,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 ### Underground
 
 **Objects**: <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ceiling Spike](https://starbounder.org/Bone_Spike), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) [[ Unknown Device|Unknown-Device ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png) [[ Alta Lab Capsule With Alcal|Alta-Lab-Capsule-With-Alcal ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/lifechamber/icon.png) [[ Alta Lifechamber|Alta-Lifechamber ]], <img src="https://starbounder.org/mediawiki/images/a/a9/Bone_Spike.png" width="6" height="12"/> [Ground Spike](https://starbounder.org/Bone_Spike)  
-**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]], `outpostshippingcontainer`  
+**Treasure**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]  
 ### Technical Information
 
 In-game ID: `ct_alterash_core_barrens`  

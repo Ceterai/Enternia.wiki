@@ -5,7 +5,7 @@
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_rain.png) [Weather](Weather)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/energy_source/icon.png) [Objects](Objects)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_verriskoywa_grass/6.png) [Plants](Plants)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_scout_drone.png) [Monsters](Monsters)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [Monsters](Monsters)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/title/ct_alta_altaya.png" width="16.6" height="16"/> [[ Tenants ]]
 
 #### Gameplay
@@ -27,7 +27,7 @@
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_accumulator_collar.png) [Pet Collars](Enhancement-Items#pet-collars)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [Loot Items](Loot-Items#loot-crate-items)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [GSR](Loot-Items#special-loot-pods)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_alta_companion_drone.png) [Monster Spawners](Throwable-Items#monster-spawners)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.png) [Monster Spawners](Throwable-Items#monster-spawners)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) [[ Status Effects ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_warped_swarm/icon.png) [[ Projectiles ]]
 - ![ ](https://starbounder.org/mediawiki/images/8/81/Tool_Nav_Icon.png) [[ Modding ]]

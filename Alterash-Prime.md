@@ -12,12 +12,12 @@ The planet is under partial control of [[ EDS ]], and its territory is covered w
 
 #### [[ Planet Lore|Alterash Prime#planet-lore ]] | [[ Ingame Descriptions|Alterash Prime#navigation-console ]] | [[ Difficulty|Alterash Prime#difficulty ]] | [[ Structure|Alterash Prime#structure ]] | [[ Resources|Alterash Prime#resources ]] | [[ Weather|Alterash Prime#weather ]]
 
-
 ## Difficulty
+
 - Threat levels: [Extreme (Tier 5)](https://starbounder.org/Planets#Planet_Types)
 - Star types: <img src="https://starbounder.org/mediawiki/images/4/44/Frozen_Star.png" width="16" height="16"/> [Frozen](https://starbounder.org/Stars#Frozen)
 - [EPP](https://starbounder.org/Protection_Pack) Required: None
-- [EPP](https://starbounder.org/Protection_Pack) Recommended: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia_epp/icon.png) [[ Enter-EPP ]]
+- [EPP](https://starbounder.org/Protection_Pack) Recommended: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
 - Planetary effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionized_air.png) [[ Ionized Air ]]
 - Prominent damage types: <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage)
 - Ores: <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> <img src="https://starbounder.org/mediawiki/images/e/ea/Diamond.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/d/d5/Durasteel_Ore.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/7/78/Aegisalt_Ore.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/b/b8/Ferozium_Ore.png" width="16" height="16"/> <img src="https://starbounder.org/mediawiki/images/3/3a/Violium_Ore.png" width="16" height="16"/> [[ (more...)|Alterash Prime#resources ]]
@@ -72,7 +72,7 @@ Wild [Crops](https://starbounder.org/Crops)
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ctaya.png) [[ Aya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya ]]
 - <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna ]]
 
@@ -216,7 +216,6 @@ This electrified planet is the primary and only home of [[ altas|Alta ]]. Rumors
 ### Trivia
 
 - its body mostly consists of the same blocks that can usually be only found on moons.
-
 
 ### Technical Info
 

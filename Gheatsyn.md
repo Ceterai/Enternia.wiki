@@ -31,7 +31,7 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 #### Guardians
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
 
 ## Related Resources
 
@@ -42,7 +42,7 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 ### [[ Monsters ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★ ]]
 
 ### [[ Objects ]]
 

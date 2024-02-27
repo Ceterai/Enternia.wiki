@@ -15,7 +15,7 @@ Race descriptions:
 
 ### Primary Ability
 
-**Pulsive Haulter**: Provides full auto cannon bursts of high-velocity ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) that are able to pierce through targets.  
+**Pulsive Halter**: Provides full auto cannon bursts of high-velocity ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) that are able to pierce through targets.  
 
 ### Alt Ability
 

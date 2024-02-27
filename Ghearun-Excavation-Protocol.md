@@ -43,7 +43,7 @@ DIRECTIVE SECTION
 
 Be sure to follow all on-site guidelines and act on a coordinator's demand. Do not use work-related equipment without or against designation.  
 
-For purposes of any large excavation, use a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid|Gheatsyn-Droid-★★★ ]], provided by the site or according lab.  
+For purposes of any large excavation, use a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid|Gheatsyn-Droid-★★★ ]], provided by the site or according lab.  
 
 All excavations should only be permitted after appropriate planning and geo-scanning.
 
