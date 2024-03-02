@@ -35,10 +35,10 @@ Contains following **drop option 4** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_ayaka_blossom_leaves`  
-File path (GitHub link): [/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/ct_ayaka_blossom_leaves.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/ct_ayaka_blossom_leaves.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/ct_ayaka_blossom_leaves.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/ct_ayaka_blossom_leaves.modularfoliage)  

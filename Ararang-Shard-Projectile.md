@@ -5,4 +5,4 @@ Status effects:
 ### Technical Information
 
 In-game ID: `ct_ararang_shard`  
-File path (GitHub link): [/projectiles/charge/other/shard/ct_ararang_shard.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/shard/ct_ararang_shard.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/shard/ct_ararang_shard.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/shard/ct_ararang_shard.projectile)  

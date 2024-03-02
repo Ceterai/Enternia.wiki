@@ -6,4 +6,4 @@ Threat level: 3.0
 ### Technical Information
 
 In-game ID: `ct_dreamers_fallout`  
-File path (GitHub link): [/weather/enterash/ct_dreamers_fallout.weather](https://github.com/Ceterai/Enternia/blob/main/weather/enterash/ct_dreamers_fallout.weather)  
+File path (GitHub link): [`/weather/enterash/ct_dreamers_fallout.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/enterash/ct_dreamers_fallout.weather)  

@@ -33,10 +33,17 @@ Unlocks following blueprints/recipes on pickup:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `ayaka` `common` `jam` `runeva_cuisine`  
 Level: 2  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_aya_jam`  
-File path (GitHub link): [/items/generic/food/tier1/ct_aya_jam.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier1/ct_aya_jam.consumable)  
+File path (GitHub link): [`/items/generic/food/tier1/ct_aya_jam.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier1/ct_aya_jam.consumable)  

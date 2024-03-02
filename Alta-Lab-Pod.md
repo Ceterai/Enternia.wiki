@@ -29,6 +29,14 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Loot
 
 <details><summary>Full list of possible loot: (Expand many items)</summary>
@@ -80,7 +88,7 @@ Contains following `ct_alta_pod_tier3` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ What Is Esetera|What-Is-Esetera ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta History - Born With A Purpose|Alta-History---Born-With-A-Purpose ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Labs|Alta-Labs ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]] x*1* (weight: 0.02)
     - loot pool `ct_alta_pod_loot` x*1* (weight: always present):
       - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
       - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
@@ -135,16 +143,16 @@ Contains following `ct_alta_pod_tier3` treasure:
 
 <details><summary>Can be found in following biomes: (Expand 10 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - spawns in the biome
 
 </details>
 
@@ -154,4 +162,4 @@ Tags: `alta` `alta_lab` `mechanical` `rare` `storage`
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_lab_pod`  
-File path (GitHub link): [/objects/alta/lab/pod/ct_alta_lab_pod.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/pod/ct_alta_lab_pod.object)  
+File path (GitHub link): [`/objects/alta/lab/pod/ct_alta_lab_pod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/pod/ct_alta_lab_pod.object)  

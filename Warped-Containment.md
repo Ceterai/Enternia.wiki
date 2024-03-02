@@ -24,7 +24,7 @@ While mostly harmless by itself, the dangers of warped climate comes from both e
 
 It's very hard to control the warped expansion, but it can be contained with certain precautions.
 
-Still, its containment is one of primary goals as of right now, since it endangers ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]] it expands on.  
+Still, its containment is one of primary goals as of right now, since it endangers ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]] it expands on.  
 
 The warped growth itself consists of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [glow fibres](https://starbounder.org/Glow_Fibre) and [[ yonnur|Warped#yonnur ]].  
 
@@ -52,25 +52,33 @@ Can be used to craft:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
 
 ### Found In Biomes
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
 
 ### Technical Information
 
 Tags: `alta` `data_source` `datamass` `uncommon` `warped`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_warped-codex`  
-File path (GitHub link): [/codex/alta/ct_warped.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_warped.codex)  
+File path (GitHub link): [`/codex/alta/ct_warped.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_warped.codex)  
 
 ---
 

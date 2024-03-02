@@ -1,6 +1,6 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) **Shroomic Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) **Shroomic Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
 Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] depth biome chests.  
+Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] depth biome chests.  
 High levels of toxicity are a common case with this category of crates, thus the High Toxicity markings all over the casing.  
 
 Race descriptions:
@@ -10,6 +10,14 @@ Race descriptions:
 <details><summary>Pickup Messages: (Expand 1 items)</summary>
 
 - I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
+
+</details>
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
 
 </details>
 
@@ -55,13 +63,13 @@ Contains following **treasure** loot:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png) [[ Bio Fresh|Bio-Fresh ]] x*1* (weight: 0.04)
 - <img src="https://starbounder.org/mediawiki/images/e/e9/Glow_Chest.png" width="12" height="10.5"/> [Luminous Cave Treasure](https://starbounder.org/Treasure/Biome/Underground#Underground_Luminous_Chest_Treasure) x*1* (weight: 0.03)
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ Aric Sporelings|Aric-Sporelings ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]] x*1* (weight: 0.02)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]]
 
 ### Technical Information
 
@@ -69,4 +77,4 @@ Tags: `aric` `loot` `uncommon`
 Level: 4  
 Loot table ID(s): `ct_shroomic_loot`  
 In-game ID: `ct_shroomic_loot`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.activeitem)  
+File path (GitHub link): [`/items/active/unsorted/alta/loot/ct_shroomic_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/ct_shroomic_loot.activeitem)  

@@ -4,4 +4,4 @@
 
 Level: 10  
 In-game ID: `ct_glowstick_ceterteal_blast`  
-File path (GitHub link): [/projectiles/throwable/ct_glowsticks/ct_glowstick_ceterteal.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_glowsticks/ct_glowstick_ceterteal.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_glowsticks/ct_glowstick_ceterteal.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_glowsticks/ct_glowstick_ceterteal.projectile)  

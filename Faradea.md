@@ -1,6 +1,6 @@
 > Main pages: [[ Alta ]], [[ Factions ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) **Faradea** is a large organized group of [[ alta ]] mercenaries recognized mainly by **yellow straps** on their uniforms and equipment.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) **Faradea** is a large organized group of [[ alta ]] mercenaries recognized mainly by **yellow straps** on their uniforms and equipment.
 
 **Faradea Mercs** don't have a clear unanimous goal or mission, and thair main occupations is whatever they were hired for.
 In other cases, mercs can be found all over alterash planets scavenging the are in search of treasure and adventures.
@@ -23,13 +23,13 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 
 #### [[ Weapons ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus_2.png) [[ Faradeus Prime ★|Faradeus ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]]
 
 #### [[ Throwable Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]]
 
 <!--
 #### Armor
@@ -61,4 +61,4 @@ Mostly neutral. Can encounter hostile groups, as well as friendly faradea travel
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]

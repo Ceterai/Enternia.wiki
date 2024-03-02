@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_impulse_large`  
-File path (GitHub link): [/projectiles/charge/large/ct_impulse.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/large/ct_impulse.projectile)  
+File path (GitHub link): [`/projectiles/charge/large/ct_impulse.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/large/ct_impulse.projectile)  

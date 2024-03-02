@@ -28,6 +28,14 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*4*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Loot
 
 <details><summary>Full list of possible loot: (Expand many items)</summary>
@@ -67,7 +75,7 @@ Contains following `ct_alta_pod_tier2` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Antorash Tour Guide|Antorash-Tour-Guide ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta History - To Find Out|Alta-History---To-Find-Out ]] x*1* (weight: 0.015)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png) [[ Alta Cities|Alta-Cities ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]] x*1* (weight: 0.02)
     - loot pool `ct_alta_pod_loot` x*1* (weight: always present):
       - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
       - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
@@ -122,22 +130,22 @@ Contains following `ct_alta_pod_tier2` treasure:
 
 <details><summary>Can be found in following biomes: (Expand 16 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - spawns in the biome
 - [[ Kaiter Grounds|Kaiter-Grounds ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - spawns in the biome
 
 </details>
 
@@ -147,4 +155,4 @@ Tags: `alta` `alta_city` `alta_security` `mechanical` `storage` `uncommon` `wire
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_security_pod`  
-File path (GitHub link): [/objects/alta/city/security_pod/ct_alta_security_pod.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/security_pod/ct_alta_security_pod.object)  
+File path (GitHub link): [`/objects/alta/city/security_pod/ct_alta_security_pod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/security_pod/ct_alta_security_pod.object)  

@@ -18,33 +18,41 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*1*
   - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
 
 ### Found In Biomes
 
 <details><summary>Can be found in following biomes: (Expand 16 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - found in chests
 - [[ Kaiter Grounds|Kaiter-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
 
 </details>
 
@@ -54,4 +62,4 @@ Tags: `alta` `electric` `enhancer` `uncommon`
 Level: 4  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_electric_stim`  
-File path (GitHub link): [/items/generic/other/ct_electric_stim.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/other/ct_electric_stim.consumable)  
+File path (GitHub link): [`/items/generic/other/ct_electric_stim.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/other/ct_electric_stim.consumable)  

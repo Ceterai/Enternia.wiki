@@ -18,11 +18,19 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*2*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_combat_set.png) [[ Combat Set|Combat-Set ]]
 
 ### Technical Information
 
@@ -30,4 +38,4 @@ Tags: `alta` `combat` `rare` `tier5armour`
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_combat_mask`  
-File path (GitHub link): [/items/armors/alta/tier5/combat/mask/ct_combat_mask.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier5/combat/mask/ct_combat_mask.head)  
+File path (GitHub link): [`/items/armors/alta/tier5/combat/mask/ct_combat_mask.head`](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier5/combat/mask/ct_combat_mask.head)  

@@ -39,9 +39,9 @@ Contains following **drop option 4** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_tonnova_bulb`  
-File path (GitHub link): [/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/ct_tonnova_bulb.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/ct_tonnova_bulb.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/ct_tonnova_bulb.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/ct_tonnova_bulb.modularfoliage)  

@@ -6,11 +6,17 @@ A chaotic wig with horns and crystals. No one likes losing things.
 
 Can be crafted:
 
-- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]], Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png) Deprecation Horns x*1*):
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png) Deprecation Horns x*1*):
   - `perfectlygenericitem` x*5*
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 1 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
 
 ### Technical Information
 
 Tags: `legendary`  
 In-game ID: `ct_misc_deprecation_horns`  
-File path (GitHub link): [/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head)  
+File path (GitHub link): [`/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head`](https://github.com/Ceterai/Enternia/blob/main/items/armors/misc/ct_misc_deprecation_horns/ct_misc_deprecation_horns.head)  

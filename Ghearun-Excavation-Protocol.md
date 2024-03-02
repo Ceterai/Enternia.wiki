@@ -1,7 +1,7 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) **Ghearun Excavation Protocol** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
 Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] containing encrypted data. It describes a geological protocol.  
-These protocols are used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] geologists and miners during excavations.  
+These protocols are used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] geologists and miners during excavations.  
 
 Race descriptions:
 
@@ -16,7 +16,7 @@ These can either be crafted or found in random ![ ](https://raw.githubuserconten
 
 Contains following information:
 
-The following protocol is designed to help with and regulate any excavation processes in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ gheatorn|Gheatorn ]] areas, but is also applicable to some extent for areas with similar ground density and [[ crystallic|World#crystallic ]] climate, like [[ gheaprism|gheaprism ]] surfaces and certain [[ mical|mical ]] areas.  
+The following protocol is designed to help with and regulate any excavation processes in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ gheatorn|Gheatorn ]] areas, but is also applicable to some extent for areas with similar ground density and [[ crystallic|World#crystallic ]] climate, like [[ gheaprism|gheaprism ]] surfaces and certain [[ mical|mical ]] areas.  
 
 For the sake of navigation, the protocol is divided into cautional, informational and directive articles.  
 Please refer to an according coordinator in case of any questions.
@@ -28,12 +28,12 @@ This includes potential dangers relating to ground movement and natural gheatsyn
 
 Due to a constant, although arguably unlikely threat of avalanches, collapses, or coming in contact with liquid gheatsyn, be sure to always wear designated protective equipment, even when operating inside a mech.
 
-Please refer to your coordinator to receive your equipment - the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun M1 Set|Ghearun-M1-Set ]].
+Please refer to your coordinator to receive your equipment - the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[ Ghearun M1 Set|Ghearun-M1-Set ]].
 
 INFORMATIONAL SECTION  
 
 All equipment is made with power-materials designed to withstand the environment and excessive pressure.  
-It is also important to note that most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] equipment operates on extracted gheatsyn energy, decreasing overall fingerprint of the ordis and helping the cause.  
+It is also important to note that most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[ ghearun|Gheatsyn#ghearun ]] equipment operates on extracted gheatsyn energy, decreasing overall fingerprint of the ordis and helping the cause.  
 
 This can be seen in combat tool advances in the general tech sphere - examples being the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]] blaster and the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png) [[ Gheablade|Gheablade ]].
 
@@ -55,25 +55,33 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chest/icon.png) [[ Gheatsyn Chest|Gheatsyn-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
 
 ### Found In Biomes
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
 
 ### Technical Information
 
 Tags: `alta` `data_source` `datamass` `ghearun` `rare`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ghearun-codex`  
-File path (GitHub link): [/codex/alta/ct_ghearun.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ghearun.codex)  
+File path (GitHub link): [`/codex/alta/ct_ghearun.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ghearun.codex)  
 
 ---
 

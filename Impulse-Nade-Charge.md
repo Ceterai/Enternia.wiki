@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_impulse_nade_charge`  
-File path (GitHub link): [/projectiles/throwable/ct_nades/impulse/nade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/impulse/nade.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_nades/impulse/nade.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/impulse/nade.projectile)  

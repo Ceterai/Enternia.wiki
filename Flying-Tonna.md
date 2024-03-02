@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_tonnava`  
-File path (GitHub link): [/projectiles/throwable/ct_tonna/ct_tonna.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_tonna/ct_tonna.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_tonna/ct_tonna.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_tonna/ct_tonna.projectile)  

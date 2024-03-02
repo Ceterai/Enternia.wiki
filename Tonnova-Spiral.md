@@ -1,6 +1,6 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) **Tonnova Spiral** is a rare lvl.5 [[ sapling|Saplings ]].  
 Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An almost spiral-like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ tonnova tree|Tonnova-Tree ]] found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ tonnova groves|Tonnova-Grove ]].  
+An almost spiral-like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_stem/icon.png) [[ tonnova tree|Tonnova-Tree ]] found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ tonnova groves|Tonnova-Grove ]].  
 
 <details><summary>Race descriptions: (Expand 8 items)</summary>
 
@@ -20,11 +20,19 @@ Health: 2.5
 Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/stem/ct_tonnova_spiral_stem/icon.png) [[ Spiral Tonnova Stem|Spiral-Tonnova-Stem ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]  
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
 
 ### Technical Information
 
@@ -32,4 +40,4 @@ Tags: `alterash_prime` `bionid` `generic` `nature` `rare` `tonnova`
 Level: 5  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_tonnova_spiral_tree`  
-File path (GitHub link): [/objects/biome/alterash_prime/bionid/ct_tonnova_spiral_tree.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bionid/ct_tonnova_spiral_tree.object)  
+File path (GitHub link): [`/objects/biome/alterash_prime/bionid/ct_tonnova_spiral_tree.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bionid/ct_tonnova_spiral_tree.object)  

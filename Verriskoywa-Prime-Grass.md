@@ -20,19 +20,27 @@ This object **doesn't drop itself** when broken.
 
 Can be crafted:
 
-- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]], Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) Verriskoywa Prime Grass x*1*):
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) Verriskoywa Prime Grass x*1*):
   - <img src="https://starbounder.org/mediawiki/images/4/4f/Plant_Fibre.png" width="14" height="15"/> [Plant Fibre](https://starbounder.org/Plant_Fibre) x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*8*
 
 <details><summary>Can be used to craft: (Expand 7 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ Verriskoywa Bushy Grass|Verriskoywa-Bushy-Grass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/lush/icon.png) [[ Verriskoywa Lush Grass|Verriskoywa-Lush-Grass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/thin/icon.png) [[ Verriskoywa Thin Grass|Verriskoywa-Thin-Grass ]]
 - `reed`
 - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk)
+
+</details>
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
 
 </details>
 
@@ -53,7 +61,7 @@ Contains following **drop option 2** loot:
 
 <details><summary>Can be found as loot in: (Expand 11 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/bushy/icon.png) [[ Verriskoywa Bushy Grass|Verriskoywa-Bushy-Grass ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]]
@@ -71,7 +79,7 @@ Contains following **drop option 2** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - drops from objects, spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - drops from objects, spawns in the biome
 
 ### Technical Information
 
@@ -79,4 +87,4 @@ Tags: `alterash` `common` `generic` `koywa` `nature`
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_verriskoywa_grass4`  
-File path (GitHub link): [/objects/biome/alterash/koywa/grass/prime/ct_verriskoywa_grass4.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/koywa/grass/prime/ct_verriskoywa_grass4.object)  
+File path (GitHub link): [`/objects/biome/alterash/koywa/grass/prime/ct_verriskoywa_grass4.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/koywa/grass/prime/ct_verriskoywa_grass4.object)  

@@ -11,6 +11,7 @@ This page contains modding information about [[ items ]] added by this mod, incl
   - [Object Builder Parameters](#object-builder-parameters)
   - [Object Logic](#object-logic)
     - [Switch Logic](#switch-logic)
+  - [Saplings](#saplings)
 - [Consumable Items](#consumable-items)
   - [Consumable Builder Parameters](#consumable-builder-parameters)
   - [Variants](#variants)
@@ -18,6 +19,8 @@ This page contains modding information about [[ items ]] added by this mod, incl
   - [Spawner Builder Parameters](#spawner-builder-parameters)
   - [Spawner Logic](#spawner-logic)
     - [Spawner Projectile](#spawner-projectile)
+
+> Note: Read more about item and object build scripts here: [Alta Item Builders](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md)
 
 ## Items
 
@@ -31,11 +34,13 @@ It is currently used for:
 - [[ Clothing|Clothing ]]
 - [[ Codexes|Codexes ]]
 
-The builder is located here: [`/items/buildscripts/ct_alta_item_builder.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_item_builder.lua)
+The builder is located here: [`/items/buildscripts/alta/item.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/item.lua)
 
 Refer to the builder file for more documentation.
 
 ### Item Builder Parameters
+
+More info: [Alta Item Builders - Items](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md#items)
 
 All listed parameters are optional.
 
@@ -117,9 +122,11 @@ Read more about supported weapon abilities: [[ Weapon Mechanics|Weapons#Mechanic
 
 Most [[ objects ]] in this mod use a custom item builder. It enhances the item builder mantioned above.
 
-The builder is located here: [`/items/buildscripts/ct_alta_object_builder.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_object_builder.lua)
+The builder is located here: [`/items/buildscripts/alta/object.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/object.lua)
 
 ### Object Builder Parameters
+
+More info: [Alta Item Builders - Objects](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md#objects)
 
 All listed parameters are optional.
 
@@ -146,13 +153,19 @@ Some objects use scripts to function, with a lot of them using custom scripts ma
 Most switch-like and light-like objects in the mod use a single custom script with many parameters.  
 This script can be found here: [`/objects/alta/switch.lua`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/switch.lua)
 
+### Saplings
+
+More info: [Alta Item Builders - Saplings](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md#saplings)
+
 ## Consumable Items
 
 [[ Consumable items like Food, Medicine, etc.|Consumable-Items ]] in this mod use a custom item builder. It enhances the original **buildfood.lua**.
 
-The builder is located here: [`/items/buildscripts/ct_alta_food_builder.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_food_builder.lua)
+The builder is located here: [`/items/buildscripts/alta/consumable.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/consumable.lua)
 
 ### Consumable Builder Parameters
+
+More info: [Alta Item Builders - Consumables](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md#consumables)
 
 All listed parameters are optional.
 
@@ -178,9 +191,11 @@ This is mainly used for the [[ Perfectly Cooked Food|Food#Perfectly-Cooked-Food 
 
 [[ Monster Spawners|Throwable-Items#monster-spawners ]] in this mod use a custom item builder.
 
-The builder is located here: [`/items/active/unsorted/alta/spawner/ct_monster_spawner_builder.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/ct_alta_spawner_builder.lua)
+The builder is located here: [`/items/buildscripts/alta/spawner.lua`](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/spawner.lua)
 
 ### Spawner Builder Parameters
+
+More info: [Alta Item Builders - Spawners](https://github.com/Ceterai/Enternia/blob/main/items/buildscripts/alta/README.md#spawners)
 
 All listed parameters are optional except for `asset`.
 

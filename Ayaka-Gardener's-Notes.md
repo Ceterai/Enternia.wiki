@@ -11,7 +11,7 @@ Contains following information:
 
 When it comes to the difference between cultivated and wild ayakas, it's significantly hard to cultivate rare ayaka species, as most of them require very spicific conditions to exist.  
 
-This is also true when it comes to fruitfulness. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Ayas|Aya ]], the fruit of ayaka, are very hard to cultivate, thus ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Forests|Ayaka-Forest ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] remain the main sources.
+This is also true when it comes to fruitfulness. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Ayas|Aya ]], the fruit of ayaka, are very hard to cultivate, thus ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Forests|Ayaka-Forest ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] remain the main sources.
 
 The most common species, or the common ayaka tree, however, is pretty cultivation-friendly and can grow almost anywhere.  
 
@@ -42,18 +42,26 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
 
 ### Technical Information
 
 Tags: `alta` `ayaka` `data_source` `docs` `rare`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ayaka-codex`  
-File path (GitHub link): [/codex/alta/ct_ayaka.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ayaka.codex)  
+File path (GitHub link): [`/codex/alta/ct_ayaka.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_ayaka.codex)  
 
 ---
 

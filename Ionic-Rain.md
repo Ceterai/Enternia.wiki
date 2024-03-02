@@ -12,4 +12,4 @@ Status effects: `wet`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/m
 ### Technical Information
 
 In-game ID: `ct_ionic_rain`  
-File path (GitHub link): [/weather/alterash/ct_ionic_rain.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_rain.weather)  
+File path (GitHub link): [`/weather/alterash/ct_ionic_rain.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_rain.weather)  

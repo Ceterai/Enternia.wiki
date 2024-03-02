@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) **Warped Forest** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) **Warped Forest** is a [[ minibiome|biomes ]].  
 This land is covered in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] growth. Numerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ nivera|Nivera ]] plants can be found here, as well as luminous bushes full of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [glow fibre](https://starbounder.org/Glow_Fibre). Be careful though - this area is full of poison and wicked monsters!  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
@@ -26,4 +26,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 ### Technical Information
 
 In-game ID: `ct_alterash_warped`  
-File path (GitHub link): [/biomes/alterash/antorash/ct_alterash_warped.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/antorash/ct_alterash_warped.biome)  
+File path (GitHub link): [`/biomes/alterash/antorash/ct_alterash_warped.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/antorash/ct_alterash_warped.biome)  

@@ -17,12 +17,20 @@ A very rare type of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 #### Great Ayaka Prime
 
-An old gigantic ayaka tree, able to compete in its size with most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]]. Its roots spread vast in all directions, forming it's own overgrown microclimate.
+An old gigantic ayaka tree, able to compete in its size with most ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]]. Its roots spread vast in all directions, forming it's own overgrown microclimate.
 
 Health: 1.5  
 
 Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant Stem|Ayaka-Giant-Stem ]]  
 Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]  
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
 
 ### Technical Information
 
@@ -30,4 +38,4 @@ Tags: `alterash` `ayaka` `generic` `nature` `uncommon`
 Level: 4  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_ayaka_giant_tree`  
-File path (GitHub link): [/objects/biome/alterash/ayaka/ct_ayaka_giant_tree.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/ayaka/ct_ayaka_giant_tree.object)  
+File path (GitHub link): [`/objects/biome/alterash/ayaka/ct_ayaka_giant_tree.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/ayaka/ct_ayaka_giant_tree.object)  

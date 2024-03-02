@@ -29,6 +29,14 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
   - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Loot
 
 <details><summary>Full list of possible loot: (Expand many items)</summary>
@@ -50,4 +58,4 @@ Level: 4
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_aid`  
 In-game ID: `ct_alta_security_aid`  
-File path (GitHub link): [/objects/alta/city/security_aid/ct_alta_security_aid.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/security_aid/ct_alta_security_aid.object)  
+File path (GitHub link): [`/objects/alta/city/security_aid/ct_alta_security_aid.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/city/security_aid/ct_alta_security_aid.object)  

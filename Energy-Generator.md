@@ -12,4 +12,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_energy_generator`  
-File path (GitHub link): [/stats/effects/ct_heal/ct_energy_generator.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_energy_generator.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_heal/ct_energy_generator.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_energy_generator.statuseffect)  

@@ -4,4 +4,4 @@
 
 Level: 10  
 In-game ID: `ct_glowstick_omniblue_blast`  
-File path (GitHub link): [/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_glowsticks/ct_glowstick_omniblue.projectile)  

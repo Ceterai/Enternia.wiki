@@ -30,18 +30,18 @@ Can be found as loot in:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_yaara/foliage/ct_yaara_eye_leaves/saplingicon.png) [[ Eyed Yaara Leaves|Eyed-Yaara-Leaves ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_bulb/icon.png) [[ Yaara Bulb|Yaara-Bulb ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Yaara Orb|Yaara-Orb ]]
 
 ### Found In Biomes
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests, drops from objects
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests, drops from objects
 
 ### Technical Information
 
 Tags: `common` `yaara`  
 Level: 1  
 In-game ID: `ct_yaara_eye`  
-File path (GitHub link): [/items/generic/produce/ct_yaara_eye.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_eye.consumable)  
+File path (GitHub link): [`/items/generic/produce/ct_yaara_eye.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/produce/ct_yaara_eye.consumable)  

@@ -2,9 +2,11 @@
 Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains a small list of things you can get/do to consider the 'My Enternia' mod played through.  
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+<details><summary>Pickup Messages: (Expand 2 items)</summary>
 
 - You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+- Welcome to the "My Enternia" mod! This book will help you explore and will navigate you through main content via tasks and challenges!  
+Last pages briefly describe common things and concepts found in the mod, so feel free to check it out anytime! And if you're lost, you can always check in with mod's wiki.
 
 </details>
 
@@ -51,7 +53,7 @@ EXPLORE: ALTERASH PRIME (T4-5)
 
 - [ ] Explore the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ esetera|Alterash-Prime#esetera ]]. SO MANY CRYSTALS!! AND COLORS!!! *Be careful not to fall too deep though...*  
 
-- [ ] Reach the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]]. Tier 5 materials, lots of treasure... Wait, what's this? *Some things are yet to be understood.*
+- [ ] Reach the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ ion core|Alterash-Prime#ion-core ]]. Tier 5 materials, lots of treasure... Wait, what's this? *Some things are yet to be understood.*
 
 CRAFT YOURSELF T6 ARMOR!  
 
@@ -75,23 +77,23 @@ Yaara Groves are huge underground megaplants, that spread into large disctances 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]]  
 A constantly spreading plant-like matter, that "warps" the surroundings it contaminates. Can often be quite poisonous, and, in some cases, bioluminescent.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted|Enchanted-Meadows ]]  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted|Enchanted-Meadows ]]  
 Also known as Viona, enchanted areas are anomalous places where different types of energy merge and combine, creating a highly unstable environment.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]]  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]]  
 A militaristic alta faction centered around protecting altas against various threats. Lately, something went wrong with their command centers, leading to defensive technology going rogue.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]  
 A freedom-loving faction of mercenaries, rarely found in the wild. Unlike most altas, faradea mercs' lifestyle revolves around roaming the plannet, scavenging for treasure.  
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) [[ Astera|Astera ]]  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]]  
 The rare asteroids beyond the stardust eva sky, that hide rare, yet powerful treasure.
 
 Since altas are a very research-centered species, you will find many scientific alta factions along the way. For example:  
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]  
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_arco_set.png) [[ A.R.C.O.|A.R.C.O. Research ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[ Ghearun|Gheatsyn#ghearun ]]  
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]]  
 - [[ Tserera|Alta#tserera ]]  
 - [[ Neiteru-1|Neiteru-1 ]]  
 - [[ Yava Gyera Ordis|Yava-Gyera-Ordis ]]  
@@ -146,8 +148,15 @@ Can be crafted:
 
 </details>
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Technical Information
 
 Tags: `data_source` `ebook` `rare`  
 In-game ID: `ct_my_enternia_guide-codex`  
-File path (GitHub link): [/codex/alta/ct_my_enternia_guide.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_my_enternia_guide.codex)  
+File path (GitHub link): [`/codex/alta/ct_my_enternia_guide.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_my_enternia_guide.codex)  

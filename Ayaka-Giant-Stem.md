@@ -20,4 +20,4 @@ Contains following **drop option 1** loot:
 ### Technical Information
 
 In-game ID: `ct_ayaka_giant_stem`  
-File path (GitHub link): [/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_giant_stem.modularstem](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_giant_stem.modularstem)  
+File path (GitHub link): [`/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_giant_stem.modularstem`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_giant_stem.modularstem)  

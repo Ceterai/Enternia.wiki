@@ -1,6 +1,6 @@
 > Main page: [[ Plants ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) A poisonous parasitic-like growth, that slowly expands by feeding on nearby plants and other organisms.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) A poisonous parasitic-like growth, that slowly expands by feeding on nearby plants and other organisms.  
 Warped plants are constantly growing and mutating, and can pose a danger if not contained properly.
 
 There are regular plants that feel comfortably growing among warped areas, like [[ nivera ]], although warpness is dangerous to most other plants, like [[ yaara ]] or [[ koywa ]].
@@ -15,7 +15,7 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest ]]
 
 <!--
 ### [[ Monsters ]]
@@ -73,7 +73,7 @@ Mostly colorless glowing juice, found inside glow bulbs of some warped plants. A
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate ]]
 
 ### [[ Plants ]]
 

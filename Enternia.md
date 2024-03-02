@@ -27,7 +27,7 @@ The color of enternia is called **ionic**. There are special ![ ](https://raw.gi
 
 #### Meaning
 
-Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dreams, fantazy and ambitions. This is why [[ altas|Alta ]] who saturate themselves in that energy are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_dreamer_set.png) [[ dreamers|Tech-Docs-Dreamer-Set ]].
+Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dreams, fantazy and ambitions. This is why [[ altas|Alta ]] who saturate themselves in that energy are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_dreamer_set.png) [[ dreamers|Tech-Docs-Dreamer-Set ]].
 
 ## Related Resources
 

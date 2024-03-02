@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_monster_spawner`  
-File path (GitHub link): [/projectiles/spawner/ct_monster_spawner.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/spawner/ct_monster_spawner.projectile)  
+File path (GitHub link): [`/projectiles/spawner/ct_monster_spawner.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/spawner/ct_monster_spawner.projectile)  

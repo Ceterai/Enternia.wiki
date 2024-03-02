@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) **Enviro Set** is a rare lvl.5 1-handed [[ equipment set|loot-items#equipment-sets ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_arco_set.png) **Enviro Set** is a rare lvl.5 [[ equipment set|loot-items#equipment-sets ]].  
 Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 Contains full equipment set of an [[ alta|Alta ]] A.R.C.O. researcher, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
@@ -18,11 +18,19 @@ Race descriptions:
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png) Enviro Set x*1*):
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_arco_set.png) Enviro Set x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*6*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*6*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]] x*2*
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
 
 ### Loot
 
@@ -45,4 +53,4 @@ Level: 5
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_arco_set`  
 In-game ID: `ct_arco_set`  
-File path (GitHub link): [/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.activeitem)  
+File path (GitHub link): [`/items/active/unsorted/alta/loot/sets/ct_arco_set.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/sets/ct_arco_set.activeitem)  

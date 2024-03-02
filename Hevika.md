@@ -1,6 +1,6 @@
-> Main pages: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Altas & Crystals ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) [[ Calin ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]]
+> Main pages: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Altas & Crystals ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calin ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) **Hevika** is the name of [[ crystallic|World#crystallic ]] areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) **Hevika** is the name of [[ crystallic|World#crystallic ]] areas with highly-ionized crystal growth, which can primarily be found in esetera depths on [[ alterash prime ]] planets. The crystals here are saturated and super-charged with [[ alternia ]] energy.
 
 #### [[ Crystals|Altas & Crystals ]]
 
@@ -21,7 +21,7 @@ Altas use alternia shards of hevika crystal as relatively powerful energy source
 
 An alta disease that stems from exposure to overcharged ionic crystals. The energy imbalance causes them to "malfunction", lose their mind and even start developing crystals all over their bodies under extreme exposure.
 
-The deseace was first discovered because of a failed experiment by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]], which resulted in a local outbrake and a consecutive tragedy.
+The deseace was first discovered because of a failed experiment by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]], which resulted in a local outbrake and a consecutive tragedy.
 
 Any affected-beyond-return altas are considered a danger and are referred to by the name of the disease - as the hevikai or the hevikai altas.
 
@@ -43,7 +43,7 @@ Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 #### Main Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika ]]
 
 ### [[ Monsters ]]
 
@@ -97,4 +97,4 @@ Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Loot Crate ]]

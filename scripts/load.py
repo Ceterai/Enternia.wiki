@@ -5,66 +5,77 @@ import re
 import config
 
 
-def get_obj(file_path) -> dict[str, str]:
-    with open(file_path, encoding="utf-8") as fp:
-        lines = ''.join(fp.readlines())
-        lines = re.sub(r'((?<!:)\/\/.*)\n', r'\n', lines)
-        # print(lines)
-        lines = lines.replace('\n', '  ')
+def single_root(file_path: str, root=config.ROOT_SOURCE) -> str:
+    return root + file_path.replace(root, '')
+
+
+def text(file_path: str, root=config.ROOT_SOURCE) -> str:
+    if file_path:
+        with open(single_root(file_path, root), encoding='utf-8') as fp:
+            return ''.join(fp.readlines())
+    return ''
+
+def json(file_path: str, root=config.ROOT_SOURCE) -> dict[str]:
+    if raw := text(file_path, root):
+        lines = re.sub(r'((?<!:)\/\/.*)\n', r'\n', raw).replace('\n', '  ')
         return pyjson5.loads(lines)
+    return {}
 
-def is_obj_file(name: str) -> bool:
-    return (name[-14:] != '.weaponability'
-        and name[-12:] != '.monsterpart'
-        and name[-10:] != '.animation'
-        and name[-9:] != '.parallax'
-        and name[-7:] != '.frames'
-        and name[-7:] != '.config'
-        and name[-4:] != '.png'
-        and name[-4:] != '.lua'
-        and name[-4:] != '.txt'
-        and name[-11:] != '.raceeffect'
-        and name[-8:] != '.default'
-        and '.' in name
-    )
+def md(file_path: str, root=config.ROOT_SOURCE, **kwargs) -> str:
+    if md := text(file_path, root):
+        for arg in kwargs:
+            md = md.replace('<%%' + arg + '%%>', kwargs[arg])
+        return md
+    return ''
 
-def get_files(path: str) -> list[str]:
-    dir_path = path
-    file_names = os.listdir(dir_path)
-    # print(file_names)
-    file_paths = [os.path.join(dir_path, file_name) for file_name in file_names if is_obj_file(file_name)]
-    # [print(file_path) for file_path in file_paths]  <------------------------------------------------------------------------
-    return file_paths
+def ext_is_allowed(name: str, skipped_exts=tuple()) -> bool:
+    return '.' in name and ext(name) not in (config.SKIPPED_EXTS + skipped_exts)
 
-def get_paths(roots: list[str]) -> list[str]:
-    paths = []
+def dirs(roots: list[str]) -> list[str]:
+    dir_paths = []
     for path in roots:
-        paths.extend([r[0] for r in list(os.walk(config.ROOT_SOURCE + '/' + path))])
-    return paths
+        dir_paths.extend([r[0] for r in list(os.walk(config.ROOT_SOURCE + '/' + path))])
+    return dir_paths
 
-def get_objects(path: str) -> list[dict]:
-    return [get_obj(fp) for fp in get_files(path)]
+def filepaths_in_dir(dir_path: str, skipped_exts=tuple()) -> list[str]:
+    return [os.path.join(dir_path, fn) for fn in os.listdir(dir_path) if ext_is_allowed(fn, skipped_exts)]
 
-def get_objects_flat(paths: list[str]) -> list[dict]:
+def filepaths_in_dirs(dir_paths: list[str], skipped_exts=tuple()) -> list[str]:
+    filepath_list = []
+    for dir_path in dir_paths:
+        filepath_list.extend(filepaths_in_dir(dir_path, skipped_exts))
+    return filepath_list
+
+def json_in_dir(dir_path: str, skipped_exts=tuple()) -> list[dict]:
+    return [json(fp) for fp in filepaths_in_dir(dir_path, skipped_exts)]
+
+def json_in_dirs(dir_paths: list[str], skipped_exts=tuple()) -> list[dict]:
     obj_list = []
-    for path in paths:
-        obj_list.extend(get_objects(path))
+    for dir_path in dir_paths:
+        obj_list.extend(json_in_dir(dir_path, skipped_exts))
     return obj_list
 
 def open_page(path: str, filename: str):
     return open(os.path.join(config.ROOT_TARGET, path or '', filename), 'w', encoding="utf-8")
 
-def get_ext(path: str):
+def ext(path: str):
     return path.split('.')[-1]
+
+def get_filename(path: str):
+    return os.path.basename(path)
+
+def get_name(path: str):
+    return '.'.join(get_filename(path).split('.')[:-1])
 
 def get_patches(obj):
     if len(obj) > 0 and type(obj[0]) == list:
         return obj[0]
     return obj
 
+# WIP
 def get_patches_or_records(path):
-    obj = get_obj(path)
-    return get_patches(obj) if get_ext(path) == 'patch' else obj
+    obj = json(path)
+    return get_patches(obj) if ext(path) == 'patch' else obj
 
 
 class AbstractLib:
@@ -82,7 +93,7 @@ class AbstractLib:
 class CockpitLib(AbstractLib):
 
     def __init__(self):
-        self.patches = get_patches(get_obj(config.COCKPIT_CONFIG))
+        self.patches = get_patches(json(config.COCKPIT_CONFIG))
         self.tables = self.get_all_tables()
         self.weather = self.get_weather()
         print(f'- Generated {len(self.weather)} weather entries')
@@ -103,7 +114,7 @@ class CockpitLib(AbstractLib):
 class ChestLib(AbstractLib):
 
     def __init__(self):
-        self.patches = get_patches(get_obj(config.CHESTS_CONFIG))
+        self.patches = get_patches(json(config.CHESTS_CONFIG))
         self.tables = self.get_all_tables()
         print(f'- Generated {len(self.tables)} chests')
 
@@ -168,7 +179,7 @@ class ChestLib(AbstractLib):
 class RadioLib(AbstractLib):
 
     def __init__(self):
-        self.patches = get_patches(get_obj(config.RADIO_CONFIG))
+        self.patches = get_patches(json(config.RADIO_CONFIG))
         self.tables = self.get_all_tables()
         print(f'- Generated {len(self.tables)} radio messages')
 

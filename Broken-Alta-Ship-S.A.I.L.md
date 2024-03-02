@@ -21,4 +21,4 @@ Tags: `alta` `alta_ai` `alta_citadel` `alta_ruin` `alta_ship` `rare`
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_ai_broken`  
-File path (GitHub link): [/objects/alta/ship/special/ai/ct_alta_ship_ai_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/ai/ct_alta_ship_ai_broken.object)  
+File path (GitHub link): [`/objects/alta/ship/special/ai/ct_alta_ship_ai_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/ai/ct_alta_ship_ai_broken.object)  

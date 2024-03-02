@@ -164,6 +164,19 @@ ROOT_SOURCE = 'D://Apps/Steam/steamapps/common/Starbound/mods/Enternia'
 ROOT_TARGET = 'D://Dev/Enternia.wiki'
 ROOT_REPO = 'https://raw.githubusercontent.com/Ceterai/Enternia/main'
 ROOT_REPO_FILES = 'https://github.com/Ceterai/Enternia/blob/main'
-COCKPIT_CONFIG = ROOT_SOURCE + '/interface/cockpit/cockpit.config.patch'  # Custom Path Example
-CHESTS_CONFIG = ROOT_SOURCE + '/treasure/default.treasurechests.patch'
-RADIO_CONFIG = ROOT_SOURCE + '/radiomessages/exploration.radiomessages.patch'
+COCKPIT_CONFIG = '/interface/cockpit/cockpit.config.patch'  # Custom Path Example
+CHESTS_CONFIG = '/treasure/default.treasurechests.patch'
+RADIO_CONFIG = '/radiomessages/exploration.radiomessages.patch'
+SKIPPED_EXTS = (
+    'weaponability',
+    'monsterpart',
+    'animation',
+    'parallax',
+    'frames',
+    'config',
+    'png',
+    'lua',
+    'txt',
+    'raceeffect',
+    'default',
+)

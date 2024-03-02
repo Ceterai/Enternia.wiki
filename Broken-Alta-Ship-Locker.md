@@ -21,4 +21,4 @@ Tags: `alta` `alta_ruin` `alta_ship` `rare` `storage`
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_locker_broken`  
-File path (GitHub link): [/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object)  
+File path (GitHub link): [`/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object)  

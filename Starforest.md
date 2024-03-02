@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) **Starforest** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) **Starforest** is a [[ minibiome|biomes ]].  
 A colourful forest filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals. So much so even all the ayakas growing here are shining with different colors...  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" width="10" height="10"/> [Obsidian](https://starbounder.org/Obsidian)  
@@ -29,4 +29,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/e/eb
 ### Technical Information
 
 In-game ID: `ct_alterash_starforest`  
-File path (GitHub link): [/biomes/alterash/antorash/ct_alterash_starforest.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/antorash/ct_alterash_starforest.biome)  
+File path (GitHub link): [`/biomes/alterash/antorash/ct_alterash_starforest.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/antorash/ct_alterash_starforest.biome)  

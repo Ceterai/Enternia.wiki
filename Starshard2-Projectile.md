@@ -5,4 +5,4 @@ Status effects: <img src="https://starbounder.org/mediawiki/images/3/34/Status_E
 ### Technical Information
 
 In-game ID: `ct_starshard2`  
-File path (GitHub link): [/projectiles/simple/ct_shards/ct_starshard2.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/simple/ct_shards/ct_starshard2.projectile)  
+File path (GitHub link): [`/projectiles/simple/ct_shards/ct_starshard2.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/simple/ct_shards/ct_starshard2.projectile)  

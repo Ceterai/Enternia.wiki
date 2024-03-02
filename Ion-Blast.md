@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_ionic_blast`  
-File path (GitHub link): [/projectiles/blast/ct_ionic_blast/ct_ionic_blast.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/blast/ct_ionic_blast/ct_ionic_blast.projectile)  
+File path (GitHub link): [`/projectiles/blast/ct_ionic_blast/ct_ionic_blast.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/blast/ct_ionic_blast/ct_ionic_blast.projectile)  

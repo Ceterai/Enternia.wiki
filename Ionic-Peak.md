@@ -13,4 +13,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_ionic_peak`  
-File path (GitHub link): [/weather/alterash/ct_ionic_peak.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_peak.weather)  
+File path (GitHub link): [`/weather/alterash/ct_ionic_peak.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_peak.weather)  

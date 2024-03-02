@@ -13,7 +13,7 @@ This light-gray material forms in harsh cold radioactive environments. Because o
 
 #### Mining
 
-Phospholion is by altas in special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ phospholion mines|Phospholion-Mines ]], also known as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ energy mines|Energy-Mines ]]. They're often located right under the planetary surface due to perfect conditions for its existance.
+Phospholion is by altas in special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ phospholion mines|Phospholion-Mines ]], also known as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ energy mines|Energy-Mines ]]. They're often located right under the planetary surface due to perfect conditions for its existance.
 
 ### Crafting
 
@@ -32,7 +32,7 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_phospholion_augment.png) [[ Phospholion Augment|Phospholion-Augment ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_formation/icon.png) [[ Phospholion Formation|Phospholion-Formation ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
@@ -50,19 +50,32 @@ Can be crafted:
 
 </details>
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Loot
 
-<details><summary>Can be found as loot in: (Expand 9 items)</summary>
+<details><summary>Can be found as loot in: (Expand 14 items)</summary>
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_droid.png) [[ Elite Droid|Elite-Droid ]]
+- [[ Elite Droid|Elite-Droid ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_drone.png) [[ Elite Drone|Elite-Drone ]]
+- [[ Elite Drone|Elite-Drone ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
+- [[ Gheatsyn Droid ★★★|Gheatsyn-Droid-★★★ ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_lava_drone.png) [[ Lava Drone ★★|Lava-Drone-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- [[ Lava Drone ★★|Lava-Drone-★★ ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit3/icon.png) [[ Sharp Phospholion Deposit|Sharp-Phospholion-Deposit ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) [[ Shiny Phospholion Deposit|Shiny-Phospholion-Deposit ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit1/icon.png) [[ Small Phospholion Deposit|Small-Phospholion-Deposit ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+- [[ Stalker Droid ★|Stalker-Droid-★ ]]
 
 </details>
 
@@ -70,15 +83,15 @@ Can be crafted:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - drops from objects
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - drops from objects
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - drops from objects
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - drops from objects
 
 ### Technical Information
 
 Tags: `armor` `phospholion` `radiation` `reagent` `uncommon`  
 Level: 4  
 In-game ID: `ct_phospholion`  
-File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_phospholion.item)  
+File path (GitHub link): [`/items/generic/crafting/ct_phospholion.item`](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_phospholion.item)  
 
 ---
 
@@ -86,7 +99,7 @@ File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://g
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]]
 
 ### [[ Objects ]]
 
@@ -122,4 +135,4 @@ File path (GitHub link): [/items/generic/crafting/ct_phospholion.item](https://g
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Loot Crate|Phospholion-Loot-Crate ]]

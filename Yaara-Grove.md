@@ -35,8 +35,8 @@ Somewhere in the depths of these jungles you'll be able to find majestic giant f
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Loot|Loot#Yaara-Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Loot|Loot#Yaara-Loot ]]
 
 </td></tr>
 <tr valign="middle"><th>

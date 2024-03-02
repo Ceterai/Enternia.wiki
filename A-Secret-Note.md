@@ -23,4 +23,4 @@ Can be found as loot in:
 
 Tags: `legendary`  
 In-game ID: `ct_notes_maya_backdoor-codex`  
-File path (GitHub link): [/codex/alta/ct_notes_maya_backdoor.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_maya_backdoor.codex)  
+File path (GitHub link): [`/codex/alta/ct_notes_maya_backdoor.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_notes_maya_backdoor.codex)  

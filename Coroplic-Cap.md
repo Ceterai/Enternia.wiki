@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_coroplic/saplingicon.png) **Coroplic Cap** is a [[ foliage|plants ]].  
-These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps store their spores in big appendages ringht under the cap curve to protect them until they're ready to spread.  
+These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps store their spores in big appendages ringht under the cap curve to protect them until they're ready to spread.  
 
 Shape: `mushroompatch`  
 
@@ -18,9 +18,9 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_coroplic`  
-File path (GitHub link): [/plants/trees/ct_aric/foliage/ct_coroplic/ct_coroplic.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_coroplic/ct_coroplic.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_aric/foliage/ct_coroplic/ct_coroplic.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_coroplic/ct_coroplic.modularfoliage)  

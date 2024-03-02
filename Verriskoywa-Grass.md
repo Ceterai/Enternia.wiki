@@ -12,9 +12,9 @@ Race descriptions:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_verriskoywa_grass`  
-File path (GitHub link): [/plants/bushes/ground/ct_verriskoywa_grass/ct_verriskoywa_grass.bush](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_verriskoywa_grass/ct_verriskoywa_grass.bush)  
+File path (GitHub link): [`/plants/bushes/ground/ct_verriskoywa_grass/ct_verriskoywa_grass.bush`](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_verriskoywa_grass/ct_verriskoywa_grass.bush)  

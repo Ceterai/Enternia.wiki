@@ -23,9 +23,17 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*6*
   - <img src="https://starbounder.org/mediawiki/images/8/82/Refined_Ferozium.png" width="14" height="14"/> [Refined Ferozium](https://starbounder.org/Refined_Ferozium) x*6*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1*
-- Other Crafting Tables (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) C.T. Mindframe ★ x*1*):
+- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon2.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) C.T. Mindframe ★ x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*960*
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
 
 ### Technical Information
 
@@ -33,4 +41,4 @@ Tags: `alta` `legendary` `tier6armour`
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_ceterai_mindframe`  
-File path (GitHub link): [/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head)  
+File path (GitHub link): [`/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head`](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/ceterai/mindframe/ct_ceterai_mindframe.head)  

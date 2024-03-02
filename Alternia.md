@@ -2,7 +2,7 @@
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) **Alternia** is a type of [[ energy|World#energy ]] commonly found in [[ crystals|Calin ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ Alterash Prime ]] planets and is considered to be a middleground the between other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]].
 
-Crystals with an overflowing amount of saturated alternia can be dangerous, as they are in a state of approaching a more unstable type of energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]]. Areas with such saturation are referred to as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png) [[ Hevika ]].
+Crystals with an overflowing amount of saturated alternia can be dangerous, as they are in a state of approaching a more unstable type of energy - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enternia ]]. Areas with such saturation are referred to as ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika ]].
 
 ### [Damage](https://starbounder.org/Damage)
 

@@ -65,7 +65,7 @@ This process creates special energy circulation dynamic that fills the air aroun
 Tags: `electric` `melee` `rare` `spear` `upgradeableweapon` `weapon`  
 Level: 5  
 In-game ID: `ct_asirai`  
-File path (GitHub link): [/items/active/weapons/other/asirai/asirai.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/other/asirai/asirai.activeitem)  
+File path (GitHub link): [`/items/active/weapons/other/asirai/asirai.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/other/asirai/asirai.activeitem)  
 
 ### Trivia
 

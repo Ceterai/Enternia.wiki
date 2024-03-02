@@ -17,9 +17,9 @@ The mod adds a total of 483 items.
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_astera_tear.png) [[ Throwable Items|throwable-items#throwable-items ]] (26 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.png) [[ Monster Spawners|throwable-items#monster-spawners ]] (25 items)
 - [[ Loot Items|loot-items ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Loot Crate Items|loot-items#loot-crate-items ]] (28 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/other/ct_gsr_pod.png) [[ Special Loot Pods|loot-items#special-loot-pods ]] (1 items)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_security_mk2_set.png) [[ Equipment Sets|loot-items#equipment-sets ]] (13 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Loot Crate Items|loot-items#loot-crate-items ]] (28 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ Special Loot Pods|loot-items#special-loot-pods ]] (1 items)
+  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_security_mk2_set.png) [[ Equipment Sets|loot-items#equipment-sets ]] (13 items)
 - [[ Active Items|active-items ]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Shields|active-items#shields ]] (8 items)
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Unique Weapons|active-items#unique-weapons ]] (8 items)

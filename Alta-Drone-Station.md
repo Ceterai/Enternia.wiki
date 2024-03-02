@@ -30,10 +30,18 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]] x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `alta_robotics` `alta_scout` `combat` `spawner` `uncommon` `wired`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_drone_spawner`  
-File path (GitHub link): [/objects/alta/basic/drone_spawner/ct_alta_drone_spawner.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/drone_spawner/ct_alta_drone_spawner.object)  
+File path (GitHub link): [`/objects/alta/basic/drone_spawner/ct_alta_drone_spawner.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/basic/drone_spawner/ct_alta_drone_spawner.object)  

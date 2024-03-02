@@ -20,4 +20,4 @@ Contains following **drop option 1** loot:
 ### Technical Information
 
 In-game ID: `ct_warped_yaara_stem`  
-File path (GitHub link): [/plants/trees/ct_yaara/stem/ct_yaara_node_stem/ct_warped_yaara_stem.modularstem](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/ct_warped_yaara_stem.modularstem)  
+File path (GitHub link): [`/plants/trees/ct_yaara/stem/ct_yaara_node_stem/ct_warped_yaara_stem.modularstem`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_yaara/stem/ct_yaara_node_stem/ct_warped_yaara_stem.modularstem)  

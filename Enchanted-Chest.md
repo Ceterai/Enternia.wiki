@@ -19,6 +19,14 @@ Slot count: 16
 
 Health: 1.5  
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+
+</details>
+
 ### Loot
 
 <details><summary>Full list of possible loot: (Expand many items)</summary>
@@ -48,20 +56,20 @@ Contains following `ct_enchanted_chest` treasure:
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) [[ Colorful Poster|Colorful-Poster ]] x*1* (weight: 0.01)
     - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]] x*1* (weight: 0.02)
+    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]] x*1* (weight: 0.02)
 
 </details>
 
 Can be found as loot in:
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
 
 ### Found In Biomes
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests, spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests, spawns in the biome
 
 ### Technical Information
 
@@ -69,4 +77,4 @@ Tags: `alterash` `common` `generic` `nature` `storage` `viona`
 Level: 2  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_enchanted_chest`  
-File path (GitHub link): [/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object)  
+File path (GitHub link): [`/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/enchanted/ct_enchanted_chest/ct_enchanted_chest.object)  

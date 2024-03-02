@@ -38,9 +38,9 @@ Contains following **drop option 4** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_yaara_crystal_leaves`  
-File path (GitHub link): [/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/ct_yaara_crystal_leaves.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/ct_yaara_crystal_leaves.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/ct_yaara_crystal_leaves.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_yaara/foliage/ct_yaara_crystal_leaves/ct_yaara_crystal_leaves.modularfoliage)  

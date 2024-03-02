@@ -45,11 +45,11 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
 
 ### Technical Information
 
 Tags: `alterash` `common` `nature` `warped`  
 Loot table ID(s): `ct_warped_hive_harvest`  
 In-game ID: `ct_wild_warped_hive_seed`  
-File path (GitHub link): [/objects/farmables/ct_warped_hive_seed/ct_wild_warped_hive_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/ct_warped_hive_seed/ct_wild_warped_hive_seed.object)  
+File path (GitHub link): [`/objects/farmables/ct_warped_hive_seed/ct_wild_warped_hive_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/ct_warped_hive_seed/ct_wild_warped_hive_seed.object)  

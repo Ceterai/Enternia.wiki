@@ -11,9 +11,9 @@ Race descriptions:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_warped`  
-File path (GitHub link): [/plants/grass/ceiling/ct_warped/ct_warped.grass](https://github.com/Ceterai/Enternia/blob/main/plants/grass/ceiling/ct_warped/ct_warped.grass)  
+File path (GitHub link): [`/plants/grass/ceiling/ct_warped/ct_warped.grass`](https://github.com/Ceterai/Enternia/blob/main/plants/grass/ceiling/ct_warped/ct_warped.grass)  

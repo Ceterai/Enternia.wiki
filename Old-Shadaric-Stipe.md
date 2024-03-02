@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) **Old Shadaric Stipe** is a [[ stem|plants ]].  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) [[ Shady Aric Stipe|Shady-Aric-Stipe ]] reeks with holes and age patterns. Some very old ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] growth.  
+This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/stem/ct_aric_shady/saplingicon.png) [[ Shady Aric Stipe|Shady-Aric-Stipe ]] reeks with holes and age patterns. Some very old ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] growth.  
 
 Health: 25  
 Shape: `mushroompatch`  
@@ -31,9 +31,9 @@ Contains following **drop option 3** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_aric_shady_old`  
-File path (GitHub link): [/plants/trees/ct_aric/stem/ct_aric_shady/ct_aric_shady_old.modularstem](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/stem/ct_aric_shady/ct_aric_shady_old.modularstem)  
+File path (GitHub link): [`/plants/trees/ct_aric/stem/ct_aric_shady/ct_aric_shady_old.modularstem`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/stem/ct_aric_shady/ct_aric_shady_old.modularstem)  

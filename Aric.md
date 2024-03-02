@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) **Aric** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) **Aric** is a [[ minibiome|biomes ]].  
 A very toxic place full of glowing mushrooms. That is all. Watch out for spores.  
 Check out this codex to know more: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/aric.png) [[ Aric Sporelings|Aric-Sporelings ]]  
 
@@ -26,4 +26,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/1/12
 ### Technical Information
 
 In-game ID: `ct_aric`  
-File path (GitHub link): [/biomes/alterash_prime/esetera depths/ct_aric.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20depths/ct_aric.biome)  
+File path (GitHub link): [`/biomes/alterash_prime/esetera depths/ct_aric.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20depths/ct_aric.biome)  

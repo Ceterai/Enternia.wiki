@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_emergencer_charge`  
-File path (GitHub link): [/projectiles/charge/other/ct_emergencer_charge/ct_emergencer_charge.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/ct_emergencer_charge/ct_emergencer_charge.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/ct_emergencer_charge/ct_emergencer_charge.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/ct_emergencer_charge/ct_emergencer_charge.projectile)  

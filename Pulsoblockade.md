@@ -11,4 +11,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_impulse_block`  
-File path (GitHub link): [/stats/effects/ct_impulse_block.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_impulse_block.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_impulse_block.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_impulse_block.statuseffect)  

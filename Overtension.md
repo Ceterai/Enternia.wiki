@@ -15,4 +15,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_overtension`  
-File path (GitHub link): [/stats/effects/asirai/ct_overtension/ct_overtension.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_overtension/ct_overtension.statuseffect)  
+File path (GitHub link): [`/stats/effects/asirai/ct_overtension/ct_overtension.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_overtension/ct_overtension.statuseffect)  

@@ -5,4 +5,4 @@ Status effects: `frostslow`
 ### Technical Information
 
 In-game ID: `ct_lunar_chakram`  
-File path (GitHub link): [/projectiles/charge/other/chakram/ct_lunar_chakram.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/chakram/ct_lunar_chakram.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/chakram/ct_lunar_chakram.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/chakram/ct_lunar_chakram.projectile)  

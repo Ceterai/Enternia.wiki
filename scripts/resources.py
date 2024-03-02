@@ -35,7 +35,12 @@ class Recipe:
             self.output = Item(self.raw_output)
             self.tags = tuple(recipe.get('groups', []))
             self.dur = float(dur) if '.' in str(dur := recipe.get('duration', 0.0)) else int(dur)
-            self.sources = self._get_sources()
+            self.sources_admin = self._get_sources(db.RECIPE_SOURCES_ADMIN)
+            self.sources = self._get_sources(db.RECIPE_SOURCES)
+            if not (self.sources_admin + self.sources):
+                self.sources = ['Other Crafting Tables']
+            if not self.output.params:
+                self.sources_admin.append(db.RECIPE_SIP)
             self.raw = recipe
             # Output shortcuts
             self.uid = self.output.uid
@@ -45,36 +50,42 @@ class Recipe:
             print(f'Can\'t parse recipe: {recipe}')
             raise e
 
-    def _get_sources(self) -> list[str]:
+    def _get_sources(self, source_lib: dict[str, list[str]]) -> list[str]:
         sources = []
-        for source in db.RECIPE_SOURCES:
+        for source in source_lib:
             for tag in self.tags:
-                if tag in db.RECIPE_SOURCES[source]:
+                if tag in source_lib[source]:
                     sources.append(source)
                     break
-        return sources or ['Other Crafting Tables']
+        return sources
 
 
 class RecipeLib:
 
     def __init__(self):
-        self.raw = load.get_objects_flat(load.get_paths(config.RECIPE_PATHS))
+        self.raw = load.json_in_dirs(load.dirs(config.RECIPE_PATHS))
         self.recipes = tuple(Recipe(recipe) for recipe in self.raw)
         print(f'- Generated {len(self.recipes)} recipes')
 
-    def find_recipes_of_obj(self, obj_uid: str):
+    def find_recipes_of_obj(self, uid: str):
         result: list[Recipe] = []
         for recipe in self.recipes:
-            if recipe.sources != ['none'] and obj_uid == recipe.uid:
-                recipe.sources = [s for s in recipe.sources if s != 'none']
+            if recipe.sources and uid == recipe.uid:
                 result.append(recipe)
         return result
 
-    def find_recipes_that_use_obj(self, obj_uid: str):
+    def find_admin_recipes_of_obj(self, uid: str):
+        result: list[Recipe] = []
+        for recipe in self.recipes:
+            if recipe.sources_admin and uid == recipe.uid:
+                result.append(recipe)
+        return result
+
+    def find_recipes_that_use_obj(self, uid: str):
         result: list[Recipe] = []
         for recipe in self.recipes:
             for input_obj in recipe.input:
-                if obj_uid == input_obj.uid and not self.is_already_added(result, recipe):
+                if uid == input_obj.uid and not self.is_already_added(result, recipe):
                     result.append(recipe)
         return result
 
@@ -128,7 +139,7 @@ class LootLib(load.AbstractLib):
 
     def __init__(self):
         try:
-            self.patches = load.get_objects_flat(load.get_paths(config.LOOT_PATHS))
+            self.patches = load.json_in_dirs(load.dirs(config.LOOT_PATHS))
             self.tables_raw = self.get_all_tables()
             self.tables = {str(key): LootTable(self.tables_raw[key]) for key in self.tables_raw}
             self.tables = {key: self.tables[key] for key in self.tables if self.tables[key].entries}
@@ -175,7 +186,7 @@ class LootLib(load.AbstractLib):
     def find_objs_that_drop_obj(self, obj_uid: str, obj_lib: list[wiki.Page], use_bid=False) -> list[str]:
         result = []
         for obj in obj_lib:
-            for option in self.get_drop_options(obj.obj):
+            for option in self.get_drop_options(obj.raw):
                 if self.find_first_option(obj_uid, option):
                     result.append(obj.bid if use_bid else obj.uid)
                     break
@@ -258,30 +269,95 @@ class FilterResult:
 
 class Library:
 
-    def __init__(self, obj_lib: list[wiki.Page], names: dict[list] = {}):
+    def __init__(self):
+        self.cockpit = load.CockpitLib()
+        self.chests = load.ChestLib()
         self.bps = RecipeLib()
         self.loot = LootLib()
+        self.radios = load.RadioLib().tables
         self.names = {}
         self.uids = {}
         self.tags = {}
         self.wids = {}
-        for obj in obj_lib:
+        self.obj = self.gen_obj_list()
+        for obj in self.obj:
             self.names.update(obj.aliases)
             self.uids.update({obj.uid: (obj.name_wiki, obj.icon, obj.name)})
             self.wids.update({obj.wid: (obj.name_wiki, obj.icon, obj.name)})
             for tag in obj.tags:
                 self.tags[tag] = self.tags[tag] + 1 if self.tags.get(tag) else 1
-        self.names.update(names)
+        self.obj_dict = self.gen_obj_dict()
+        self.obj.reverse()
+        self.names.update(self.gen_names())
         self.tags = dict(sorted(self.tags.items()))
         self.names = dict(sorted(self.names.items()))
         self.uids = dict(sorted(self.uids.items()))
         self.wids = dict(sorted(self.wids.items()))
         self.full = {**self.names, **self.uids}
-        self.obj = obj_lib.copy()
-        self.obj.reverse()
-        self.radios = load.RadioLib().tables
         # [print(l, names[l]) for l in names]
         # [print(l, self.tags[l]) for l in self.tags]
+
+    def get_total(self, main_cat: str, objs: dict):
+        return sum([self.get_subtotal(objs[main_cat][super_cat]) for super_cat in objs[main_cat]])
+
+
+    def get_subtotal(self, cats_objs: dict):
+        return sum([len(cats_objs[cat]) for cat in cats_objs])
+
+    def gen_obj_list(self) -> list[wiki.Page]:
+        print(f'- Creating page objects...')
+        paths = load.filepaths_in_dirs(load.dirs(config.PATHS), ('patch', 'md'))
+        obj_lib: list[wiki.Page] = [wiki.build(fp, self.cockpit, self.chests) for fp in paths]
+        print(f'  - Loaded {len(obj_lib)} potential page objects...')
+        obj_lib = [p for p in obj_lib if p]
+        print(f'  - Filtered out empty, {len(obj_lib)} page objects left...')
+        obj_lib.sort(key=lambda x: x.name_wiki)
+        print(f'  - Sorted page objects...')
+        print(f'  - Filled links...')
+        return obj_lib
+
+    def gen_obj_dict(self) -> list[wiki.Page]:
+        print(f'- Categorizing page objects...')
+        objs: dict[str, dict[str, dict[str, list[wiki.Page]]]] = {}
+        for main_cat in config.CATEGORIES:
+            objs[main_cat] = objs.get(main_cat, {})
+            for super_cat in config.CATEGORIES[main_cat]:
+                objs[main_cat][super_cat] = objs[main_cat].get(super_cat, {})
+                for cat in config.CATEGORIES[main_cat][super_cat]:
+                    objs[main_cat][super_cat][cat] = [obj for obj in self.obj if obj.cat == cat and obj.name]
+        return objs
+
+    def gen_names(self) -> dict[list]:
+        print(f'- Creating aliases...')
+        links = {}
+        for main_cat in self.obj_dict:
+                links.update({wiki.md.up(main_cat): (wiki.md.up(main_cat), None)})
+                total = self.get_total(main_cat, self.obj_dict)
+                if len(self.obj_dict[main_cat]) > 1:
+                    if total < 200:
+                        for super_cat in self.obj_dict[main_cat]:
+                            links.update({wiki.md.up(wiki.md.safe(super_cat)): (wiki.md.urlf(main_cat) + "#" + wiki.md.urlf(super_cat), None)})
+                            for cat in self.obj_dict[main_cat][super_cat]:
+                                cat_link = wiki.md.safe(wiki.md.many(config.flat_cats[cat]))
+                                links.update({wiki.md.up(cat_link): (wiki.md.urlf(main_cat) + "#" + wiki.md.urlf(cat_link), None)})
+                    else:
+                        for super_cat in self.obj_dict[main_cat]:
+                            links.update({wiki.md.up(wiki.md.safe(super_cat)): (wiki.md.urlf(super_cat), None)})
+                            for cat in self.obj_dict[main_cat][super_cat]:
+                                cat_link = wiki.md.safe(wiki.md.many(config.flat_cats[cat]))
+                                links.update({wiki.md.up(cat_link): (wiki.md.urlf(super_cat) + "#" + wiki.md.urlf(cat_link), None)})
+                else:
+                    for super_cat in self.obj_dict[main_cat]:
+                        cats_objs = self.obj_dict[main_cat][super_cat]
+                        if total < 200:
+                            for cat in cats_objs:
+                                cat_link = wiki.md.safe(wiki.md.many(config.flat_cats[cat]))
+                                links.update({wiki.md.up(cat_link): (wiki.md.urlf(main_cat + "#" + cat_link), None)})
+                        else:
+                            for cat in cats_objs:
+                                cat_link = wiki.md.safe(wiki.md.many(config.flat_cats[cat]))
+                                links.update({wiki.md.up(cat_link): (wiki.md.urlf(cat_link), None)})
+        return links
 
 
 def find_objs(uid: str, obj_lib: list[wiki.Page], loot_lib: LootLib=None, is_pool=False, first=False, is_chest=False):

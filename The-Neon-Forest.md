@@ -19,7 +19,7 @@ A bright neon-like cold glow lightens up some parts of esetera. Its massive colu
 
 Although they look very soft and dense from a distance, as you get closer you realise that this is not the case. These huge, biocrystallic tonnovas are stemming from the hard moonrock covering the space.
 
-Its rare spring will guide you along the way to the sacred ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]] treasure, hidden among the luminous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ tonnova groves|Tonnova-Grove ]].  
+Its rare spring will guide you along the way to the sacred ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]] treasure, hidden among the luminous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ tonnova groves|Tonnova-Grove ]].  
 
 Be careful while raveling among all the tonnova springs and trees, and watch out for falling ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnas|Tonna ]]!
 
@@ -30,18 +30,26 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/bionid.png) The Neon Forest x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
 
 ### Technical Information
 
 Tags: `alta` `bion` `bionid` `data_source` `ebook` `rare`  
 Level: 5  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_tonnova-codex`  
-File path (GitHub link): [/codex/alta/ct_tonnova.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_tonnova.codex)  
+File path (GitHub link): [`/codex/alta/ct_tonnova.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_tonnova.codex)  
 
 ---
 

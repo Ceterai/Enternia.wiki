@@ -21,7 +21,7 @@ The structure of such cities most often resembles fortresses, with several layer
 
 Thus, the borders of the capitals are also surrounded by a wall, also called the "first line of defense". All subsequent lines are named in a similar way.  
 
-Each defense line is equipped with a higher level of protection and is most often guarded by special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]]. In addition, so-called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ "imperial generators"|Elite-Generator-★ ]] are evenly distributed along the lines of the walls, propagating special energy waves over a long distance.
+Each defense line is equipped with a higher level of protection and is most often guarded by special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_elite_set.png) [[ elite guards|Elite-Set ]]. In addition, so-called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ "imperial generators"|Elite-Generator-★ ]] are evenly distributed along the lines of the walls, propagating special energy waves over a long distance.
 
 These waves increase the effectiveness of alta equipment and thereby strengthen all the guards on the line.  
 
@@ -29,7 +29,7 @@ A similar effect is achieved through the use of portable ![ ](https://raw.github
 
 In addition to elite guards, capital cities are guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_drone.png) [[ elite drones|Elite-Drone ]] and various ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_droid.png) [[ elite droids|Elite-Droid ]], including ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ elite androids|Elite-Android-Head-★ ]] capable of autonomously enhancing themselves and surrounding defenders.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ Metrocops|Metrocop-Set ]] and [[ medics|medics ]] are equipped with auxiliary equipment that allows them to easily move from rooftop to rooftop and quickly arrive to hard-to-reach places.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_metrocop_set.png) [[ Metrocops|Metrocop-Set ]] and [[ medics|medics ]] are equipped with auxiliary equipment that allows them to easily move from rooftop to rooftop and quickly arrive to hard-to-reach places.  
 
 All protective forces and law enforcement officers work harmoniously together to ensure the safety and comfortable life of all capital citizens.
 
@@ -55,16 +55,24 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) Alta Capitals x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
 
 ### Technical Information
 
 Tags: `alta` `alta_capital` `data_source` `ebook` `legendary`  
 Level: 6  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_capital-codex`  
-File path (GitHub link): [/codex/alta/ct_alta_capital.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_capital.codex)  
+File path (GitHub link): [`/codex/alta/ct_alta_capital.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_capital.codex)  

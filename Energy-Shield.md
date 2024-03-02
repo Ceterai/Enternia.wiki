@@ -13,4 +13,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_energy_shield`  
-File path (GitHub link): [/stats/effects/ct_energy_shield/ct_energy_shield.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_energy_shield/ct_energy_shield.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_energy_shield/ct_energy_shield.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_energy_shield/ct_energy_shield.statuseffect)  

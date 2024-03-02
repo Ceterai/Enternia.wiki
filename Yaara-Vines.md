@@ -33,9 +33,9 @@ Contains following **drop option 4** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_yaara`  
-File path (GitHub link): [/plants/trees/roots/ct_yaara/ct_yaara.modularstem](https://github.com/Ceterai/Enternia/blob/main/plants/trees/roots/ct_yaara/ct_yaara.modularstem)  
+File path (GitHub link): [`/plants/trees/roots/ct_yaara/ct_yaara.modularstem`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/roots/ct_yaara/ct_yaara.modularstem)  

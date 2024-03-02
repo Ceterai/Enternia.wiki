@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_staris_small`  
-File path (GitHub link): [/projectiles/charge/small/ct_staris.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/small/ct_staris.projectile)  
+File path (GitHub link): [`/projectiles/charge/small/ct_staris.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/small/ct_staris.projectile)  

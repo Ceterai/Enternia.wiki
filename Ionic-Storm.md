@@ -13,4 +13,4 @@ Status effects: `wet`, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/m
 ### Technical Information
 
 In-game ID: `ct_ionic_storm`  
-File path (GitHub link): [/weather/alterash/ct_ionic_storm.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_storm.weather)  
+File path (GitHub link): [`/weather/alterash/ct_ionic_storm.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_storm.weather)  

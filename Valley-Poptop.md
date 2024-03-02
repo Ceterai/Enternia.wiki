@@ -3,5 +3,6 @@ It regenerates its health at rapid rates, and its attacks send its prey to their
 
 ### Technical Information
 
+Loot table ID(s): `adultpoptopTreasure` `adultpoptopHunting`  
 In-game ID: `ct_valleypoptop`  
-File path (GitHub link): [/monsters/ct_poptop/ct_valleypoptop.monstertype](https://github.com/Ceterai/Enternia/blob/main/monsters/ct_poptop/ct_valleypoptop.monstertype)  
+File path (GitHub link): [`/monsters/ct_poptop/ct_valleypoptop.monstertype`](https://github.com/Ceterai/Enternia/blob/main/monsters/ct_poptop/ct_valleypoptop.monstertype)  

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.png) **Stalker Droid ★** is a legendary lvl.6 1-handed [[ monster spawner|throwable-items#monster-spawners ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.png) **Stalker Droid ★** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ monster spawner|throwable-items#monster-spawners ]].  
 Can be sold for *182* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
 This hightech droid has an integrated invisibility tech prototype. Can teleport, slightly giving away its location.  
 Many stalker droids are used as a safe surveillance for the research of various wild creatures.  
@@ -23,6 +23,14 @@ The launch process of charges is muffled to increase the stealth effect of the m
 **Camouflager**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Camouflage 50%.
 Deals physical damage on touch.  
 While the technology behind this isn't perfect, making these droids completely invisible could have unexpected sideffects for its allies.  
+
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
 
 ### Loot
 
@@ -62,14 +70,14 @@ Contains following **bow** loot:
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
 
 ### Technical Information
 
-Tags: `alta` `alta_citadel` `alta_robotics` `droid` `legendary` `spawner` `specops` `throwable`  
+Tags: `alta` `alta_citadel` `alta_robotics` `droid` `legendary` `poison` `spawner` `specops` `throwable`  
 Level: 6  
 Race: [[ Alta|Alta ]]  
 Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  
 In-game ID: `ct_alta_stalker_droid`  
-File path (GitHub link): [/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem)  
+File path (GitHub link): [`/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem)  

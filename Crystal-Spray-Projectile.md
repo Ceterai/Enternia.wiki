@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_crystal_spray`  
-File path (GitHub link): [/projectiles/spray/ct_crystal_spray.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/spray/ct_crystal_spray.projectile)  
+File path (GitHub link): [`/projectiles/spray/ct_crystal_spray.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/spray/ct_crystal_spray.projectile)  

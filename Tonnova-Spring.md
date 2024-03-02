@@ -12,11 +12,11 @@ Race descriptions:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - spawns in the biome
 - [[ Kaiter Grounds|Kaiter-Grounds ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_tonnova_spring`  
-File path (GitHub link): [/plants/bushes/ground/ct_tonnova_spring/ct_tonnova_spring.bush](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_tonnova_spring/ct_tonnova_spring.bush)  
+File path (GitHub link): [`/plants/bushes/ground/ct_tonnova_spring/ct_tonnova_spring.bush`](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_tonnova_spring/ct_tonnova_spring.bush)  

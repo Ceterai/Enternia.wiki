@@ -14,4 +14,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_eds_rocket_aimbot`  
-File path (GitHub link): [/stats/effects/ct_eds_rocket_aimbot.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_eds_rocket_aimbot.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_eds_rocket_aimbot.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_eds_rocket_aimbot.statuseffect)  

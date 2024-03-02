@@ -5,18 +5,16 @@ import db
 
 
 def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
-    if wp.wiki.get('raw'):
-        with open(wiki.config.ROOT_SOURCE + wp.wiki.get('raw'), 'r', encoding='utf-8') as f:
-            tp = wp.obj.get('charCreationTooltip', {})
-            wp.body = md.enrich(''.join(f.readlines()).replace('<%%subTitle%%>', tp['subTitle']).replace('<%%description%%>', tp['description']), lib.names)
-            return wp.body
+    if wp.md:
+        wp.body = md.enrich(wp.md, lib.names)
+        return wp.body
     wp.body = get_headline(wp, cat, lib)
-    if banner := wp.wiki.get('banner'): wp.body = f'![ ]({banner})\n\n' + wp.body
-    if parents := wp.wiki.get('parents', []): wp.body = f'> Main pages: {", ".join([md.replace(i, lib.names) for i in parents])}\n\n' + wp.body
+    if wp.banner: wp.body = md.n(wp.banner) + wp.body
+    if wp.parents: wp.body = md.n(f'> Main pages: ' + ', '.join([md.replace(i, lib.names) for i in wp.parents])) + wp.body
     if wp.smashable: wp.body = wp.body + f'\nThis object **doesn\'t drop itself** when broken.  \n'
-    if (shield := [wp.obj.get('baseShieldHealth', 0), wp.obj.get('minActiveTime', 0.0), wp.obj.get('cooldownTime', 0.0), wp.obj.get('knockback', 0)])[0]:
+    if (shield := [wp.get('baseShieldHealth', 0), wp.get('minActiveTime', 0.0), wp.get('cooldownTime', 0.0), wp.get('knockback', 0)])[0]:
         wp.body = wp.body + f'\nShield parameters:\n\n- health: {shield[0]}\n- min time: {shield[1]}\n- cooldown: {shield[2]}\n- knockback: {shield[3]}\n'
-    wp.body = wp.body + get_stats(wp.obj, lib, (
+    wp.body = wp.body + get_stats(wp.raw, lib, (
         {'slotCount': {}},  # Object params
         {'threat': {'name': 'Threat level'}},  # Weather params
         {'blockingStat': {}, 'defaultDuration': {'metric': 's'}, 'effectConfig': {'name': 'Effect parameters'}},  # Effect params
@@ -28,7 +26,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     if wp.surface.get('all'): wp.body = wp.body + '\n### Surface\n' + get_placeable_desc(wp.surface, lib)
     if wp.caves.get('all'): wp.body = wp.body + '\n### Underground\n' + get_placeable_desc(wp.caves, lib)
     wp.body = wp.body + get_abils_desc(wp, lib, '### ')  # Abilities
-    if pages := wp.obj.get('contentPages', []):  # Codex
+    if pages := wp.get('contentPages', []):  # Codex
         if wp.wiki.get('preserveContents'):
             codex = '```\n' + md.clean('\n\n'.join(['\n'.join(page.split('  ')) for page in pages])) + '\n```\n'
         else:
@@ -40,19 +38,24 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
         if (bps := lib.bps.find_recipes_of_obj(wp.uid)) + (uses := lib.bps.find_recipes_that_use_obj(wp.uid)):
             wp.body = wp.body + f'\n### Crafting\n'
             if bps:
-                body = ''
+                body = []
                 for bp in bps:
-                    body = body + md.ln(', '.join(bp.sources) + f' (takes {bp.dur}s, outputs {wp.icon} {wp.name}{nw(bp.n)}):')
-                    body = body + ''.join([find_list_item(obj.uid, lib.obj, n=obj.n, prefix='  ') for obj in bp.input])
-                wp.body = wp.body + get_expand(body, 'Can be crafted:', len(bps), 3)
+                    body.append(md.ln(', '.join(bp.sources) + f' (takes {bp.dur}s, outputs {wp.icon} {wp.name}{nw(bp.n)}):')
+                    + ''.join([find_list_item(obj.uid, lib.obj, n=obj.n, prefix='  ') for obj in bp.input]))
+                wp.body = wp.body + get_expand(''.join(set(body)), 'Can be crafted:', len(set(body)), 3)
             if uses:
                 body = ''.join(get_item_list(tuple(use.uid for use in uses), lib.obj, prefix=''))
                 wp.body = wp.body + get_expand(body, 'Can be used to craft:', len(uses))
-        if lbps := wp.obj.get('learnBlueprintsOnPickup', []):
+        if lbps := wp.get('learnBlueprintsOnPickup', []):
             body = ''.join(get_item_list(lbps, lib.obj, prefix=''))
             wp.body = wp.body + get_expand(body, 'Unlocks following blueprints/recipes on pickup:', len(lbps), 10)
+        if bps := lib.bps.find_admin_recipes_of_obj(wp.uid):
+            body = []
+            for bp in bps:
+                body.extend([md.ln(source) for source in bp.sources_admin])
+            wp.body = wp.body + get_expand(''.join(set(body)), 'Can be accquired in cheat/creative crafting tables:', len(set(body)), 0)
     if lootable(wp.ext):  # Loot
-        lts = {**lib.loot.find_loot_of_obj(wp.loot_uids), **lib.loot.find_obj_loot_of_obj(wp.obj)}
+        lts = {**lib.loot.find_loot_of_obj(wp.loot_uids), **lib.loot.find_obj_loot_of_obj(wp.raw)}
         loot_sources = get_loot_sources(wp.uid, lib)
         if lts or wp.chest or loot_sources:
             wp.body = wp.body + f'\n### Loot\n'
@@ -73,10 +76,10 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
     wp.body = wp.body + f'\n### Technical Information\n\n'
     if craftable(wp.ext): wp.body = wp.body + f'Tags: `{"` `".join(wp.tags)}`  \n'
     if wp.level: wp.body = wp.body + f'Level: {wp.level}  \n'
-    if race := wp.obj.get('race'): wp.body = wp.body + f'Race: {md.item(race.title(), db.RACES[race]) if race in db.RACES else race.title()}  \n'
+    if race := wp.get('race'): wp.body = wp.body + f'Race: {md.item(race.title(), db.RACES[race]) if race in db.RACES else race.title()}  \n'
     if wp.loot_uids: wp.body = wp.body + f'Loot table ID(s): `{"` `".join(wp.loot_uids.values())}`  \n'
     wp.body = wp.body + f'In-game ID: `{wp.uid}`  \n'
-    wp.body = wp.body + f'File path (GitHub link): [/{wp.file_path}]({wp.file_link})  \n'
+    wp.body = wp.body + f'File path (GitHub link): [`{wp.file_path}`]({wp.file_link})  \n'
     if wp.trivia: wp.body = wp.body + '\n### Trivia\n\n' + ';\n'.join(['- ' + md.enrich(t, lib.names) for t in wp.trivia]) + '.\n'
     if wp.wiki.get('related') or wp.wiki.get('images'):
         wp.body = wp.body + '\n---\n'
@@ -91,7 +94,7 @@ def get_body(wp: wiki.Page, lib: rs.Library, cat: str) -> str:
 
 def get_headline(wp: wiki.Page, cat: str, lib: rs.Library, parent_wp: wiki.Page = None) -> str:
     element = db.ELEMENTS[e] + ' ' if (e := wp.element) else ''
-    hand = '' if (h := wp.obj.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
+    hand = '' if (h := wp.get('twoHanded')) is None else ('2-handed ' if h else '1-handed ')
     rarity = db.RARITIES[wp.rarity] if wp.rarity else 'a'
     level = f' lvl.{wp.level}' if wp.level else ''
     headline = f'{wp.icon} **{wp.name}** is {rarity}{level} {hand}{element}{cat}.  \n'
@@ -103,15 +106,14 @@ def get_abils_desc(wp: wiki.Page, lib: rs.Library, prefix: str = '##### ', def_d
     body = ''
     for abil in wp.abils:
         name = f'**{name}**: ' if (name := wp.abils[abil].get('name')) else ''
-        body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(wiki.get_desc([wp.abils[abil]]), lib.names) or def_desc}'
+        body = body + f'\n{prefix}{abil.title()} Ability\n\n{name}{md.enrich(wiki.get_desc(wp.abils[abil]), lib.names) or def_desc}'
     return body
 
 def get_related(l, lib: rs.Library):
     return '\n' + ''.join(tuple((md_any(i, lib.full) if type(i) == str else ''.join(tuple('  ' + md_any(j, lib.full) for j in i))) for i in l))
 
 def get_races(wp: wiki.Page, lib: rs.Library, original_wp: wiki.Page = None):
-    obj: dict[str] = {}
-    for o in wp.objs: obj.update(o)
+    obj: dict[str] = wp.raw.copy()
     if races := [(k1, k2) for k1, k2 in [(key.replace('Description', ''), obj[key]) for key in obj if 'Description' in key] if k1 in db.RACES]:
         body = get_expand(''.join(f'- {md.item(k1.title(), db.RACES[k1])}: {md.enrich(k2, lib.names)}\n' for k1, k2 in races), 'Race descriptions:', len(races))
         if not original_wp or get_races(original_wp, lib) != body:

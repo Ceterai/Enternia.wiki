@@ -5,7 +5,7 @@ While it doesn't have a model reference, it comes in different shapes and sizes 
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: A custom drei in pretty colors. I heard one alta got hers colored in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ faradea|Faradea ]] palettes just to confuse local ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_alta_metrocop_set.png) [[ metrocops|Metrocop-Set ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] squads. I wish I could do something like that, hehe.
+- [[ Alta|Alta ]]: A custom drei in pretty colors. I heard one alta got hers colored in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ faradea|Faradea ]] palettes just to confuse local ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_metrocop_set.png) [[ metrocops|Metrocop-Set ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] squads. I wish I could do something like that, hehe.
 
 ### Primary Ability
 
@@ -15,4 +15,4 @@ Race descriptions:
 
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_pet_drone`  
-File path (GitHub link): [/monsters/pets/ct_alta_pet_drone/ct_alta_pet_drone.monstertype](https://github.com/Ceterai/Enternia/blob/main/monsters/pets/ct_alta_pet_drone/ct_alta_pet_drone.monstertype)  
+File path (GitHub link): [`/monsters/pets/ct_alta_pet_drone/ct_alta_pet_drone.monstertype`](https://github.com/Ceterai/Enternia/blob/main/monsters/pets/ct_alta_pet_drone/ct_alta_pet_drone.monstertype)  

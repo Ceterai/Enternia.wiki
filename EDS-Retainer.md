@@ -17,7 +17,7 @@ An unknown device. It feels like something is missing. Code on the back reads 'C
 
 <details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
 
 </details>
@@ -32,4 +32,4 @@ Tags: `alta` `eds` `electronic` `misc` `rare`
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_retainer`  
-File path (GitHub link): [/objects/alta/eds/retainer/ct_eds_retainer.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/retainer/ct_eds_retainer.object)  
+File path (GitHub link): [`/objects/alta/eds/retainer/ct_eds_retainer.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/retainer/ct_eds_retainer.object)  

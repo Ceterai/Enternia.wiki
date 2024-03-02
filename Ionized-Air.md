@@ -35,4 +35,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_ionized_air`  
-File path (GitHub link): [/stats/effects/ct_ionized_air.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionized_air.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_ionized_air.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionized_air.statuseffect)  

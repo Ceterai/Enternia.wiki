@@ -10,4 +10,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_electroblockade`  
-File path (GitHub link): [/stats/effects/ct_electroblockade.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_electroblockade.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_electroblockade.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_electroblockade.statuseffect)  

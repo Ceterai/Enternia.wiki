@@ -11,4 +11,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_emergency_heal`  
-File path (GitHub link): [/stats/effects/ct_heal/ct_emergency_heal.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_emergency_heal.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_heal/ct_emergency_heal.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_emergency_heal.statuseffect)  

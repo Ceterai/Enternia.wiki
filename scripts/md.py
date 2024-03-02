@@ -17,10 +17,16 @@ def filename(s: str) -> str:
     return f'{urlf(s)}.md'
 
 def icon(s: str|list) -> str:
-    return (db.img(*s) if type(s) == tuple or type(s) == list else f'![ ]({s})') if s else ''
+    return (f'![ ]({s})' if type(s) == str else db.img(*s)) if s else ''
 
 def qs(s: str) -> str:
     return f'`{s}`' if s else ''
+
+def n(s: str = '') -> str:
+    return f'{s}\n\n'
+
+def nm(s: str = '') -> str:
+    return f'\n{s}\n'
 
 def li(s: str) -> str:
     return f'- {s}'

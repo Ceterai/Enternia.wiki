@@ -46,12 +46,12 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - spawns in the biome
 
 ### Technical Information
 
 Tags: `alterash` `common` `nature`  
 Loot table ID(s): `ctgilHarvest`  
 In-game ID: `ct_wild_gil_seed`  
-File path (GitHub link): [/objects/farmables/gil/ct_wild_gil_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_wild_gil_seed.object)  
+File path (GitHub link): [`/objects/farmables/gil/ct_wild_gil_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_wild_gil_seed.object)  

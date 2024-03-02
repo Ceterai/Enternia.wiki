@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_plasma`  
-File path (GitHub link): [/projectiles/simple/ct_plasma/ct_plasma.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/simple/ct_plasma/ct_plasma.projectile)  
+File path (GitHub link): [`/projectiles/simple/ct_plasma/ct_plasma.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/simple/ct_plasma/ct_plasma.projectile)  

@@ -15,7 +15,7 @@ A material dispensing pod.
 
 <details><summary>Pickup Messages: (Expand 1 items)</summary>
 
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
+- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
 Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
 
 </details>
@@ -30,4 +30,4 @@ Tags: `alta` `eds` `electronic` `legendary` `misc`
 Level: 6  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_eds_energy_condenser`  
-File path (GitHub link): [/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object)  
+File path (GitHub link): [`/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/energy_condenser/ct_eds_energy_condenser.object)  

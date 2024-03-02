@@ -12,4 +12,4 @@ Status effects: `slowlove`
 ### Technical Information
 
 In-game ID: `ct_stardust_fall`  
-File path (GitHub link): [/weather/alterash/ct_stardust_fall.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_stardust_fall.weather)  
+File path (GitHub link): [`/weather/alterash/ct_stardust_fall.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_stardust_fall.weather)  

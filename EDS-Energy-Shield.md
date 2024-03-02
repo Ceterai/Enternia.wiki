@@ -12,4 +12,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_static_shield_eds`  
-File path (GitHub link): [/stats/effects/ct_energy_shield/ct_static_shield_eds.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_energy_shield/ct_static_shield_eds.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_energy_shield/ct_static_shield_eds.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_energy_shield/ct_static_shield_eds.statuseffect)  

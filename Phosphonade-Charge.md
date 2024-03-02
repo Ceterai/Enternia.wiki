@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_phosphonade_charge`  
-File path (GitHub link): [/projectiles/throwable/ct_nades/phospholion/nade.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/phospholion/nade.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_nades/phospholion/nade.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_nades/phospholion/nade.projectile)  

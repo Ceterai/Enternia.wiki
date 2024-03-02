@@ -7,7 +7,7 @@ Contains following information:
 
 This season we're hosting a special event at our party camp!  
 
-Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]], one biggest thing to have is... swimming attire! Especially now that an official beach resort "Auroza" is finally open!!!  
+Here, in the middle of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]], one biggest thing to have is... swimming attire! Especially now that an official beach resort "Auroza" is finally open!!!  
 
 Come to the grand opening and recieve gifts for participating in the party events!
 
@@ -23,15 +23,23 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
 
 ### Technical Information
 
 Tags: `alta` `data_source` `docs` `koywa` `rare`  
 Level: 3  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_koywa-codex`  
-File path (GitHub link): [/codex/alta/ct_koywa.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_koywa.codex)  
+File path (GitHub link): [`/codex/alta/ct_koywa.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_koywa.codex)  

@@ -14,4 +14,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_asirai_potential`  
-File path (GitHub link): [/stats/effects/asirai/ct_asirai_potential/asirai_potential.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_asirai_potential/asirai_potential.statuseffect)  
+File path (GitHub link): [`/stats/effects/asirai/ct_asirai_potential/asirai_potential.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_asirai_potential/asirai_potential.statuseffect)  

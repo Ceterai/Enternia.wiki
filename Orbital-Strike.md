@@ -6,4 +6,4 @@ Threat level: 3.0
 ### Technical Information
 
 In-game ID: `ct_orbital_strike`  
-File path (GitHub link): [/weather/enterash/ct_orbital_strike.weather](https://github.com/Ceterai/Enternia/blob/main/weather/enterash/ct_orbital_strike.weather)  
+File path (GitHub link): [`/weather/enterash/ct_orbital_strike.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/enterash/ct_orbital_strike.weather)  

@@ -23,10 +23,6 @@ RECIPE_SOURCES = {
     'Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Alta Constructor ]]': [
         'alta_constructor5',
     ],
-    # '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]': [
-    'none': [
-        'alta_constructor6', 'alta_max',
-    ],
     'Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]]': [
         "alta_t1", "alta_t1+",
     ],
@@ -39,17 +35,14 @@ RECIPE_SOURCES = {
     'Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]]': [
         "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm",
     ],
-    # '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]': [
-    #     "alta_max",
-    # ],
     '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]': [
         'alta_codex',
     ],
     'Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
         'ct_alta_upg1',
     ],
-    'Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon1.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
-        'ct_alta_upg1',
+    'Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon2.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]]': [
+        'ct_alta_upg2',
     ],
     f'{link("Cooking Stations", "https://starbounder.org/Cooking#Meal_Prep_Stations", "https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png", 12, 8)}': [
         'craftingfood',
@@ -60,13 +53,33 @@ RECIPE_SOURCES = {
     f'{link("Refinery", "https://starbounder.org/Refinery", "https://starbounder.org/mediawiki/images/2/2a/Refinery.gif", 12, 12)}': [
         'refinery',
     ],
-    # f'{link("Tabula Rasa", "https://community.playstarbound.com/resources/the-tabula-rasa.3222/", "https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/", 8, 12)}': [
-    #     'mod',
-    # ],
     f'{link("Treasured Trophies", "https://starbounder.org/Treasured_Trophies", "https://starbounder.org/mediawiki/images/2/2b/Treasured_Trophies.gif", 17, 9)}': [
         'treasuredtrophies',
     ],
 }
+
+RECIPE_SOURCES_ADMIN = {
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]': [
+        'alta_constructor1',
+        'alta_constructor2',
+        'alta_constructor3',
+        'alta_constructor4',
+        'alta_constructor5',
+        'alta_constructor6',
+    ],
+    '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]': [
+        "alta_t1", "alta_t1+",
+        "alta_t2", "alta_t2+", "alta_t2m",
+        "alta_t3", "alta_t3+", "alta_t3m", "alta_t3mm",
+        "alta_t4", "alta_t4+", "alta_t4m", "alta_t4mm", "alta_t4mmm",
+        'alta_max',
+    ],
+    link("Tabula Rasa", "https://community.playstarbound.com/resources/the-tabula-rasa.3222/", "https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/", 8, 12): [
+        'mod',
+    ],
+}
+
+RECIPE_SIP = link('Spawnable Item Pack', 'https://steamcommunity.com/sharedfiles/filedetails/?id=733665104', 'https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png', 18, 14)
 
 RARITIES = {
     'Common': 'a common',
@@ -115,14 +128,14 @@ PAGES = {
     'Alterash Prime': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
     'Enterash': ROOT + '/interface/bookmarks/icons/ct_enterash_planet.png',
     'Enterash Prime': ROOT + '/interface/bookmarks/icons/ct_enterash_prime_planet.png',
-    'EDS': ROOT + '/items/active/unsorted/ct_alta_loot/ct_eds_loot.png',
-    'Faradea': ROOT + '/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png',
+    'EDS': ROOT + '/items/active/unsorted/alta/loot/ct_eds_loot.png',
+    'Faradea': ROOT + '/items/active/unsorted/alta/loot/ct_faradea_loot.png',
 
     'Ceternia': ROOT + '/damage/ct_impulse.png',
     'Alternia': ROOT + '/damage/ct_plasma.png',
     'Enternia': ROOT + '/damage/ct_ionic.png',
 
-    # 'Aric': ROOT + '/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png',
+    # 'Aric': ROOT + '/items/active/unsorted/alta/loot/ct_shroomic_loot.png',
     'Ayaka': ROOT + '/objects/biome/alterash/ayaka/ct_aya_pile/icon.png',
     'Isoslime': ROOT + '/items/throwables/ct_isoslime_ball.png',
     'Koywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
@@ -136,7 +149,7 @@ PAGES = {
 
     'Bishyn': ROOT + '/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png',
     'Calin': ROOT + '/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png',
-    # 'Crystalline Prime': ROOT + '/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png',
+    # 'Crystalline Prime': ROOT + '/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png',
     'Gheatsyn': ROOT + '/items/throwables/ct_gheatsyn_shard.png',
     'Hevika': ROOT + '/items/generic/crafting/ct_alternia_shard.png',
 }
@@ -234,7 +247,7 @@ ICONS = {
     'evarus': ROOT + '/interface/bookmarks/icons/ct_alterash_planet.png',
     'esetera': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
     'evarus prime': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
-    'ion core': ROOT + '/items/active/unsorted/ct_alta_loot/ct_ion_core_loot.png',
+    'ion core': ROOT + '/items/active/unsorted/alta/loot/ct_ion_core_loot.png',
     'verriskoywa': ROOT + '/objects/biome/alterash/koywa/grass/bushy/icon.png',
     'alterash planet': ROOT + '/interface/bookmarks/icons/ct_alterash_planet.png',
     'alterash prime planet': ROOT + '/interface/bookmarks/icons/ct_alterash_prime_planet.png',
@@ -249,10 +262,10 @@ ICONS = {
     'gheatsyn decor': ROOT + '/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_terminal/icon.png',
     'EDS Objects': ROOT + '/objects/alta/eds/decorative/terminal/icon.png',
 
-    'Ghearun': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png',
-    'Hevika Ordis': ROOT + '/items/active/unsorted/ct_alta_loot/ct_hevika_loot.png',
-    'Arco': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png',
-    'A.R.C.O.': ROOT + '/items/active/unsorted/ct_alta_loot/sets/ct_arco_set.png',
+    'Ghearun': ROOT + '/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png',
+    'Hevika Ordis': ROOT + '/items/active/unsorted/alta/loot/ct_hevika_loot.png',
+    'Arco': ROOT + '/items/active/unsorted/alta/loot/sets/ct_arco_set.png',
+    'A.R.C.O.': ROOT + '/items/active/unsorted/alta/loot/sets/ct_arco_set.png',
 
     'Hevikai Incident': ROOT + '/codex/alta/datamass/hevika.png',
     'Gheatsyn Guardians': ROOT + '/items/active/unsorted/ct_alta_spawner/ct_gheatsyn_droid.png',
@@ -268,7 +281,7 @@ WIKI_LINKS = {
     'prism crystal': ("Prism Crystal", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
     'prism': ("Prism", "https://starbounder.org/Prism_Shard", "https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png", 10, 10),
     'Calotorn': ("Calotorn", "https://starbounder.org/Geode", "https://starbounder.org/mediawiki/images/4/43/Geode.png", 12, 11),
-    'Crystalline': ("Crystalline", "https://starbounder.org/Crystalline", "https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png", 16, 16),
+    'Crystalline': ("Crystalline", "https://starbounder.org/Crystalline", "https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png", 16, 16),
     'cloud': ("Cloud", "https://starbounder.org/Cloud", "https://starbounder.org/mediawiki/images/d/d2/Cloud.png", 16, 16),
     'electric resistance': ('Electric Resistance', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
     'electricStatusImmunity': ('Electric Status Immunity', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
@@ -291,6 +304,8 @@ WIKI_LINKS = {
     'feroziumore': ("Ferozium", "https://starbounder.org/Ferozium_Ore", "https://starbounder.org/mediawiki/images/b/b8/Ferozium_Ore.png", 16, 16),
     'violiumore': ("Violium", "https://starbounder.org/Violium_Ore", "https://starbounder.org/mediawiki/images/3/3a/Violium_Ore.png", 16, 16),
 
+    'titanium': ("Titanium Bar", "https://starbounder.org/Titanium_Bar", "https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png", 14, 13),
+    'durasteel': ("Durasteel Bar", "https://starbounder.org/Durasteel_Bar", "https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png", 14, 13),
     'titaniumbar': ("Titanium Bar", "https://starbounder.org/Titanium_Bar", "https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png", 14, 13),
     'durasteelbar': ("Durasteel Bar", "https://starbounder.org/Durasteel_Bar", "https://starbounder.org/mediawiki/images/0/09/Durasteel_Bar.png", 14, 13),
     'logblock': ('Wooden Log', 'https://starbounder.org/Wooden_Log', 'https://starbounder.org/mediawiki/images/d/d8/Wooden_Log.png', 16, 9),

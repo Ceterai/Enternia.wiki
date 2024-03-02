@@ -10,4 +10,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_intension`  
-File path (GitHub link): [/stats/effects/asirai/ct_intension/ct_intension.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_intension/ct_intension.statuseffect)  
+File path (GitHub link): [`/stats/effects/asirai/ct_intension/ct_intension.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_intension/ct_intension.statuseffect)  

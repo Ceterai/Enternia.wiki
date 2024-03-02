@@ -9,7 +9,7 @@ This **energy tool** is considered a visit card of **alta gladiators**, and is o
 
 Race descriptions:
 
-- [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through [[ titanium|titanium ]] and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ ayakut|Ayaka-Wood ]]!
+- [[ Alta|Alta ]]: Now this is an energy tool to all energy tools! It cuts through <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [titanium](https://starbounder.org/Titanium_Bar) and weaker metals easily, and I'm not even talking about light stuff like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ ayakut|Ayaka-Wood ]]!
 
 <details><summary>Pickup Messages: (Expand 1 items)</summary>
 
@@ -53,10 +53,18 @@ Can be crafted:
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `broadsword` `ceterai` `combat` `electric` `melee` `plasma` `rare` `sword` `upgradeableweapon` `weapon`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_plasmasword`  
-File path (GitHub link): [/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem)  
+File path (GitHub link): [`/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.activeitem)  

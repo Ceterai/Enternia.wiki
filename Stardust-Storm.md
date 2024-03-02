@@ -10,4 +10,4 @@ Threat level: 1.3
 ### Technical Information
 
 In-game ID: `ct_stardust_storm`  
-File path (GitHub link): [/weather/alterash/ct_stardust_storm.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_stardust_storm.weather)  
+File path (GitHub link): [`/weather/alterash/ct_stardust_storm.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_stardust_storm.weather)  

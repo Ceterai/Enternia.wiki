@@ -5,4 +5,4 @@ Status effects: `burning`
 ### Technical Information
 
 In-game ID: `ct_magmorb`  
-File path (GitHub link): [/projectiles/charge/other/orb/ct_magmorb.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/orb/ct_magmorb.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/orb/ct_magmorb.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/orb/ct_magmorb.projectile)  

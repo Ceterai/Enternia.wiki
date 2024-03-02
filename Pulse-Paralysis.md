@@ -14,4 +14,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_pulse_paralysis`  
-File path (GitHub link): [/stats/effects/ct_pulse_paralysis.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_pulse_paralysis.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_pulse_paralysis.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_pulse_paralysis.statuseffect)  

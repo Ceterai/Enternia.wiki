@@ -36,7 +36,7 @@ A rare lone crop called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Loot#Alta-Tier-1-Loot ]]
 
 </td></tr>
 <tr valign="middle"><th>

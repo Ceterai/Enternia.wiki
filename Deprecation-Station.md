@@ -20,4 +20,4 @@ Tags: `crafting` `electronic` `generic` `legendary`
 Level: 1  
 Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
 In-game ID: `ct_deprecation_station`  
-File path (GitHub link): [/objects/alta/crafting/deprecation_station/ct_deprecation_station.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/deprecation_station/ct_deprecation_station.object)  
+File path (GitHub link): [`/objects/alta/crafting/deprecation_station/ct_deprecation_station.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/deprecation_station/ct_deprecation_station.object)  

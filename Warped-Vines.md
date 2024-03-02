@@ -21,9 +21,9 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_warped`  
-File path (GitHub link): [/plants/trees/roots/ct_warped/ct_warped.modularstem](https://github.com/Ceterai/Enternia/blob/main/plants/trees/roots/ct_warped/ct_warped.modularstem)  
+File path (GitHub link): [`/plants/trees/roots/ct_warped/ct_warped.modularstem`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/roots/ct_warped/ct_warped.modularstem)  

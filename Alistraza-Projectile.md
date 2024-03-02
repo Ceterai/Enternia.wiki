@@ -5,4 +5,4 @@ Status effects:
 ### Technical Information
 
 In-game ID: `ct_alistraza`  
-File path (GitHub link): [/projectiles/charge/other/boomerang/ct_alistraza.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/boomerang/ct_alistraza.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/boomerang/ct_alistraza.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/boomerang/ct_alistraza.projectile)  

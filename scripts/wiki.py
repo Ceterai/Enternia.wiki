@@ -7,118 +7,153 @@ import db
 class Page:
 
     def __init__(self, file_path: str, lib_cp: load.CockpitLib, lib_cl: load.ChestLib, obj: dict = None):
-        self.obj = obj.copy() if obj else load.get_obj(file_path)
-        self.obj2 = obj.copy() if obj else load.get_obj(file_path)  # backup
-        self.objs = ((load.get_obj(config.ROOT_SOURCE + ast) if (ast := self.obj.get('asset')) else {}), self.obj, self.obj.get('itemConfig', {}),)
-        self.wiki: dict[str] = dict(get_attr(self.objs, ('wiki',), {}) or {})
-        self.ext = file_path.split('.')[-1]
+        self.raw = obj.copy()
+        self.wiki: dict[str] = dict(self.get('wiki', {}))
+        self.ext = load.ext(file_path)
 
-        self.uid = get_uid((self.obj,)) if self.ext != 'codex' else self.obj['id'] + '-codex'
-        self.cat = self.wiki.get('category') or get_cat(self.ext, self.obj.get('category'), self.obj)
+        self.cat = self.get_cat()
+        self.uid = self.get_uid()
         self.wid = self.uid if '-' in self.uid else (f'{self.uid}-{self.cat}')
         self.bid = self.uid if self.ext not in ('bush', 'grass', 'modularstem', 'modularfoliage') else self.wid
-        self.rarity = get_attr(self.objs, ('rarity',))
-        self.level = get_attr(self.objs, ('level',))
-        self.price = get_price(self.objs, self.level or 1)
-        self.element = get_element(self.obj)
-        self.tags = get_tags(self.objs, self.rarity, self.element)
-        self.pickup = get_pickup_msgs(self.obj.get('radioMessagesOnPickup', []), self.tags)
-        self.loot_uids = self.get_loot_uids()
+        self.rarity = self.get('rarity')
+        self.level = self.get('level')
+        self.price = self.get_price()
+        self.element = self.get_element()
+        self.tags = self.get_tags()
         self.pit = lib_cp.weather.get(self.uid, {}) if self.ext == 'weather' else {}
+        # Display
+        self.name = self.get_name()
+        self.desc = get_desc(self.raw)
+        self.name_wiki = md.urlf(self.name)
+        # Paths and links
+        self.file_path_full = file_path
+        self.file_path = file_path.replace((config.ROOT_SOURCE), '').replace('\\', '/')
+        self.dir_path = '/'.join(self.file_path.split('/')[:-1])
+        self.icon = md.icon(get_obj_icon_link(self.raw, self.uid, self.dir_path, self.pit))
+        self.link = md.item(self.name, self.name_wiki, self.icon)
+        self.file_link = f'{config.ROOT_REPO_FILES}{self.file_path}'.replace(' ', '%20')
+        # Connections
         self.chest = lib_cl.get_pools_by_obj(self.uid)
         self.chest_loot_uids = lib_cl.get_pools_by_obj_flat(self.uid)
-        self.smashable = get_attr(self.objs, ('smashable', 'smashOnBreak', 'breakDropOptions'))
-
-        self.name = get_name(self.objs) or self.pit.get('displayName') or md.uid_to_name(str(self.uid) + '_' + str(self.cat or ''))
-        self.desc = get_desc(self.objs)
-        self.name_wiki = md.urlf(self.name)
-
-        self.file_path_full = file_path
-        self.file_path = file_path.replace((config.ROOT_SOURCE + '/'), '').replace('\\', '/')
-        self.dir_path = '/'.join(self.file_path.split('/')[:-1])
-        self.icon = md.icon(get_obj_icon_link(self.obj, self.uid, self.dir_path, self.pit))
-        self.link = md.item(self.name, self.name_wiki, self.icon)
-        self.file_link = f'{config.ROOT_REPO_FILES}/{self.file_path}'.replace(' ', '%20')
-
-        self.surface = get_placeables(self.obj.get('surfacePlaceables', {}), lib_cl)
-        self.caves = get_placeables(self.obj.get('undergroundPlaceables', {}), lib_cl)
-        self.abils = {abil: obj.copy() for abil in ('primary', 'alt', 'passive',) if (obj := get_attr(self.objs, (abil + 'Ability',)))}
-        self.upgrades = get_upgrades(self.obj.copy(), self.file_path_full, lib_cp, lib_cl)
+        self.loot_uids = self.get_loot_uids()
+        self.surface = get_placeables(self.get('surfacePlaceables', {}), lib_cl)
+        self.caves = get_placeables(self.get('undergroundPlaceables', {}), lib_cl)
+        self.abils = {abil: obj.copy() for abil in ('primary', 'alt', 'passive',) if (obj := self.get(abil + 'Ability'))}
+        self.upgrades = get_upgrades(self.raw.copy(), self.file_path_full, lib_cp, lib_cl)
         self.list_item_upgrades = [f'{md.list_link(obj.name, self.name_wiki, obj.icon)}\n' for obj in self.upgrades]
-        upgs = get_upgrades(self.obj2.copy(), self.file_path_full, lib_cp, lib_cl, False)
-        self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.obj, upgs, self.wiki, self.dir_path)
+        upgs = get_upgrades(self.raw.copy(), self.file_path_full, lib_cp, lib_cl, False)
+        self.aliases = get_aliases(self.name, self.name_wiki, self.icon, self.raw, upgs, self.wiki, self.dir_path)
+        # Other
+        self.smashable = self.get(('smashable', 'smashOnBreak', 'breakDropOptions'))
+        self.pickup = self.get_pickup_msgs()
+        # Wiki
+        self.md = load.md(raw, **(self.get('charCreationTooltip', {}))) if (raw := self.wiki.get('raw')) else ''
         self.cmd = self.wiki.get('md', '')
         self.trivia = self.wiki.get('trivia', [])
+        self.banner = md.icon(self.wiki.get('banner'))
+        self.parents = self.wiki.get('parents', [])
         self.body = ''
 
+    def get(self, attr_names: list[str]|str, default = None):
+        return get(self.raw, attr_names, default)
+
+    def get_uid(self) -> str:
+        return self.get(('itemName', 'objectName', 'name', 'type', 'projectileName', 'kind',), '') if self.ext != 'codex' else self.raw['id'] + '-codex'
+
+    def get_name(self) -> str:
+        fields = ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName', 'kind',)
+        return md.clean(self.get(fields, '') or self.pit.get('displayName') or md.uid_to_name(self.wid))
+
+    def get_price(self):
+        return int(price * (((self.level or 1) / 2) + 0.5)) if (price := self.get('price')) is not None else price
+
+    def get_element(self):
+        if element := self.get('elementalType'): return element
+        if kind := self.get('damageKind'):
+            for el in db.ELEMENTS:
+                if el in kind: return el
+
+    def get_tags(self):
+        return sorted(tuple(i.lower() for i in set(self.get(('itemTags', 'colonyTags',), []) + [self.rarity, self.element, self.get('race')]) if i))
+
+    def get_cat(self) -> str:
+        tags = self.get('itemTags', [])
+        cat = self.get('category')
+        if cat == 'throwableItem' and 'spawner' in tags: return 'spawner'
+        if cat == 'mysteriousReward' and 'loot' in tags: return 'loot'
+        if cat == 'mysteriousReward' and 'gsr' in tags: return 'gsr'
+        if cat == 'mysteriousReward' and 'set' in tags: return 'set'
+        if self.ext == 'codex': return 'codex'
+        if self.ext == 'biome': return 'planetarybiome' if self.get('weather') else 'minibiome' if self.get('surfacePlaceables') else 'cavebiome'
+        if self.ext == 'statuseffect': return 'statuseffect'
+        if self.ext == 'monstertype' and self.get('baseParameters', {}).get('persistent'): return 'othermonster'
+        if self.ext == 'monstertype': return self.get('baseParameters', {}).get('statusSettings', {}).get('statusProperties', {}).get('targetMaterialKind', 'organic') + 'monster'
+        if self.ext == 'weather': return 'weather'
+        if self.ext == 'projectile': return 'projectile'
+        if self.ext == 'modularstem': return 'treestem'
+        if self.ext == 'modularfoliage': return 'treetop'
+        if self.ext == 'bush': return 'bush'
+        if self.ext == 'grass': return 'grass'
+        if self.ext == 'species': return 'species'
+        else: return cat
+
+    def get_pickup_msgs(self):
+        msgs: list[str] = self.get('radioMessagesOnPickup', [])
+        for v in self.tags:
+            if v == 'gsr': msgs.append('ct_gsr_msg')
+            if v == 'set': msgs.append('ct_set_msg')
+            if v == 'loot': msgs.append('ct_loot_crate_msg')
+            if v == 'datamass': msgs.append('ct_datamass_msg')
+            if v == 'ebook': msgs.append('ct_ebook_msg')
+            if v == 'faradea': msgs.append('ct_faradea_msg')
+            if v == 'haven': msgs.append('ct_haven_msg')
+            if v == 'warped': msgs.append('ct_warped_msg')
+            if v == 'eds': msgs.append('ct_eds_msg')
+            if v == 'shield': msgs.append('ct_alta_shield_msg')
+            if v == 'weapon': msgs.append('ct_alta_weapon_msg')
+            if v == 'energy_shielder': msgs.append('ct_energy_shielder_msg')
+            if v == 'drone' or v == 'droid': msgs.append('ct_robot_spawner_msg')
+        return sorted(set(msgs))
+
     def get_loot_uids(self):
-        loot_uids: dict = (self.objs[0].get('dropPools') or [{}])[0]
-        loot_uids.update({'treasure': self.obj.get('treasure', {}).get('pool', '')})
-        loot_uids.update({'harvest': [stage.get('harvestPool', '') for stage in (self.obj.get('stages') or [{}])][-1]})
-        loot_uids.update({'smash': self.obj.get('smashDropPool'), 'break': self.obj.get('breakDropPool')})
+        loot_uids: dict = (self.get('dropPools') or [{}])[0]
+        loot_uids.update({'treasure': self.get('treasure', {}).get('pool', '')})
+        loot_uids.update({'harvest': [stage.get('harvestPool', '') for stage in (self.get('stages') or [{}])][-1]})
+        loot_uids.update({'smash': self.get('smashDropPool'), 'break': self.get('breakDropPool')})
         return {uid: loot_uids[uid] for uid in loot_uids if loot_uids[uid]}
 
 # CREATE OBJ
 
-def get_attr(objs: list[dict], attr_names: list[str], default = None):
-    for obj in [obj for obj in objs if obj]:
-        for name in attr_names:
-            if obj.get(name):
-                return obj[name]
+def build(file_path: str, lib_cp: load.CockpitLib, lib_cl: load.ChestLib, obj: dict = None):
+    raw_base = obj.copy() if obj else load.json(file_path)
+    raw_asset = load.json(raw_base.get('asset'))
+    raw_codex = raw_base.get('itemConfig', {})
+    raw = {**raw_base, **raw_asset, **raw_codex}
+    wiki: dict[str] = get(raw, 'wiki', {})
+    if not wiki.get('skip'):
+        return Page(file_path, lib_cp, lib_cl, {**raw, **(wiki.get('override', {}))})
+
+def get(raw: dict, attr_names: list[str]|str, default = None):
+    attr_names = (attr_names,) if type(attr_names) == str else attr_names
+    for name in attr_names:
+        if raw.get(name):
+            return raw[name]
     return default
 
-def get_uid(objs: list[dict]) -> str:
-    return get_attr(objs, ('itemName', 'objectName', 'name', 'type', 'projectileName', 'kind',), '')
-
-def get_name(objs: list[dict]) -> str:
-    return md.clean(get_attr(objs, ('shortDescription', 'shortdescription', 'title', 'label', 'friendlyName', 'kind',), ''))
-
-def get_desc(objs: list[dict]) -> str:
-    return ''.join(tuple((f'{d}  \n' if (d := get_attr(objs, (key,), '')) else d) for key in ('description', 'longdescription',)))
-
-def get_cat(ext: str, cat: str, obj: dict) -> str:
-    tags = obj.get('itemTags', [])
-    if cat == 'throwableItem' and 'spawner' in tags: return 'spawner'
-    if cat == 'mysteriousReward' and 'loot' in tags: return 'loot'
-    if cat == 'mysteriousReward' and 'gsr' in tags: return 'gsr'
-    if cat == 'mysteriousReward' and 'set' in tags: return 'set'
-    if ext == 'codex': return 'codex'
-    if ext == 'biome': return 'planetarybiome' if obj.get('weather') else 'minibiome' if obj.get('surfacePlaceables') else 'cavebiome'
-    if ext == 'statuseffect': return 'statuseffect'
-    if ext == 'monstertype' and obj.get('baseParameters', {}).get('persistent'): return 'othermonster'
-    if ext == 'monstertype': return obj.get('baseParameters', {}).get('statusSettings', {}).get('statusProperties', {}).get('targetMaterialKind', 'organic') + 'monster'
-    if ext == 'weather': return 'weather'
-    if ext == 'projectile': return 'projectile'
-    if ext == 'modularstem': return 'treestem'
-    if ext == 'modularfoliage': return 'treetop'
-    if ext == 'bush': return 'bush'
-    if ext == 'grass': return 'grass'
-    if ext == 'species': return 'species'
-    else: return cat
-
-def get_price(objs: list[dict], level: int):
-    return int(price * ((level / 2) + 0.5)) if (price := get_attr(objs, ('price',))) is not None else price
-
-def get_element(obj: dict):
-    if element := obj.get('elementalType'): return element
-    if kind := obj.get('damageKind'):
-        for el in db.ELEMENTS:
-            if el in kind: return el
-
-def get_tags(objs: list[dict], rarity: str, el: str):
-    return sorted(tuple(i.lower() for i in set(get_attr(objs, ('itemTags', 'colonyTags',), []) + [rarity, el, get_attr(objs, ('race',))]) if i))
+def get_desc(raw: dict) -> str:
+    return ''.join(tuple((f'{d}  \n' if (d := get(raw, (key,), '')) else d) for key in ('description', 'longdescription',)))
 
 def get_obj_icon_link(obj: dict, uid: str, file_path_relative: str, pit: dict = {}) -> str:
     icon = (obj.get('icon') or obj.get('inventoryIcon') or obj.get('damageKindImage') or pit.get('icon') or '').split(':')[0]
     if not icon:
-        if obj.get('shape'): icon = f'/{file_path_relative}/saplingicon.png'
+        if obj.get('shape'): icon = f'{file_path_relative}/saplingicon.png'
         elif not obj.get('category'): return icon
         else: icon = uid + '.png'
     return get_icon_link(icon, file_path_relative)
 
 def get_icon_link(icon: str, file_path_relative: str) -> str:
     if icon in db.WIKI_ICONS: return db.WIKI_ICONS[icon]
-    icon = icon if icon[0] == '/' else f'/{file_path_relative}/{icon}'
+    icon = icon if icon[0] == '/' else f'{file_path_relative}/{icon}'
     return f'{config.ROOT_REPO}{icon}'.replace(' ', '_')
 
 def get_upgrades(obj: dict, path: str, cp, cl, skip=True):
@@ -193,20 +228,3 @@ def get_aliases(name: str, name_wiki: str, icon: str, obj: dict, upgrades: list[
         else:
             aliases.update({a: (name_wiki + anchor, (md.icon(get_icon_link(icn, dirp)) if icn else icon))})
     return aliases
-
-def get_pickup_msgs(msgs: list=[], tags: list=[]):
-    for v in tags:
-        if v == 'gsr': msgs.append('ct_gsr_msg')
-        if v == 'set': msgs.append('ct_set_msg')
-        if v == 'loot': msgs.append('ct_loot_crate_msg')
-        if v == 'datamass': msgs.append('ct_datamass_msg')
-        if v == 'ebook': msgs.append('ct_ebook_msg')
-        if v == 'faradea': msgs.append('ct_faradea_msg')
-        if v == 'haven': msgs.append('ct_haven_msg')
-        if v == 'warped': msgs.append('ct_warped_msg')
-        if v == 'eds': msgs.append('ct_eds_msg')
-        if v == 'shield': msgs.append('ct_alta_shield_msg')
-        if v == 'weapon': msgs.append('ct_alta_weapon_msg')
-        if v == 'energy_shielder': msgs.append('ct_energy_shielder_msg')
-        if v == 'drone' or v == 'droid': msgs.append('ct_robot_spawner_msg')
-    return sorted(set(msgs))

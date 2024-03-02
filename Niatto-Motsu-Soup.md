@@ -34,10 +34,17 @@ Unlocks following blueprints/recipes on pickup:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_nia_cocktail.png) [[ Nia Cocktail|Nia-Cocktail ]]
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `motsu` `nia_cuisine` `rare` `soup`  
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_niatto_motsu`  
-File path (GitHub link): [/items/generic/food/tier3/ct_niatto_motsu.consumable](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier3/ct_niatto_motsu.consumable)  
+File path (GitHub link): [`/items/generic/food/tier3/ct_niatto_motsu.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier3/ct_niatto_motsu.consumable)  

@@ -45,13 +45,13 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - spawns in the biome
 
 ### Technical Information
 
 Tags: `alterash` `common` `nature`  
 Loot table ID(s): `cttsayHarvest`  
 In-game ID: `ct_wild_tsay_seed`  
-File path (GitHub link): [/objects/farmables/tsay/ct_wild_tsay_seed.object](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/tsay/ct_wild_tsay_seed.object)  
+File path (GitHub link): [`/objects/farmables/tsay/ct_wild_tsay_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/tsay/ct_wild_tsay_seed.object)  

@@ -1,5 +1,5 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) **EDS Grounds** is a [[ minibiome|biomes ]].  
-These mostly snowy lands are filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eds_loot.png) [[ EDS|EDS ]] bases and structures. High security levels won't let you in so easily.  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) **EDS Grounds** is a [[ minibiome|biomes ]].  
+These mostly snowy lands are filled with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] bases and structures. High security levels won't let you in so easily.  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock)  
 Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e/Snow.png" width="10" height="10"/> [Snow](https://starbounder.org/Snow), <img src="https://starbounder.org/mediawiki/images/6/64/Slush.png" width="10" height="10"/> [Slush](https://starbounder.org/Slush), <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice)  
@@ -19,4 +19,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/4/4e
 ### Technical Information
 
 In-game ID: `ct_eds_grounds`  
-File path (GitHub link): [/biomes/alterash_prime/surface/ct_eds_grounds.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/surface/ct_eds_grounds.biome)  
+File path (GitHub link): [`/biomes/alterash_prime/surface/ct_eds_grounds.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/surface/ct_eds_grounds.biome)  

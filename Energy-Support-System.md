@@ -11,4 +11,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_energy_support_system`  
-File path (GitHub link): [/stats/effects/ct_heal/ct_energy_support_system.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_energy_support_system.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_heal/ct_energy_support_system.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_energy_support_system.statuseffect)  

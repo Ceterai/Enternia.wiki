@@ -19,7 +19,7 @@ The sky above ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/inter
 
 No matter when you raise your head, it always seems as if above you, high in the sky, there is an endless, crystal-clear ocean, full of coral caramel reefs, beautiful clots of sugar foam and magical, distant dreams and wishes.
 
-Many altas are familiar with the desire to get out into the quiet ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ alterash gardens|Alterash-Gardens ]], lie down in the grass covered with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], and, carefreely looking at the sky, dream about anything at all.
+Many altas are familiar with the desire to get out into the quiet ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ alterash gardens|Alterash-Gardens ]], lie down in the grass covered with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], and, carefreely looking at the sky, dream about anything at all.
 
 After all, somewhere up there, in the distance, brave heavenly guardians fly behind the clouds and protect sisters in trouble!  
 
@@ -39,18 +39,26 @@ Can be crafted:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) The Sky Above Us x*1*):
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+
+</details>
+
 ### Loot
 
 Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Loot Crate|Eva-Loot-Crate ]]
 
 ### Technical Information
 
 Tags: `alta` `data_source` `ebook` `eva` `uncommon`  
 Level: 4  
+Race: [[ Alta|Alta ]]  
 In-game ID: `ct_evarus-codex`  
-File path (GitHub link): [/codex/alta/ct_evarus.codex](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_evarus.codex)  
+File path (GitHub link): [`/codex/alta/ct_evarus.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_evarus.codex)  
 
 ---
 

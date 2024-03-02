@@ -10,4 +10,4 @@ Race descriptions:
 ### Technical Information
 
 In-game ID: `ct_rakhaki_bush`  
-File path (GitHub link): [/plants/bushes/ground/ct_rakhaki_bush/ct_rakhaki_bush.bush](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_rakhaki_bush/ct_rakhaki_bush.bush)  
+File path (GitHub link): [`/plants/bushes/ground/ct_rakhaki_bush/ct_rakhaki_bush.bush`](https://github.com/Ceterai/Enternia/blob/main/plants/bushes/ground/ct_rakhaki_bush/ct_rakhaki_bush.bush)  

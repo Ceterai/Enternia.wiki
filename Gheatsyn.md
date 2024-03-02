@@ -1,6 +1,6 @@
 > Main page: [[ Calin ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) **Gheatsyn** is a [[ crystallic|World#crystallic ]] family that is able to go through a unique process when electrified, where it becomes liquid. Can usually be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheaprism ]] scapes.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) **Gheatsyn** is a [[ crystallic|World#crystallic ]] family that is able to go through a unique process when electrified, where it becomes liquid. Can usually be found in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheaprism ]] scapes.
 
 #### Crystals
 
@@ -21,24 +21,24 @@ Altas use gheatsyn as liquid energy accumulators for various small devices, like
 
 ### Ghearun
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun** is a special lab network that developed geology-related tech and equipment to help advance all geological research of alterash planets.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) **Ghearun** is a special lab network that developed geology-related tech and equipment to help advance all geological research of alterash planets.
 
 Since the lab network primarily specializes in geology, maning and excavation, there's a related specific set of rules developed by them: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol ]]
 
 #### Equipment
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) **Ghearun M1** is an equipment set often worn by [[ Ghearun Researchers|Ghearun M1 Set ]].
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) **Ghearun M1** is an equipment set often worn by [[ Ghearun Researchers|Ghearun M1 Set ]].
 
 #### Guardians
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_gheatsyn_droid.png) [[ Gheatsyn Droids ★★★|Gheatsyn Droid ★★★ ]] are huge machines created to do specific geology-related tasks and overwatch ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn ]] caves. These crystal-powered robots hybernate in the dark until they detect an intrudor.
 
 ## Related Resources
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatorn ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheaprism ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheaprism ]]
 
 ### [[ Monsters ]]
 
@@ -85,7 +85,7 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 #### Armor
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[Ghearun M1 Set]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) [[Ghearun M1 Helm]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/chest/icon.png) [[Ghearun M1 Chest]]
   - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/legwear/icon.png) [[Ghearun M1 Greaves]]
@@ -101,4 +101,4 @@ Since the lab network primarily specializes in geology, maning and excavation, t
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate ]]

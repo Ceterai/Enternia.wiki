@@ -11,4 +11,4 @@ Threat level: 1.4
 ### Technical Information
 
 In-game ID: `ct_crystal_fall`  
-File path (GitHub link): [/weather/alterash/ct_crystal_fall.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_crystal_fall.weather)  
+File path (GitHub link): [`/weather/alterash/ct_crystal_fall.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_crystal_fall.weather)  

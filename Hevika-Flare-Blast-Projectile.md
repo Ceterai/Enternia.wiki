@@ -4,4 +4,4 @@
 
 Level: 10  
 In-game ID: `ct_hevika_flare_blast`  
-File path (GitHub link): [/projectiles/throwable/ct_hevika_flare/ct_hevika_flare.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_hevika_flare/ct_hevika_flare.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_hevika_flare/ct_hevika_flare.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_hevika_flare/ct_hevika_flare.projectile)  

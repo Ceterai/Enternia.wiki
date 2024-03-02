@@ -1,6 +1,6 @@
 > Main page: [[ Calin ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) **Bishyn** are poisonous crystals found in [[ crystallic|World#crystallic ]] esetera depths of [[ alterash prime ]] planets.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) **Bishyn** are poisonous crystals found in [[ crystallic|World#crystallic ]] esetera depths of [[ alterash prime ]] planets.
 
 #### Visual Style
 
@@ -14,7 +14,7 @@ A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubuser
 
 #### Main Biomes
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Halls ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls ]]
 
 ### [[ Monsters ]]
 
@@ -67,7 +67,7 @@ A promotion of bishyn-styled furniture can be found: ![ ](https://raw.githubuser
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate ]]
 
 ### [[ Effects|Status-Effects ]]
 

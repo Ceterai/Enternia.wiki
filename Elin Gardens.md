@@ -1,6 +1,6 @@
 > Main pages: [[ Alta ]], [[ Factions ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) **Elin's Gardens** are sacred alta birth gardens that are often hidden underground, away from threats.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_elin_loot.png) **Elin's Gardens** are sacred alta birth gardens that are often hidden underground, away from threats.
 
 These gardens, also known as Birth Gardens, are literal yaara-based gardens, filled with special **Elin Flowers**, with still developing altas inside, as well as very special blue-colored subspecies, calles **Altas Prime**, or **Elin Altas**.  
 These are places where altas get born, or rather synthesized.  
@@ -10,7 +10,7 @@ As the name suggests, the governing entity of these places is considered alta by
 
 Elin gardens are often heavily guarded by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elin_drone.png) [[ Elin Drones|Elin Drone ★ ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guards|Elin Guard Helmet ★ ]].
 
-Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Decorations|Alta#objects ]]
+Full list of decor: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_elin_loot.png) [[ Elin Decorations|Alta#objects ]]
 
 #### Visual Style
 
@@ -50,4 +50,4 @@ Mostly peaceful. Please don't disturbe this place. These creatures have done not
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_elin_loot.png) [[ Elin Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_elin_loot.png) [[ Elin Loot Crate ]]

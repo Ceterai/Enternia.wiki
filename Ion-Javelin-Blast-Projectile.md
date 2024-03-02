@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_ion_javelin_blast`  
-File path (GitHub link): [/projectiles/throwable/ct_javelins/ct_ion_javelin.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_javelins/ct_ion_javelin.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_javelins/ct_ion_javelin.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_javelins/ct_ion_javelin.projectile)  

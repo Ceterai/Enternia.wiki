@@ -1,7 +1,7 @@
 > Main pages: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Altas & Crystals|Altas-&-Crystals ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is a [[ cave minibiome|biomes ]].  
-Also known as Calline Prime, this is an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] variation of the original <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [crystalline](https://starbounder.org/Crystalline) biome, caused by what's called a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) [[ crystalline primification|Crystalline-Primification ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png) **Crystalline Prime** is a [[ cave minibiome|biomes ]].  
+Also known as Calline Prime, this is an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_prime_planet.png) [[ alterash prime|Alterash Prime ]] variation of the original <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [crystalline](https://starbounder.org/Crystalline) biome, caused by what's called a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/crystalline_prime.png) [[ crystalline primification|Crystalline-Primification ]].  
 These [[ crystallic|World#crystallic ]] caves are dimly lit via soft green light emitted from the <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal) that grow here. Some of those crystals are edible, by the way.  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
@@ -18,7 +18,7 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/7/77
 ### Technical Information
 
 In-game ID: `ct_crystalline_prime`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline_prime.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_crystalline_prime.biome)  
+File path (GitHub link): [`/biomes/alterash_prime/esetera entrance/ct_crystalline_prime.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_crystalline_prime.biome)  
 
 ---
 
@@ -26,7 +26,7 @@ File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline
 
 ### [[ Biomes ]]
 
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png" width="16" height="16"/> [Crystalline](https://starbounder.org/Crystalline)
 
 ### [[ Monsters ]]
 
@@ -64,8 +64,8 @@ File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_crystalline
 #### Other
 
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Cave Keeper ★|Crystalline-Shield ]]
+  - [[ Cave Keeper ★|Cave-Keeper-★ ]]
 
 #### [[ Loot Items ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]

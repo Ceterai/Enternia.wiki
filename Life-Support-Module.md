@@ -10,4 +10,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_life_support_module`  
-File path (GitHub link): [/stats/effects/ct_heal/ct_life_support_module.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_life_support_module.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_heal/ct_life_support_module.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_life_support_module.statuseffect)  

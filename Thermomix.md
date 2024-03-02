@@ -11,7 +11,7 @@ Race descriptions:
 
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_thermomix_nade.png) **Handmade Thermomix** is a common lvl.2 <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
 Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A piece of craftsmanship made by an aspiring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc. Not as efficient as a manufactured version, but still quite good.  
+A piece of craftsmanship made by an aspiring ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] merc. Not as efficient as a manufactured version, but still quite good.  
 No markings, a handmade casing and an amature mix of volatile ingredients that somehow resulted in something useful.  
 
 Race descriptions:
@@ -42,10 +42,18 @@ Can be used to craft:
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png) [[ Phosphonade|Phosphonade ]]
 - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_vortex_nade.png) [[ Vortex Nade ★|Vortex-Nade-★ ]]
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `fire` `nade` `uncommon`  
 Level: 3  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_thermomix_nade`  
-File path (GitHub link): [/items/throwables/ct_thermomix_nade.thrownitem](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_thermomix_nade.thrownitem)  
+File path (GitHub link): [`/items/throwables/ct_thermomix_nade.thrownitem`](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_thermomix_nade.thrownitem)  

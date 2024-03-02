@@ -5,4 +5,4 @@ Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/sta
 ### Technical Information
 
 In-game ID: `ct_gheatsyn_charge`  
-File path (GitHub link): [/projectiles/charge/other/ct_gheatsyn_charge/ct_gheatsyn_charge.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/ct_gheatsyn_charge/ct_gheatsyn_charge.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/ct_gheatsyn_charge/ct_gheatsyn_charge.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/ct_gheatsyn_charge/ct_gheatsyn_charge.projectile)  

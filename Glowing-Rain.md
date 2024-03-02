@@ -12,4 +12,4 @@ Threat level: -0.1
 ### Technical Information
 
 In-game ID: `ct_glow_rain`  
-File path (GitHub link): [/weather/alterash/ct_glow_rain.weather](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_glow_rain.weather)  
+File path (GitHub link): [`/weather/alterash/ct_glow_rain.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_glow_rain.weather)  

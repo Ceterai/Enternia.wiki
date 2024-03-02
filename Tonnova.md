@@ -1,6 +1,6 @@
 > Main pages: [[ Bionid ]], [[ Plants ]]
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) **Tonnova** is a family of growth, commonly found in [[ bionid ]] biomes.
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) **Tonnova** is a family of growth, commonly found in [[ bionid ]] biomes.
 
 These are mostly tall, spiral dark stems made of bionid, usually with a single bright blob on top. These "trees" usually slowly grow in cold ionized environments, usually in caves.
 
@@ -17,8 +17,8 @@ The white substance under the shell, although seems solid at furst, can be grind
 
 ### [[ Biomes ]]
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_bionid_loot.png) [[ Tonnova Grove ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_sona_loot.png) [[ Tavriya ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya ]]
 
 ### [[ Plants ]]
 

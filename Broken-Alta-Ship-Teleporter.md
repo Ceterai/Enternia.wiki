@@ -21,4 +21,4 @@ Tags: `alta` `alta_ruin` `alta_ship` `rare`
 Level: 5  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_teleporter_broken`  
-File path (GitHub link): [/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object)  
+File path (GitHub link): [`/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/teleporter/ct_alta_ship_teleporter_broken.object)  

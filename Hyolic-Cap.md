@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_hyolic/saplingicon.png) **Hyolic Cap** is a [[ foliage|plants ]].  
-Similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ akollic caps|Akollic-Cap ]], these ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps have bright colors on them, this time in a nice soft pink shade.  
+Similar to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_akollic/saplingicon.png) [[ akollic caps|Akollic-Cap ]], these ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps have bright colors on them, this time in a nice soft pink shade.  
 
 Shape: `mushroompatch`  
 
@@ -18,9 +18,9 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_hyolic`  
-File path (GitHub link): [/plants/trees/ct_aric/foliage/ct_hyolic/ct_hyolic.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_hyolic/ct_hyolic.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_aric/foliage/ct_hyolic/ct_hyolic.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_hyolic/ct_hyolic.modularfoliage)  

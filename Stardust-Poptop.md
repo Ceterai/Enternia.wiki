@@ -3,5 +3,6 @@ Its ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/c
 
 ### Technical Information
 
+Loot table ID(s): `adultpoptopTreasure` `adultpoptopHunting`  
 In-game ID: `ct_stardustpoptop`  
-File path (GitHub link): [/monsters/ct_poptop/ct_stardustpoptop.monstertype](https://github.com/Ceterai/Enternia/blob/main/monsters/ct_poptop/ct_stardustpoptop.monstertype)  
+File path (GitHub link): [`/monsters/ct_poptop/ct_stardustpoptop.monstertype`](https://github.com/Ceterai/Enternia/blob/main/monsters/ct_poptop/ct_stardustpoptop.monstertype)  

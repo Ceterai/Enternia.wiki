@@ -4,4 +4,4 @@ A flying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/thro
 ### Technical Information
 
 In-game ID: `ct_warped_bomb`  
-File path (GitHub link): [/projectiles/throwable/ct_warped_hive/ct_warped_hive.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_warped_hive/ct_warped_hive.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_warped_hive/ct_warped_hive.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_warped_hive/ct_warped_hive.projectile)  

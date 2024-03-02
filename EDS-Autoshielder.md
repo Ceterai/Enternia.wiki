@@ -16,4 +16,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_autoshielder_eds`  
-File path (GitHub link): [/stats/effects/ct_autoeffect/ct_autoshielder_eds.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_autoeffect/ct_autoshielder_eds.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_autoeffect/ct_autoshielder_eds.statuseffect)  

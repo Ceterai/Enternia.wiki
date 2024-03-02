@@ -10,4 +10,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_velocity_jump`  
-File path (GitHub link): [/stats/effects/ct_velocity_jump/ct_velocity_jump.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_velocity_jump/ct_velocity_jump.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_velocity_jump/ct_velocity_jump.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_velocity_jump/ct_velocity_jump.statuseffect)  

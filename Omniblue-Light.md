@@ -9,4 +9,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_omniblue_light`  
-File path (GitHub link): [/stats/effects/ct_omniblue_light/ct_omniblue_light.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_omniblue_light/ct_omniblue_light.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_omniblue_light/ct_omniblue_light.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_omniblue_light/ct_omniblue_light.statuseffect)  

@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_enchanted_loot.png) **Enchanted Meadows** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) **Enchanted Meadows** is a [[ minibiome|biomes ]].  
 Vionostera, or enchanted land, is an almost magical place full of mystical things, hence the name.  
 Blue fields of dense grass with pink tops of [[ blossoming ayakas|Blossoming Ayaka ]], [[ enchanted orbs|Enchanted Chest ]] and rare [[ beakseed|beakseed ]] bushes showing above the surface.  
 Under the ground there are glowing [[ enchanted bushes|enchanted bush ]], lighting up the caves with pink bioluminescense.
@@ -37,4 +37,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 ### Technical Information
 
 In-game ID: `ct_alterash_enchanted`  
-File path (GitHub link): [/biomes/alterash/surface/ct_alterash_enchanted.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/surface/ct_alterash_enchanted.biome)  
+File path (GitHub link): [`/biomes/alterash/surface/ct_alterash_enchanted.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/surface/ct_alterash_enchanted.biome)  

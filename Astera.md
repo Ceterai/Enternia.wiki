@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_astera_loot.png) **Astera** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) **Astera** is a [[ minibiome|biomes ]].  
 A cluster of various-sized asteroids. Some of them are so convenient, that [[ altas|Alta ]] have built their space stations on them, as well as numerous ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]], scattered amond the floating rocks, all around ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] planets.  
 These places often feel like small cosmic cities, when inhabitated by altas. When they're not, a no-less magical landscape occurs, full of beautifully shining specs of stardust all around reflecting the sunlight, creating a spectacular light show, also known as **astera's glow**.  
 
@@ -17,4 +17,4 @@ Main block: <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png
 ### Technical Information
 
 In-game ID: `ct_moonrock_space_islands`  
-File path (GitHub link): [/biomes/space/ct_moonrock_space_islands.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/space/ct_moonrock_space_islands.biome)  
+File path (GitHub link): [`/biomes/space/ct_moonrock_space_islands.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/space/ct_moonrock_space_islands.biome)  

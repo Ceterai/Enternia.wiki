@@ -3,4 +3,4 @@
 ### Technical Information
 
 In-game ID: `ct_hevika_javelin_blast`  
-File path (GitHub link): [/projectiles/throwable/ct_javelins/ct_hevika_javelin.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_javelins/ct_hevika_javelin.projectile)  
+File path (GitHub link): [`/projectiles/throwable/ct_javelins/ct_hevika_javelin.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/throwable/ct_javelins/ct_hevika_javelin.projectile)  

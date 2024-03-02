@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_calin_loot.png) **Calocaves** is a [[ cave minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) **Calocaves** is a [[ cave minibiome|biomes ]].  
 Calocaves, or ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ Calin|Calin ]] for short, are caves with rich deposits of plain regular <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [crystals](https://starbounder.org/Crystal).  
 
 Main block: <img src="https://starbounder.org/mediawiki/images/b/b6/Moonstone.png" width="10" height="10"/> [Moonstone](https://starbounder.org/Moonstone)  
@@ -11,4 +11,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b8
 ### Technical Information
 
 In-game ID: `ct_calin`  
-File path (GitHub link): [/biomes/alterash_prime/esetera entrance/ct_calin.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_calin.biome)  
+File path (GitHub link): [`/biomes/alterash_prime/esetera entrance/ct_calin.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash_prime/esetera%20entrance/ct_calin.biome)  

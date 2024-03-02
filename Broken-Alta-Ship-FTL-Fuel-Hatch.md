@@ -21,4 +21,4 @@ Tags: `alta` `alta_ruin` `alta_ship` `rare`
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_ship_fuel_hatch_broken`  
-File path (GitHub link): [/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch_broken.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch_broken.object)  
+File path (GitHub link): [`/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/fuel_hatch/ct_alta_ship_fuel_hatch_broken.object)  

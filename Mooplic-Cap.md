@@ -1,5 +1,5 @@
 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_aric/foliage/ct_mooplic/saplingicon.png) **Mooplic Cap** is a [[ foliage|plants ]].  
-Those small white spots on these simple-looking ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps are poisonous regiments that cover the spores hidden underneath them.  
+Those small white spots on these simple-looking ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] caps are poisonous regiments that cover the spores hidden underneath them.  
 
 Shape: `mushroompatch`  
 
@@ -18,9 +18,9 @@ Contains following **drop option 1** loot:
 
 Can be found in following biomes:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
 
 ### Technical Information
 
 In-game ID: `ct_mooplic`  
-File path (GitHub link): [/plants/trees/ct_aric/foliage/ct_mooplic/ct_mooplic.modularfoliage](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_mooplic/ct_mooplic.modularfoliage)  
+File path (GitHub link): [`/plants/trees/ct_aric/foliage/ct_mooplic/ct_mooplic.modularfoliage`](https://github.com/Ceterai/Enternia/blob/main/plants/trees/ct_aric/foliage/ct_mooplic/ct_mooplic.modularfoliage)  

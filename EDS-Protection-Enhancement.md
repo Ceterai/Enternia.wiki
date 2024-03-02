@@ -10,4 +10,4 @@ Effect parameters:
 ### Technical Information
 
 In-game ID: `ct_eds_protection`  
-File path (GitHub link): [/stats/effects/ct_eds_protection.statuseffect](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_eds_protection.statuseffect)  
+File path (GitHub link): [`/stats/effects/ct_eds_protection.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_eds_protection.statuseffect)  

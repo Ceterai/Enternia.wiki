@@ -40,7 +40,7 @@ No ores spawn in this biome.
 
 </td><td>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Alta Tier 1 Loot Crate ]]
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot|Alta Tier 1 Loot Crate ]]
 - <img src="https://starbounder.org/mediawiki/images/2/20/Weapon_Chest.png" width="16" height="10"/> [Weapon Treasure](https://starbounder.org/Treasure)
 
 </td></tr>

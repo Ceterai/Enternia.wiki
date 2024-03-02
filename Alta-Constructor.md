@@ -25,10 +25,18 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
   - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*2*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `bishyn` `crafting` `uncommon`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_constructor`  
-File path (GitHub link): [/objects/alta/crafting/constructor/ct_alta_constructor.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/constructor/ct_alta_constructor.object)  
+File path (GitHub link): [`/objects/alta/crafting/constructor/ct_alta_constructor.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/constructor/ct_alta_constructor.object)  

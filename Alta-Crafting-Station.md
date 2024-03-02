@@ -33,13 +33,21 @@ Can be crafted:
   - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*20*
   - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*20*
 
+<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
+- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+
+</details>
+
 ### Technical Information
 
 Tags: `alta` `crafting` `uncommon`  
 Level: 1  
 Race: [[ Alta|Alta ]]  
 In-game ID: `ct_alta_crafting_station`  
-File path (GitHub link): [/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object)  
+File path (GitHub link): [`/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/crafting_station/ct_alta_crafting_station.object)  
 
 ---
 

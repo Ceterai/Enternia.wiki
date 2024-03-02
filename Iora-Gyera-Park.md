@@ -1,4 +1,4 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/ct_alta_loot/ct_gyera_loot.png) **Iora Gyera Park** is a [[ minibiome|biomes ]].  
+![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) **Iora Gyera Park** is a [[ minibiome|biomes ]].  
 Welcome to our little reserve! Here you can find some rare species of trees and plants, and I assure you that you will remember these magnificent landscapes for a long time.
 
 These gardens are [[ alta|Alta ]] nature preservation parks, nice areas created for relaxation and to be a safe place for rare specimens of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] flora and fauna. For this reason, rare flowers called [[ versalias|versalias ]] can be found much more frequently here than in any other place on alterash planets.  
@@ -34,4 +34,4 @@ Secondary block options: <img src="https://starbounder.org/mediawiki/images/b/b6
 ### Technical Information
 
 In-game ID: `ct_alterash_park`  
-File path (GitHub link): [/biomes/alterash/surface/ct_alterash_park.biome](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/surface/ct_alterash_park.biome)  
+File path (GitHub link): [`/biomes/alterash/surface/ct_alterash_park.biome`](https://github.com/Ceterai/Enternia/blob/main/biomes/alterash/surface/ct_alterash_park.biome)  

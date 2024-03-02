@@ -5,4 +5,4 @@ Status effects: `poisoned`
 ### Technical Information
 
 In-game ID: `ct_ararangarang`  
-File path (GitHub link): [/projectiles/charge/other/boomerang/ct_ararangarang.projectile](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/boomerang/ct_ararangarang.projectile)  
+File path (GitHub link): [`/projectiles/charge/other/boomerang/ct_ararangarang.projectile`](https://github.com/Ceterai/Enternia/blob/main/projectiles/charge/other/boomerang/ct_ararangarang.projectile)  
