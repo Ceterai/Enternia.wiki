@@ -1,47 +1,57 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png) **Ararang** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|active-items#boomerangs ]].  
-Can be sold for *288* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] tissue, it glows dimly in the dark. Watch out for spores!  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png" alt="Ararang icon" loading="lazy" width="auto" height="16px"/> **Ararang** is a rare one-handed poisonous boomerang.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Made out of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_shroomic_loot.png" alt="icon" width="16" height="16"/> [aric](https://ceterai.github.io/MyEnternia/Wiki/Aric) tissue, it glows dimly in the dark. Watch out for spores!
+
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang_2.png" alt="Ararangarang ★ icon" loading="lazy" width="auto" height="16px"/> [Ararangarang ★](https://ceterai.github.io/MyEnternia/Wiki/Ararangarang) at the Weapon Upgrade Anvil.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Aric Spores
 
-**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.  
+This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.
 
-### Item Variants
+Parameters:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang_2.png) **Ararangarang ★** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ boomerang|active-items#boomerangs ]].  
-Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Fueled by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]], this thing is now blooming with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ aric|Aric ]] lifeforms. So pretty!
+- Base Dps: 4
+- Energy Usage: 16
+- Fire Time: 0.6
+- Type: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png" alt="Ararang icon" loading="lazy" width="auto" height="16px"/> [Ararang](https://ceterai.github.io/MyEnternia/Wiki/Ararang)
+- Params:
+  - Knockback:
+  - Ignore Terrain:
+  - Control Force: 30
+  - Pickup Distance: 1.0
+  - Snap Distance: 2.0
 
-The shards now also inflict poison.  
+## Sources
 
-#### Upgraded Primary Ability
+Found naturally in containers:
 
-**Aric Spores**: This tool will always return to you after being thrown. On impact, it spreads poisonous spores everywhere.  
+- <img src="https://starbounder.org/mediawiki/images/c/c4/Toxic-Chest.png" alt="Toxic Chest icon" loading="lazy" width="12px" height="12px"/> [Toxic Chest](https://starbounder.org/Toxic_Chest)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_shroomic_loot.png" alt="Shroomic Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Shroomic Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/ShroomicLootCrate)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Shroomic Loot Crate|Shroomic-Loot-Crate ]]
+## Technical Information
 
-### Technical Information
-
-Tags: `boomerang` `poison` `ranged` `rare` `upgradeableweapon` `weapon`  
-Level: 5  
-In-game ID: `ct_ararang`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem)  
+- In-game ID: `ct_ararang`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`boomerang`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Boomerang), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem)

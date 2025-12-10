@@ -1,30 +1,31 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) **Ion Javelin ★** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *35* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An improved and reinforced ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] javelin full of freed alternia and enternia energy. Commonly used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_dreamer_set.png) [[ dreamers|Dreamer-Set ]] for hunting.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png" alt="Ion Javelin ★ icon" loading="lazy" width="auto" height="16px"/> **Ion Javelin ★** is a legendary electric throwable item.
 
-### Crafting
+An improved and reinforced <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png" alt="icon" width="16" height="16"/> [hevika](https://ceterai.github.io/MyEnternia/Wiki/Hevika) javelin full of freed alternia and enternia energy. Commonly used by [dreamers](https://ceterai.github.io/MyEnternia/Wiki/Dreamer) for hunting.
+
+## Sources
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) Ion Javelin ★ x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1*
-- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon2.png) [[ Alta Upgrade Station|Alta-Upgrade-Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) Ion Javelin ★ x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*28*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png" alt="Ion Javelin ★ icon" loading="lazy" width="auto" height="16px"/> Ion Javelin ★ x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png" alt="Hevika Javelin icon" loading="lazy" width="auto" height="16px"/> [Hevika Javelin](https://ceterai.github.io/MyEnternia/Wiki/HevikaJavelin) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*1*
+- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/upgrade_station/icon2.png) [Alta Upgrade Station](https://ceterai.github.io/MyEnternia/Wiki/AltaUpgradeStation) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png" alt="Ion Javelin ★ icon" loading="lazy" width="auto" height="16px"/> Ion Javelin ★ x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png" alt="Hevika Javelin icon" loading="lazy" width="auto" height="16px"/> [Hevika Javelin](https://ceterai.github.io/MyEnternia/Wiki/HevikaJavelin) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard) x*28*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alta` `electric` `hunting` `ionic` `legendary`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_ion_javelin`  
-File path (GitHub link): [`/items/throwables/ct_ion_javelin.thrownitem`](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_ion_javelin.thrownitem)  
+- In-game ID: `ct_ion_javelin`
+- Level: `6`
+- Power: `3.75`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`hunting`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Hunting), [`ionic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ionic), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary)
+- File: [`/items/throwables/ct_ion_javelin.thrownitem`](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_ion_javelin.thrownitem)

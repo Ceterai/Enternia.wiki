@@ -1,54 +1,45 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png) **EDS Teleporter** is a legendary lvl.6 [[ teleporter|Teleporters ]].  
-Can be sold for *595* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A personal ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] teleporter, connects to bookmarked locations. This doesn't seem to be [[ alta|Alta ]] technology.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png" alt="EDS Teleporter icon" loading="lazy" width="auto" height="16px"/> **EDS Teleporter** is a legendary teleportation device.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A personal [EDS](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds) teleporter, connects to bookmarked locations. This doesn't seem to be [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) technology.
 
-- [[ Alta|Alta ]]: A piece of acquired tech with EDS markings on it. Lets you beam in and out pretty quickly.
-- [Apex](https://starbounder.org/Apex): A personal teleporter. A functional but fun piece of equipment.
-- [Avian](https://starbounder.org/Avian): I love the whoosh of my feathers when I teleport!
-- [Floran](https://starbounder.org/Floran): Perssonal teleporter is fancy!
-- [Glitch](https://starbounder.org/Glitch): Enticed. A personal teleporter, with a custom design.
-- [Human](https://starbounder.org/Human): A personal teleporter! Now this is travelling in style.
-- [Hylotl](https://starbounder.org/Hylotl): A personal teleporter, it sports a custom design.
-- [Novakid](https://starbounder.org/Novakid): As teleporters go, this sure is fancy lookin'!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
-Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Alta: A piece of acquired tech with EDS markings on it. Lets you beam in and out pretty quickly.
+- Apex: A personal teleporter. A functional but fun piece of equipment.
+- Avian: I love the whoosh of my feathers when I teleport!
+- Floran: Perssonal teleporter is fancy!
+- Glitch: Enticed. A personal teleporter, with a custom design.
+- Human: A personal teleporter! Now this is travelling in style.
+- Hylotl: A personal teleporter, it sports a custom design.
+- Novakid: As teleporters go, this sure is fancy lookin'!
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
 
-Health: 12  
+- Health: 12
 
-### Crafting
+This object **doesn't drop itself** when broken.
+
+## Sources
 
 Can be crafted:
 
-- Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png) EDS Teleporter x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*12*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+- Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/teleporter/icon.png" alt="EDS Teleporter icon" loading="lazy" width="auto" height="16px"/> EDS Teleporter x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/eds.png" alt="EDS Armor icon" loading="lazy" width="auto" height="16px"/> [EDS Armor](https://ceterai.github.io/MyEnternia/Wiki/EDSArmor) x*12*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*2*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Technical Information
 
-</details>
-
-### Technical Information
-
-Tags: `alta` `eds` `legendary` `misc`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `remoteteleporter`  
-In-game ID: `ct_eds_teleporter`  
-File path (GitHub link): [`/objects/alta/eds/teleporter/ct_eds_teleporter.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/teleporter/ct_eds_teleporter.object)  
+- In-game ID: `ct_eds_teleporter`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`eds`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc)
+- File: [`/objects/alta/eds/teleporter/ct_eds_teleporter.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/teleporter/ct_eds_teleporter.object)

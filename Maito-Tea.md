@@ -1,54 +1,89 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) **Maito Tea** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
-Can be sold for *200* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png" alt="Maito Tea icon" loading="lazy" width="auto" height="16px"/> **Maito Tea** is an uncommon drink.
+
 A very calming tea mixture used to relax and concentrate.  
-This tea doesn't contain many spices, but is high on tonna milk and ayaka extract, making it perfect for all those tiresome and lazy days.  
+This tea doesn't contain many spices, but is high on tonna milk and ayaka extract, making it perfect for all those tiresome and lazy days.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: This is often called a comfort food by many altas, because of how just plain nice and mello it is.
+Species descriptions:
 
-### Item Variants
+- Alta: This is often called a comfort food by many altas, because of how just plain nice and mello it is.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) **Calming Tea ★** is an uncommon lvl.4 [[ drink|consumable-items#drinks ]].  
-Can be sold for *230* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A mixed cuisine tea that will make all the toubles go away.  
-Using specific concentration of tonna fruit and extract with fired ayaka sap and specific calin spices creates a natural sedative, considered very efficient by altas.  
+## Parameters
 
-Race descriptions:
+- Food Value: 10
+- Blocking Effects:  <img src="https://starbounder.org/mediawiki/images/6/60/Status_Well_Fed.png" alt="Full Belly icon" loading="lazy" width="16px" height="16px"/> [Full Belly](https://starbounder.org/Full_Belly)
 
-- [[ Alta|Alta ]]: Borderline medicine, but in a good way. Nothing better to drink if you're nervous or afraid. The slight taste of boiled tonna milk is a perfect finisher.
+Applies effects:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/animations/emotes/sleepy.png:1" alt="Bored icon" loading="lazy" width="auto" height="16px"/> [Bored](https://ceterai.github.io/MyEnternia/Wiki/Bored) (120s)
+- <img src="https://starbounder.org/mediawiki/images/b/b3/Status_Regeneration.png" alt="Regeneration I icon" loading="lazy" width="16px" height="16px"/> [Regeneration I](https://starbounder.org/Regeneration_(Buff)) (180s)
+- `lowgrav` (180s)
+
+Other variants:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png" alt="Calming Tea ★ icon" loading="lazy" width="auto" height="16px"/> [Calming Tea ★](https://ceterai.github.io/MyEnternia/Wiki/CalmingTea) ([perfect cooking](https://ceterai.github.io/MyEnternia/Wiki/PerfectCooking))
+
+## Usage
 
 ### Crafting
 
-Can be crafted:
+Unlocks blueprints for:
 
-- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) Maito Tea x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ Tonna|Tonna ]] x*1*
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png" alt="Heecho Punch icon" loading="lazy" width="auto" height="16px"/> [Heecho Punch](https://ceterai.github.io/MyEnternia/Wiki/HeechoPunch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png" alt="Hive Curry icon" loading="lazy" width="auto" height="16px"/> [Hive Curry](https://ceterai.github.io/MyEnternia/Wiki/HiveCurry)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png" alt="Niatto Motsu Soup icon" loading="lazy" width="auto" height="16px"/> [Niatto Motsu Soup](https://ceterai.github.io/MyEnternia/Wiki/NiattoMotsuSoup)
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png) [[ Heecho Punch|Heecho-Punch ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png" alt="Heecho Punch icon" loading="lazy" width="auto" height="16px"/> [Heecho Punch](https://ceterai.github.io/MyEnternia/Wiki/HeechoPunch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_yuri_cocktail.png" alt="Yuri Cocktail icon" loading="lazy" width="auto" height="16px"/> [Yuri Cocktail](https://ceterai.github.io/MyEnternia/Wiki/YuriCocktail)
 
-Unlocks following blueprints/recipes on pickup:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_heecho_punch.png) [[ Heecho Punch|Heecho-Punch ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_hive_curry.png) [[ Hive Curry|Hive-Curry ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_niatto_motsu.png) [[ Niatto Motsu Soup|Niatto-Motsu-Soup ]]
+<details markdown="1"><summary>Blueprint unlocked by obtaining: (Expand 10 items)</summary>
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/security.png" alt="Alta Culinary Guide icon" loading="lazy" width="auto" height="16px"/> [Alta Culinary Guide](https://ceterai.github.io/MyEnternia/Wiki/AltaCulinaryGuide)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png" alt="Bio Essence icon" loading="lazy" width="auto" height="16px"/> [Bio Essence](https://ceterai.github.io/MyEnternia/Wiki/BioEssence)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png" alt="Bio Fresh icon" loading="lazy" width="auto" height="16px"/> [Bio Fresh](https://ceterai.github.io/MyEnternia/Wiki/BioFresh)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png" alt="Ionic Essence icon" loading="lazy" width="auto" height="16px"/> [Ionic Essence](https://ceterai.github.io/MyEnternia/Wiki/IonicEssence)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png" alt="Ionic Fresh icon" loading="lazy" width="auto" height="16px"/> [Ionic Fresh](https://ceterai.github.io/MyEnternia/Wiki/IonicFresh)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_bio_fresh.png" alt="Miko Fresh icon" loading="lazy" width="auto" height="16px"/> [Miko Fresh](https://ceterai.github.io/MyEnternia/Wiki/MikoFresh)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png" alt="Party Fresh icon" loading="lazy" width="auto" height="16px"/> [Party Fresh](https://ceterai.github.io/MyEnternia/Wiki/PartyFresh)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png" alt="Tonnakada icon" loading="lazy" width="auto" height="16px"/> [Tonnakada](https://ceterai.github.io/MyEnternia/Wiki/Tonnakada)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png" alt="Tonnakada Split icon" loading="lazy" width="auto" height="16px"/> [Tonnakada Split](https://ceterai.github.io/MyEnternia/Wiki/TonnakadaSplit)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png" alt="Virmakada icon" loading="lazy" width="auto" height="16px"/> [Virmakada](https://ceterai.github.io/MyEnternia/Wiki/Virmakada)
 
 </details>
 
-### Technical Information
+Can be crafted:
 
-Tags: `alta` `alta_cuisine` `tea` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_maito_tea`  
-File path (GitHub link): [`/items/generic/food/tier2/ct_maito_tea.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier2/ct_maito_tea.consumable)  
+- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" alt="Cooking Stations icon" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/cooking/cookdecks/icon.png) [Alta Cookdecks](https://ceterai.github.io/MyEnternia/Wiki/AltaCookdecks) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png" alt="Maito Tea icon" loading="lazy" width="auto" height="16px"/> Maito Tea x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [Ionic Ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" alt="Bio Sample icon" loading="lazy" width="12px" height="9px"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png" alt="Tonna icon" loading="lazy" width="auto" height="16px"/> [Tonna](https://ceterai.github.io/MyEnternia/Wiki/Tonna) x*1*
+
+Can be bought from merchants:
+
+- [Alta Bartender](https://ceterai.github.io/MyEnternia/Wiki/AltaBartender)
+
+Given as rent by tenants:
+
+- [Alta Bartender](https://ceterai.github.io/MyEnternia/Wiki/AltaBartender)
+- [Alta Chef](https://ceterai.github.io/MyEnternia/Wiki/AltaChef)
+- [Alta Poner](https://ceterai.github.io/MyEnternia/Wiki/AltaPoner)
+
+Drops from destroyed obstacles:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/food/tea/icon.png" alt="Alta Tea Serving icon" loading="lazy" width="auto" height="16px"/> [Alta Tea Serving](https://ceterai.github.io/MyEnternia/Wiki/AltaTeaServing)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_maito_tea`
+- Level: `4`
+- Power: `1.0`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_cuisine`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaCuisine), [`tea`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tea), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/generic/food/tier2/ct_maito_tea.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier2/ct_maito_tea.consumable)

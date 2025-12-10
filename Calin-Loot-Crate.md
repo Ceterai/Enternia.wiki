@@ -1,76 +1,69 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) **Calin Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
-Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ calin chests|Calin-Chest ]].  
-This includes calin furniture, party equipment and related materials.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_calin_loot.png" alt="Calin Loot Crate icon" loading="lazy" width="auto" height="16px"/> **Calin Loot Crate** is an uncommon loot item.
 
-Race descriptions:
+Contains random loot from <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chest/icon.png" alt="Calin Chest icon" loading="lazy" width="auto" height="16px"/> [calin chests](https://ceterai.github.io/MyEnternia/Wiki/CalinChest).  
+This includes calin furniture, party equipment and related materials.
 
-- [[ Alta|Alta ]]: Oh wow, a party kit! ..No, wait, it's mostly crystals again. Oh well.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
 
-- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
+- Alta: Oh wow, a party kit! ..No, wait, it's mostly crystals again. Oh well.
 
-</details>
+Radiomessages on pickup:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tightly. You won't be able to put things back if you open it.
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Loot
 
-</details>
+When used:
 
-### Loot
+- for threat level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*2* (weight: 0.25)
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 0.1)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/glowsticks/crystal.png" alt="Crystal Glowstick icon" loading="lazy" width="auto" height="16px"/> [Crystal Glowstick](https://ceterai.github.io/MyEnternia/Wiki/CrystalGlowstick) x*2* (weight: 0.05)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/sample/icon.png" alt="Calin Sample icon" loading="lazy" width="auto" height="16px"/> [Calin Sample](https://ceterai.github.io/MyEnternia/Wiki/CalinSample) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/bed/icon.png" alt="Calin Bed icon" loading="lazy" width="auto" height="16px"/> [Calin Bed](https://ceterai.github.io/MyEnternia/Wiki/CalinBed) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chair/icon.png" alt="Calin Chair icon" loading="lazy" width="auto" height="16px"/> [Calin Chair](https://ceterai.github.io/MyEnternia/Wiki/CalinChair) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chest/icon.png" alt="Calin Chest icon" loading="lazy" width="auto" height="16px"/> [Calin Chest](https://ceterai.github.io/MyEnternia/Wiki/CalinChest) x*1* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/console/icon.png" alt="Calin Console icon" loading="lazy" width="auto" height="16px"/> [Calin Console](https://ceterai.github.io/MyEnternia/Wiki/CalinConsole) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/clubdecks/icon.png" alt="Calin Club Decks icon" loading="lazy" width="auto" height="16px"/> [Calin Club Decks](https://ceterai.github.io/MyEnternia/Wiki/CalinClubDecks) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/gateway/icon.png" alt="Calin Gateway icon" loading="lazy" width="auto" height="16px"/> [Calin Gateway](https://ceterai.github.io/MyEnternia/Wiki/CalinGateway) x*1* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/hatch/icon.png" alt="Calin Hatch icon" loading="lazy" width="auto" height="16px"/> [Calin Hatch](https://ceterai.github.io/MyEnternia/Wiki/CalinHatch) x*1* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/lamp/icon.png" alt="Calin Lamp icon" loading="lazy" width="auto" height="16px"/> [Calin Lamp](https://ceterai.github.io/MyEnternia/Wiki/CalinLamp) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/shelf/icon.png" alt="Calin Shelf icon" loading="lazy" width="auto" height="16px"/> [Calin Shelf](https://ceterai.github.io/MyEnternia/Wiki/CalinShelf) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/table/icon.png" alt="Calin Table icon" loading="lazy" width="auto" height="16px"/> [Calin Table](https://ceterai.github.io/MyEnternia/Wiki/CalinTable) x*1* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/terminal/icon.png" alt="Calin Terminal icon" loading="lazy" width="auto" height="16px"/> [Calin Terminal](https://ceterai.github.io/MyEnternia/Wiki/CalinTerminal) x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" alt="Crystal Backpack icon" loading="lazy" width="16px" height="16px"/> [Crystal Backpack](https://starbounder.org/Crystal_Backpack) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Calin Shield icon" loading="lazy" width="auto" height="16px"/> [Calin Shield](https://ceterai.github.io/MyEnternia/Wiki/CalinShield) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png" alt="Calin Sword icon" loading="lazy" width="auto" height="16px"/> [Calin Sword](https://ceterai.github.io/MyEnternia/Wiki/CalinSword) x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" alt="Crystal Plant icon" loading="lazy" width="13px" height="12px"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.04)
+- <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" alt="Crystal Plant Seed icon" loading="lazy" width="15px" height="14px"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png" alt="Minto Spice icon" loading="lazy" width="auto" height="16px"/> [Minto Spice](https://ceterai.github.io/MyEnternia/Wiki/MintoSpice) x*2* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png" alt="Minto Spice icon" loading="lazy" width="auto" height="16px"/> [Minto Spice](https://ceterai.github.io/MyEnternia/Wiki/MintoSpice) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png" alt="Alta Clubhouse Brochure icon" loading="lazy" width="auto" height="16px"/> [Alta Clubhouse Brochure](https://ceterai.github.io/MyEnternia/Wiki/AltaClubhouseBrochure) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_calin_loot.png" alt="Calin Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Calin Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CalinLootCrate) x*1* (weight: 0.02)
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+## Sources
 
-Contains following **treasure** loot:
+Found naturally in containers:
 
-- for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2* (weight: 0.25)
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 0.1)
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ Calin Sample|Calin-Sample ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_bed/icon.png) [[ Calin Bed|Calin-Bed ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chair/icon.png) [[ Calin Chair|Calin-Chair ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]] x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_console/icon.png) [[ Calin Console|Calin-Console ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_clubdecks/icon.png) [[ Calin Club Decks|Calin-Club-Decks ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_gateway/icon.png) [[ Calin Gateway|Calin-Gateway ]] x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_hatch/icon.png) [[ Calin Hatch|Calin-Hatch ]] x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_lamp/icon.png) [[ Calin Lamp|Calin-Lamp ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_shelf/icon.png) [[ Calin Shelf|Calin-Shelf ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_table/icon.png) [[ Calin Table|Calin-Table ]] x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_terminal/icon.png) [[ Calin Terminal|Calin-Terminal ]] x*1* (weight: 0.02)
-- <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" width="16" height="16"/> [Crystal Backpack](https://starbounder.org/Crystal_Backpack) x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png) [[ Calin Sword|Calin-Sword ]] x*1* (weight: 0.02)
-- <img src="https://starbounder.org/mediawiki/images/f/f2/Crystal_Plant.png" width="13" height="12"/> [Crystal Plant](https://starbounder.org/Crystal_Plant) x*1* (weight: 0.04)
-- <img src="https://starbounder.org/mediawiki/images/0/01/Crystal_Plant_Crop.png" width="15" height="14"/> [Crystal Plant Seed](https://starbounder.org/Crystal_Plant_Seed) x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*2* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_minto_spice.png) [[ Minto Spice|Minto-Spice ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/calin.png) [[ Alta Clubhouse Brochure|Alta-Clubhouse-Brochure ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]] x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chest/icon.png" alt="Calin Chest icon" loading="lazy" width="auto" height="16px"/> [Calin Chest](https://ceterai.github.io/MyEnternia/Wiki/CalinChest)
 
-</details>
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Cal Merchant](https://ceterai.github.io/MyEnternia/Wiki/CalMerchant)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
+Can be obtained from special items:
 
-### Found In Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_calin_loot.png" alt="Calin Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Calin Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CalinLootCrate)
 
-Can be found in following biomes:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
+## Technical Information
 
-### Technical Information
-
-Tags: `alta` `calin` `crystal` `loot` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_calin_loot`  
-In-game ID: `ct_calin_loot`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/ct_calin_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/ct_calin_loot.activeitem)  
+- In-game ID: `ct_calin_loot`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`calin`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Calin), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`loot`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Loot), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/active/alta/loot/biome/ct_calin_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/loot/biome/ct_calin_loot.activeitem)

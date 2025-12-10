@@ -1,88 +1,102 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) **Tech Docs EDS Set** is a common [[ codex item|codexes#codex-items ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A brief description of tier 5 [[ alta|Alta ]] equipment worn by EDS security.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png" alt="Tech Docs: EDS Set icon" loading="lazy" width="auto" height="16px"/> **Tech Docs: EDS Set** is a common codex entry.
 
-Contains following information:
+A brief description of tier 5 [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) equipment worn by EDS security.  
+This document provides an overview of the EDS security set, detailing its components and functionalities.
+
+## Ingame
+
+Species descriptions:
+
+- Alta: The EDS sure has the defense part covered.
+
+### Contents
 
 A reinforced set of armor focused on ultra-protection against active threats, manufactured by EDS.
 
-EDS Helmet - An advanced security helmet with integrated EDS Autoshielder.  
+EDS Helmet - An advanced security helmet with integrated EDS Autoshielder.
 
-EDS Body Armor - This improved version of security armor now has a Life Support Module integrated into it.  
+EDS Body Armor - This improved version of security armor now has a Life Support Module integrated into it.
 
 EDS Armored Greaves - Defensive legwear with added EDS Protection Module providing extra physical and electricity protection.
 
 > Note: be cautious, since effects like EDS Autoshielder and Life Support Module can be blocked by EMI attacks.
 
-### Loot
+## Usage
 
-<details><summary>Can be found as loot in: (Expand 11 items)</summary>
+### Crafting
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_eds_set.png) [[ EDS Set|EDS-Set ]]
+Unlocks blueprints for:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png" alt="Tech Docs: EDS Set icon" loading="lazy" width="auto" height="16px"/> [Tech Docs: EDS Set](https://ceterai.github.io/MyEnternia/Wiki/TechDocs-EDSSet)
 
-### Found In Biomes
+## Sources
 
-<details><summary>Can be found in following biomes: (Expand 41 items)</summary>
+Blueprint unlocked by obtaining:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - found in chests
-- [[ Kaiter Grounds|Kaiter-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Flooded Alterash Caves|Flooded-Alterash-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Caves|Alterash-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - found in chests
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png" alt="Tech Docs: EDS Set icon" loading="lazy" width="auto" height="16px"/> [Tech Docs: EDS Set](https://ceterai.github.io/MyEnternia/Wiki/TechDocs-EDSSet)
+
+Found naturally in containers:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pod/icon.png" alt="Alta Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/security/pod/icon.png" alt="Alta Security Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Security Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
+
+Can be bought from merchants:
+
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Alta Servicer](https://ceterai.github.io/MyEnternia/Wiki/AltaServicer)
+
+<details markdown="1"><summary>Given as rent by tenants: (Expand 32 items)</summary>
+
+- [A.R.C.O. Security Guard](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.SecurityGuard)
+- [Alta Army Captain](https://ceterai.github.io/MyEnternia/Wiki/AltaArmyCaptain)
+- [Alta Brigadier](https://ceterai.github.io/MyEnternia/Wiki/AltaBrigadier)
+- [Alta Guard](https://ceterai.github.io/MyEnternia/Wiki/AltaGuard)
+- [Alta Lab Guard](https://ceterai.github.io/MyEnternia/Wiki/AltaLabGuard)
+- [Alta Mechanic](https://ceterai.github.io/MyEnternia/Wiki/AltaMechanic)
+- [Alta Metrocop](https://ceterai.github.io/MyEnternia/Wiki/AltaMetrocop)
+- [Alta Peacekeeper](https://ceterai.github.io/MyEnternia/Wiki/AltaPeacekeeper)
+- [Alta Rainbow Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaRainbowGirl)
+- [Alta Scout](https://ceterai.github.io/MyEnternia/Wiki/AltaScout)
+- [Alta Security Captain](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityCaptain)
+- [Alta Security Guard](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityGuard)
+- [Alta Soldier](https://ceterai.github.io/MyEnternia/Wiki/AltaSoldier)
+- [Arknight](https://ceterai.github.io/MyEnternia/Wiki/Arknight)
+- [Citadel Guard](https://ceterai.github.io/MyEnternia/Wiki/CitadelGuard)
+- [Dreamer](https://ceterai.github.io/MyEnternia/Wiki/Dreamer)
+- [EDS Guard](https://ceterai.github.io/MyEnternia/Wiki/EDSGuard)
+- [EDS Heavy Soldier](https://ceterai.github.io/MyEnternia/Wiki/EDSHeavySoldier)
+- [EDS Security](https://ceterai.github.io/MyEnternia/Wiki/EDSSecurity)
+- [Elin Guard](https://ceterai.github.io/MyEnternia/Wiki/ElinGuard)
+- [Elite Guard](https://ceterai.github.io/MyEnternia/Wiki/EliteGuard)
+- [Faradea Guard](https://ceterai.github.io/MyEnternia/Wiki/FaradeaGuard)
+- [Faradea Legend](https://ceterai.github.io/MyEnternia/Wiki/FaradeaLegend)
+- [Faradea Merc](https://ceterai.github.io/MyEnternia/Wiki/FaradeaMerc)
+- [Faradea Scavenger](https://ceterai.github.io/MyEnternia/Wiki/FaradeaScavenger)
+- [Imperial Guard](https://ceterai.github.io/MyEnternia/Wiki/ImperialGuard)
+- [MKI Infiltrator](https://ceterai.github.io/MyEnternia/Wiki/MKIInfiltrator)
+- [MKI Intruder](https://ceterai.github.io/MyEnternia/Wiki/MKIIntruder)
+- [Sona Soldier](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldier)
+- [Spacedrifter](https://ceterai.github.io/MyEnternia/Wiki/Spacedrifter)
+- [Stardust Scout](https://ceterai.github.io/MyEnternia/Wiki/StardustScout)
+- [Thermounit](https://ceterai.github.io/MyEnternia/Wiki/Thermounit)
 
 </details>
 
-### Technical Information
+Can be obtained from special items:
 
-Tags: `alta` `common` `data_source` `docs`  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_docs_units_eds-codex`  
-File path (GitHub link): [`/codex/alta/ct_docs_units_eds.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_eds.codex)  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/eds.png" alt="EDS Set icon" loading="lazy" width="auto" height="16px"/> [EDS Set](https://ceterai.github.io/MyEnternia/Wiki/EDSSet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier0.png" alt="Tier 0 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 0 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier0Pad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier1.png" alt="Tier 1 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 1 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier1Pad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier2.png" alt="Tier 2 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 2 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier2Pad)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_docs_units_eds-codex`
+- Level: `0`
+- Power: `0.5`
+- Rarity: `Common`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`docs`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Docs)
+- File: [`/codex/alta/ct_docs_units_eds.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_docs_units_eds.codex)

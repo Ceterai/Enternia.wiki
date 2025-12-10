@@ -1,72 +1,72 @@
-> Main page: [[ Energy|World#energy ]]
+> Main page: [energy](https://ceterai.github.io/MyEnternia/Wiki/Io#energy)
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) **Enternia** is a type of [[ energy|World#energy ]] commonly found in form of essence, static and in [[ rocks or asteroids|Astera ]]. This is the most common type of energy on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_enterash_planet.png) [[ Enterash ]] planets and is considered to be the most powerful and hard to contain compared to other types - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceternia ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alternia ]].
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/entersphere.png" alt="icon" loading="lazy" width="auto" height="16px"/> **Enternia** is a type of [energy](https://ceterai.github.io/MyEnternia/Wiki/Io#energy) commonly found in form of essence, static and in [rocks or asteroids](https://ceterai.github.io/MyEnternia/Wiki/Astera). This is the most common type of energy on  planets and is considered to be the most powerful and hard to contain compared to other types - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png" alt="icon" width="16" height="16"/> [ceternia](https://ceterai.github.io/MyEnternia/Wiki/Ceternia) and <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png" alt="icon" width="16" height="16"/> [alternia](https://ceterai.github.io/MyEnternia/Wiki/Alternia).
 
-In the most extreme cases this kind of energy can break the boundaries of usual energy spectrum, creating an anomaly called the [[ Void Energy ]]. Areas with such snomalies are referred to as [[ Void ]].
+In the most extreme cases this kind of energy can break the boundaries of usual energy spectrum, creating an anomaly called the <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_void_set.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Void Energy](https://ceterai.github.io/MyEnternia/Wiki/VoidEnergy). Areas with such snomalies are referred to as [Void](https://ceterai.github.io/MyEnternia/Wiki/Void).
 
-### [Damage](https://starbounder.org/Damage)
+## Damage
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) **Ionic** is the main damage type produced by enternia. It's a subtype of <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) damage and is affected by <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Resistance](https://starbounder.org/Electric_Resistance), but unlike its base type, it doesn't apply <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" width="16" height="16"/> [Electrified](https://starbounder.org/Electrified).  
-Instead, it applies different [[ ionic effects|Status Effects#Ionic-Effects ]], like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png) [[ Ionic Shock ]].
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png" alt="icon" loading="lazy" width="auto" height="16px"/> **Ionic** is the main damage type produced by enternia. It's a subtype of <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" alt="Electric icon" loading="lazy" width="16px" height="16px"/> [Electric](https://starbounder.org/Weapons#Elemental_Damage) damage and is affected by <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Resistance icon" loading="lazy" width="16px" height="16px"/> [Electric Resistance](https://starbounder.org/Electric_Resistance), but unlike its base type, it doesn't apply <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" alt="Electrified icon" loading="lazy" width="16px" height="16px"/> [Electrified](https://starbounder.org/Electrified).  
+Instead, it applies different [ionic effects](https://ceterai.github.io/MyEnternia/Wiki/StatusEffects#Ionic-Effects), like <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Shock](https://ceterai.github.io/MyEnternia/Wiki/IonicShock).
 
 Plasma projectiles often have **high speed** and can **ricoshet** off of surfaces.
 
-#### Immunity
+### Immunity
 
-Immunity to all ionic effects is provided via ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png) **Ionic Status Immunity**.  
-Additionally, negative aspects of most ionic effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).  
+Immunity to all ionic effects is provided via <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionicblockade.png" alt="icon" width="16" height="16"/> [ionic status immunity](https://ceterai.github.io/MyEnternia/Wiki/Enternia#immunity).  
+Additionally, negative aspects of most ionic effects can be reduced or blocked with <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Resistance icon" loading="lazy" width="16px" height="16px"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).  
 Can be accquired via the use of items, for example:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★ ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Stim Pack](https://ceterai.github.io/MyEnternia/Wiki/IonicStimPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enter-EPP](https://ceterai.github.io/MyEnternia/Wiki/EnterEPP)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enternia Augment ★★](https://ceterai.github.io/MyEnternia/Wiki/EnterniaAugment)
 
-### Visual Style
+## Visual Style
 
-The color of enternia is called **ionic**. There are special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowsticks|Ionic Glowstick ]] meant to immitate that color, which you can also commonly find on any [[ alta ]] piece of technology, clothing and symbolics.
+The color of enternia is called **ionic**. There are special <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/glowsticks/ionic.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Glowsticks](https://ceterai.github.io/MyEnternia/Wiki/IonicGlowstick) meant to immitate that color, which you can also commonly find on any [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) piece of technology, clothing and symbolics.
 
-#### Meaning
+### Meaning
 
-Enternia is part of [[ stardust ]] energy. As part of stardust, it represents dreams, fantazy and ambitions. This is why [[ altas|Alta ]] who saturate themselves in that energy are called ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_dreamer_set.png) [[ dreamers|Tech-Docs-Dreamer-Set ]].
+Enternia is part of [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy. As part of stardust, it represents thoughts, feelings and conciousness. This is why enternia energy usually can only be found in live things like plants.
 
 ## Related Resources
 
-### [[ Objects ]]
+### [Objects](https://ceterai.github.io/MyEnternia/Wiki/Objects)
 
 #### Natural
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png) [[ Enhanced Moonrock ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enhancedmoonrock/icon.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enhanced Moonrock](https://ceterai.github.io/MyEnternia/Wiki/EnhancedMoonrock)
 
 #### Decorative
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png) [[ Enterite Sample ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/enterash/rocks/ct_enterite_sample/icon.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enterite Sample](https://ceterai.github.io/MyEnternia/Wiki/EnteriteSample)
 
-### [[ Items ]]
+### [Items](https://ceterai.github.io/MyEnternia/Wiki/GenericItems#crafting-materials)
 
 #### Clothing
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enter-EPP](https://ceterai.github.io/MyEnternia/Wiki/EnterEPP)
 
-#### [[ Weapons ]]
+#### [Weapons](https://ceterai.github.io/MyEnternia/Wiki/Weapons)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_ion_reaper.png) [[ Ion Reaper ★ ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Rifle NG6](https://ceterai.github.io/MyEnternia/Wiki/IonicRifleNG6)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_ion_reaper.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ion Reaper ★](https://ceterai.github.io/MyEnternia/Wiki/IonReaper)
 
 #### Consumable
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Stim Pack](https://ceterai.github.io/MyEnternia/Wiki/IonicStimPack)
 
-#### [[ Throwable Items ]]
+#### [Throwable Items](https://ceterai.github.io/MyEnternia/Wiki/ThrowableItems)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_glowstick_ionic.png) [[ Ionic Glowstick ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png) [[ Ion Javelin ★ ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/glowsticks/ionic.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ionic Glowstick](https://ceterai.github.io/MyEnternia/Wiki/IonicGlowstick)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ion Nade](https://ceterai.github.io/MyEnternia/Wiki/IonNade)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ion_javelin.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Ion Javelin ★](https://ceterai.github.io/MyEnternia/Wiki/IonJavelin)
 
-#### [[ Materials|Generic Items#crafting-materials ]]
+#### [Materials](https://ceterai.github.io/MyEnternia/Wiki/GenericItems#crafting-materials)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png) [[ Enterite ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_entersphere.png) [[ Enter-Sphere ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_enterite.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enterite](https://ceterai.github.io/MyEnternia/Wiki/Enterite)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/entersphere.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enter-Sphere](https://ceterai.github.io/MyEnternia/Wiki/EnterSphere)
 
-#### [[ Enhancement Items ]]
+#### [Enhancement Items](https://ceterai.github.io/MyEnternia/Wiki/EnhancementItems)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png) [[ Enternia Augment ★★ ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_enternia_augment.png" alt="icon" loading="lazy" width="auto" height="16px"/> [Enternia Augment ★★](https://ceterai.github.io/MyEnternia/Wiki/EnterniaAugment)

@@ -1,55 +1,46 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/icon.png) **Sharp Bishyn Crystal** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ breakable|Breakables ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This crystal deposit is full of very sharp edges. Seems like special ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals.  
-These form naturally in highly crystallic environments and tend to grow in patches on relatively plateau areas.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/icon.png" alt="Sharp Bishyn Crystal icon" loading="lazy" width="auto" height="16px"/> **Sharp Bishyn Crystal** is an uncommon poisonous breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+This crystal deposit is full of very sharp edges. Seems like special <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png" alt="icon" width="16" height="16"/> [bishyn](https://ceterai.github.io/MyEnternia/Wiki/Bishyn) crystals.  
+These form naturally in highly crystallic environments and tend to grow in patches on relatively plateau areas.
 
-- [[ Alta|Alta ]]: Bishyn crystals are poisonous. Better be careful.
-- [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
-- [Avian](https://starbounder.org/Avian): A bunch of shiny crystals.
-- [Floran](https://starbounder.org/Floran): Shiny, pointy rocksss.
-- [Glitch](https://starbounder.org/Glitch): Impatient. Crystals are unpleasant when underfoot.
-- [Human](https://starbounder.org/Human): Ooh, pretty.
-- [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
-- [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 4  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: Bishyn crystals are poisonous. Better be careful.
+- Apex: Crystals are quite beautiful.
+- Avian: A bunch of shiny crystals.
+- Floran: Shiny, pointy rocksss.
+- Glitch: Impatient. Crystals are unpleasant when underfoot.
+- Human: Ooh, pretty.
+- Hylotl: This crystal reminds me of frozen coral.
+- Novakid: A sparklin' crystal.
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 4
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
+## Loot
 
-</details>
+Drops following **drop option 1** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alterash_prime` `bishyn` `crystal` `generic` `poison` `uncommon`  
-Level: 3  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_poison_crystal3`  
-File path (GitHub link): [`/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object)  
+- In-game ID: `ct_poison_crystal3`
+- Level: `3`
+- Power: `2.0`
+- Rarity: `Uncommon`
+- Colony tags: [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`bishyn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Bishyn), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal3/ct_poison_crystal3.object)

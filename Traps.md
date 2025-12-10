@@ -1,21 +1,20 @@
-> Main page: [[ Objects|objects ]]
+The mod adds a total of 18 traps:
 
-The mod adds a total of 17 traps:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_broken/icon.png) [[ Broken EDS Halter|Broken-EDS-Halter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/ct_eds_defense_pod/icon.png) [[ EDS Defense Pod|EDS-Defense-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter/icon.png) [[ EDS Halter|EDS-Halter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_wires/icon.png) [[ EDS Halter Wires|EDS-Halter-Wires ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/ct_eds_haulter_fence/icon.png) [[ EDS Halterfence|EDS-Halterfence ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobubble|Irradiated-Phosphobubble ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Phosphobulb|Irradiated-Phosphobulb ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) [[ Irradiated Small Phosphobulb|Irradiated-Small-Phosphobulb ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Coral Thorns|Nivera-Coral-Thorns ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Rose Thorns|Nivera-Rose-Thorns ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Twisted Thorns|Nivera-Twisted-Thorns ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ Nivera Young Thorns|Nivera-Young-Thorns ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png) [[ Yaara Heart|Yaara-Heart ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Prime Roots|Yaara-Prime-Roots ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Snaky Roots|Yaara-Snaky-Roots ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Thorny Roots|Yaara-Thorny-Roots ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png) [[ Yaara Unicorn Roots|Yaara-Unicorn-Roots ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/security/spike/icon.png" alt="Alta Security Spike icon" loading="lazy" width="auto" height="16px"/> [Alta Security Spike](https://ceterai.github.io/MyEnternia/Wiki/AltaSecuritySpike)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/haulter_broken/icon.png" alt="Broken EDS Halter icon" loading="lazy" width="auto" height="16px"/> [Broken EDS Halter](https://ceterai.github.io/MyEnternia/Wiki/BrokenEDSHalter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/status_pods/defense_pod/icon.png" alt="EDS Defense Pod icon" loading="lazy" width="auto" height="16px"/> [EDS Defense Pod](https://ceterai.github.io/MyEnternia/Wiki/EDSDefensePod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/haulter/icon.png" alt="EDS Halter icon" loading="lazy" width="auto" height="16px"/> [EDS Halter](https://ceterai.github.io/MyEnternia/Wiki/EDSHalter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/haulter_wires/icon.png" alt="EDS Halter Wires icon" loading="lazy" width="auto" height="16px"/> [EDS Halter Wires](https://ceterai.github.io/MyEnternia/Wiki/EDSHalterWires)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/haulters/haulter_fence/icon.png" alt="EDS Halterfence icon" loading="lazy" width="auto" height="16px"/> [EDS Halterfence](https://ceterai.github.io/MyEnternia/Wiki/EDSHalterfence)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png" alt="Irradiated Phosphobubble icon" loading="lazy" width="auto" height="16px"/> [Irradiated Phosphobubble](https://ceterai.github.io/MyEnternia/Wiki/IrradiatedPhosphobubble)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png" alt="Irradiated Phosphobulb icon" loading="lazy" width="auto" height="16px"/> [Irradiated Phosphobulb](https://ceterai.github.io/MyEnternia/Wiki/IrradiatedPhosphobulb)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png" alt="Irradiated Small Phosphobulb icon" loading="lazy" width="auto" height="16px"/> [Irradiated Small Phosphobulb](https://ceterai.github.io/MyEnternia/Wiki/IrradiatedSmallPhosphobulb)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png" alt="Nivera Coral Thorns icon" loading="lazy" width="auto" height="16px"/> [Nivera Coral Thorns](https://ceterai.github.io/MyEnternia/Wiki/NiveraCoralThorns)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png" alt="Nivera Rose Thorns icon" loading="lazy" width="auto" height="16px"/> [Nivera Rose Thorns](https://ceterai.github.io/MyEnternia/Wiki/NiveraRoseThorns)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png" alt="Nivera Twisted Thorns icon" loading="lazy" width="auto" height="16px"/> [Nivera Twisted Thorns](https://ceterai.github.io/MyEnternia/Wiki/NiveraTwistedThorns)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png" alt="Nivera Young Thorns icon" loading="lazy" width="auto" height="16px"/> [Nivera Young Thorns](https://ceterai.github.io/MyEnternia/Wiki/NiveraYoungThorns)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_heart/icon.png" alt="Yaara Heart icon" loading="lazy" width="auto" height="16px"/> [Yaara Heart](https://ceterai.github.io/MyEnternia/Wiki/YaaraHeart)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png" alt="Yaara Prime Roots icon" loading="lazy" width="auto" height="16px"/> [Yaara Prime Roots](https://ceterai.github.io/MyEnternia/Wiki/YaaraPrimeRoots)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png" alt="Yaara Snaky Roots icon" loading="lazy" width="auto" height="16px"/> [Yaara Snaky Roots](https://ceterai.github.io/MyEnternia/Wiki/YaaraSnakyRoots)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png" alt="Yaara Thorny Roots icon" loading="lazy" width="auto" height="16px"/> [Yaara Thorny Roots](https://ceterai.github.io/MyEnternia/Wiki/YaaraThornyRoots)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/ct_yaara_thorns/icon.png" alt="Yaara Unicorn Roots icon" loading="lazy" width="auto" height="16px"/> [Yaara Unicorn Roots](https://ceterai.github.io/MyEnternia/Wiki/YaaraUnicornRoots)

@@ -1,44 +1,51 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Pavolda Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *784* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A crystally cake with a strange name. Most [[ altas|Alta ]] love it anyway.  
-While the origin of the name is related to the mix of crystals used in its recipe, referring to the name of the taste, the ingredients themself are a combination of crystal plants, aya dough and some additional sweet spices and frosting.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png" alt="Pavolda Cake icon" loading="lazy" width="auto" height="16px"/> **Pavolda Cake** is a legendary dish.
 
-Race descriptions:
+A crystally cake with a strange name. Most [altas](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta) love it anyway.  
+While the origin of the name is related to the mix of crystals used in its recipe, referring to the name of the taste, the ingredients themself are a combination of crystal plants, aya dough and some additional sweet spices and frosting.
 
-- [[ Alta|Alta ]]: The frosting is my favorite part! Also the candy balls on the sides. And the cream filling. And the jam. All of it is good.
+## Ingame
 
-### Item Variants
+Species descriptions:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) **Celestia's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *1064* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-The mother of stars looks at you with love through the crystal specs in this masterpiece of a cake.  
-The recipe itself makes the cakes crunchier than the original recipe, with an additional shift in taste.  
+- Alta: The frosting is my favorite part! Also the candy balls on the sides. And the cream filling. And the jam. All of it is good.
 
-Race descriptions:
+## Parameters
 
-- [[ Alta|Alta ]]: I feel cared for while eating this, maybe because it was actually made with love.
+Other variants:
 
-### Crafting
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png" alt="Celestia's Love ★ icon" loading="lazy" width="auto" height="16px"/> [Celestia's Love ★](https://ceterai.github.io/MyEnternia/Wiki/Celestia'sLove) ([perfect cooking](https://ceterai.github.io/MyEnternia/Wiki/PerfectCooking))
+
+## Sources
+
+Blueprint unlocked by obtaining:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="Calin Cuisine Book icon" loading="lazy" width="auto" height="16px"/> [Calin Cuisine Book](https://ceterai.github.io/MyEnternia/Wiki/CalinCuisineBook)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png" alt="Crunchy Pie icon" loading="lazy" width="auto" height="16px"/> [Crunchy Pie](https://ceterai.github.io/MyEnternia/Wiki/CrunchyPie)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_crunchy_pie.png" alt="Crystal Pie icon" loading="lazy" width="auto" height="16px"/> [Crystal Pie](https://ceterai.github.io/MyEnternia/Wiki/CrystalPie)
 
 Can be crafted:
 
-- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png) Pavolda Cake x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png) [[ Crystal Jam|Crystal-Jam ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png) [[ Crystal Ice Cream|Crystal-Ice-Cream ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk) x*1*
+- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" alt="Cooking Stations icon" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/cooking/cookdecks/icon.png) [Alta Cookdecks](https://ceterai.github.io/MyEnternia/Wiki/AltaCookdecks) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_pavolda_cake.png" alt="Pavolda Cake icon" loading="lazy" width="auto" height="16px"/> Pavolda Cake x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_crystal_jam.png" alt="Crystal Jam icon" loading="lazy" width="auto" height="16px"/> [Crystal Jam](https://ceterai.github.io/MyEnternia/Wiki/CrystalJam) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_crystal_icecream.png" alt="Crystal Ice Cream icon" loading="lazy" width="auto" height="16px"/> [Crystal Ice Cream](https://ceterai.github.io/MyEnternia/Wiki/CrystalIceCream) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png" alt="Ionice Cube icon" loading="lazy" width="auto" height="16px"/> [Ionice Cube](https://ceterai.github.io/MyEnternia/Wiki/IoniceCube) x*2*
+  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" alt="Milk icon" loading="lazy" width="8px" height="15px"/> [Milk](https://starbounder.org/Milk) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- [Alta Chef](https://ceterai.github.io/MyEnternia/Wiki/AltaChef)
 
-</details>
+Drops from destroyed obstacles:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/food/cake/icon.png" alt="Alta Cake Serving icon" loading="lazy" width="auto" height="16px"/> [Alta Cake Serving](https://ceterai.github.io/MyEnternia/Wiki/AltaCakeServing)
 
-Tags: `alta` `cake` `calin_cuisine` `dessert` `legendary`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_pavolda_cake`  
-File path (GitHub link): [`/items/generic/food/tier4/ct_pavolda_cake.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier4/ct_pavolda_cake.consumable)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_pavolda_cake`
+- Level: `6`
+- Power: `1.0`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`cake`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cake), [`calin`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Calin), [`calin_cuisine`](https://ceterai.github.io/MyEnternia/Wiki/Tags/CalinCuisine), [`dessert`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Dessert), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary)
+- File: [`/items/generic/food/tier4/ct_pavolda_cake.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier4/ct_pavolda_cake.consumable)

@@ -1,51 +1,46 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_security_mk2_set.png) **Advanced Security Set ★** is an uncommon lvl.4 [[ equipment set|loot-items#equipment-sets ]].  
-Can be sold for *1700* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta|Alta ]] mk2 security soldier, including a lore codex of this set.
-Is cheaper to craft this way than separately.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/security_mk2.png" alt="Advanced Security Set ★ icon" loading="lazy" width="auto" height="16px"/> **Advanced Security Set ★** is an uncommon loot item.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Contains full equipment set of an [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) mk2 security soldier, including a lore codex of this set.
+Is cheaper to craft this way than separately.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - Looks like you have acquired a set of alta equipment. These usually contain a full set of armor with corresponding documentation. Due to being created in bulk, sets are often much cheaper to craft than it is to craft their components separately.
 
-</details>
+## Loot
 
-### Crafting
+When used:
+
+- for threat level **1+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet_mk2/icon.png" alt="Security MkII Helmet ★ icon" loading="lazy" width="auto" height="16px"/> [Security MkII Helmet ★](https://ceterai.github.io/MyEnternia/Wiki/SecurityMkIIHelmet) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png" alt="Security Armor icon" loading="lazy" width="auto" height="16px"/> [Security Armor](https://ceterai.github.io/MyEnternia/Wiki/SecurityArmor) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/legwear/icon.png" alt="Security Greaves icon" loading="lazy" width="auto" height="16px"/> [Security Greaves](https://ceterai.github.io/MyEnternia/Wiki/SecurityGreaves) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png" alt="Life Support Pack icon" loading="lazy" width="auto" height="16px"/> [Life Support Pack](https://ceterai.github.io/MyEnternia/Wiki/LifeSupportPack) x*1* (always present)
+
+## Sources
 
 Can be crafted:
 
-- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon2.png) [[ Alta Crafting Station ]] (takes 4.75s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_security_mk2_set.png) Advanced Security Set ★ x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*26*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*5*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk) x*4*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 4.75s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/security_mk2.png" alt="Advanced Security Set ★ icon" loading="lazy" width="auto" height="16px"/> Advanced Security Set ★ x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" alt="Titanium Bar icon" loading="lazy" width="14px" height="13px"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*26*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*5*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Security Protocol Datamass icon" loading="lazy" width="auto" height="16px"/> [Security Protocol Datamass](https://ceterai.github.io/MyEnternia/Wiki/SecurityProtocolDatamass) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" alt="Silk icon" loading="lazy" width="14px" height="14px"/> [Silk](https://starbounder.org/Silk) x*4*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Loot
+## Technical Information
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
-
-Contains following **treasure** loot:
-
-- for level **1+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet_mk2/icon.png) [[ Security MkII Helmet ★|Security-MkII-Helmet-★ ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png) [[ Security Armor|Security-Armor ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/legwear/icon.png) [[ Security Greaves|Security-Greaves ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png) [[ Life Support Pack|Life-Support-Pack ]] x*1* (weight: always present)
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_city` `alta_security` `set` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_security_mk2_set`  
-In-game ID: `ct_alta_security_mk2_set`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/sets/ct_alta_security_mk2_set.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/sets/ct_alta_security_mk2_set.activeitem)  
+- In-game ID: `ct_alta_security_mk2_set`
+- Level: `4`
+- Power: `2.75`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_security`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaSecurity), [`city`](https://ceterai.github.io/MyEnternia/Wiki/Tags/City), [`set`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Set), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/active/alta/sets/security_mk2.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/sets/security_mk2.activeitem)

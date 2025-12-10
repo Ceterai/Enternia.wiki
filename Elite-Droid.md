@@ -1,104 +1,70 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_droid.png) **Elite Droid** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ monster spawner|throwable-items#monster-spawners ]].  
-Can be sold for *168* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/elite.png" alt="Elite Droid icon" loading="lazy" width="auto" height="16px"/> **Elite Droid** is a legendary electric throwable item.
+
 A mechanical minitank that can stick to surfaces.  
-Its prime combatative power compensates for a fairly heavy weight of the droid, meant mostly for relatively smooth surfaces.  
+Its prime combatative power compensates for a fairly heavy weight of the droid, meant mostly for relatively smooth surfaces.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: They seem pretty sturdy, can I ride this one?
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: They seem pretty sturdy, can I ride this one?
 
-- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+Radiomessages on pickup:
 
-</details>
+- Seems like you've acquired an Alta Robotic, or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
-### Primary Ability
+## Parameters
 
-**Elite Arsenal**: Can launch semi-auto bursts of 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Pulsings|Pulsing ]] or charge up a powerful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [[ Proto-Pulsar|Proto-Pulsar ]]. Will charge at enemy and explode on destruction.  
-Such arsenal was designed to work under most environmental conditions.  
+### ^#20f080;Elite^reset; Arsenal
 
-### Passive Ability
+Can launch semi-auto bursts of 4 [Pulsings](https://ceterai.github.io/MyEnternia/Wiki/Pulsings) or charge up a powerful [Proto-Pulsar](https://ceterai.github.io/MyEnternia/Wiki/Proto-Pulsar). Will charge at enemy and explode on destruction.  
+Such arsenal was designed to work under most environmental conditions.
 
-**Elite Armor**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]].
+### ^#20f080;Elite^reset; Armor
+
+Has status effects: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png" alt="Sensitive Electronics icon" loading="lazy" width="auto" height="16px"/> [Sensitive Electronics](https://ceterai.github.io/MyEnternia/Wiki/SensitiveElectronics), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png" alt="Elite Autoshielder icon" loading="lazy" width="auto" height="16px"/> [Elite Autoshielder](https://ceterai.github.io/MyEnternia/Wiki/EliteAutoshielder).
 Deals physical damage on touch.  
-Heavy armor comes with increased overall mass, as well as higher armor rates.  
+Heavy armor comes with increased overall mass, as well as higher armor rates.
+
+## Usage
 
 ### Crafting
 
-Can be crafted:
-
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [[ Alta Crafting Station ]] (takes 1.75s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_elite_droid.png) Elite Droid x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_cetersphere.png) [[ Ceter-Sphere|Ceter-Sphere ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" width="13" height="13"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*1*
-
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.png) [[ Stalker Droid ★|Stalker-Droid-★ ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/stalker.png" alt="Stalker Droid ★ icon" loading="lazy" width="auto" height="16px"/> [Stalker Droid ★](https://ceterai.github.io/MyEnternia/Wiki/StalkerDroid)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Sources
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be crafted:
 
-</details>
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon4.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 1.75s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/elite.png" alt="Elite Droid icon" loading="lazy" width="auto" height="16px"/> Elite Droid x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/cetersphere.png" alt="Ceter-Sphere icon" loading="lazy" width="auto" height="16px"/> [Ceter-Sphere](https://ceterai.github.io/MyEnternia/Wiki/Ceter-Sphere) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/a/a0/Refined_Aegisalt.png" alt="Refined Aegisalt icon" loading="lazy" width="13px" height="13px"/> [Refined Aegisalt](https://starbounder.org/Refined_Aegisalt) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png" alt="Elite Protection Order icon" loading="lazy" width="auto" height="16px"/> [Elite Protection Order](https://ceterai.github.io/MyEnternia/Wiki/EliteProtectionOrder) x*1*
 
-### Loot
+Found naturally in containers:
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png" alt="Alta Ship Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaShipPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-Contains following **default** loot:
+Can be bought from merchants:
 
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- loot pool `ct_alta_tier4` x*1* (weight: 0.995):
-  - for level **1+** (pool rounds: x*1* (weight: 1.0)):
-  - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]] x*1* (weight: 0.002)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-Contains following **bow** loot:
+Can be obtained from special items:
 
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1* (weight: 0.05)
-- loot pool `ct_alta_eds` x*1* (weight: always present):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-- loot pool `ct_alta_tier4` x*1* (weight: always present):
-  - for level **1+** (pool rounds: x*1* (weight: 1.0)):
-  - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier4.png" alt="Tier 4 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 4 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier4Pad)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found as loot in:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-
-### Found In Biomes
-
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
-
-### Technical Information
-
-Tags: `alta` `alta_capital` `alta_robotics` `alta_ship` `droid` `electric` `elite` `legendary` `spawner` `throwable`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  
-In-game ID: `ct_elite_droid`  
-File path (GitHub link): [`/items/active/unsorted/alta/spawner/ct_elite_droid.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_elite_droid.activeitem)  
+- In-game ID: `ct_elite_droid`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_ship`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaShip), [`capital`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Capital), [`droid`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Droid), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`elite`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Elite), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`robotics`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Robotics), [`spawner`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Spawner), [`throwable`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Throwable)
+- File: [`/items/active/alta/spawners/droids/elite.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/spawners/droids/elite.activeitem)

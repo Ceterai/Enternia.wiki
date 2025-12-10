@@ -1,44 +1,57 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Ion Cake** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *812* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png" alt="Ion Cake icon" loading="lazy" width="auto" height="16px"/> **Ion Cake** is a legendary dish.
+
 A bright colored cake most appropriate for parties and special occasions.  
-A milk-creamy mixture with a unique taste makes this cake an entirely new thing.  
+A milk-creamy mixture with a unique taste makes this cake an entirely new thing.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: Very good party cake, although no place to write something like "congradulations" on it.
+Species descriptions:
 
-### Item Variants
+- Alta: Very good party cake, although no place to write something like "congradulations" on it.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) **Mira's Love ★** is a legendary lvl.6 [[ prepared food item|consumable-items#prepared-food-items ]].  
-Can be sold for *1092* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This well-made ion cake is beyond all praises! Surely it deserves the Al'deron's commander name next to it.  
-Every bit is calculated and planned, all measurements are exact, including your reaction and what side of the cake you'll start with.  
+## Parameters
 
-Race descriptions:
+Other variants:
 
-- [[ Alta|Alta ]]: This cake is screaming "Mira" with its sheer existance. Love her, and this cake accordingly.
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png" alt="Mira's Love ★ icon" loading="lazy" width="auto" height="16px"/> [Mira's Love ★](https://ceterai.github.io/MyEnternia/Wiki/Mira'sLove) ([perfect cooking](https://ceterai.github.io/MyEnternia/Wiki/PerfectCooking))
 
-### Crafting
+## Sources
 
-Can be crafted:
+<details markdown="1"><summary>Blueprint unlocked by obtaining: (Expand 8 items)</summary>
 
-- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations) (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png) Ion Cake x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png) [[ Ionic Fresh|Ionic-Fresh ]] x*1*
-  - `ctvelcrojello` x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2*
-  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk) x*1*
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png" alt="Alta Shake icon" loading="lazy" width="auto" height="16px"/> [Alta Shake](https://ceterai.github.io/MyEnternia/Wiki/AltaShake)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png" alt="Ciranga Shake icon" loading="lazy" width="auto" height="16px"/> [Ciranga Shake](https://ceterai.github.io/MyEnternia/Wiki/CirangaShake)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="Nia Cuisine Book icon" loading="lazy" width="auto" height="16px"/> [Nia Cuisine Book](https://ceterai.github.io/MyEnternia/Wiki/NiaCuisineBook)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png" alt="Perfect Tonna Shake icon" loading="lazy" width="auto" height="16px"/> [Perfect Tonna Shake](https://ceterai.github.io/MyEnternia/Wiki/PerfectTonnaShake)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png" alt="Sunset Crumble icon" loading="lazy" width="auto" height="16px"/> [Sunset Crumble](https://ceterai.github.io/MyEnternia/Wiki/SunsetCrumble)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png" alt="Tonna Meringue icon" loading="lazy" width="auto" height="16px"/> [Tonna Meringue](https://ceterai.github.io/MyEnternia/Wiki/TonnaMeringue)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_shake.png" alt="Tonna Shake icon" loading="lazy" width="auto" height="16px"/> [Tonna Shake](https://ceterai.github.io/MyEnternia/Wiki/TonnaShake)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png" alt="Tonnakada Meringue icon" loading="lazy" width="auto" height="16px"/> [Tonnakada Meringue](https://ceterai.github.io/MyEnternia/Wiki/TonnakadaMeringue)
 
 </details>
 
-### Technical Information
+Can be crafted:
 
-Tags: `alta` `cake` `dessert` `legendary` `nia_cuisine`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_ion_cake`  
-File path (GitHub link): [`/items/generic/food/tier4/ct_ion_cake.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier4/ct_ion_cake.consumable)  
+- <img src="https://starbounder.org/mediawiki/images/b/b2/Chic_Cooking_Table.png" alt="Cooking Stations icon" width="12" height="8"/> [Cooking Stations](https://starbounder.org/Cooking#Meal_Prep_Stations), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/cooking/cookdecks/icon.png) [Alta Cookdecks](https://ceterai.github.io/MyEnternia/Wiki/AltaCookdecks) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_ion_cake.png" alt="Ion Cake icon" loading="lazy" width="auto" height="16px"/> Ion Cake x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_ionic_fresh.png" alt="Ionic Fresh icon" loading="lazy" width="auto" height="16px"/> [Ionic Fresh](https://ceterai.github.io/MyEnternia/Wiki/IonicFresh) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png" alt="Ionice Cube icon" loading="lazy" width="auto" height="16px"/> [Ionice Cube](https://ceterai.github.io/MyEnternia/Wiki/IoniceCube) x*2*
+  - <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" alt="Milk icon" loading="lazy" width="8px" height="15px"/> [Milk](https://starbounder.org/Milk) x*2*
+
+Can be bought from merchants:
+
+- [Alta Chef](https://ceterai.github.io/MyEnternia/Wiki/AltaChef)
+
+Drops from destroyed obstacles:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/food/cake/icon.png" alt="Alta Cake Serving icon" loading="lazy" width="auto" height="16px"/> [Alta Cake Serving](https://ceterai.github.io/MyEnternia/Wiki/AltaCakeServing)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_ion_cake`
+- Level: `6`
+- Power: `1.0`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`cake`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cake), [`dessert`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Dessert), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`nia_cuisine`](https://ceterai.github.io/MyEnternia/Wiki/Tags/NiaCuisine)
+- File: [`/items/generic/food/tier4/ct_ion_cake.consumable`](https://github.com/Ceterai/Enternia/blob/main/items/generic/food/tier4/ct_ion_cake.consumable)

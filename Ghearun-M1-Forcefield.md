@@ -1,41 +1,50 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png) **Ghearun M1 Forcefield** is a legendary lvl.6 [[ EPP|clothing#EPPs ]].  
-Can be sold for *448* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Automatically applies a rechargable shield. Provides enviro protection. Has an augment slot. Runs on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]].  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png" alt="Ghearun M1 Forcefield icon" loading="lazy" width="auto" height="16px"/> **Ghearun M1 Forcefield** is a legendary enviro protection pack.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Automatically applies a rechargable shield. Provides enviro protection. Has an augment slot. Runs on <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="icon" width="16" height="16"/> [gheatsyn](https://ceterai.github.io/MyEnternia/Wiki/Gheatsyn).
 
-- You've got a hold of a level [[ 6+|6+ ]] alta back armor piece. Aside from providing special effects, these usually have an augment slot, allowing you to enhance them with an augment of your choice.
+## Ingame
 
-</details>
+Radiomessages on pickup:
 
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png) [[ Elite Autoshielder|Elite-Autoshielder ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png) [[ Life Support System|Life-Support-System ]]  
+- You've got a hold of a level 6+ alta back armor piece. Aside from providing special effects, these usually have an augment slot, allowing you to enhance them with an augment of your choice.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Parameters
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Applies effects:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoeffect/ct_autoshielder_elite.png" alt="Elite Autoshielder icon" loading="lazy" width="auto" height="16px"/> [Elite Autoshielder](https://ceterai.github.io/MyEnternia/Wiki/EliteAutoshielder)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support_system.png" alt="Life Support System icon" loading="lazy" width="auto" height="16px"/> [Life Support System](https://ceterai.github.io/MyEnternia/Wiki/LifeSupportSystem)
 
-### Loot
+## Usage
 
-Can be found as loot in:
+### Dyeing
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_ghearun_set.png) [[ Ghearun M1 Set|Ghearun-M1-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/ct_gheatsyn_chest/icon.png) [[ Gheatsyn Chest|Gheatsyn-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatsyn Loot Crate|Gheatsyn-Loot-Crate ]]
+Can be dyed with any clothing <img src="https://starbounder.org/mediawiki/images/c/cf/Dye_Remover.png" alt="Dye icon" width="8" height="12"/> [Dyes](https://starbounder.org/Dye), including [custom dyes](https://ceterai.github.io/MyEnternia/Wiki/Dyes) from this mod.
 
-### Found In Biomes
+## Sources
 
-Can be found in following biomes:
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/chest/icon.png" alt="Gheatsyn Chest icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Chest](https://ceterai.github.io/MyEnternia/Wiki/GheatsynChest)
 
-### Technical Information
+Can be bought from merchants:
 
-Tags: `alta` `legendary`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_ghearun_back`  
-File path (GitHub link): [`/items/armors/alta/tier6/ghearun/back/ct_ghearun_back.back`](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/ghearun/back/ct_ghearun_back.back)  
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Ghearun Archiver](https://ceterai.github.io/MyEnternia/Wiki/GhearunArchiver)
+
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/ghearun.png" alt="Ghearun M1 Set icon" loading="lazy" width="auto" height="16px"/> [Ghearun M1 Set](https://ceterai.github.io/MyEnternia/Wiki/GhearunM1Set)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_gheatsyn_loot.png" alt="Gheatsyn Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/GheatsynLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_ghearun_back`
+- Level: `6`
+- Power: `1.0`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`ghearun`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ghearun), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`tier6armour`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tier6Armour)
+- File: [`/items/armors/alta/tier6/ghearun/back/ct_ghearun_back.back`](https://github.com/Ceterai/Enternia/blob/main/items/armors/alta/tier6/ghearun/back/ct_ghearun_back.back)

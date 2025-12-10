@@ -1,60 +1,53 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) **Warped Table** is a common lvl.1 [[ furniture object|Furniture-objects ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A table made from a giant flower. Or probably a giant flower that looks like a table.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/table/icon.png" alt="Warped Table icon" loading="lazy" width="auto" height="16px"/> **Warped Table** is a common piece of furniture.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A table made from a giant flower. Or probably a giant flower that looks like a table.
 
-- [[ Alta|Alta ]]: An almost natural-looking table, with the stand made from nivera vines, and the top from purple vein matter.
-- [Apex](https://starbounder.org/Apex): A large flower in form of a table. Or a table made of some living flower.
-- [Avian](https://starbounder.org/Avian): A creepy looking table.
-- [Floran](https://starbounder.org/Floran): Warpy table growss, twisssts. Only electrogirlsss can stop. Floran don't like but need to trusst.
-- [Glitch](https://starbounder.org/Glitch): Cautious. It's not a table, it's some kind of a living being, maybe predatory.
-- [Human](https://starbounder.org/Human): Is it a table, or is it a flower?
-- [Hylotl](https://starbounder.org/Hylotl): I don't think we can use this 'table' for purposes of the table.
-- [Novakid](https://starbounder.org/Novakid): This table isn't going to attack me, is it?
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
-Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+- Alta: An almost natural-looking table, with the stand made from nivera vines, and the top from purple vein matter.
+- Apex: A large flower in form of a table. Or a table made of some living flower.
+- Avian: A creepy looking table.
+- Floran: Warpy table growss, twisssts. Only electrogirlsss can stop. Floran don't like but need to trusst.
+- Glitch: Cautious. It's not a table, it's some kind of a living being, maybe predatory.
+- Human: Is it a table, or is it a flower?
+- Hylotl: I don't think we can use this 'table' for purposes of the table.
+- Novakid: This table isn't going to attack me, is it?
 
 </details>
 
-### Crafting
+## Sources
 
 Can be crafted:
 
-- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_table/icon.png) Warped Table x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" width="16" height="16"/> [Poison](https://starbounder.org/Poison) x*1*
-  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*8*
+- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/table/icon.png" alt="Warped Table icon" loading="lazy" width="auto" height="16px"/> Warped Table x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/0/05/Poison.png" alt="Poison icon" loading="lazy" width="16px" height="16px"/> [Poison](https://starbounder.org/Poison) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" alt="Glow Fibre icon" loading="lazy" width="15px" height="14px"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*8*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
 
-</details>
+Can be bought from merchants:
 
-### Loot
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-Can be found as loot in:
+Given as rent by tenants:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-### Found In Biomes
+Can be obtained from special items:
 
-Can be found in following biomes:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `common` `generic` `warped`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_warped_table`  
-File path (GitHub link): [`/objects/biome/alterash/warped/decorative/ct_warped_table/ct_warped_table.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_table/ct_warped_table.object)  
+- In-game ID: `ct_warped_table`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped)
+- File: [`/objects/biome/alterash/warped/decorative/table/ct_warped_table.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/table/ct_warped_table.object)

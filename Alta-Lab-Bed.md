@@ -1,67 +1,51 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) **Alta Lab Bed** is an uncommon lvl.4 [[ furniture object|Furniture-objects ]].  
-Can be sold for *55* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An advanced bed with a life support system.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png" alt="Alta Lab Bed icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Bed** is an uncommon piece of furniture.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+An advanced bed with a life support system.
 
-- [[ Alta|Alta ]]: These beds are good for ensuring one's safety. They are also very comfortable.
-- [Apex](https://starbounder.org/Apex): The most comfortable bed in the universe.
-- [Avian](https://starbounder.org/Avian): Once you lie here, you won't want to get up.
-- [Floran](https://starbounder.org/Floran): Floran sssink into bed, forget about ssstabbing for just a moment.
-- [Glitch](https://starbounder.org/Glitch): Blissful. Truly, there is no better bed than this.
-- [Human](https://starbounder.org/Human): The most fun I've had in bed since I ate cheese before going to sleep.
-- [Hylotl](https://starbounder.org/Hylotl): I am speechless with wonder at how comfortable this bed is.
-- [Novakid](https://starbounder.org/Novakid): This has to be the best darn bed I've slept in.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: These beds are good for ensuring one's safety. They are also very comfortable.
+- Apex: The most comfortable bed in the universe.
+- Avian: Once you lie here, you won't want to get up.
+- Floran: Floran sssink into bed, forget about ssstabbing for just a moment.
+- Glitch: Blissful. Truly, there is no better bed than this.
+- Human: The most fun I've had in bed since I ate cheese before going to sleep.
+- Hylotl: I am speechless with wonder at how comfortable this bed is.
+- Novakid: This has to be the best darn bed I've slept in.
 
 </details>
 
-Health: 2.0  
+## Parameters
 
-### Crafting
+- Health: 2.0
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) Alta Lab Bed x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
-  - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" width="14" height="14"/> [Silk](https://starbounder.org/Silk) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png" alt="Alta Lab Bed icon" loading="lazy" width="auto" height="16px"/> Alta Lab Bed x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*8*
+  - <img src="https://starbounder.org/mediawiki/images/8/83/Silk.png" alt="Silk icon" loading="lazy" width="14px" height="14px"/> [Silk](https://starbounder.org/Silk) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png" alt="Alta Lab Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaLabPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier3.png" alt="Tier 3 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 3 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier3Pad)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
+## Technical Information
 
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 10 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - found in chests
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_lab` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_lab_bed`  
-File path (GitHub link): [`/objects/alta/lab/bed/ct_alta_lab_bed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/bed/ct_alta_lab_bed.object)  
+- In-game ID: `ct_alta_lab_bed`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/alta/lab/bed/ct_alta_lab_bed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/bed/ct_alta_lab_bed.object)

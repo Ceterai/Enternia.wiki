@@ -1,68 +1,63 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/icon.png) **Gheatorn Rod** is a common lvl.1 [[ breakable|Breakables ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-These ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ gheatsyn|Gheatsyn ]] formations rise right from the ground in a slow bursting manner. [[ Alta|Alta ]]-scan for more.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/icon.png" alt="Gheatorn Rod icon" loading="lazy" width="auto" height="16px"/> **Gheatorn Rod** is a common breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+These <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="icon" width="16" height="16"/> [gheatsyn](https://ceterai.github.io/MyEnternia/Wiki/Gheatsyn) formations rise right from the ground in a slow bursting manner. [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta)-scan for more.
 
-- [[ Alta|Alta ]]: What's left from a gheatsyn crystal growing inside of moonrock. I can break it to harvest some gheatsyn.
-- [Apex](https://starbounder.org/Apex): A stone that chimes when I get close to it.
-- [Avian](https://starbounder.org/Avian): A glowing stone. It chimes
-- [Floran](https://starbounder.org/Floran): Stone glow, make chime noissse. Floran listen.
-- [Glitch](https://starbounder.org/Glitch): Curious. Sound waves are emitted by this geological formation.
-- [Human](https://starbounder.org/Human): A ringing stone. Pretty cool.
-- [Hylotl](https://starbounder.org/Hylotl): A glowing, sound-emitting stone.
-- [Novakid](https://starbounder.org/Novakid): Big ol' green rock that rings like a church bell. It's a head scratcher alright.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 12  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: What's left from a gheatsyn crystal growing inside of moonrock. I can break it to harvest some gheatsyn.
+- Apex: A stone that chimes when I get close to it.
+- Avian: A glowing stone. It chimes
+- Floran: Stone glow, make chime noissse. Floran listen.
+- Glitch: Curious. Sound waves are emitted by this geological formation.
+- Human: A ringing stone. Pretty cool.
+- Hylotl: A glowing, sound-emitting stone.
+- Novakid: Big ol' green rock that rings like a church bell. It's a head scratcher alright.
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 12
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+## Loot
 
-Contains following **drop option 2** loot:
+Drops following **drop option 1** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard) x*1* (weight: 1.0)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
-Contains following **drop option 3** loot:
+Drops following **drop option 2** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png) [[ Gheatsyn Shard|Gheatsyn-Shard ]] x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
-</details>
+Drops following **drop option 3** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - spawns in the biome
+Can be bought from merchants:
 
-### Technical Information
+- [Cal Merchant](https://ceterai.github.io/MyEnternia/Wiki/CalMerchant)
 
-Tags: `common` `crystal` `generic` `gheatorn` `gheatsyn` `misc`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_gheatorn_rod`  
-File path (GitHub link): [`/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/ct_gheatorn_rod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/ct_gheatorn_rod.object)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_gheatorn_rod`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`gheatorn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Gheatorn), [`gheatsyn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Gheatsyn), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc)
+- File: [`/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/ct_gheatorn_rod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/gheatsyn/ct_gheatorn_rod/ct_gheatorn_rod.object)

@@ -3,13 +3,13 @@ You can also see what this mod does to provide support for other mods.
 
 ## Navigation
 
-- [[ Mod Support|Modding-Mod-Support ]] - a list of supported mods and how they are supported
-- [[ Items|Modding-Items ]]
-  - [[ Basic Items|Modding-Items#Items ]]
-  - [[ Weapons & Shields|Modding-Items#Weapons ]] - weapon abilities and shield mechanics
-  - [[ Objects|Modding-Items#Objects ]]
-  - [[ Consumable Items|Modding-Items#Consumable-Items ]]
-    - [[ Food Variants & Perfectly Cooked Food|Modding-Items#Variants ]] (Scripts)
-  - [[ Monster Spawners|Modding-Items#Monster-Spawners ]]
-- [[ Monsters|Modding-Monsters ]]
-  - [[ Ship Pets|Modding-Monsters#Ship Pets ]]
+- [Mod Support](https://ceterai.github.io/MyEnternia/Wiki/ModdingModSupport) - a list of supported mods and how they are supported
+- [Items](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems)
+- [Basic Items](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#items)
+  - [Weapons & Shields](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#weapons) - weapon abilities and shield mechanics
+  - [Objects](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#objects)
+  - [Consumable Items](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#consumable-items)
+    - [Food Variants & Perfectly Cooked Food](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#variants) (Scripts)
+  - [Monster Spawners](https://ceterai.github.io/MyEnternia/Wiki/ModdingItems#monster-spawners)
+- [Monsters](https://ceterai.github.io/MyEnternia/Wiki/ModdingMonsters)
+  - [Ship Pets](https://ceterai.github.io/MyEnternia/Wiki/ModdingMonsters#ship-pets)

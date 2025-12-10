@@ -1,144 +1,101 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **Runeva Cuisine Book** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An ebook containing various fruit-based [[ alta|Alta ]] recipes and their history. (Unlocks some runeva recipes)  
-This [[ ebook|ebook ]] describes different runeva recipes and the [[ alta culture|Alta#culture ]] around them. Good to have one if you're stuck on an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planet.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="Runeva Cuisine Book icon" loading="lazy" width="auto" height="16px"/> **Runeva Cuisine Book** is an uncommon codex entry.
 
-Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.  
+An ebook containing various fruit-based [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) recipes and their history. (Unlocks some runeva recipes)  
+This [ebook](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ebook) describes different runeva recipes and the [alta culture](https://ceterai.github.io/MyEnternia/Wiki/Alta#culture) around them. Good to have one if you're stuck on an <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png" alt="icon" width="16" height="16"/> [alterash](https://ceterai.github.io/MyEnternia/Wiki/Alterash) planet.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Though some of the mentioned dishes are not included in this issue, it provides a brief description on each of them.
 
-- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+## Ingame
 
-</details>
+Species descriptions:
 
-Contains following information:
+- Alta: After reading this you'll become a multifruit cocktail expert. Trust me.
 
-[[ Runeva cuisine|Alta#runeva ]] is based on the triad of commonly found alta fruits - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ aya|Aya ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ gil|Gil ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ tsay|Tsay ]]. Together, these three ingredients are able to produce a vast variety of tastes and textures.  
+Radiomessages on pickup:
 
-Something as simple as a ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ runeva assorti|Runeva-Cuisine-Book ]] can have different feelings to it depending on ratios and preparation methods.
+- You've found an alta ebook - a collimator electronic reader usually used as a reusable substitute for books. Often crafted in alta datacenters.
 
-This book is meant to describe and help with the most popular runeva dishes to date.  
+### Contents
 
-More complicated examples, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Tarts|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Aya Prime|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Green Bites|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Seed Cookies|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Powder Chip Cookies|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Tsay-Gil Jam|Runeva-Cuisine-Book ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Alterash Breeze|Runeva-Cuisine-Book ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Allibanas|Runeva-Cuisine-Book ]] will be looked into in the next issue of the book.
+[runeva cuisine](https://ceterai.github.io/MyEnternia/Wiki/Alta#runeva) is based on the triad of commonly found alta fruits - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png" alt="Aya icon" loading="lazy" width="auto" height="16px"/> [aya](https://ceterai.github.io/MyEnternia/Wiki/Aya), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png" alt="Gil icon" loading="lazy" width="auto" height="16px"/> [gil](https://ceterai.github.io/MyEnternia/Wiki/Gil) and <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png" alt="Tsay icon" loading="lazy" width="auto" height="16px"/> [tsay](https://ceterai.github.io/MyEnternia/Wiki/Tsay). Together, these three ingredients are able to produce a vast variety of tastes and textures.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Assorti|Runeva-Cuisine-Book ]] is similar to the aya-tsay ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ assorti|Assorti ]], except it includes slightly fermented gil covers and aya-boiled dried tsays to add to their sweetness. Usually all of this gets in slices and layed out in triplets.
+Something as simple as a [runeva assorti](https://ceterai.github.io/MyEnternia/Wiki/runevaassorti) can have different feelings to it depending on ratios and preparation methods.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Tarts|Runeva-Cuisine-Book ]] are sweet gil desserts, that involve the gil pulp with no seeds. Instead, the seeds are sprinkled on top and mashed to add to the bottom cover. Tarts as a type of desserts were initially brought in by outsiders, but have slowly found their popularity among some altas.
+This book is meant to describe and help with the most popular runeva dishes to date.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Soyi|Runeva-Cuisine-Book ]] is a popular alta dessert that consists of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png) [[ baked aya|Baked-Aya ]] & gil powder covered in gil oil and some ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ ionic ferment|Ionic-Ferment ]].  
+More complicated examples, like [Gil Tarts](https://ceterai.github.io/MyEnternia/Wiki/GilTarts), [Soyi](https://ceterai.github.io/MyEnternia/Wiki/Soyi), [Aya Prime](https://ceterai.github.io/MyEnternia/Wiki/AyaPrime), [Green Bites](https://ceterai.github.io/MyEnternia/Wiki/GreenBites), [Gil Seed Cookies](https://ceterai.github.io/MyEnternia/Wiki/GilSeedCookies), [Powder Chip Cookies](https://ceterai.github.io/MyEnternia/Wiki/PowderChipCookies), [Tsay-Gil Jam](https://ceterai.github.io/MyEnternia/Wiki/Tsay-GilJam), [Alterash Breeze](https://ceterai.github.io/MyEnternia/Wiki/AlterashBreeze) and [Allibanas](https://ceterai.github.io/MyEnternia/Wiki/Allibanas) will be looked into in the next issue of the book.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Aya Prime|Runeva-Cuisine-Book ]] is a semi-baked boiled aya, mashed and put back into its cover, creating an illusion of a regular alta. This is often used as a surprise dish or as a party trick.
+[Runeva Assorti](https://ceterai.github.io/MyEnternia/Wiki/RunevaAssorti) is similar to the aya-tsay <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png" alt="Assorti icon" loading="lazy" width="auto" height="16px"/> [assorti](https://ceterai.github.io/MyEnternia/Wiki/Assorti), except it includes slightly fermented gil covers and aya-boiled dried tsays to add to their sweetness. Usually all of this gets in slices and layed out in triplets.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Green Bites|Runeva-Cuisine-Book ]] are cut dried tsays presented as chips. The complexity of the recipe varies from place to place, but home-made bites can be pretty easy to make.  
+[Gil Tarts](https://ceterai.github.io/MyEnternia/Wiki/GilTarts) are sweet gil desserts, that involve the gil pulp with no seeds. Instead, the seeds are sprinkled on top and mashed to add to the bottom cover. Tarts as a type of desserts were initially brought in by outsiders, but have slowly found their popularity among some altas.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Gil Seed Cookies|Runeva-Cuisine-Book ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Powder Chip Cookies|Runeva-Cuisine-Book ]] are pretty self-explanatory in their meaning, but can get a bit tedious to bake alone.  
+[Soyi](https://ceterai.github.io/MyEnternia/Wiki/Soyi) is a popular alta dessert that consists of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_aya_baked.png" alt="Baked Aya icon" loading="lazy" width="auto" height="16px"/> [baked aya](https://ceterai.github.io/MyEnternia/Wiki/BakedAya) & gil powder covered in gil oil and some <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [ionic ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment).
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Tsay-Gil Jam|Runeva-Cuisine-Book ]] is a pretty bitter yet soft jam that sticks well to many dishes and gives them a nice aftertaste.
+[Aya Prime](https://ceterai.github.io/MyEnternia/Wiki/AyaPrime) is a semi-baked boiled aya, mashed and put back into its cover, creating an illusion of a regular alta. This is often used as a surprise dish or as a party trick.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Alterash Breeze|Runeva-Cuisine-Book ]] is a refreshing drink that smells similar to [[ blossoming ayaka valleys|blossoming-ayaka-valleys ]] found on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.  
+[Green Bites](https://ceterai.github.io/MyEnternia/Wiki/GreenBites) are cut dried tsays presented as chips. The complexity of the recipe varies from place to place, but home-made bites can be pretty easy to make.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Allibanas|Runeva-Cuisine-Book ]] are small dishes named after [[ Alliana|Alliana ]]. They're served warm and are meant to be eaten right away.
+[Gil Seed Cookies](https://ceterai.github.io/MyEnternia/Wiki/GilSeedCookies) and [Powder Chip Cookies](https://ceterai.github.io/MyEnternia/Wiki/PowderChipCookies) are pretty self-explanatory in their meaning, but can get a bit tedious to bake alone.
+
+[Tsay-Gil Jam](https://ceterai.github.io/MyEnternia/Wiki/Tsay-GilJam) is a pretty bitter yet soft jam that sticks well to many dishes and gives them a nice aftertaste.
+
+[Alterash Breeze](https://ceterai.github.io/MyEnternia/Wiki/AlterashBreeze) is a refreshing drink that smells similar to [blossoming ayaka valleys](https://ceterai.github.io/MyEnternia/Wiki/blossomingayakavalleys) found on <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png" alt="icon" width="16" height="16"/> [alterash](https://ceterai.github.io/MyEnternia/Wiki/Alterash) planets.
+
+[Allibanas](https://ceterai.github.io/MyEnternia/Wiki/Allibanas) are small dishes named after [Alliana](https://ceterai.github.io/MyEnternia/Wiki/Alliana). They're served warm and are meant to be eaten right away.
+
+## Usage
 
 ### Crafting
 
+<details markdown="1"><summary>Unlocks blueprints for: (Expand 12 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png" alt="Alliana Cake icon" loading="lazy" width="auto" height="16px"/> [Alliana Cake](https://ceterai.github.io/MyEnternia/Wiki/AllianaCake)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png" alt="Altasoup icon" loading="lazy" width="auto" height="16px"/> [Altasoup](https://ceterai.github.io/MyEnternia/Wiki/Altasoup)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png" alt="Assorti icon" loading="lazy" width="auto" height="16px"/> [Assorti](https://ceterai.github.io/MyEnternia/Wiki/Assorti)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_candy.png" alt="Aya Candy icon" loading="lazy" width="auto" height="16px"/> [Aya Candy](https://ceterai.github.io/MyEnternia/Wiki/AyaCandy)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png" alt="Aya Ice Cream icon" loading="lazy" width="auto" height="16px"/> [Aya Ice Cream](https://ceterai.github.io/MyEnternia/Wiki/AyaIceCream)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png" alt="Aya Punch icon" loading="lazy" width="auto" height="16px"/> [Aya Punch](https://ceterai.github.io/MyEnternia/Wiki/AyaPunch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_gil_pie.png" alt="Aya-Gil Pie icon" loading="lazy" width="auto" height="16px"/> [Aya-Gil Pie](https://ceterai.github.io/MyEnternia/Wiki/Aya-GilPie)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_gil_tsay_stew.png" alt="Gil-Tsay Stew icon" loading="lazy" width="auto" height="16px"/> [Gil-Tsay Stew](https://ceterai.github.io/MyEnternia/Wiki/Gil-TsayStew)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png" alt="Haruplavu Venetto icon" loading="lazy" width="auto" height="16px"/> [Haruplavu Venetto](https://ceterai.github.io/MyEnternia/Wiki/HaruplavuVenetto)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/events/new_year/ct_special_mimosa.png" alt="Special Mimosa ★★ icon" loading="lazy" width="auto" height="16px"/> [Special Mimosa ★★](https://ceterai.github.io/MyEnternia/Wiki/SpecialMimosa)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png" alt="Tsay Ice Cream icon" loading="lazy" width="auto" height="16px"/> [Tsay Ice Cream](https://ceterai.github.io/MyEnternia/Wiki/TsayIceCream)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png" alt="Vermont Tea icon" loading="lazy" width="auto" height="16px"/> [Vermont Tea](https://ceterai.github.io/MyEnternia/Wiki/VermontTea)
+
+</details>
+
+## Sources
+
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) Runeva Cuisine Book x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="Runeva Cuisine Book icon" loading="lazy" width="auto" height="16px"/> Runeva Cuisine Book x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png" alt="Guide to My Enternia icon" loading="lazy" width="auto" height="16px"/> [Guide to My Enternia](https://ceterai.github.io/MyEnternia/Wiki/GuidetoMyEnternia) x*1*
 
-<details><summary>Unlocks following blueprints/recipes on pickup: (Expand 12 items)</summary>
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alliana_cake.png) [[ Alliana Cake|Alliana-Cake ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_alta_soup.png) [[ Altasoup|Altasoup ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_assorti.png) [[ Assorti|Assorti ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_candy.png) [[ Aya Candy|Aya-Candy ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_gil_pie.png) [[ Aya-Gil Pie|Aya-Gil-Pie ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_aya_icecream.png) [[ Aya Ice Cream|Aya-Ice-Cream ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_aya_punch.png) [[ Aya Punch|Aya-Punch ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_gil_tsay_stew.png) [[ Gil-Tsay Stew|Gil-Tsay-Stew ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_haruplavu_venetto.png) [[ Haruplavu Venetto|Haruplavu-Venetto ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier4/ct_special_mimosa.png) [[ Special Mimosa|Special-Mimosa ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_tsay_icecream.png) [[ Tsay Ice Cream|Tsay-Ice-Cream ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_vermont_tea.png) [[ Vermont Tea|Vermont-Tea ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pod/icon.png" alt="Alta Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/security/pod/icon.png" alt="Alta Security Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Security Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+Can be bought from merchants:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+- [Alta Chef](https://ceterai.github.io/MyEnternia/Wiki/AltaChef)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Alta Servicer](https://ceterai.github.io/MyEnternia/Wiki/AltaServicer)
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+Can be obtained from special items:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier0.png" alt="Tier 0 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 0 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier0Pad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier1.png" alt="Tier 1 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 1 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier1Pad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier2.png" alt="Tier 2 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 2 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier2Pad)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-<details><summary>Can be found as loot in: (Expand 10 items)</summary>
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/security_pod/icon.png) [[ Alta Security Pod|Alta-Security-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Tier 2 Loot Crate|Alta-Tier-2-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
-
-</details>
-
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 41 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - found in chests
-- [[ Kaiter Grounds|Kaiter-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_isoslime_loot.png) [[ Isoplast|Isoplast ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Flooded Alterash Caves|Flooded-Alterash-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Evostaris|Evostaris ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Caves|Alterash-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - found in chests
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `data_source` `ebook` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_food_runeva-codex`  
-File path (GitHub link): [`/codex/alta/ct_alta_food_runeva.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_food_runeva.codex)  
+- In-game ID: `ct_alta_food_runeva-codex`
+- Level: `4`
+- Power: `1.0`
+- Rarity: `Uncommon`
+- Tags: [`cooking`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cooking), [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`ebook`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ebook), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/codex/alta/ct_alta_food_runeva.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_food_runeva.codex)

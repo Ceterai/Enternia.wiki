@@ -1,63 +1,78 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) **Tonna** is a common [[ throwable item|throwable-items#throwable-items ]].  
-Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png) [[ tonnova|Tonnova ]] fruit. Feels lighter than a coconut. You can throw it at someone or cook it!  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png" alt="Tonna icon" loading="lazy" width="auto" height="16px"/> **Tonna** is a common throwable item.
+
+A <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_tonna.png" alt="icon" width="16" height="16"/> [tonnova](https://ceterai.github.io/MyEnternia/Wiki/Tonnova) fruit. Feels lighter than a coconut. You can throw it at someone or cook it!  
 Botanically speaking, this fruit is a nut. It has an outer semi-hard shell and a detached, soft white inside pulp, full of tonnova milk and nutrients.  
-The pulp has a soft, slightly sweet taste that turns into a porrige-like taste during cooking. This is why **tonna porriges** are a thing and are quite popular in the [[ nia cuisine|Alta#nia ]].  
+The pulp has a soft, slightly sweet taste that turns into a porrige-like taste during cooking. This is why **tonna porriges** are a thing and are quite popular in the [nia cuisine](https://ceterai.github.io/MyEnternia/Wiki/Alta#nia).
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: Tonna freshes are quite refreshing. Also, they go well with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ ometonnas|Ometonna ]] and tarts, especially ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png) [[ zandarm tart|Zandarm-Tart ]] ones.
+Species descriptions:
 
-#### Cooking
+- Alta: Tonna freshes are quite refreshing. Also, they go well with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png" alt="Ometonna icon" loading="lazy" width="auto" height="16px"/> [ometonnas](https://ceterai.github.io/MyEnternia/Wiki/Ometonna) and tarts, especially <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_zandarm_tart.png" alt="Zandarm Tart icon" loading="lazy" width="auto" height="16px"/> [zandarm tart](https://ceterai.github.io/MyEnternia/Wiki/ZandarmTart) ones.
 
-**Tonna Milk**, just like the nut itself, is slightly sweet and very high on nutrients. However, it might require some preparation and filtering to make sure none of the pulp bits get in.
-
-**Tonna Juice** is what you get if you grind down the pulp, separated from the milk. It contains more saturated sweetness, as well as slight bitterness, and a less tingy texture, as opposed to tonna milk.
-
-**Tonna Fresh** can be prepared by cutting and grinding some parts of the pulp, and mixing them together with milk until a thick layer of foam appears at the surface.
-
-**Tonna Porrige** is a very wide-spread category of tonna-based porriges, all with different mixes and additions. Its more sweet variants are often used in or as desserts. Good examples of that would be ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) [[ tonnakadas|Tonnakada ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_tonna_meringue.png) [[ tonna meringues|Tonna-Meringue ]].
+## Usage
 
 ### Crafting
 
-<details><summary>Can be used to craft: (Expand 5 items)</summary>
+Unlocks blueprints for:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png) [[ Maito Tea|Maito-Tea ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png) [[ Ometonna|Ometonna ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png) [[ Rimar Motsu Soup|Rimar-Motsu-Soup ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) [[ Tonnakada|Tonnakada ]]
-- <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" width="8" height="15"/> [Milk](https://starbounder.org/Milk)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png" alt="Tonnakada icon" loading="lazy" width="auto" height="16px"/> [Tonnakada](https://ceterai.github.io/MyEnternia/Wiki/Tonnakada)
 
-</details>
+<details markdown="1"><summary>Can be used to craft: (Expand 10 items)</summary>
 
-Unlocks following blueprints/recipes on pickup:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png) [[ Tonnakada|Tonnakada ]]
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/fertilize/ct_calin_fertilizer.png" alt="Calin Fertilizer ★ icon" loading="lazy" width="auto" height="16px"/> [Calin Fertilizer ★](https://ceterai.github.io/MyEnternia/Wiki/CalinFertilizer)
+- `ct_alta_crafting_station8`
+- `ct_food_mimic`
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_fivaldo_salad.png" alt="Fival'do Salad icon" loading="lazy" width="auto" height="16px"/> [Fival'do Salad](https://ceterai.github.io/MyEnternia/Wiki/Fival'doSalad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_maito_tea.png" alt="Maito Tea icon" loading="lazy" width="auto" height="16px"/> [Maito Tea](https://ceterai.github.io/MyEnternia/Wiki/MaitoTea)
+- <img src="https://starbounder.org/mediawiki/images/9/92/Milk.png" alt="Milk icon" loading="lazy" width="8px" height="15px"/> [Milk](https://starbounder.org/Milk)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_ometonna.png" alt="Ometonna icon" loading="lazy" width="auto" height="16px"/> [Ometonna](https://ceterai.github.io/MyEnternia/Wiki/Ometonna)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/ct_rimar_motsu.png" alt="Rimar Motsu Soup icon" loading="lazy" width="auto" height="16px"/> [Rimar Motsu Soup](https://ceterai.github.io/MyEnternia/Wiki/RimarMotsuSoup)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/events/new_year/ct_round_salad.png" alt="Roundsalad icon" loading="lazy" width="auto" height="16px"/> [Roundsalad](https://ceterai.github.io/MyEnternia/Wiki/Roundsalad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier1/ct_tonnakada.png" alt="Tonnakada icon" loading="lazy" width="auto" height="16px"/> [Tonnakada](https://ceterai.github.io/MyEnternia/Wiki/Tonnakada)
 
 </details>
 
-### Loot
+## Sources
 
-Can be found as loot in:
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_blob/icon.png) [[ Tonnova Blob|Tonnova-Blob ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_tonnova/foliage/ct_tonnova_bulb/icon.png) [[ Tonnova Bulb|Tonnova-Bulb ]]
+- <img src="https://starbounder.org/mediawiki/images/9/9f/Hi-Tech_Chest_%28Blue%29.png" alt="Hi-Tech Chest (Blue) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Blue)](https://starbounder.org/Hi-Tech_Chest_(Blue))
+- <img src="https://starbounder.org/mediawiki/images/8/88/Hi-Tech_Chest_%28Green%29.png" alt="Hi-Tech Chest (Green) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Green)](https://starbounder.org/Hi-Tech_Chest_(Green))
 
-### Found In Biomes
+Can be bought from merchants:
 
-Can be found in following biomes:
+- [Alta Gardener](https://ceterai.github.io/MyEnternia/Wiki/AltaGardener)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - drops from objects
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_bionid_loot.png" alt="Bionid Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Bionid Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/BionidLootCrate)
 
-Tags: `common` `nature` `tonnova`  
-In-game ID: `ct_tonna`  
-File path (GitHub link): [`/items/throwables/ct_tonna.thrownitem`](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_tonna.thrownitem)  
+Drops from big plants:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png" alt="Alta Lab Sapling icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaLabSapling)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_tonnova_spiral_tree.png" alt="Tonnova Spiral icon" loading="lazy" width="auto" height="16px"/> [Tonnova Spiral](https://ceterai.github.io/MyEnternia/Wiki/TonnovaSpiral)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_tonnova_tree.png" alt="Tonnova Tree icon" loading="lazy" width="auto" height="16px"/> [Tonnova Tree](https://ceterai.github.io/MyEnternia/Wiki/TonnovaTree)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_tonnova_wide_tree.png" alt="Wide Tonnova icon" loading="lazy" width="auto" height="16px"/> [Wide Tonnova](https://ceterai.github.io/MyEnternia/Wiki/WideTonnova)
+
+<details markdown="1"><summary>Can be harvested from: (Expand 6 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/boosted/icon.png" alt="Boosted Tonna Sapling icon" loading="lazy" width="auto" height="16px"/> [Boosted Tonna Sapling](https://ceterai.github.io/MyEnternia/Wiki/BoostedTonnaSapling)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/eco/icon.png" alt="Eco Tonna Sapling icon" loading="lazy" width="auto" height="16px"/> [Eco Tonna Sapling](https://ceterai.github.io/MyEnternia/Wiki/EcoTonnaSapling)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/pod/icon.png" alt="Tonna Eco Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [Tonna Eco Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/TonnaEcoPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/sapling/icon.png" alt="Tonna Sapling icon" loading="lazy" width="auto" height="16px"/> [Tonna Sapling](https://ceterai.github.io/MyEnternia/Wiki/TonnaSapling)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/icon.png" alt="Tonna Tuber icon" loading="lazy" width="auto" height="16px"/> [Tonna Tuber](https://ceterai.github.io/MyEnternia/Wiki/TonnaTuber)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/tonna/icon.png" alt="Wild Tonna Tuber icon" loading="lazy" width="auto" height="16px"/> [Wild Tonna Tuber](https://ceterai.github.io/MyEnternia/Wiki/WildTonnaTuber)
+
+</details>
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_tonna`
+- Level: `0`
+- Power: `0.5`
+- Rarity: `Common`
+- Tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature), [`tonnova`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tonnova)
+- File: [`/items/throwables/ct_tonna.thrownitem`](https://github.com/Ceterai/Enternia/blob/main/items/throwables/ct_tonna.thrownitem)

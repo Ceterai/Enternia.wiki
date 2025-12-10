@@ -1,14 +1,17 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png) **Emergency Heal** is a [[ status effect|status-effects ]].  
-Heals you up almost immediately.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_heal/ct_life_support.png" alt="Emergency Heal icon" loading="lazy" width="auto" height="16px"/> **Emergency Heal** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Blocking stat: `emiJam`  
-Default duration: 2s  
+Heals you up almost immediately.
+
+## Parameters
+
+Blocking Stat: `emiJam`  
+Default Duration: 2s  
 Effect parameters:
 
-- Heal base: 0.025  
-- Heal time: 0.05  
+- Heal Base: 0.025
+- Heal Time: 0.05
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_emergency_heal`  
-File path (GitHub link): [`/stats/effects/ct_heal/ct_emergency_heal.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_emergency_heal.statuseffect)  
+- In-game ID: `ct_emergency_heal`
+- File: [`/stats/effects/ct_heal/ct_emergency_heal.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_heal/ct_emergency_heal.statuseffect)

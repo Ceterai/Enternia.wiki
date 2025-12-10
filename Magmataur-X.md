@@ -1,35 +1,51 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.png) **Magmataur X** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
-Can be sold for *336* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This tiny wrist rocket launcher holds the power equal to that of a whole magmataur, hence the name. These impenetrable lava giants can rarely be found on enterash prime.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.png" alt="Magmataur X icon" loading="lazy" width="auto" height="16px"/> **Magmataur X** is a legendary one-handed fiery rocket launcher.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+This tiny wrist rocket launcher holds the power equal to that of a whole magmataur, hence the name. These impenetrable lava giants can rarely be found on enterash prime.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Magmablast
 
-**Magmablast**: Instead of storing rockets, this tool generates and launches actual fireballs instead.  
+Instead of storing rockets, this tool generates and launches actual fireballs instead.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Parameters:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- Base Dps: 4
+- Energy Usage: 16
+- Fire Time: 0.8
+- Press Type: `rocket`
+- Press Params:
+  - Type: `fireguidedrocket`
+- Hold Type: `rocket`
+- Hold Params:
+  - Type: `fireplasmarocket`
+- Hold Time Max: 0.9
 
-</details>
+## Sources
 
-### Loot
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Tags: `alta` `fire` `legendary` `ranged` `rocketlauncher` `weapon` `wrist`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_magmataur_x`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.activeitem)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_magmataur_x`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`fire`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Fire), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rocketlauncher`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rocketlauncher), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon), [`wrist`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Wrist)
+- File: [`/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.activeitem)

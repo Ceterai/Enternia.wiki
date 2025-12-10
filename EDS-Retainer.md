@@ -1,35 +1,37 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png) **EDS Retainer** is a rare lvl.5 [[ other|Others ]].  
-Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/retainer/icon.png" alt="EDS Retainer icon" loading="lazy" width="auto" height="16px"/> **EDS Retainer** is a rare object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+An unknown device. It feels like something is missing. Code on the back reads 'CT35'.
 
-- [[ Alta|Alta ]]: ... Blocked. No cell, too.
-- [Apex](https://starbounder.org/Apex): Unknown technology. Better be careful with it.
-- [Avian](https://starbounder.org/Avian): What's this? Looks like a door!
-- [Floran](https://starbounder.org/Floran): Floran found treasure! Or not...
-- [Glitch](https://starbounder.org/Glitch): Observing. A lonely tech in the middle of nowhere. I feel you.
-- [Human](https://starbounder.org/Human): Looks like a phone booth. Can I call Earth? ...
-- [Hylotl](https://starbounder.org/Hylotl): There's a big slot on the back. What for?..
-- [Novakid](https://starbounder.org/Novakid): Is this an elevator? I feel not.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
-Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Alta: ... Blocked. No cell, too.
+- Apex: Unknown technology. Better be careful with it.
+- Avian: What's this? Looks like a door!
+- Floran: Floran found treasure! Or not...
+- Glitch: Observing. A lonely tech in the middle of nowhere. I feel you.
+- Human: Looks like a phone booth. Can I call Earth? ...
+- Hylotl: There's a big slot on the back. What for?..
+- Novakid: Is this an elevator? I feel not.
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
 
-Health: 12  
+- Health: 12
 
-### Technical Information
+This object **doesn't drop itself** when broken.
 
-Tags: `alta` `eds` `electronic` `misc` `rare`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_eds_retainer`  
-File path (GitHub link): [`/objects/alta/eds/retainer/ct_eds_retainer.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/retainer/ct_eds_retainer.object)  
+## Sources
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_eds_retainer`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`eds`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds), [`electronic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electronic), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare)
+- File: [`/objects/alta/eds/retainer/ct_eds_retainer.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/retainer/ct_eds_retainer.object)

@@ -1,84 +1,54 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) **Alta Lab Capsule With Mical** is a rare lvl.5 [[ breakable|Breakables ]].  
-Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A bionid capsule containing some luminescent material.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png" alt="Alta Lab Capsule With Mical icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Capsule With Mical** is a rare breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A bionid capsule containing some luminescent material.
 
-- [[ Alta|Alta ]]: A lab capsule filled with mical mixed with some yonnur to make it glow pretty colors.
-- [Apex](https://starbounder.org/Apex): Perhaps this object contains a glowing liquid material.
-- [Avian](https://starbounder.org/Avian): It glows in the dark!
-- [Floran](https://starbounder.org/Floran): Floran wonderssss what's inssside.
-- [Glitch](https://starbounder.org/Glitch): Observant. It appears this object is containing some sort of luminescent material.
-- [Human](https://starbounder.org/Human): It's a chest! Or a capsule! Or a plane! Wait, no.
-- [Hylotl](https://starbounder.org/Hylotl): I believe illumination is not the true purpose of this device.
-- [Novakid](https://starbounder.org/Novakid): It's shinin' with colorful lights!
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: A lab capsule filled with mical mixed with some yonnur to make it glow pretty colors.
+- Apex: Perhaps this object contains a glowing liquid material.
+- Avian: It glows in the dark!
+- Floran: Floran wonderssss what's inssside.
+- Glitch: Observant. It appears this object is containing some sort of luminescent material.
+- Human: It's a chest! Or a capsule! Or a plane! Wait, no.
+- Hylotl: I believe illumination is not the true purpose of this device.
+- Novakid: It's shinin' with colorful lights!
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
 
-### Crafting
+This object **doesn't drop itself** when broken.
+
+## Loot
+
+Drops following **smash** loot:
+
+## Sources
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) Alta Lab Capsule With Mical x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png" alt="Alta Lab Capsule With Mical icon" loading="lazy" width="auto" height="16px"/> Alta Lab Capsule With Mical x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png" alt="Alta Lab Capsule icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsule) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" alt="Glow Fibre icon" loading="lazy" width="15px" height="14px"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png" alt="Alta Lab Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaLabPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier3.png" alt="Tier 3 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 3 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier3Pad)
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Contains following **smash** loot:
+## Technical Information
 
-- for level **1+** (pool rounds:  (weight: 0.3), x*1* (weight: 0.3), x*2* (weight: 0.4)):
-- <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1* (weight: 1.0)
-
-</details>
-
-Can be found as loot in:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) [[ Alta Lab Pod|Alta-Lab-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]]
-
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 18 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - found in chests, spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Hidden Alta Labs|Hidden-Alta-Labs ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - found in chests, spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven Depths|Alterash-Haven-Depths ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - found in chests, spawns in the biome
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_lab` `light` `mical` `misc` `rare`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_glow_smashables`  
-In-game ID: `ct_capsule_red`  
-File path (GitHub link): [`/objects/alta/lab/capsules/ct_capsule_red.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/capsules/ct_capsule_red.object)  
+- In-game ID: `ct_capsule_red`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`light`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Light), [`mical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Mical), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare)
+- File: [`/objects/alta/lab/capsules/ct_capsule_red.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/capsules/ct_capsule_red.object)

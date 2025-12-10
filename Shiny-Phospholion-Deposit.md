@@ -1,72 +1,62 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png) **Shiny Phospholion Deposit** is a common lvl.1 [[ decorative object|Decorative-objects ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This moonrock formation contains some sort of material.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/icon.png" alt="Shiny Phospholion Deposit icon" loading="lazy" width="auto" height="16px"/> **Shiny Phospholion Deposit** is a common decorative object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+This moonrock formation contains some sort of material.
 
-- [[ Alta|Alta ]]: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
-- [Apex](https://starbounder.org/Apex): A deposit of some sort of metallic material.
-- [Avian](https://starbounder.org/Avian): There's some kind of metal in it!
-- [Floran](https://starbounder.org/Floran): Ssshiny stone. Floran sees metal inside.
-- [Glitch](https://starbounder.org/Glitch): Pleased. Ah, a shiny sight!
-- [Human](https://starbounder.org/Human): Oh, a rock!
-- [Hylotl](https://starbounder.org/Hylotl): Something is inside that rock. Perhaps this is a deposit of some sort.
-- [Novakid](https://starbounder.org/Novakid): I can see metal 'n there!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 12  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: A deposit of phospholion untouched by radiation. Better mine it now before it can turn into a phosphobulb.
+- Apex: A deposit of some sort of metallic material.
+- Avian: There's some kind of metal in it!
+- Floran: Ssshiny stone. Floran sees metal inside.
+- Glitch: Pleased. Ah, a shiny sight!
+- Human: Oh, a rock!
+- Hylotl: Something is inside that rock. Perhaps this is a deposit of some sort.
+- Novakid: I can see metal 'n there!
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 12
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*2* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+## Loot
 
-Contains following **drop option 2** loot:
+Drops following **drop option 1** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*2* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png" alt="Phospholion icon" loading="lazy" width="auto" height="16px"/> [Phospholion](https://ceterai.github.io/MyEnternia/Wiki/Phospholion) x*2* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
-Contains following **drop option 3** loot:
+Drops following **drop option 2** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" width="10" height="10"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png" alt="Phospholion icon" loading="lazy" width="auto" height="16px"/> [Phospholion](https://ceterai.github.io/MyEnternia/Wiki/Phospholion) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*2* (weight: 1.0)
 
-Contains following **drop option 4** loot:
+Drops following **drop option 3** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png" alt="Phospholion icon" loading="lazy" width="auto" height="16px"/> [Phospholion](https://ceterai.github.io/MyEnternia/Wiki/Phospholion) x*1* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/b/b8/Moonrock.png" alt="Moonrock icon" loading="lazy" width="10px" height="10px"/> [Moonrock](https://starbounder.org/Moonrock) x*1* (weight: 1.0)
 
-</details>
+Drops following **drop option 4** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png" alt="Phospholion icon" loading="lazy" width="auto" height="16px"/> [Phospholion](https://ceterai.github.io/MyEnternia/Wiki/Phospholion) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alterash_prime` `common` `generic` `nature` `phospholion`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_phospholion_deposit2`  
-File path (GitHub link): [`/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/ct_phospholion_deposit2.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/ct_phospholion_deposit2.object)  
+- In-game ID: `ct_phospholion_deposit2`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature), [`phospholion`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Phospholion)
+- File: [`/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/ct_phospholion_deposit2.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phospholion_deposits/ct_phospholion_deposit2/ct_phospholion_deposit2.object)

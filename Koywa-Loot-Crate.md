@@ -1,81 +1,81 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) **Koywa Loot Crate** is a common lvl.1 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ alterash riversides|Alterash-Riversides ]] and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ flooded alterash caves|Flooded-Alterash-Caves ]] chests.  
-Mostly beach-related and swimming attire. These crates can commonly be found on riverside resorts as rentable beach packs, but can be used for other purposes too.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_koywa_loot.png" alt="Koywa Loot Crate icon" loading="lazy" width="auto" height="16px"/> **Koywa Loot Crate** is a common loot item.
 
-Race descriptions:
+Contains random loot from [alterash riversides](https://ceterai.github.io/MyEnternia/Wiki/AlterashRiversides) and [flooded alterash caves](https://ceterai.github.io/MyEnternia/Wiki/FloodedAlterashCaves) chests.  
+Mostly beach-related and swimming attire. These crates can commonly be found on riverside resorts as rentable beach packs, but can be used for other purposes too.
 
-- [[ Alta|Alta ]]: Oh, oh, I hope it has a floatie in it! With a staris poi on it! Or a firin! Or both!
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
 
-- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
+- Alta: Oh, oh, I hope it has a floatie in it! With a staris poi on it! Or a firin! Or both!
 
-</details>
+Radiomessages on pickup:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tightly. You won't be able to put things back if you open it.
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Loot
 
-</details>
+When used:
 
-### Loot
-
-<details><summary>Full list of possible loot: (Expand many items)</summary>
-
-Contains following **treasure** loot:
-
-- for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] x*2* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png) [[ Ionice Cube|Ionice-Cube ]] x*2* (weight: 0.15)
-- `waterballoon` x*4* (weight: 0.2)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]] x*1* (weight: 0.007)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png) [[ Verriskoywa Twin Alto Flower|Verriskoywa-Twin-Alto-Flower ]] x*1* (weight: 0.006)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]] x*1* (weight: 0.007)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png) [[ Verriskoywa Twin Faro Flower|Verriskoywa-Twin-Faro-Flower ]] x*1* (weight: 0.0065)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]] x*1* (weight: 0.007)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]] x*1* (weight: 0.0065)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png) [[ Verriskoywa Alto Flower|Verriskoywa-Alto-Flower ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png) [[ Verriskoywa Faro Flower|Verriskoywa-Faro-Flower ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]] x*1* (weight: 0.04)
-- <img src="https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png" width="12" height="6"/> [Large Cooler](https://starbounder.org/Large_Cooler) x*1* (weight: 0.04)
+- for threat level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png" alt="Verriskoywa Prime Grass icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Prime Grass](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaPrimeGrass) x*2* (weight: 0.15)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_ionice_cube.png" alt="Ionice Cube icon" loading="lazy" width="auto" height="16px"/> [Ionice Cube](https://ceterai.github.io/MyEnternia/Wiki/IoniceCube) x*2* (weight: 0.1)
+- `waterballoon` x*4* (weight: 0.15)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto/icon.png" alt="Verriskoywa Alto Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Alto Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaAltoFlower) x*1* (weight: 0.007)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/alto_twin/icon.png" alt="Verriskoywa Twin Alto Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Twin Alto Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaTwinAltoFlower) x*1* (weight: 0.006)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro/icon.png" alt="Verriskoywa Faro Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Faro Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaFaroFlower) x*1* (weight: 0.007)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/faro_twin/icon.png" alt="Verriskoywa Twin Faro Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Twin Faro Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaTwinFaroFlower) x*1* (weight: 0.0065)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png" alt="Verriskoywa Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaMikoFlower) x*1* (weight: 0.007)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png" alt="Verriskoywa Twin Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Twin Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaTwinMikoFlower) x*1* (weight: 0.0065)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png" alt="Verriskoywa Prime Grass icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Prime Grass](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaPrimeGrass) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/flowers/alto/icon.png" alt="Potted Alto Koywa Flower icon" loading="lazy" width="auto" height="16px"/> [Potted Alto Koywa Flower](https://ceterai.github.io/MyEnternia/Wiki/PottedAltoKoywaFlower) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/flowers/faro/icon.png" alt="Potted Faro Koywa Flower icon" loading="lazy" width="auto" height="16px"/> [Potted Faro Koywa Flower](https://ceterai.github.io/MyEnternia/Wiki/PottedFaroKoywaFlower) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/flowers/miko/icon.png" alt="Potted Miko Koywa Flower icon" loading="lazy" width="auto" height="16px"/> [Potted Miko Koywa Flower](https://ceterai.github.io/MyEnternia/Wiki/PottedMikoKoywaFlower) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/bushes/koywa/icon.png" alt="Potted Koywa icon" loading="lazy" width="auto" height="16px"/> [Potted Koywa](https://ceterai.github.io/MyEnternia/Wiki/PottedKoywa) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/bushes/koywa_tall/icon.png" alt="Potted Koywa Bush icon" loading="lazy" width="auto" height="16px"/> [Potted Koywa Bush](https://ceterai.github.io/MyEnternia/Wiki/PottedKoywaBush) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/crops/voda/icon.png" alt="Potted Vodakoywa icon" loading="lazy" width="auto" height="16px"/> [Potted Vodakoywa](https://ceterai.github.io/MyEnternia/Wiki/PottedVodakoywa) x*1* (weight: 0.02)
+- <img src="https://starbounder.org/mediawiki/images/1/10/Large_Cooler.png" alt="Large Cooler icon" loading="lazy" width="12px" height="6px"/> [Large Cooler](https://starbounder.org/Large_Cooler) x*1* (weight: 0.04)
 - `oasisbed` x*1* (weight: 0.04)
 - `deckchair` x*1* (weight: 0.04)
 - `reedlamp` x*1* (weight: 0.02)
-- <img src="https://starbounder.org/mediawiki/images/3/30/Turtle_Plushie.png" width="11" height="12"/> [Turtle Plushie](https://starbounder.org/Turtle_Plushie) x*1* (weight: 0.01)
-- <img src="https://starbounder.org/mediawiki/images/e/ef/Numi_Plushie.png" width="12" height="12"/> [Numi Plushie](https://starbounder.org/Numi_Plushie) x*1* (weight: 0.01)
+- <img src="https://starbounder.org/mediawiki/images/3/30/Turtle_Plushie.png" alt="Turtle Plushie icon" loading="lazy" width="11px" height="12px"/> [Turtle Plushie](https://starbounder.org/Turtle_Plushie) x*1* (weight: 0.01)
+- <img src="https://starbounder.org/mediawiki/images/e/ef/Numi_Plushie.png" alt="Numi Plushie icon" loading="lazy" width="12px" height="12px"/> [Numi Plushie](https://starbounder.org/Numi_Plushie) x*1* (weight: 0.01)
 - `sensorysquidhathead` x*1* (weight: 0.004)
 - `snorkelhead` x*1* (weight: 0.01)
 - `oxygentank` x*1* (weight: 0.01)
 - `divingmaskhead` x*1* (weight: 0.01)
-- `ct_head_mimic` x*1* (weight: 0.016)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]] x*1* (weight: 0.015)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png) [[ Barracuda's Fin|Barracuda's-Fin ]] x*1* (weight: 0.015)
-- `ct_tool_mimic` x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png) [[ Runeva Ball|Runeva-Ball ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png) [[ Ryushay Ball|Ryushay-Ball ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png) [[ Vizhus Worm Plushie|Vizhus-Worm-Plushie ]] x*1* (weight: 0.02)
+- `ct_head_mimic-koywa_skirt` x*1* (weight: 0.016)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/water/blaster/ct_waterblaster.png" alt="Waterblaster icon" loading="lazy" width="auto" height="16px"/> [Waterblaster](https://ceterai.github.io/MyEnternia/Wiki/Waterblaster) x*1* (weight: 0.015)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png" alt="Barracuda's Fin icon" loading="lazy" width="auto" height="16px"/> [Barracuda's Fin](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sFin) x*1* (weight: 0.015)
+- [Barracuda's Horn](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sHorn) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png" alt="Runeva Ball icon" loading="lazy" width="auto" height="16px"/> [Runeva Ball](https://ceterai.github.io/MyEnternia/Wiki/RunevaBall) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_ryushay_ball.png" alt="Ryushay Ball icon" loading="lazy" width="auto" height="16px"/> [Ryushay Ball](https://ceterai.github.io/MyEnternia/Wiki/RyushayBall) x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_vizhus_worm.png" alt="Vizhus Worm Plushie icon" loading="lazy" width="auto" height="16px"/> [Vizhus Worm Plushie](https://ceterai.github.io/MyEnternia/Wiki/VizhusWormPlushie) x*1* (weight: 0.02)
 - `reedorgan` x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png) [[ Koywa Tea|Koywa-Tea ]] x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png) [[ River Camping Brochure|River-Camping-Brochure ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Little Star and The Starflower Order|Little-Star-and-The-Starflower-Order ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Little Star and Her Ray Of Light|Little-Star-and-Her-Ray-Of-Light ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ The Observer|The-Observer ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]] x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier2/ct_koywa_tea.png" alt="Koywa Tea icon" loading="lazy" width="auto" height="16px"/> [Koywa Tea](https://ceterai.github.io/MyEnternia/Wiki/KoywaTea) x*1* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/koywa.png" alt="River Camping Brochure icon" loading="lazy" width="auto" height="16px"/> [River Camping Brochure](https://ceterai.github.io/MyEnternia/Wiki/RiverCampingBrochure) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and The Starflower Order icon" loading="lazy" width="auto" height="16px"/> [Little Star and The Starflower Order](https://ceterai.github.io/MyEnternia/Wiki/LittleStarandTheStarflowerOrder) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and Her Ray Of Light icon" loading="lazy" width="auto" height="16px"/> [Little Star and Her Ray Of Light](https://ceterai.github.io/MyEnternia/Wiki/LittleStarandHerRayOfLight) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="The Observer icon" loading="lazy" width="auto" height="16px"/> [The Observer](https://ceterai.github.io/MyEnternia/Wiki/TheObserver) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_koywa_loot.png" alt="Koywa Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Koywa Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/KoywaLootCrate) x*1* (weight: 0.02)
 
-</details>
+## Sources
 
-Can be found as loot in:
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" alt="Giant Flower Chest icon" loading="lazy" width="12px" height="9.75px"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)
 
-### Technical Information
+Can be obtained from special items:
 
-Tags: `common` `koywa` `loot`  
-Level: 1  
-Loot table ID(s): `ct_koywa_loot`  
-In-game ID: `ct_koywa_loot`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/ct_koywa_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/ct_koywa_loot.activeitem)  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_koywa_loot.png" alt="Koywa Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Koywa Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/KoywaLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_koywa_loot`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`koywa`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Koywa), [`loot`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Loot)
+- File: [`/items/active/alta/loot/biome/ct_koywa_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/loot/biome/ct_koywa_loot.activeitem)

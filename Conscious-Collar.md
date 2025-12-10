@@ -1,38 +1,53 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaara_collar.png) **Conscious Collar** is an uncommon lvl.4 [[ pet collar|enhancement-items#pet-collars ]].  
-Can be sold for *800* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A collar that boosts your pet's <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric resistance](https://starbounder.org/Electric_Resistance) by 15% and gives it <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/pet/ct_yaara_collar.png" alt="Conscious Collar icon" loading="lazy" width="auto" height="16px"/> **Conscious Collar** is an uncommon collar.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+A collar that boosts your pet's <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Resistance icon" loading="lazy" width="16px" height="16px"/> [electric resistance](https://starbounder.org/Electric_Resistance) by 15% and gives it <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Immunity icon" loading="lazy" width="16px" height="16px"/> [Electric Immunity](https://starbounder.org/Electric_Resistance).
 
-- You Discovered A Collar. When Worn By A Tamed Monster, These Collars Can Provide A Wide Range Of Benefits. You Can Add Them To A Filled Capture Pod With A Right-Click.
+## Ingame
 
-</details>
+Radiomessages on pickup:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- You discovered a collar. When worn by a tamed monster, these collars can provide a wide range of benefits. You can add them to a filled capture pod with a right-click.
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+## Parameters
 
-</details>
+Applies effects:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_electroblockade.png" alt="Electroblockade icon" loading="lazy" width="auto" height="16px"/> [Electroblockade](https://ceterai.github.io/MyEnternia/Wiki/Electroblockade)
 
-Can be found as loot in:
+## Usage
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Yaara Orb|Yaara-Orb ]]
+Can be put on a captured creature.
 
-### Found In Biomes
+### Combining Augments
 
-Can be found in following biomes:
+Can be combined with other augments with <img src="https://steamuserimages-a.akamaihd.net/ugc/492401650192978081/D36F8189998DD6C50ADDD04DE064D84870C0A9DE/" alt="Combineable Augments icon" width="16" height="16"/> [Combineable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=739151610) installed.
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests
+### Extracting Augments
 
-### Technical Information
+Can be extracted from EPPs with <img src="https://steamuserimages-a.akamaihd.net/ugc/170410764603380456/965B40D7069D38F5220D2BED17CFF797F73C775A/" alt="Augment Extractor icon" width="16" height="16"/> [Augment Extractor](https://steamcommunity.com/sharedfiles/filedetails/?id=855668523) installed.
 
-Tags: `collar` `enhancement` `uncommon` `yaara`  
-Level: 4  
-In-game ID: `ct_yaara_collar`  
-File path (GitHub link): [`/items/augments/pet/ct_yaara_collar.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_yaara_collar.augment)  
+## Sources
+
+Found naturally in containers:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/orb/icon.png" alt="Yaara Orb icon" loading="lazy" width="auto" height="16px"/> [Yaara Orb](https://ceterai.github.io/MyEnternia/Wiki/YaaraOrb)
+
+Can be bought from merchants:
+
+- [Yaara Merchant](https://ceterai.github.io/MyEnternia/Wiki/YaaraMerchant)
+
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_yaara_loot.png" alt="Yaara Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Yaara Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/YaaraLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_yaara_collar`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Tags: [`collar`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Collar), [`enhancement`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Enhancement), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`yaara`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Yaara)
+- File: [`/items/augments/pet/ct_yaara_collar.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/pet/ct_yaara_collar.augment)

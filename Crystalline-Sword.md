@@ -1,64 +1,81 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.png) **Crystalline Sword** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ broadsword|active-items#broadswords ]].  
-Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.png" alt="Crystalline Sword icon" loading="lazy" width="auto" height="16px"/> **Crystalline Sword** is a rare two-handed broadsword.
+
 The blade of this sword is made out of crystalline cave crystals. A bit rough around the edges, but still quite powerful.  
-With no alta markings on it's ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]] handle, its electro-crystallic conduction capabilities are very much Io-like.  
+With no alta markings on it's [bionix](https://ceterai.github.io/MyEnternia/Wiki/bionix) handle, its electro-crystallic conduction capabilities are very much Io-like.
 
-Race descriptions:
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword_2.png" alt="Crystal Razor ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Razor ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalRazor) at the Weapon Upgrade Anvil.
 
-- [[ Alta|Alta ]]: Doesn't seem to be a registered alta product. Maybe it's a semi-fresh prototype of sorts. Judging by its looks, that seems highly probable.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
+
+- Alta: Doesn't seem to be a registered alta product. Maybe it's a semi-fresh prototype of sorts. Judging by its looks, that seems highly probable.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Calline Blade
 
-**Calline Blade**: WIP. A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
-Each swing contributes to the charge, with the handle being isolated enough to not let it harm the wielder. Unfortunately, this blocks any protosystem-like infusions.  
+WIP. A sequence of 4 (+1) light strikes. Hold to perform a Hold Strike.
+Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus [electric](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric) damage.  
+Each swing contributes to the charge, with the handle being isolated enough to not let it harm the wielder. Unfortunately, this blocks any protosystem-like infusions.
 
-### Alt Ability
+Parameters:
 
-**Sinara's Leap**: Hold to perform a Blink Slash.  
-Not entirely know how exactly this is possible. Perhaps this is just momentary movement illusion.  
+- Base Dps: 12
+- Fire Time: 0.9
+- Energy Usage: 32
+- Steps: 
+- Damage Factor: 1.0
+- Energy Factor:
+- Knockback: 10.0
+- Swoosh: `swoosh1`
+- Swoosh Offset:  0.75, ,  4.25,  5.0, 
+- Damage Factor: 1.4
+- Energy Factor:
+- Knockback: 5.0
+- Swoosh: `swoosh2`
+- Swoosh Offset:  3.0,  -0.5,  6.5,  2.0, 
+- Damage Factor: 0.6
+- Energy Factor:
+- Knockback: 25.0
+- Swoosh: `swoosh3`
+- Swoosh Offset:  1.5,  -1.0,  5.5,  1.0
+- Damage Config:
+  - Status Effects:  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"/> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis)
 
-### Item Variants
+### Sinara's Leap
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword_2.png) **Crystal Razor ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A combat tool created as an art piece by an unknown Faradea Legend.  
-Perhaps this is what led to the creation of all of the prototypes. Seems like calline crystals might have some hidden extraordinary features...  
+Hold to perform a Blink Slash.  
+Not entirely know how exactly this is possible. Perhaps this is just momentary movement illusion.
 
-#### Upgraded Primary Ability
+## Sources
 
-**Sinara's Blade**: A sequence of 4 (+1) heavy strikes. Hold to perform a Super Spin Slash.  
-This refined, almost razor-sharp blade spins in your hand, creating a light show with its reflective surface, signing off in a dance of destruction.  
+Found naturally in containers:
 
-#### Upgraded Alt Ability
+- <img src="https://starbounder.org/mediawiki/images/d/de/Crystal_Chest.png" alt="Crystal Chest icon" loading="lazy" width="12px" height="10.5px"/> [Crystal Chest](https://starbounder.org/Crystal_Chest)
 
-**Sinara's Blast**: Hold to perform a Blink Explosion.  
-This abrupt release of energy leads to an even more effective result.  
+Can be bought from merchants:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be obtained from special items:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_crystalline_prime_loot.png" alt="Crystalline Prime Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Crystalline Prime Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CrystallinePrimeLootCrate)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found as loot in:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_crystalline_prime_loot.png) [[ Crystalline Prime Loot Crate|Crystalline-Prime-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-
-### Technical Information
-
-Tags: `broadsword` `crystal` `crystalline` `melee` `physical` `rare` `sword` `upgradeableweapon` `weapon`  
-Level: 5  
-In-game ID: `ct_crystalline_sword`  
-File path (GitHub link): [`/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem)  
+- In-game ID: `ct_crystalline_sword`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`broadsword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Broadsword), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`crystalline`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystalline), [`melee`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Melee), [`physical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Physical), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`sword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Sword), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.activeitem)

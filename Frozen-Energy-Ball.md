@@ -1,66 +1,70 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) **Frozen Energy Ball** is an uncommon lvl.4 [[ breakable|Breakables ]].  
-Can be sold for *20* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This ball of lightning got frozen. How is that even possible? ([[ Alta|Alta ]]-scan for more)  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png" alt="Frozen Energy Ball icon" loading="lazy" width="auto" height="16px"/> **Frozen Energy Ball** is an uncommon breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+This ball of lightning got frozen. How is that even possible? ([alta](https://ceterai.github.io/MyEnternia/Wiki/Alta)-scan for more)
 
-- [[ Alta|Alta ]]: There are so many ionic discharges happening in the atmosphere that some of them freeze the moment they turn into plasma.
-- [Apex](https://starbounder.org/Apex): Crystals are quite beautiful.
-- [Avian](https://starbounder.org/Avian): A bunch of shiny crystals.
-- [Floran](https://starbounder.org/Floran): Shiny, pointy rocksss.
-- [Glitch](https://starbounder.org/Glitch): Impatient. Crystals are unpleasant when underfoot.
-- [Human](https://starbounder.org/Human): Ooh, pretty.
-- [Hylotl](https://starbounder.org/Hylotl): This crystal reminds me of frozen coral.
-- [Novakid](https://starbounder.org/Novakid): A sparklin' crystal.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: There are so many ionic discharges happening in the atmosphere that some of them freeze the moment they turn into plasma.
+- Apex: Crystals are quite beautiful.
+- Avian: A bunch of shiny crystals.
+- Floran: Shiny, pointy rocksss.
+- Glitch: Impatient. Crystals are unpleasant when underfoot.
+- Human: Ooh, pretty.
+- Hylotl: This crystal reminds me of frozen coral.
+- Novakid: A sparklin' crystal.
 
 </details>
 
-Health: 4  
+## Parameters
+
+- Health: 4
+
+## Usage
 
 ### Crafting
 
-<details><summary>Can be used to craft: (Expand 10 items)</summary>
+<details markdown="1"><summary>Can be used to craft: (Expand 11 items)</summary>
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png" alt="Arknight's Shield icon" loading="lazy" width="auto" height="16px"/> [Arknight's Shield](https://ceterai.github.io/MyEnternia/Wiki/Arknight'sShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Calin Shield icon" loading="lazy" width="auto" height="16px"/> [Calin Shield](https://ceterai.github.io/MyEnternia/Wiki/CalinShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Crystalline Shield icon" loading="lazy" width="auto" height="16px"/> [Crystalline Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystallineShield)
+- `ct_alta_crafting_station7`
 - `ct_tool_mimic`
-- <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" width="27" height="3"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
-- <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" width="9" height="14"/> [Static Cell](https://starbounder.org/Static_Cell)
+- <img src="https://starbounder.org/mediawiki/images/9/92/Energy_Javelin.png" alt="Energy Javelin icon" loading="lazy" width="27px" height="3px"/> [Energy Javelin](https://starbounder.org/Energy_Javelin)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png" alt="Ikai Protolaris ★ icon" loading="lazy" width="auto" height="16px"/> [Ikai Protolaris ★](https://ceterai.github.io/MyEnternia/Wiki/IkaiProtolaris)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png" alt="Ion Fortress icon" loading="lazy" width="auto" height="16px"/> [Ion Fortress](https://ceterai.github.io/MyEnternia/Wiki/IonFortress)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/KineticShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png" alt="Spacedrifter Shield icon" loading="lazy" width="auto" height="16px"/> [Spacedrifter Shield](https://ceterai.github.io/MyEnternia/Wiki/SpacedrifterShield)
+- <img src="https://starbounder.org/mediawiki/images/6/6a/Static_Cell.png" alt="Static Cell icon" loading="lazy" width="9px" height="14px"/> [Static Cell](https://starbounder.org/Static_Cell)
 
 </details>
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Sources
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+Found naturally in containers:
 
-</details>
+- `icechest`
+- `icespherechest`
 
-### Loot
+Can be obtained from special items:
 
-Can be found as loot in:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_sona_loot.png" alt="Sona Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Sona Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/SonaLootCrate)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png) [[ Frozen Energy Charge|Frozen-Energy-Charge ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png) [[ Frozen Energy Impulse|Frozen-Energy-Impulse ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png) [[ Frozen Energy Spark|Frozen-Energy-Spark ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
+Drops from destroyed obstacles:
 
-### Found In Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy1/icon.png" alt="Frozen Energy Charge icon" loading="lazy" width="auto" height="16px"/> [Frozen Energy Charge](https://ceterai.github.io/MyEnternia/Wiki/FrozenEnergyCharge)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy2/icon.png" alt="Frozen Energy Impulse icon" loading="lazy" width="auto" height="16px"/> [Frozen Energy Impulse](https://ceterai.github.io/MyEnternia/Wiki/FrozenEnergyImpulse)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy3/icon.png" alt="Frozen Energy Spark icon" loading="lazy" width="auto" height="16px"/> [Frozen Energy Spark](https://ceterai.github.io/MyEnternia/Wiki/FrozenEnergySpark)
 
-Can be found in following biomes:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Tavriya|Tavriya ]] - drops from objects, spawns in the biome
+## Technical Information
 
-### Technical Information
-
-Tags: `alterash_prime` `alternia` `energy` `frozen_energy` `generic` `uncommon`  
-Level: 4  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_frozen_energy_ball`  
-File path (GitHub link): [`/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/ct_frozen_energy_ball.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/ct_frozen_energy_ball.object)  
+- In-game ID: `ct_frozen_energy_ball`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`alternia`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alternia), [`energy`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Energy), [`frozen_energy`](https://ceterai.github.io/MyEnternia/Wiki/Tags/FrozenEnergy), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/ct_frozen_energy_ball.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/ct_frozen_energy_ball.object)

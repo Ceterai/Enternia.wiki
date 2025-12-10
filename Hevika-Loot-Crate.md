@@ -1,76 +1,68 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) **Hevika Loot Crate** is an uncommon lvl.4 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
-Can be sold for *40* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains random loot from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ hevika|Hevika ]] biome chests.  
-Often used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Ordis|Hevika#hevika-ordis ]] for energy transportation, as well as containment of especially overcharged specimens.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_hevika_loot.png" alt="Hevika Loot Crate icon" loading="lazy" width="auto" height="16px"/> **Hevika Loot Crate** is an uncommon loot item.
 
-Race descriptions:
+Contains random loot from <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png" alt="icon" width="16" height="16"/> [hevika](https://ceterai.github.io/MyEnternia/Wiki/Hevika) biome chests.  
+Often used by <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_hevika_loot.png" alt="icon" width="16" height="16"/> [hevika ordis](https://ceterai.github.io/MyEnternia/Wiki/Hevika#hevika-ordis) for energy transportation, as well as containment of especially overcharged specimens.
 
-- [[ Alta|Alta ]]: I hope I can't get ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ hevikai|Hevikai ]] just from touching this. Probably not, but still a little scary.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
 
-- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
+- Alta: I hope I can't get <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png" alt="Hevikai icon" loading="lazy" width="auto" height="16px"/> [hevikai](https://ceterai.github.io/MyEnternia/Wiki/Hevikai) just from touching this. Probably not, but still a little scary.
 
-</details>
+Radiomessages on pickup:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tightly. You won't be able to put things back if you open it.
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Loot
 
-</details>
+When used:
 
-### Loot
+- for threat level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png" alt="Hevika Javelin icon" loading="lazy" width="auto" height="16px"/> [Hevika Javelin](https://ceterai.github.io/MyEnternia/Wiki/HevikaJavelin) x*2* (weight: 0.15)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png" alt="Hevika Flare icon" loading="lazy" width="auto" height="16px"/> [Hevika Flare](https://ceterai.github.io/MyEnternia/Wiki/HevikaFlare) x*3* (weight: 0.1)
+- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 0.05)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png" alt="Alternia Shard icon" loading="lazy" width="auto" height="16px"/> [Alternia Shard](https://ceterai.github.io/MyEnternia/Wiki/AlterniaShard) x*1* (weight: 0.1)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/sample/icon.png" alt="Hevika Sample icon" loading="lazy" width="auto" height="16px"/> [Hevika Sample](https://ceterai.github.io/MyEnternia/Wiki/HevikaSample) x*1* (weight: 0.05)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/bed/icon.png" alt="Hevika Bed icon" loading="lazy" width="auto" height="16px"/> [Hevika Bed](https://ceterai.github.io/MyEnternia/Wiki/HevikaBed) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/chair/icon.png" alt="Hevika Chair icon" loading="lazy" width="auto" height="16px"/> [Hevika Chair](https://ceterai.github.io/MyEnternia/Wiki/HevikaChair) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/chest/icon.png" alt="Hevika Chest icon" loading="lazy" width="auto" height="16px"/> [Hevika Chest](https://ceterai.github.io/MyEnternia/Wiki/HevikaChest) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/console/icon.png" alt="Hevika Console icon" loading="lazy" width="auto" height="16px"/> [Hevika Console](https://ceterai.github.io/MyEnternia/Wiki/HevikaConsole) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/hatch/icon.png" alt="Hevika Hatch icon" loading="lazy" width="auto" height="16px"/> [Hevika Hatch](https://ceterai.github.io/MyEnternia/Wiki/HevikaHatch) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/lamp/icon.png" alt="Hevika Lamp icon" loading="lazy" width="auto" height="16px"/> [Hevika Lamp](https://ceterai.github.io/MyEnternia/Wiki/HevikaLamp) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/light/icon.png" alt="Hevika Light icon" loading="lazy" width="auto" height="16px"/> [Hevika Light](https://ceterai.github.io/MyEnternia/Wiki/HevikaLight) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/monitor/icon.png" alt="Hevika Monitor icon" loading="lazy" width="auto" height="16px"/> [Hevika Monitor](https://ceterai.github.io/MyEnternia/Wiki/HevikaMonitor) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/table/icon.png" alt="Hevika Table icon" loading="lazy" width="auto" height="16px"/> [Hevika Table](https://ceterai.github.io/MyEnternia/Wiki/HevikaTable) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/terminal/icon.png" alt="Hevika Terminal icon" loading="lazy" width="auto" height="16px"/> [Hevika Terminal](https://ceterai.github.io/MyEnternia/Wiki/HevikaTerminal) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/turret/icon.png" alt="Hevika Turret icon" loading="lazy" width="auto" height="16px"/> [Hevika Turret](https://ceterai.github.io/MyEnternia/Wiki/HevikaTurret) x*1* (weight: 0.025)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_hevika_augment.png" alt="Hevika Augment ★ icon" loading="lazy" width="auto" height="16px"/> [Hevika Augment ★](https://ceterai.github.io/MyEnternia/Wiki/HevikaAugment) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/KineticShield) x*1* (weight: 0.038)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png" alt="Hevika Turret Gun ★ icon" loading="lazy" width="auto" height="16px"/> [Hevika Turret Gun ★](https://ceterai.github.io/MyEnternia/Wiki/HevikaTurretGun) x*1* (weight: 0.002)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png" alt="Hevika Flare icon" loading="lazy" width="auto" height="16px"/> [Hevika Flare](https://ceterai.github.io/MyEnternia/Wiki/HevikaFlare) x*4* (weight: 0.06)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png" alt="Hevika Javelin icon" loading="lazy" width="auto" height="16px"/> [Hevika Javelin](https://ceterai.github.io/MyEnternia/Wiki/HevikaJavelin) x*4* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png" alt="Hevika Ordis Welcome Message icon" loading="lazy" width="auto" height="16px"/> [Hevika Ordis Welcome Message](https://ceterai.github.io/MyEnternia/Wiki/HevikaOrdisWelcomeMessage) x*1* (weight: 0.04)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_hevika_loot.png" alt="Hevika Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Hevika Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/HevikaLootCrate) x*1* (weight: 0.02)
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+## Sources
 
-Contains following **treasure** loot:
+Found naturally in containers:
 
-- for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]] x*2* (weight: 0.15)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare|Hevika-Flare ]] x*3* (weight: 0.1)
-- <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*3* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alternia_shard.png) [[ Alternia Shard|Alternia-Shard ]] x*1* (weight: 0.1)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_sample/icon.png) [[ Hevika Sample|Hevika-Sample ]] x*1* (weight: 0.05)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_bed/icon.png) [[ Hevika Bed|Hevika-Bed ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chair/icon.png) [[ Hevika Chair|Hevika-Chair ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) [[ Hevika Chest|Hevika-Chest ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_console/icon.png) [[ Hevika Console|Hevika-Console ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_hatch/icon.png) [[ Hevika Hatch|Hevika-Hatch ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_lamp/icon.png) [[ Hevika Lamp|Hevika-Lamp ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_light/icon.png) [[ Hevika Light|Hevika-Light ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_monitor/icon.png) [[ Hevika Monitor|Hevika-Monitor ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_table/icon.png) [[ Hevika Table|Hevika-Table ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_terminal/icon.png) [[ Hevika Terminal|Hevika-Terminal ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_turret/icon.png) [[ Hevika Turret|Hevika-Turret ]] x*1* (weight: 0.025)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_hevika_augment.png) [[ Hevika Augment ★|Hevika-Augment-★ ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]] x*1* (weight: 0.038)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_flare.png) [[ Hevika Flare|Hevika-Flare ]] x*4* (weight: 0.06)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_hevika_javelin.png) [[ Hevika Javelin|Hevika-Javelin ]] x*4* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message|Hevika-Ordis-Welcome-Message ]] x*1* (weight: 0.04)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]] x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/chest/icon.png" alt="Hevika Chest icon" loading="lazy" width="auto" height="16px"/> [Hevika Chest](https://ceterai.github.io/MyEnternia/Wiki/HevikaChest)
 
-</details>
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Cal Merchant](https://ceterai.github.io/MyEnternia/Wiki/CalMerchant)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/ct_hevika_chest/icon.png) [[ Hevika Chest|Hevika-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Loot Crate|Hevika-Loot-Crate ]]
+Can be obtained from special items:
 
-### Found In Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_hevika_loot.png" alt="Hevika Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Hevika Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/HevikaLootCrate)
 
-Can be found in following biomes:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - found in chests
+## Technical Information
 
-### Technical Information
-
-Tags: `alta` `hevika` `loot` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_hevika_loot`  
-In-game ID: `ct_hevika_loot`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/ct_hevika_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/ct_hevika_loot.activeitem)  
+- In-game ID: `ct_hevika_loot`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`hevika`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Hevika), [`loot`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Loot), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/active/alta/loot/biome/ct_hevika_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/loot/biome/ct_hevika_loot.activeitem)

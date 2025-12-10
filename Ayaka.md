@@ -1,128 +1,115 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) **Ayaka** is a common lvl.1 [[ sapling|Saplings ]].  
-Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A regular *ayaka tree*, as you will find it in most alterash gardens and forests. It's stem cosists of soft yet very useful ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ ayaka wood|Ayaka-Wood ]].  
-In general, ayaka is a family of growth, commonly found in form of [[ trees|Plants#saplings ]].
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_tree.png" alt="Ayaka icon" loading="lazy" width="auto" height="16px"/> **Ayaka** is a common tree sapling.
 
-More information on ayakas, their nature and how they're maintained, can be found here: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]  
+A regular _ayaka tree_, as you will find it in most alterash gardens and forests. Its stem consists of soft yet very useful <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png" alt="Ayaka Wood icon" loading="lazy" width="auto" height="16px"/> [ayaka wood](https://ceterai.github.io/MyEnternia/Wiki/AyakaWood).  
+In general, ayaka is a family of growth, commonly found in form of [trees](https://ceterai.github.io/MyEnternia/Wiki/trees).
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+More information on ayakas, their nature and how they're maintained, can be found here: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png" alt="Ayaka Gardener's Notes icon" loading="lazy" width="auto" height="16px"/> [Ayaka Gardener's Notes](https://ceterai.github.io/MyEnternia/Wiki/AyakaGardener'sNotes)
 
-- [[ Alta|Alta ]]: This chamber contains a sapling of ayaka.
-- [Apex](https://starbounder.org/Apex): I can plant this to grow a tree.
-- [Avian](https://starbounder.org/Avian): I can grow a tree by planting this sapling.
-- [Floran](https://starbounder.org/Floran): Floran plant cute sssapling, grow big bad evil tree!
-- [Glitch](https://starbounder.org/Glitch): Wonder. Planting this sapling allows me to grow life.
-- [Human](https://starbounder.org/Human): This sapling will grow into a tree.
-- [Hylotl](https://starbounder.org/Hylotl): Such wondrous life, springing forth from the tiniest shoot. Sigh.
-- [Novakid](https://starbounder.org/Novakid): It'll grow into a big tree if I plant it.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-Health: 1.5  
-
-Stem/Stipe: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]  
-Foliage/Cap: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: This chamber contains a sapling of ayaka.
+- Apex: I can plant this to grow a tree.
+- Avian: I can grow a tree by planting this sapling.
+- Floran: Floran plant cute sssapling, grow big bad evil tree!
+- Glitch: Wonder. Planting this sapling allows me to grow life.
+- Human: This sapling will grow into a tree.
+- Hylotl: Such wondrous life, springing forth from the tiniest shoot. Sigh.
+- Novakid: It'll grow into a big tree if I plant it.
 
 </details>
 
-### Loot
+## Parameters
 
-Can be found as loot in:
+- Health: 1.5
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+- Stem/Stipe: `ct_ayaka_stem`
+- Foliage/Cap: `ct_ayaka_prime_leaves`
 
-### Technical Information
+Growing stages:
 
-Tags: `alterash` `ayaka` `common` `generic` `nature`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_ayaka_tree`  
-File path (GitHub link): [`/objects/biome/alterash/ayaka/ct_ayaka_tree.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/ayaka/ct_ayaka_tree.object)  
+1. Lasts from 300 to 450 seconds.
+2. Lasts from 300 to 450 seconds.
+3. Lasts from 300 to 450 seconds.
+4. Lasts from 300 to 450 seconds.
+5. Lasts from 300 to 450 seconds.
+6. Lasts from 300 to 450 seconds.
+7. Lasts from 300 to 450 seconds.
+8. Lasts from 300 to 450 seconds.
+9. Grows into a full tree.
 
----
+## Usage
 
-## Related Resources
+### Crafting
 
-### [[ Biomes ]]
+Unlocks blueprints for:
 
-#### Main Biome
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_prime_tree.png" alt="Ayaka Prime icon" loading="lazy" width="auto" height="16px"/> [Ayaka Prime](https://ceterai.github.io/MyEnternia/Wiki/AyakaPrime)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_crimson_tree.png" alt="Crimson Ayaka icon" loading="lazy" width="auto" height="16px"/> [Crimson Ayaka](https://ceterai.github.io/MyEnternia/Wiki/CrimsonAyaka)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]]
+Can be used to craft:
 
-#### Additional Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/liquid/ionic/icon.png" alt="Ionic Seed icon" loading="lazy" width="auto" height="16px"/> [Ionic Seed](https://ceterai.github.io/MyEnternia/Wiki/IonicSeed)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Antorash Plains|Antorash-Plains ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]]
+## Loot
 
-### [[ Objects ]]
+Stem drops:
 
-#### Natural
+- drop option 1
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_fallen/icon.png) [[ Fallen Aya|Fallen-Aya ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_aya_pile/icon.png) [[ Aya Pile|Aya-Pile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob1/icon.png) [[ Ayaka Sap Blob|Ayaka-Sap-Blob ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob2/icon.png) [[ Ayaka Sap Pile|Ayaka-Sap-Pile ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling1/icon.png) [[ Overgrown Ayaka Sap Blob|Overgrown-Ayaka-Sap-Blob ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling2/icon.png) [[ Dripping Ayaka Sap Blob|Dripping-Ayaka-Sap-Blob ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_sap_blob_ceiling3/icon.png) [[ Hanging Ayaka Sap Blob|Hanging-Ayaka-Sap-Blob ]]
+  - for threat level **0+**:
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png" alt="Ayaka Wood icon" loading="lazy" width="auto" height="16px"/> [Ayaka Wood](https://ceterai.github.io/MyEnternia/Wiki/AyakaWood) x*1* (weight: 1.0)
 
-### [[ Items ]]
+Foliage drops:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_aya.png) [[ Aya|Aya ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/other/ct_aya_powder.png) [[ Aya Powder|Aya-Powder ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ayaka Sap|Ionic-Ferment ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ A Virma's Friend|A-Virma's-Friend ]]
+- drop option 1
 
-### [[ Plants ]]
+  - for threat level **0+**:
 
-#### [[ Trees|Plants#trees ]]
+- drop option 2
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Tree|Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka|Garden-Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka|Blossoming-Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka|Crystal-Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime|Ayaka-Prime ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant|Ayaka-Giant ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Elin Ayaka|Elin-Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_crystal/icon.png) [[ Stardust Ayaka|Stardust-Ayaka ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ctwood.png) [[ Great Ayaka Prime|Ayaka-Giant#great-ayaka-prime ]]
+  - for threat level **0+**:
+  - `sapling` x*1* (weight: 1.0)
 
-#### [[ Bushes|Plants#bushes ]]
+- drop option 3
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_garden_bush/5.png) [[ Alterash Garden Bush|Alterash-Garden-Bush ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/bushes/ground/ct_valley_bush/3.png) [[ Valley Bush|Valley-Bush ]]
+  - for threat level **0+**:
+  - `sapling` x*1* (weight: 1.0)
 
-#### [[ Roots|Plants#stems ]]
+- drop option 4
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_aya/mid4.png) [[ Aya Sprouts|Aya-Sprouts ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/roots/ct_ayaka/mid4.png) [[ Ayaka Roots|Ayaka-Roots ]]
+  - for threat level **0+**:
+  - `sapling` x*1* (weight: 1.0)
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [Ionic Ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment) x*1* (weight: 1.0)
 
-#### [[ Foliages|Plants#foliages ]]
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ripe Ayaka Leaves|Ripe-Ayaka-Leaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_blue/icon.png) [[ Ayaka Leaves|Ayaka-Leaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/foliage/ct_ayaka_foliage_rose/icon.png) [[ Blossoming Ayaka Leaves|Blossoming-Ayaka-Leaves ]]
+Blueprint unlocked by obtaining:
 
-#### [[ Stems|Plants#stems ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_young_tree.png" alt="Young Ayaka icon" loading="lazy" width="auto" height="16px"/> [Young Ayaka](https://ceterai.github.io/MyEnternia/Wiki/YoungAyaka)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Short Ayaka Stem|Short-Ayaka-Stem ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_crystal_stem_icon.png) [[ Crystal Ayaka Stem|Crystal-Ayaka-Stem ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_garden_stem_icon.png) [[ Garden Ayaka Stem|Garden-Ayaka-Stem ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/ct_ayaka_prime_stem_icon.png) [[ Ayaka Prime Stem|Ayaka-Prime-Stem ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Giant Stem|Ayaka-Giant-Stem ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/plants/trees/ct_ayaka/stem/ct_ayaka_stem/icon.png) [[ Ayaka Stem|Ayaka-Stem ]]
+Can be crafted:
+
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/dendrarium/icon.png) [Alta Dendrarium](https://ceterai.github.io/MyEnternia/Wiki/AltaDendrarium) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/ayaka/ct_ayaka_tree.png" alt="Ayaka icon" loading="lazy" width="auto" height="16px"/> Ayaka x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/sapling/icon.png" alt="Alta Sapling icon" loading="lazy" width="auto" height="16px"/> [Alta Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaSapling) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png" alt="Ayaka Wood icon" loading="lazy" width="auto" height="16px"/> [Ayaka Wood](https://ceterai.github.io/MyEnternia/Wiki/AyakaWood) x*4*
+
+Found naturally in containers:
+
+- <img src="https://starbounder.org/mediawiki/images/3/35/Alien_Chest.png" alt="Alien Chest icon" loading="lazy" width="12px" height="9.75px"/> [Alien Chest](https://starbounder.org/Alien_Chest)
+
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_ayaka_loot.png" alt="Ayaka Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Ayaka Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/AyakaLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_ayaka_tree`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alterash`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alterash), [`ayaka`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ayaka), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature)
+- File: [`/objects/biome/alterash/ayaka/ct_ayaka_tree.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/ayaka/ct_ayaka_tree.object)

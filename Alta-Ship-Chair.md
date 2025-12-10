@@ -1,59 +1,53 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) **Alta Ship Chair** is a rare lvl.1 [[ furniture object|Furniture-objects ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A comfortable reinforced chair that stands firmly on the ground.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png" alt="Alta Ship Chair icon" loading="lazy" width="auto" height="16px"/> **Alta Ship Chair** is a common piece of furniture.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A comfortable reinforced chair that stands firmly on the ground.
 
-- [[ Alta|Alta ]]: A regular ship chair.
-- [Apex](https://starbounder.org/Apex): A pretty comfortable chair. I'm happy with it.
-- [Avian](https://starbounder.org/Avian): A highly decent place to sit.
-- [Floran](https://starbounder.org/Floran): Floran sssit on chair and think about hunting.
-- [Glitch](https://starbounder.org/Glitch): Relaxed. This chair is exceptionally comfortable for the Glitch.
-- [Human](https://starbounder.org/Human): A pretty soft chair. Reminds me of being at home.
-- [Hylotl](https://starbounder.org/Hylotl): Almost the luxury Hylotl are used to. There's satisfaction to be gained here.
-- [Novakid](https://starbounder.org/Novakid): This kinda chair makes me wanna put my feet up!
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: A regular ship chair.
+- Apex: A pretty comfortable chair. I'm happy with it.
+- Avian: A highly decent place to sit.
+- Floran: Floran sssit on chair and think about hunting.
+- Glitch: Relaxed. This chair is exceptionally comfortable for the Glitch.
+- Human: A pretty soft chair. Reminds me of being at home.
+- Hylotl: Almost the luxury Hylotl are used to. There's satisfaction to be gained here.
+- Novakid: This kinda chair makes me wanna put my feet up!
 
 </details>
 
-Health: 2.5  
+## Parameters
 
-### Crafting
+- Health: 2.5
+
+## Sources
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png) Alta Ship Chair x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/chair/icon.png" alt="Alta Ship Chair icon" loading="lazy" width="auto" height="16px"/> Alta Ship Chair x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/eds.png" alt="EDS Armor icon" loading="lazy" width="auto" height="16px"/> [EDS Armor](https://ceterai.github.io/MyEnternia/Wiki/EDSArmor) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" alt="Titanium Bar icon" loading="lazy" width="14px" height="13px"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png" alt="Alta Ship Container icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Container](https://ceterai.github.io/MyEnternia/Wiki/AltaShipContainer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png" alt="Alta Ship Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaShipPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier4.png" alt="Tier 4 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 4 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier4Pad)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier5.png" alt="Tier 5 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 5 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier5Pad)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+## Technical Information
 
-### Found In Biomes
-
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
-
-### Technical Information
-
-Tags: `alta` `alta_ship` `misc` `rare`  
-Level: 1  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_ship_chair`  
-File path (GitHub link): [`/objects/alta/ship/chair/ct_alta_ship_chair.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/chair/ct_alta_ship_chair.object)  
+- In-game ID: `ct_alta_ship_chair`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_ship`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaShip), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc)
+- File: [`/objects/alta/ship/chair/ct_alta_ship_chair.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/chair/ct_alta_ship_chair.object)

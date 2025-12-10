@@ -1,58 +1,83 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) **Haven Storm** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
-Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A powerful launcher that forms [[ haven|haven ]] toxins into a poisonous energy ball.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png" alt="Haven Storm icon" loading="lazy" width="auto" height="16px"/> **Haven Storm** is a rare two-handed poisonous rocket launcher.
 
-<details><summary>Pickup Messages: (Expand 2 items)</summary>
+A powerful launcher that forms [haven](https://ceterai.github.io/MyEnternia/Wiki/Tags/Haven) toxins into a poisonous energy ball.
+
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm_2.png" alt="Haven Chaos ★ icon" loading="lazy" width="auto" height="16px"/> [Haven Chaos ★](https://ceterai.github.io/MyEnternia/Wiki/HavenChaos) at the Weapon Upgrade Anvil.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
-- The item you just got seems to have come for alterash [[ haven|haven ]] - flowery areas on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets that tend to have higher levels of toxicity than surrounding nature. Although it equals to toxicity levels on most green planets, it's not a usual sight here, so I would reccomend being careful.
+- The item you just got seems to have come for alterash haven - flowery areas on alterash planets that tend to have higher levels of toxicity than surrounding nature. Although it equals to toxicity levels on most green planets, it's not a usual sight here, so I would recommend being careful.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Toxin Core
 
-**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.  
+The poisonous generator of this cannon makes it spread toxic plasma on activation.
 
-### Alt Ability
+Parameters:
 
-**Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
+- Base Dps: 8
+- Energy Usage: 32
+- Fire Time: 0.1
+- Press Type: `blast`
+- Press Params:
+  - Type: `poisonplasma`
+  - Inaccuracy: 0.11
+  - Params:
+    - Knockback: 5
+    - Time To Live: 5.0
+- Hold Time Max:
+
+### Ex-Pollinator
+
+This cannon is able to accumulate so much energy it can create toxin clouds.
 Press to release toxins around you;
-Hold to charge a slow powerful cloud.  
+Hold to charge a slow powerful cloud.
 
-### Item Variants
+Parameters:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm_2.png) **Haven Chaos ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A powerful generator of haven toxins, now enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
+- Base Dps: 8
+- Energy Usage: 40
+- Fire Time: 0.9
+- Press Type: `clouds`
+- Press Params:
+  - Type: `smallpoisoncloud`
+- Hold Type: `blast`
+- Hold Params:
+  - Type: `largepoisoncloud`
+  - Inaccuracy:
+  - Params:
+    - Knockback: 5
+    - Time To Live: 8.0
+    - Speed: 15.0
 
-#### Upgraded Primary Ability
+## Sources
 
-**Toxin Core**: The poisonous generator of this cannon makes it spread toxic plasma on activation.  
+Found naturally in containers:
 
-#### Upgraded Alt Ability
+- <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" alt="Giant Flower Chest icon" loading="lazy" width="12px" height="9.75px"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)
 
-**Ex-Pollinator**: This cannon is able to accumulate so much energy it can create toxin clouds.
-Press to release toxins around you;
-Hold to charge a slow powerful cloud.  
+Can be bought from merchants:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be obtained from special items:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_haven_loot.png" alt="Haven Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Haven Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/HavenLootCrate)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found as loot in:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Haven Loot Crate|Haven-Loot-Crate ]]
-
-### Technical Information
-
-Tags: `cannon` `gasthrower` `haven` `poison` `ranged` `rare` `rocketlauncher` `upgradeableweapon` `weapon`  
-Level: 5  
-In-game ID: `ct_haven_storm`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/cannon/ct_haven_storm.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.activeitem)  
+- In-game ID: `ct_haven_storm`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`cannon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cannon), [`gasthrower`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Gasthrower), [`haven`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Haven), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`rocketlauncher`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rocketlauncher), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/cannon/ct_haven_storm.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.activeitem)

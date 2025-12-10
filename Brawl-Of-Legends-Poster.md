@@ -1,63 +1,83 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) **Brawl Of Legends Poster** is a rare lvl.5 [[ codex item|codexes#codex-items ]].  
-Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png" alt="Brawl Of Legends Poster icon" loading="lazy" width="auto" height="16px"/> **Brawl Of Legends Poster** is a rare codex entry.
+
 A poster covered in yellow markings. It's about a fighting contest.
-The bottom line says "![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea|Faradea ]]" in capital letters.  
+The bottom line says "[Faradea](https://ceterai.github.io/MyEnternia/Wiki/Tags/Faradea)" in capital letters.  
+This poster advertises a popular fighting tournament held on Faradea, a well-known hub for mercenaries and adventurers.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+## Ingame
 
-- Seems like the item you just picked up belongs to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea|Faradea ]] - an independant alta mercenary faction. Let's hope you don't find the previous owner of this item.
+Species descriptions:
 
-</details>
+- Alta: Looks exciting!
 
-Contains following information:
+Radiomessages on pickup:
+
+- Seems like the item you just picked up belongs to Faradea - an independent alta mercenary faction. Let's hope you don't find the previous owner of this item.
+
+### Contents
 
 Are you brave enough to face the best Faradea Legends around?  
-Come to this season's Brawl of Legends - Intrepid Stars!  
+Come to this season's Brawl of Legends - Intrepid Stars!
 
-In this season, [[ alta|Alta ]] mercs from all around can compete in a series of battles against each other to determine a new [[ Faradea Legend|Faradea#legends ]].  
+In this season, [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) mercs from all around can compete in a series of battles against each other to determine a new [faradea legend](https://ceterai.github.io/MyEnternia/Wiki/Faradea#legends).
 
-Engage in *regulated combat with other [[ altas|Alta ]] and opponents of crowd's choice and prove that you are the true Legend!
+Engage in regulated combat with other [altas](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta) and opponents of crowd's choice and prove that you are the true Legend!
 
-This tournament's grand prize is a new, pristine ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ F.D. Scavenger|FD-Scavenger-★ ]]!
+This tournament's grand prize is a new, pristine <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png" alt="FD Scavenger ★ icon" loading="lazy" width="auto" height="16px"/> [F.D. Scavenger](https://ceterai.github.io/MyEnternia/Wiki/FDScavenger)!
+
+## Usage
 
 ### Crafting
 
+Unlocks blueprints for:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png" alt="Brawl Of Legends Poster icon" loading="lazy" width="auto" height="16px"/> [Brawl Of Legends Poster](https://ceterai.github.io/MyEnternia/Wiki/BrawlOfLegendsPoster)
+
+## Sources
+
+Blueprint unlocked by obtaining:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png" alt="Brawl Of Legends Poster icon" loading="lazy" width="auto" height="16px"/> [Brawl Of Legends Poster](https://ceterai.github.io/MyEnternia/Wiki/BrawlOfLegendsPoster)
+
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png) Brawl Of Legends Poster x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ Welcome to Alterash!|Welcome-to-Alterash! ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/faradea.png" alt="Brawl Of Legends Poster icon" loading="lazy" width="auto" height="16px"/> Brawl Of Legends Poster x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png" alt="Welcome to Alterash! icon" loading="lazy" width="auto" height="16px"/> [Welcome to Alterash!](https://ceterai.github.io/MyEnternia/Wiki/WelcometoAlterash!) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"/> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/faradea/pod/icon.png" alt="Faradea Pod ★ icon" loading="lazy" width="auto" height="16px"/> [Faradea Pod ★](https://ceterai.github.io/MyEnternia/Wiki/FaradeaPod)
 
-</details>
+<details markdown="1"><summary>Given as rent by tenants: (Expand 13 items)</summary>
 
-### Loot
-
-Can be found as loot in:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_faradea_loot.png) [[ Faradea Loot Crate|Faradea-Loot-Crate ]]
-
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 5 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
+- [Alta Albino Shark Cosplayer](https://ceterai.github.io/MyEnternia/Wiki/AltaAlbinoSharkCosplayer)
+- [Alta Alien Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaAlienGirl)
+- [Alta Dancer](https://ceterai.github.io/MyEnternia/Wiki/AltaDancer)
+- [Alta Dinogirl](https://ceterai.github.io/MyEnternia/Wiki/AltaDinogirl)
+- [Alta Gamer](https://ceterai.github.io/MyEnternia/Wiki/AltaGamer)
+- [Alta Hula Dancer](https://ceterai.github.io/MyEnternia/Wiki/AltaHulaDancer)
+- [Alta in a Calin Dress](https://ceterai.github.io/MyEnternia/Wiki/AltainaCalinDress)
+- [Alta Koywa Dancer](https://ceterai.github.io/MyEnternia/Wiki/AltaKoywaDancer)
+- [Alta Neon Dancer](https://ceterai.github.io/MyEnternia/Wiki/AltaNeonDancer)
+- [Alta Party Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaPartyGirl)
+- [Alta Shark Cosplayer](https://ceterai.github.io/MyEnternia/Wiki/AltaSharkCosplayer)
+- [Alta Vibrant Dancer](https://ceterai.github.io/MyEnternia/Wiki/AltaVibrantDancer)
+- [Alta Warped Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaWarpedGirl)
 
 </details>
 
-### Technical Information
+Can be obtained from special items:
 
-Tags: `alta` `data_source` `docs` `faradea` `rare`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_faradea-codex`  
-File path (GitHub link): [`/codex/alta/ct_faradea.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_faradea.codex)  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_faradea_loot.png" alt="Faradea Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Faradea Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/FaradeaLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_faradea-codex`
+- Level: `5`
+- Power: `1.0`
+- Rarity: `Rare`
+- Tags: [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`docs`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Docs), [`faradea`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Faradea), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare)
+- File: [`/codex/alta/ct_faradea.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_faradea.codex)

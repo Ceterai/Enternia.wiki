@@ -1,15 +1,23 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_clouds.png) **Ionic Clouds** is a [[ status effect|status-effects ]].  
-Periodically burst with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) clouds.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_clouds.png" alt="Ionic Clouds icon" loading="lazy" width="auto" height="16px"/> **Ionic Clouds** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Default duration: 60s  
+Periodically burst with [electric](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric) clouds.
+
+Applied by following items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png" alt="Dreamer's Enhancer icon" loading="lazy" width="auto" height="16px"/> [Dreamer's Enhancer](https://ceterai.github.io/MyEnternia/Wiki/Dreamer'sEnhancer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png" alt="Thermo Thrusters ★ icon" loading="lazy" width="auto" height="16px"/> [Thermo Thrusters ★](https://ceterai.github.io/MyEnternia/Wiki/ThermoThrusters)
+
+## Parameters
+
+Default Duration: 60s  
 Effect parameters:
 
-- Range: 3  
-- Type: `smallelectriccloud`  
-- Damage multiplier: 1  
-- Cooldown: 4.0  
+- Range: 3
+- Type: `smallelectriccloud`
+- Damage Multiplier: 1
+- Cooldown: 4.0
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_ionic_clouds`  
-File path (GitHub link): [`/stats/effects/ct_ionic_clouds.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionic_clouds.statuseffect)  
+- In-game ID: `ct_ionic_clouds`
+- File: [`/stats/effects/ct_ionic_clouds.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_ionic_clouds.statuseffect)

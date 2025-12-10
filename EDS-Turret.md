@@ -1,55 +1,51 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) **EDS Turret** is a rare lvl.5 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ wired object|Wired-objects ]].  
-Can be sold for *108* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An armored automated security turret. Seems like anyone could become its target. Mark on the back says '![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]]'.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png" alt="EDS Turret icon" loading="lazy" width="auto" height="16px"/> **EDS Turret** is a rare electric wiring component.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+An armored automated security turret. Seems like anyone could become its target. Mark on the back says '[EDS](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds)'.
 
-- [[ Alta|Alta ]]: An EDS turret. Has some blind spots, but pretty effective in general.
-- [Apex](https://starbounder.org/Apex): Always ready to fire.
-- [Avian](https://starbounder.org/Avian): I must move like the wind to remain unseen by this turret.
-- [Floran](https://starbounder.org/Floran): Such bright lasersss. Don't want to be in their sssights.
-- [Glitch](https://starbounder.org/Glitch): Determined. I must not become the target.
-- [Human](https://starbounder.org/Human): An automated security gun. Nasty piece of work.
-- [Hylotl](https://starbounder.org/Hylotl): A reminder of the extreme lengths the some will go to.
-- [Novakid](https://starbounder.org/Novakid): An automated gun has no soul to keep in it check.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
-Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Alta: An EDS turret. Has some blind spots, but pretty effective in general.
+- Apex: Always ready to fire.
+- Avian: I must move like the wind to remain unseen by this turret.
+- Floran: Such bright lasersss. Don't want to be in their sssights.
+- Glitch: Determined. I must not become the target.
+- Human: An automated security gun. Nasty piece of work.
+- Hylotl: A reminder of the extreme lengths the some will go to.
+- Novakid: An automated gun has no soul to keep in it check.
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
 
-Slot count: 0  
+- Slot Count:
 
-Health: 12  
+- Health: 12
 
-### Crafting
+This object **doesn't drop itself** when broken.
+
+## Sources
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png) EDS Turret x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/turret/icon.png" alt="EDS Turret icon" loading="lazy" width="auto" height="16px"/> EDS Turret x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/eds.png" alt="EDS Armor icon" loading="lazy" width="auto" height="16px"/> [EDS Armor](https://ceterai.github.io/MyEnternia/Wiki/EDSArmor) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- [Alta Mechanic](https://ceterai.github.io/MyEnternia/Wiki/AltaMechanic)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alta` `alta_robotics` `combat` `eds` `electric` `electronic` `rare`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_eds_turret`  
-File path (GitHub link): [`/objects/alta/eds/turret/ct_eds_turret.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/turret/ct_eds_turret.object)  
+- In-game ID: `ct_eds_turret`
+- Level: `5`
+- Power: `5.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`combat`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Combat), [`eds`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`electronic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electronic), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`robotics`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Robotics)
+- File: [`/objects/alta/eds/turret/ct_eds_turret.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/turret/ct_eds_turret.object)

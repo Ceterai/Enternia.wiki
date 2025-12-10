@@ -1,52 +1,43 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) **Unknown Device** is a rare lvl.5 [[ teleporter|Teleporters ]].  
-Can be sold for *96* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An unknown device. It feels like something is missing. Code on the back reads 'CT35'.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png" alt="Unknown Device icon" loading="lazy" width="auto" height="16px"/> **Unknown Device** is a rare teleportation device.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+An unknown device. It feels like something is missing. Code on the back reads 'CT35'.
 
-- [[ Alta|Alta ]]: ... Blocked. No cell, too.
-- [Apex](https://starbounder.org/Apex): Unknown technology. Better be careful with it.
-- [Avian](https://starbounder.org/Avian): What's this? Looks like a door!
-- [Floran](https://starbounder.org/Floran): Floran found treasure! Or not...
-- [Glitch](https://starbounder.org/Glitch): Observing. A lonely tech in the middle of nowhere. I feel you.
-- [Human](https://starbounder.org/Human): Looks like a phone booth. Can I call Earth? ...
-- [Hylotl](https://starbounder.org/Hylotl): There's a big slot on the back. What for?..
-- [Novakid](https://starbounder.org/Novakid): Is this an elevator? I feel not.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: ... Blocked. No cell, too.
+- Apex: Unknown technology. Better be careful with it.
+- Avian: What's this? Looks like a door!
+- Floran: Floran found treasure! Or not...
+- Glitch: Observing. A lonely tech in the middle of nowhere. I feel you.
+- Human: Looks like a phone booth. Can I call Earth? ...
+- Hylotl: There's a big slot on the back. What for?..
+- Novakid: Is this an elevator? I feel not.
 
 </details>
 
-Health: 16  
+## Parameters
 
-### Crafting
+- Health: 16
+
+## Sources
 
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png) Unknown Device x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*4*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/backdoor/icon.png" alt="Unknown Device icon" loading="lazy" width="auto" height="16px"/> Unknown Device x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*4*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Technical Information
 
-</details>
-
-### Found In Biomes
-
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Obsidian Depths|Obsidian-Depths ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alterash Core|Alterash-Core ]] - spawns in the biome
-
-### Technical Information
-
-Tags: `alta` `alta_lab` `ceterai` `light` `rare` `teleporter`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_backdoor`  
-File path (GitHub link): [`/objects/alta/lab/backdoor/ct_backdoor.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/backdoor/ct_backdoor.object)  
+- In-game ID: `ct_backdoor`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`ceterai`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ceterai), [`light`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Light), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`teleporter`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Teleporter)
+- File: [`/objects/alta/lab/backdoor/ct_backdoor.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/backdoor/ct_backdoor.object)

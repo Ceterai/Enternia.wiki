@@ -1,81 +1,75 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) **Enchanted Datamass** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"/> **Enchanted Datamass** is an uncommon codex entry.
+
 This encrypted data has partially corrupted due to outside factors.  
-Thankfully, the data inside wasn't particularly affected, but it seems like this ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] has spent quite a long time in an anomalous zone.  
+Thankfully, the data inside wasn't particularly affected, but it seems like this <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> [datamass](https://ceterai.github.io/MyEnternia/Wiki/Datamass) has spent quite a long time in an anomalous zone.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: You chould always be careful with these things. Viona, Warped, Void, Hevika, and many other unstable environments, changing the way you understand energy, but in ways less than safe to your health.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: You should always be careful with these things. Viona, Warped, Void, Hevika, and many other unstable environments, changing the way you understand energy, but in ways less than safe to your health.
 
-- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
-These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+Radiomessages on pickup:
 
-</details>
+- You've found an alta datamass. These tiny portable databases tend to contain important encrypted info used by alta crafting stations to unlock various blueprints.  
+These can either be crafted or found in random alta pods on alterash planets.
 
-Contains following information:
+### Contents
 
-Viona energy flowing through this land can chage this it's surrounding. This is why it is not recommended to visit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ vionostera|Enchanted-Meadows ]] without special equipment.  
+Viona energy flowing through this land can change its surrounding. This is why it is not recommended to visit [vionostera](https://ceterai.github.io/MyEnternia/Wiki/vionostera) without special equipment.
 
-The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the are, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
+The viona phenomenon happens when two or more types of energy with high levels of presence are persistent throughout the area, causing them to mix, resulting in sometimes unpredictable reactions and behaviours.
 
-If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia.  
+If you see anything strange in a viona territory, that is likely an enchanted anomaly caused by the viona-saturated energy, or simply vionia.
 
-Vionia has a potential to be an efficient power source, and thus is a frequent subject of interest for research for groups like [[ Neiteru-1|Neiteru-1 ]].  
+Vionia has a potential to be an efficient power source, and thus is a frequent subject of interest for research for groups like [Neiteru-1](https://ceterai.github.io/MyEnternia/Wiki/Neiteru-1).
 
-Many scientific groups are also interested in developing means to either resist, or even "de-enchant" viona, although so far few attempts have been completely succesful.
+Many scientific groups are also interested in developing means to either resist, or even "de-enchant" viona, although so far few attempts have been completely successful.
 
-This is why, in its current state, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ ion cores|Alterash-Prime#ion-core ]] of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] plantes still require constant monitoring - rare explosions of vionia activity put the core's stability in danger, and fully getting rid of such cases is a priority for many safety and research teams.
+This is why, in its current state, [ion cores](https://ceterai.github.io/MyEnternia/Wiki/Tags/IonCore) of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png" alt="icon" width="16" height="16"/> [alterash](https://ceterai.github.io/MyEnternia/Wiki/Alterash) planets still require constant monitoring - rare explosions of vionia activity put the core's stability in danger, and fully getting rid of such cases is a priority for many safety and research teams.
+
+## Usage
 
 ### Crafting
 
-Can be crafted:
+Unlocks blueprints for:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) Enchanted Datamass x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"/> [Enchanted Datamass](https://ceterai.github.io/MyEnternia/Wiki/EnchantedDatamass)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_viona_tree.png" alt="Vionora icon" loading="lazy" width="auto" height="16px"/> [Vionora](https://ceterai.github.io/MyEnternia/Wiki/Vionora)
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) [[ Colorful Poster|Colorful-Poster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png" alt="Colorful Poster icon" loading="lazy" width="auto" height="16px"/> [Colorful Poster](https://ceterai.github.io/MyEnternia/Wiki/ColorfulPoster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png" alt="The Miracles of Vionia icon" loading="lazy" width="auto" height="16px"/> [The Miracles of Vionia](https://ceterai.github.io/MyEnternia/Wiki/TheMiraclesofVionia)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Viona Miazma Monitoring icon" loading="lazy" width="auto" height="16px"/> [Viona Miazma Monitoring](https://ceterai.github.io/MyEnternia/Wiki/VionaMiazmaMonitoring)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+## Sources
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+Blueprint unlocked by obtaining:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"/> [Enchanted Datamass](https://ceterai.github.io/MyEnternia/Wiki/EnchantedDatamass)
 
-### Loot
+Can be crafted:
 
-Can be found as loot in:
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"/> Enchanted Datamass x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> [Datamass](https://ceterai.github.io/MyEnternia/Wiki/Datamass) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"/> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite) x*1*
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/enchanted/ct_enchanted_chest/icon.png) [[ Enchanted Chest|Enchanted-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Loot Crate|Enchanted-Loot-Crate ]]
+Found naturally in containers:
 
-### Found In Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/viona/chest/icon.png" alt="Enchanted Chest icon" loading="lazy" width="auto" height="16px"/> [Enchanted Chest](https://ceterai.github.io/MyEnternia/Wiki/EnchantedChest)
 
-Can be found in following biomes:
+Can be obtained from special items:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_enchanted_loot.png" alt="Enchanted Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Enchanted Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/EnchantedLootCrate)
 
-### Technical Information
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Tags: `alta` `data_source` `datamass` `uncommon` `viona`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_enchanted-codex`  
-File path (GitHub link): [`/codex/alta/ct_enchanted.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_enchanted.codex)  
+## Technical Information
 
----
-
-## Related Resources
-
-### [[ Codexes ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/enchanted.png) [[ Colorful Poster|Colorful-Poster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/enchanted.png) [[ The Miracles of Vionia|The-Miracles-of-Vionia ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]
+- In-game ID: `ct_enchanted-codex`
+- Level: `4`
+- Power: `1.0`
+- Rarity: `Uncommon`
+- Tags: [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`datamass`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Datamass), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`viona`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Viona)
+- File: [`/codex/alta/ct_enchanted.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_enchanted.codex)

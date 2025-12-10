@@ -1,83 +1,55 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.png) **Stalker Droid ★** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ monster spawner|throwable-items#monster-spawners ]].  
-Can be sold for *182* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This hightech droid has an integrated invisibility tech prototype. Can teleport, slightly giving away its location.  
-Many stalker droids are used as a safe surveillance for the research of various wild creatures.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/stalker.png" alt="Stalker Droid ★ icon" loading="lazy" width="auto" height="16px"/> **Stalker Droid ★** is a legendary poisonous throwable item.
 
-Race descriptions:
+This high-tech droid has an integrated invisibility tech prototype. Can teleport, slightly giving away its location.  
+Many stalker droids are used as a safe surveillance for the research of various wild creatures.
 
-- [[ Alta|Alta ]]: Likes to jumpscare innocent alta researchers trying to do their job. This is how you get grounded as a droid.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
 
-- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+- Alta: Likes to jumpscare innocent alta researchers trying to do their job. This is how you get grounded as a droid.
 
-</details>
+Radiomessages on pickup:
 
-### Primary Ability
+- Seems like you've acquired an Alta Robotic, or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
-**Silent Hunter**: Will launch <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) charges at targets from the distance. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
-The launch process of charges is muffled to increase the stealth effect of the machine.  
+## Parameters
 
-### Passive Ability
+### Silent Hunter
 
-**Camouflager**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], Camouflage 50%.
+Will launch [poison](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison) charges at targets from the distance. Will explode with [electric](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric) particles on destruction.  
+The launch process of charges is muffled to increase the stealth effect of the machine.
+
+### Camouflager
+
+Has status effects: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png" alt="Sensitive Electronics icon" loading="lazy" width="auto" height="16px"/> [Sensitive Electronics](https://ceterai.github.io/MyEnternia/Wiki/SensitiveElectronics), Camouflage 50%.
 Deals physical damage on touch.  
-While the technology behind this isn't perfect, making these droids completely invisible could have unexpected sideffects for its allies.  
+While the technology behind this isn't perfect, making these droids completely invisible could have unexpected side effects for its allies.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Sources
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Found naturally in containers:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png" alt="Alta Ship Container icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Container](https://ceterai.github.io/MyEnternia/Wiki/AltaShipContainer)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-### Loot
+Can be bought from merchants:
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-Contains following **default** loot:
+Can be obtained from special items:
 
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- loot pool `ct_alta_tier4` x*1* (weight: 0.995):
-  - for level **1+** (pool rounds: x*1* (weight: 1.0)):
-  - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]] x*1* (weight: 0.002)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]] x*1* (weight: 0.002)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier5.png" alt="Tier 5 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 5 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier5Pad)
 
-Contains following **bow** loot:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.95)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_altersphere.png) [[ Alter-Sphere|Alter-Sphere ]] x*1* (weight: 0.05)
-- loot pool `ct_alta_eds` x*1* (weight: always present):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 1.0)
-- loot pool `ct_alta_tier4` x*1* (weight: always present):
-  - for level **1+** (pool rounds: x*1* (weight: 1.0)):
-  - loot pool `ct_alta_tier3` x*1* (weight: 0.75):
-    - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.35)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ Phospholion|Phospholion ]] x*1* (weight: 0.25)
+## Technical Information
 
-</details>
-
-Can be found as loot in:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier5.png) [[ Alta Prime Loot Crate|Alta-Prime-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ Alta Ship Container|Alta-Ship-Container ]]
-
-### Technical Information
-
-Tags: `alta` `alta_citadel` `alta_robotics` `droid` `legendary` `poison` `spawner` `specops` `throwable`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_tier4_class1` `ct_alta_tier4_class2`  
-In-game ID: `ct_alta_stalker_droid`  
-File path (GitHub link): [`/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_stalker_droid.activeitem)  
+- In-game ID: `ct_alta_stalker_droid`
+- Level: `6`
+- Power: `3.83`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`citadel`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Citadel), [`droid`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Droid), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`robotics`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Robotics), [`spawner`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Spawner), [`specops`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Specops), [`throwable`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Throwable)
+- File: [`/items/active/alta/spawners/droids/stalker.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/spawners/droids/stalker.activeitem)

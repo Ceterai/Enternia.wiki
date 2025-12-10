@@ -1,46 +1,88 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png) **Celeste ★★★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ broadsword|active-items#broadswords ]].  
-Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-The blade of this sword is made out of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] essence. It is surprisingly easy to handle.  
-Seemingly forged by the stars, it makes you feel like you have a purpose, like you are needed. Its overwhelming power fills you with determination.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png" alt="Celeste ★★★ icon" loading="lazy" width="auto" height="16px"/> **Celeste ★★★** is a legendary two-handed electric broadsword.
 
-Race descriptions:
+The blade of this sword is made out of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) essence. It is surprisingly easy to handle.  
+Seemingly forged by the stars, it makes you feel like you have a purpose, like you are needed. Its overwhelming power fills you with determination.
 
-- [[ Alta|Alta ]]: Just holding it makes me want to protect others. As a child of stars, I accept this Io gift. I hope I can make it worth.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
+
+- Alta: Just holding it makes me want to protect others. As a child of stars, I accept this Io gift. I hope I can make it worth.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Celestial Strike
 
-**Celestial Strike**: **WIP**. A combo of 6 strikes. Hold in air to [[ Downstab|Weapons#Downstab ]]. Each hit is more powerful with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] in your inventory (+0.5%/speck, 120 (+60%) max).  
-It feels its connection to the sword, as it feels its connection to Io herself. This is a celestial level of power.  
+**WIP**. A combo of 6 strikes. Hold in air to [downstab](https://ceterai.github.io/MyEnternia/Wiki/Weapons#Downstab). Each hit is more powerful with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) in your inventory (+0.5%/speck, 120 (+60%) max).  
+It feels its connection to the sword, as it feels its connection to Io herself. This is a celestial level of power.
 
-### Alt Ability
+Parameters:
 
-**Celestia's Nova**: Creates a charged nova sphere that strikes nearby enemies.  
-Is this how new stardust is born?  
+- Base Dps: 16
+- Fire Time: 0.7
+- Damage Config:
+  - Item Bonus:
+    - Type: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [Stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust)
+    - Damage Factor: 0.005
+    - Max: 120
+- Steps: 
+- Damage Factor: 1.0
+- Energy Factor: 0.5
+- Knockback: 10.0
+- Swoosh: `swoosh1`
+- Swoosh Offset:  0.75, ,  4.25,  5.0, 
+- Damage Factor: 0.4
+- Energy Factor: 0.2
+- Knockback: 5.0
+- Swoosh: `swoosh2`
+- Swoosh Offset:  3.0,  -0.5,  6.5,  2.0, 
+- Damage Factor: 1.1
+- Energy Factor: 0.55
+- Knockback: 20.0
+- Swoosh: `swoosh3`
+- Swoosh Offset:  1.5,  -1.0,  5.5,  1.0, 
+- Damage Factor: 1.3
+- Energy Factor: 0.65
+- Knockback: 25.0
+- Swoosh: `swoosh1`
+- Swoosh Offset:  0.75, ,  4.25,  5.0, 
+- Damage Factor: 1.3
+- Energy Factor: 0.35
+- Knockback: 10.0
+- Swoosh: `swoosh1`
+- Swoosh Offset:  0.75, ,  4.25,  5.0
+- Ranged:
+  - Type: `ct_impulse_blast`
+  - Offset:  5.0,  -0.85
+  - Sound: `electricimpact`
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+### Celestia's Nova
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Creates a charged nova sphere that strikes nearby enemies.  
+Is this how new stardust is born?
 
-</details>
+## Sources
 
-### Loot
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Tags: `alta` `broadsword` `celestia` `electric` `legendary` `melee` `stardust` `staris` `sword` `weapon`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_celeste`  
-File path (GitHub link): [`/items/active/weapons/melee/alta/heavy/ct_celeste.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_celeste.activeitem)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_celeste`
+- Level: `6`
+- Power: `4.54`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`broadsword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Broadsword), [`celestia`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Celestia), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`melee`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Melee), [`stardust`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Stardust), [`sword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Sword), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/melee/alta/heavy/ct_celeste.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/heavy/ct_celeste.activeitem)

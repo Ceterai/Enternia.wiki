@@ -1,55 +1,53 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) **Bishyn Hatch** is an uncommon lvl.4 [[ door|Doors ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A smooth ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] hatch.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/hatch/icon.png" alt="Bishyn Hatch icon" loading="lazy" width="auto" height="16px"/> **Bishyn Hatch** is an uncommon door.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A smooth <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png" alt="icon" width="16" height="16"/> [bishyn](https://ceterai.github.io/MyEnternia/Wiki/Bishyn) hatch.
 
-- [[ Alta|Alta ]]: Unlike a gateway, this hatch uses lots of small bishyn crystals to act as way blockers.
-- [Apex](https://starbounder.org/Apex): Don't get distracted while coming through.
-- [Avian](https://starbounder.org/Avian): A green crystal hatch.
-- [Floran](https://starbounder.org/Floran): Floran will ambush sssomeone here.
-- [Glitch](https://starbounder.org/Glitch): Wary. Sharp edges of this hatch looks really dangerous. Not to mention that it's made from poison crystals.
-- [Human](https://starbounder.org/Human): Why can't they use safer materials to build these?
-- [Hylotl](https://starbounder.org/Hylotl): This hatch was made from poisonous materials. Be careful when it closes or you can get hurt.
-- [Novakid](https://starbounder.org/Novakid): A poisonous vertical doorway.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: Unlike a gateway, this hatch uses lots of small bishyn crystals to act as way blockers.
+- Apex: Don't get distracted while coming through.
+- Avian: A green crystal hatch.
+- Floran: Floran will ambush sssomeone here.
+- Glitch: Wary. Sharp edges of this hatch looks really dangerous. Not to mention that it's made from poison crystals.
+- Human: Why can't they use safer materials to build these?
+- Hylotl: This hatch was made from poisonous materials. Be careful when it closes or you can get hurt.
+- Novakid: A poisonous horizontal doorway.
 
 </details>
 
-Health: 1.5  
+## Parameters
 
-### Crafting
+- Health: 1.5
+
+## Sources
 
 Can be crafted:
 
-- Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/icon.png) Bishyn Hatch x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
+- Tier 5 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/hatch/icon.png" alt="Bishyn Hatch icon" loading="lazy" width="auto" height="16px"/> Bishyn Hatch x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*16*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/chest/icon.png" alt="Bishyn Chest icon" loading="lazy" width="auto" height="16px"/> [Bishyn Chest](https://ceterai.github.io/MyEnternia/Wiki/BishynChest)
 
-</details>
+Can be bought from merchants:
 
-### Loot
+- [Alta Mechanic](https://ceterai.github.io/MyEnternia/Wiki/AltaMechanic)
 
-Can be found as loot in:
+Can be obtained from special items:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ Bishyn Chest|Bishyn-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_bishyn_loot.png" alt="Bishyn Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Bishyn Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/BishynLootCrate)
 
-### Found In Biomes
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found in following biomes:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-
-### Technical Information
-
-Tags: `alta` `bishyn` `crystal` `door` `mechanical` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_bishyn_hatch`  
-File path (GitHub link): [`/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/ct_bishyn_hatch.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_hatch/ct_bishyn_hatch.object)  
+- In-game ID: `ct_bishyn_hatch`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`bishyn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Bishyn), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`door`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Door), [`mechanical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Mechanical), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/biome/alterash_prime/bishyn/decorative/hatch/ct_bishyn_hatch.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bishyn/decorative/hatch/ct_bishyn_hatch.object)

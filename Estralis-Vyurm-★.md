@@ -1,0 +1,58 @@
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma_2.png" alt="Estralis Vyurm ★ icon" loading="lazy" width="auto" height="16px"/> **Estralis Vyurm ★** is a legendary one-handed poisonous unique weapon.
+
+An intelligent <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) plant that seems like it can think and feel things. I think it likes you.
+
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png" alt="Aya Virma icon" loading="lazy" width="auto" height="16px"/> [Aya Virma](https://ceterai.github.io/MyEnternia/Wiki/AyaVirma).
+
+## Ingame
+
+Radiomessages on pickup:
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+## Parameters
+
+### Estralistrains
+
+The plant has evolved and its vines are more powerful now:
+
+- max amount: 10 (instead of 8)
+- max length: 24 (instead of 20)
+
+Parameters:
+
+- Max Projectiles: 10
+- Guide Projectiles: `True`
+- Max Length: 24
+- Chain:
+  - Segment Size: 1.0
+  - Taper: 0.5
+  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_s.png`
+  - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_e.png`
+- Projectile Parameters:
+  - Knockback: 5
+  - Speed: 40
+  - Time To Live: 10
+- Energy Usage: 16
+- Fire Time: 0.2
+- Projectile Type: `ct_plasma_strain`
+- Base Dps: 4
+- Inaccuracy: 0.01
+
+## Sources
+
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+
+Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have it installed).
+
+## Technical Information
+
+- In-game ID: `ct_aya_virma-upgrade`
+- Level: `6`
+- Power: `3.85`
+- Rarity: `Legendary`
+- Tags: [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`wand`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Wand), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/unique/ct_aya_virma.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.activeitem)

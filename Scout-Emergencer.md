@@ -1,64 +1,76 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png) **Scout Emergencer** is an uncommon lvl.3 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ unique weapon|active-items#unique-weapons ]].  
-Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png" alt="Scout Emergencer icon" loading="lazy" width="auto" height="16px"/> **Scout Emergencer** is an uncommon one-handed electric unique weapon.
+
 An emergency tool used for self defence. LMB stuns enemies in front of you, holding it launches a signal rocket.  
-Produced as a neseccary survival tool, it is often used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_scout_set.png) [[ alta scouts|Scout-Set ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldiers|Sona-Soldier-Helmet ]] and independent adventurers.  
+Produced as a neseccary survival tool, it is often used by [alta scouts](https://ceterai.github.io/MyEnternia/Wiki/AltaScout), [sona soldiers](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldier) and independent adventurers.
 
-Race descriptions:
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Scout Protector ★ icon" loading="lazy" width="auto" height="16px"/> [Scout Protector ★](https://ceterai.github.io/MyEnternia/Wiki/ScoutProtector) at the Weapon Upgrade Anvil.
 
-- [[ Alta|Alta ]]: A trusty lifesaver. I can also bully random unsuspecting drois with this, so double points for that.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
+
+- Alta: A trusty lifesaver. I can also bully random unsuspecting drois with this, so double points for that.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Emergency
 
-**Emergency**: A set of emergency tools to save a scout's life. Press the button to create a discharge that will stun a monster, or hold it to launch an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ Emergencer Signal|Emergencer-Signal ]].  
-These signals are generated from an energy charge produced by putting effort on the respective triggering levers. It also consumes part of acquired energy from the suit if available, as well as the slowly-recharging energy cells.  
+A set of emergency tools to save a scout's life. Press the button to create a discharge that will stun a monster, or hold it to launch an [Emergencer Signal](https://ceterai.github.io/MyEnternia/Wiki/EmergencerSignal).  
+These signals are generated from an energy charge produced by putting effort on the respective triggering levers. It also consumes part of acquired energy from the suit if available, as well as the slowly-recharging energy cells.
 
-### Item Variants
+Parameters:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) **Scout Protector ★** is a legendary lvl.6 <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ unique weapon|active-items#unique-weapons ]].  
-Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This special tool with advanced mechanisms uses ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy for its charges. Anything to protect an [[ alta|Alta ]].  
-The casing of this improved version is made from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ bionix|Bion-Compound ]]. This ensures sturdines of the tool while making it lighter and more resistant to temperature changes.  
+- Base Dps: 2
+- Energy Usage: 12
+- Fire Time: 1.2
+- Press Type: `tazer`
+- Press Params:
+  - Params:
+    - Speed: 5
+    - Status Effects:  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png" alt="Ionic Shock icon" loading="lazy" width="auto" height="16px"/> [Ionic Shock](https://ceterai.github.io/MyEnternia/Wiki/IonicShock),  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"/> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis)
+- Hold Type: `rocket`
+- Hold Params:
+  - Type: `ct_emergencer_charge`
 
-#### Upgraded Primary Ability
-
-**Extra Emergency**: An improved set of emergency tools. Now includes a flashlight.
-Press - the discharge now dissipates 4x longer.
-Hold - 2x Emergencer Signals, now also charges 30% faster.  
-All enhanced capabilities are partially achieved due to the slightly increased size of the tool, allowing for more energy cell elements and receptors.  
+## Usage
 
 ### Crafting
 
+Can be used to craft:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_grass_blaster.png" alt="Alta Grass Blaster ★★ icon" loading="lazy" width="auto" height="16px"/> [Alta Grass Blaster ★★](https://ceterai.github.io/MyEnternia/Wiki/AltaGrassBlaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_gyera_blaster.png" alt="Gyera Blaster icon" loading="lazy" width="auto" height="16px"/> [Gyera Blaster](https://ceterai.github.io/MyEnternia/Wiki/GyeraBlaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_haven_thrower.png" alt="Haven Grassthrower ★★ icon" loading="lazy" width="auto" height="16px"/> [Haven Grassthrower ★★](https://ceterai.github.io/MyEnternia/Wiki/HavenGrassthrower)
+
+## Sources
+
 Can be crafted:
 
-- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]] (takes 4s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png) Scout Emergencer x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*3*
-  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 4s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png" alt="Scout Emergencer icon" loading="lazy" width="auto" height="16px"/> Scout Emergencer x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" alt="Titanium Bar icon" loading="lazy" width="14px" height="13px"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*3*
+  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" alt="Prism Shard icon" loading="lazy" width="10px" height="10px"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> [Datamass](https://ceterai.github.io/MyEnternia/Wiki/Datamass) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+## Technical Information
 
-### Technical Information
-
-Tags: `alta` `blaster` `electric` `emergency` `pistol` `ranged` `shock` `signalrocket` `tazer` `uncommon` `upgradeableweapon` `weapon`  
-Level: 3  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_scout_blaster`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.activeitem)  
+- In-game ID: `ct_alta_scout_blaster`
+- Level: `3`
+- Power: `2.0`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`blaster`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Blaster), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`emergency`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Emergency), [`pistol`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Pistol), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`shock`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shock), [`signalrocket`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Signalrocket), [`tazer`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tazer), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.activeitem)

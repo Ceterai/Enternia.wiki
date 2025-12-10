@@ -1,81 +1,89 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) **Verriskoywa Twin Miko Flower** is a common lvl.1 [[ breakable|Breakables ]].  
-Can be sold for *6* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Tall, pink reed flowers.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png" alt="Verriskoywa Twin Miko Flower icon" loading="lazy" width="auto" height="16px"/> **Verriskoywa Twin Miko Flower** is a common breakable object.
 
-<details><summary>Race descriptions: (Expand 7 items)</summary>
+Tall, pink reed flowers.
 
-- [Apex](https://starbounder.org/Apex): Reeds.
-- [Avian](https://starbounder.org/Avian): Just reeds.
-- [Floran](https://starbounder.org/Floran): Reedsss.
-- [Glitch](https://starbounder.org/Glitch): Disinterested. Just reeds.
-- [Human](https://starbounder.org/Human): Reeds.
-- [Hylotl](https://starbounder.org/Hylotl): Tall, leafy reeds.
-- [Novakid](https://starbounder.org/Novakid): It's just some reeds.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 7 items)</summary>
+
+- Apex: Reeds.
+- Avian: Just reeds.
+- Floran: Reedsss.
+- Glitch: Disinterested. Just reeds.
+- Human: Reeds.
+- Hylotl: Tall, leafy reeds.
+- Novakid: It's just some reeds.
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
+
+This object **doesn't drop itself** when broken.
+
+## Usage
 
 ### Crafting
 
-Can be crafted:
-
-- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) Verriskoywa Twin Miko Flower x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]] x*2*
-
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png" alt="Verriskoywa Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaMikoFlower)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Loot
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+Drops following **drop option 1** loot:
 
-</details>
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png" alt="Verriskoywa Prime Grass icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Prime Grass](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaPrimeGrass) (weight: 1.0)
 
-### Loot
+Drops following **drop option 2** loot:
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png" alt="Verriskoywa Prime Grass icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Prime Grass](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaPrimeGrass) x*1* (weight: 1.0)
 
-Contains following **drop option 1** loot:
+Drops following **drop option 3** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png" alt="Verriskoywa Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaMikoFlower) x*1* (weight: 1.0)
 
-Contains following **drop option 2** loot:
+Drops following **drop option 4** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/grass/prime/icon.png) [[ Verriskoywa Prime Grass|Verriskoywa-Prime-Grass ]] x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png" alt="Verriskoywa Twin Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Twin Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaTwinMikoFlower) x*1* (weight: 1.0)
 
-Contains following **drop option 3** loot:
+## Sources
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png) [[ Verriskoywa Miko Flower|Verriskoywa-Miko-Flower ]] x*1* (weight: 1.0)
+Can be crafted:
 
-Contains following **drop option 4** loot:
+- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png" alt="Verriskoywa Twin Miko Flower icon" loading="lazy" width="auto" height="16px"/> Verriskoywa Twin Miko Flower x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko/icon.png" alt="Verriskoywa Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaMikoFlower) x*2*
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]] x*1* (weight: 1.0)
+Found naturally in containers:
 
-</details>
+- <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" alt="Giant Flower Chest icon" loading="lazy" width="12px" height="9.75px"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)
 
-Can be found as loot in:
+Can be bought from merchants:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png) [[ Verriskoywa Twin Miko Flower|Verriskoywa-Twin-Miko-Flower ]]
+- [Alta Gardener](https://ceterai.github.io/MyEnternia/Wiki/AltaGardener)
 
-### Found In Biomes
+Given as rent by tenants:
 
-Can be found in following biomes:
+- [Alta Gardener](https://ceterai.github.io/MyEnternia/Wiki/AltaGardener)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - drops from objects, spawns in the biome
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_koywa_loot.png" alt="Koywa Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Koywa Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/KoywaLootCrate)
 
-Tags: `alterash` `common` `generic` `koywa` `nature`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_verriskoywa_miko_twin`  
-File path (GitHub link): [`/objects/biome/alterash/koywa/flowers/miko_twin/ct_verriskoywa_miko_twin.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/koywa/flowers/miko_twin/ct_verriskoywa_miko_twin.object)  
+Drops from destroyed obstacles:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/koywa/flowers/miko_twin/icon.png" alt="Verriskoywa Twin Miko Flower icon" loading="lazy" width="auto" height="16px"/> [Verriskoywa Twin Miko Flower](https://ceterai.github.io/MyEnternia/Wiki/VerriskoywaTwinMikoFlower)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_verriskoywa_miko_twin`
+- Level: `2`
+- Power: `1.5`
+- Rarity: `Common`
+- Colony tags: [`alterash`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alterash), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`koywa`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Koywa), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature)
+- File: [`/objects/biome/alterash/koywa/flowers/miko_twin/ct_verriskoywa_miko_twin.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/koywa/flowers/miko_twin/ct_verriskoywa_miko_twin.object)

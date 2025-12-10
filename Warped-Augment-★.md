@@ -1,40 +1,62 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warped_augment.png) **Warped Augment ★** is an uncommon lvl.4 [[ EPP augment|enhancement-items#EPP-augments ]].  
-Can be sold for *1500* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This mutated EPP module gives you <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) protection and makes you burst with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png) [[ Poison Clouds|Poison-Clouds ]].  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warped_augment.png" alt="Warped Augment ★ icon" loading="lazy" width="auto" height="16px"/> **Warped Augment ★** is an uncommon EPP augment.
 
-<details><summary>Pickup Messages: (Expand 2 items)</summary>
+This mutated EPP module gives you [poison](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison) protection and makes you burst with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png" alt="icon" width="16" height="16"/> [warped](https://ceterai.github.io/MyEnternia/Wiki/Warped) <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png" alt="Poison Clouds icon" loading="lazy" width="auto" height="16px"/> [Poison Clouds](https://ceterai.github.io/MyEnternia/Wiki/PoisonClouds).
 
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+## Ingame
+
+Radiomessages on pickup:
+
+- Beware of the warped items you just acquired. Warped is a form of wild growth found mainly on alterash planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
-- You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
+- You obtained an augment. These modules can provide a wide range of benefits. Install them to an Enviro Protection Pack (EPP) with a right-click.
 
-</details>
+## Parameters
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Applies effects:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- <img src="https://starbounder.org/mediawiki/images/9/91/Poison_Resist_Augment.png" alt="Poison Block icon" loading="lazy" width="11px" height="16px"/> [Poison Block (Augment)](https://starbounder.org/Poison_Resist_Augment)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png" alt="Poison Clouds icon" loading="lazy" width="auto" height="16px"/> [Poison Clouds](https://ceterai.github.io/MyEnternia/Wiki/PoisonClouds)
 
-</details>
+## Usage
 
-### Loot
+Can be inserted into an EPP or any other back item with an augment slot.
 
-Can be found as loot in:
+### Combining Augments
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+Can be combined with other augments with <img src="https://steamuserimages-a.akamaihd.net/ugc/492401650192978081/D36F8189998DD6C50ADDD04DE064D84870C0A9DE/" alt="Combineable Augments icon" width="16" height="16"/> [Combineable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=739151610) installed.
 
-### Found In Biomes
+### Swapping Augments
 
-Can be found in following biomes:
+Can be swapped with other augments with <img src="https://steamuserimages-a.akamaihd.net/ugc/2356013941929363543/DB06D6F43E428335A3B6E567CC64498DB56C3692/" alt="Swappable Augments icon" width="16" height="16"/> [Swappable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=2967291460) installed.
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+### Extracting Augments
 
-### Technical Information
+Can be extracted from EPPs with <img src="https://steamuserimages-a.akamaihd.net/ugc/170410764603380456/965B40D7069D38F5220D2BED17CFF797F73C775A/" alt="Augment Extractor icon" width="16" height="16"/> [Augment Extractor](https://steamcommunity.com/sharedfiles/filedetails/?id=855668523) installed.
 
-Tags: `augment` `enhancement` `uncommon` `warped`  
-Level: 4  
-In-game ID: `ct_warped_augment`  
-File path (GitHub link): [`/items/augments/back/ct_warped_augment.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_warped_augment.augment)  
+## Sources
+
+Found naturally in containers:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
+
+Can be bought from merchants:
+
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
+
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+Can be crafted in crafting stations from <img src="https://steamuserimages-a.akamaihd.net/ugc/1725415622662508240/E93CFAFD3B8C3CECA31CCAD9D803E03084024897/" alt="Augment Crafting Table icon" width="16" height="16"/> [Augment Crafting Table](https://steamcommunity.com/sharedfiles/filedetails/?id=2131697647) or <img src="https://steamuserimages-a.akamaihd.net/ugc/1860565926560529947/95E90B5B87E61148665672A6BEF957C94ADD0123/" alt="Craftable Augments icon" width="16" height="16"/> [Craftable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=2828132232) (if you have one of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_warped_augment`
+- Level: `4`
+- Power: `2.75`
+- Rarity: `Uncommon`
+- Tags: [`augment`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Augment), [`enhancement`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Enhancement), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped)
+- File: [`/items/augments/back/ct_warped_augment.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_warped_augment.augment)

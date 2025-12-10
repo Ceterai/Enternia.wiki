@@ -1,67 +1,63 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png) **Bulbonid** is a common lvl.1 [[ light|Lights ]].  
-Can be sold for *24* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A tall biocrystallic growth with brightly-lit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ bionid|Bionid ]] bulbs on top.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bionid/ct_bulbonid/icon.png" alt="Bulbonid icon" loading="lazy" width="auto" height="16px"/> **Bulbonid** is a common light source.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A tall biocrystallic growth with brightly-lit <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png" alt="icon" width="16" height="16"/> [bionid](https://ceterai.github.io/MyEnternia/Wiki/Bionid) bulbs on top.
 
-- [[ Alta|Alta ]]: This plant is growing bionid formations that glow with the energy it provides.
-- [Apex](https://starbounder.org/Apex): It's some kind of a natural light.
-- [Avian](https://starbounder.org/Avian): Those bulbs on it are way too big!
-- [Floran](https://starbounder.org/Floran): Floran want to ssslash white glowing ball!
-- [Glitch](https://starbounder.org/Glitch): Positive. It sure produces a lot of light.
-- [Human](https://starbounder.org/Human): A 'little' glowing flower.
-- [Hylotl](https://starbounder.org/Hylotl): This is a specimen of a natural light source.
-- [Novakid](https://starbounder.org/Novakid): Wow, those bulbs are glowin' really bright!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 12  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: This plant is growing bionid formations that glow with the energy it provides.
+- Apex: It's some kind of a natural light.
+- Avian: Those bulbs on it are way too big!
+- Floran: Floran want to ssslash white glowing ball!
+- Glitch: Positive. It sure produces a lot of light.
+- Human: A 'little' glowing flower.
+- Hylotl: This is a specimen of a natural light source.
+- Novakid: Wow, those bulbs are glowin' really bright!
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 12
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]] x*2* (weight: 1.0)
+## Loot
 
-Contains following **drop option 2** loot:
+Drops following **drop option 1** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]] x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png" alt="Bionid icon" loading="lazy" width="auto" height="16px"/> [Bionid](https://ceterai.github.io/MyEnternia/Wiki/Bionid) x*2* (weight: 1.0)
 
-Contains following **drop option 3** loot:
+Drops following **drop option 2** loot:
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png) [[ Bionid|Bionid ]] x*1* (weight: 1.0)
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png" alt="Bionid icon" loading="lazy" width="auto" height="16px"/> [Bionid](https://ceterai.github.io/MyEnternia/Wiki/Bionid) x*1* (weight: 1.0)
 
-</details>
+Drops following **drop option 3** loot:
 
-Can be found as loot in:
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bionid.png" alt="Bionid icon" loading="lazy" width="auto" height="16px"/> [Bionid](https://ceterai.github.io/MyEnternia/Wiki/Bionid) x*1* (weight: 1.0)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Bionid Loot Crate|Bionid-Loot-Crate ]]
+## Sources
 
-### Found In Biomes
+Found naturally in containers:
 
-Can be found in following biomes:
+- <img src="https://starbounder.org/mediawiki/images/9/9f/Hi-Tech_Chest_%28Blue%29.png" alt="Hi-Tech Chest (Blue) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Blue)](https://starbounder.org/Hi-Tech_Chest_(Blue))
+- <img src="https://starbounder.org/mediawiki/images/8/88/Hi-Tech_Chest_%28Green%29.png" alt="Hi-Tech Chest (Green) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Green)](https://starbounder.org/Hi-Tech_Chest_(Green))
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_bionid_loot.png" alt="Bionid Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Bionid Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/BionidLootCrate)
 
-Tags: `alterash_prime` `bionid` `common` `generic` `light` `nature`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_bulbonid`  
-File path (GitHub link): [`/objects/biome/alterash_prime/bionid/ct_bulbonid/ct_bulbonid.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bionid/ct_bulbonid/ct_bulbonid.object)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_bulbonid`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`bionid`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Bionid), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`light`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Light), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature)
+- File: [`/objects/biome/alterash_prime/bionid/ct_bulbonid/ct_bulbonid.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/bionid/ct_bulbonid/ct_bulbonid.object)

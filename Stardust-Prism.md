@@ -1,55 +1,45 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png) **Stardust Prism** is a legendary lvl.1 [[ breakable|Breakables ]].  
-Can be sold for *128* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This prism is packed with uncrystallized ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Can be destroyed to extract it.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/stardust/ct_stardust_prism/icon.png" alt="Stardust Prism icon" loading="lazy" width="auto" height="16px"/> **Stardust Prism** is a legendary breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+This prism is packed with uncrystallized <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust). Can be destroyed to extract it.
 
-- [[ Alta|Alta ]]: That large prism in the middle contains pure stardust. I can just break it to get it.
-- [Apex](https://starbounder.org/Apex): Light is refracted as it passes through this prism.
-- [Avian](https://starbounder.org/Avian): This crystal refracts light into pretty patterns.
-- [Floran](https://starbounder.org/Floran): Colours burssst out of this rock. Makes Floran curious.
-- [Glitch](https://starbounder.org/Glitch): Bewildered. I find these prism rocks to be quite mesmerising.
-- [Human](https://starbounder.org/Human): These rocks are responsible for the impressive light show.
-- [Hylotl](https://starbounder.org/Hylotl): Prisms are a true wonder of the natural world.
-- [Novakid](https://starbounder.org/Novakid): I enjoy a good light show!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 20  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: That large prism in the middle contains pure stardust. I can just break it to get it.
+- Apex: Light is refracted as it passes through this prism.
+- Avian: This crystal refracts light into pretty patterns.
+- Floran: Colours burssst out of this rock. Makes Floran curious.
+- Glitch: Bewildered. I find these prism rocks to be quite mesmerising.
+- Human: These rocks are responsible for the impressive light show.
+- Hylotl: Prisms are a true wonder of the natural world.
+- Novakid: I enjoy a good light show!
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 20
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ Stardust|Stardust ]] x*2* (weight: 1.0)
-- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*3* (weight: 1.0)
+## Loot
 
-</details>
+Drops following **drop option 1** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [Stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) x*2* (weight: 1.0)
+- <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" alt="Prism Shard icon" loading="lazy" width="10px" height="10px"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*3* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Starforest|Starforest ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Starfields|Starfields ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `generic` `legendary` `light` `stardust` `staris`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_stardust_prism`  
-File path (GitHub link): [`/objects/biome/stardust/ct_stardust_prism/ct_stardust_prism.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/stardust/ct_stardust_prism/ct_stardust_prism.object)  
+- In-game ID: `ct_stardust_prism`
+- Level: `7`
+- Power: `4.0`
+- Rarity: `Legendary`
+- Colony tags: [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`light`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Light), [`stardust`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Stardust)
+- File: [`/objects/biome/stardust/ct_stardust_prism/ct_stardust_prism.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/stardust/ct_stardust_prism/ct_stardust_prism.object)

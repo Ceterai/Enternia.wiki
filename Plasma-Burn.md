@@ -1,24 +1,25 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) **Plasma Burn** is a [[ status effect|status-effects ]].  
-Repeatedly damages you with pure ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage). Having ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]] blocks the effect, <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance) minimizes the damage, [[ Fire Status Immunity|Fire-Status-Immunity ]] decreases the damage, ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]] increases the damage.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png" alt="Plasma Burn icon" loading="lazy" width="auto" height="16px"/> **Plasma Burn** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
-Default duration: 4s  
+Repeatedly damages you with pure [plasma](https://ceterai.github.io/MyEnternia/Wiki/Tags/Plasma). Having <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png" alt="icon" width="16" height="16"/> [plasma immunity](https://ceterai.github.io/MyEnternia/Wiki/Alternia#immunity) blocks the effect, <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Immunity icon" loading="lazy" width="16px" height="16px"/> [Electric Immunity](https://starbounder.org/Electric_Resistance) minimizes the damage, [Fire Status Immunity](https://ceterai.github.io/MyEnternia/Wiki/FireStatusImmunity) decreases the damage, <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png" alt="Hevikai icon" loading="lazy" width="auto" height="16px"/> [Hevikai](https://ceterai.github.io/MyEnternia/Wiki/Hevikai) increases the damage.
+
+## Parameters
+
+Blocking Stat: `plasmaStatusImmunity`  
+Default Duration: 4s  
 Effect parameters:
 
-- Interval: 1.0  
-- Health percentage: 0.03  
-- Damage kind: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Pure Plasma|Pure-Plasma ]]  
+- Interval: 1.0
+- Health Percentage: 0.03
+- Damage Kind: <img src="/damage/ct_plasma.png" alt="Plasma icon" loading="lazy" width="16px" height="16px"/> [Plasma](Alternia#damage)
 - Animation:
+  - Color: `fade=0050c0=0.25`
+  - Particles:  `sparks_dense`
+  - Lights:  `mid`
+- Semi Immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Status Immunity icon" loading="lazy" width="16px" height="16px"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)
+- Mini Immunity: `fireStatusImmunity`
+- Vulnerability: `hevikai`
 
-  - Color: `fade=0050c0=0.25`  
-  - Particles: `sparks_dense`  
-  - Lights: `mid`  
+## Technical Information
 
-- Semi immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
-- Mini immunity: `fireStatusImmunity`  
-- Vulnerability: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hevikai.png) [[ Hevikai|Hevikai ]]  
-
-### Technical Information
-
-In-game ID: `ct_plasma_burn`  
-File path (GitHub link): [`/stats/effects/ct_plasma_burn.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_plasma_burn.statuseffect)  
+- In-game ID: `ct_plasma_burn`
+- File: [`/stats/effects/ct_plasma_burn.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_plasma_burn.statuseffect)

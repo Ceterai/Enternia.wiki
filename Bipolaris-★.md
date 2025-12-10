@@ -1,47 +1,75 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png) **Bipolaris ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png" alt="Bipolaris ★ icon" loading="lazy" width="auto" height="16px"/> **Bipolaris ★** is a legendary two-handed electric assault rifle.
+
 A tool of presicion that doesn't choose sides, but is able to switch between them. Some call it a weapon, and some... a work of art.  
-Its wiring and energy flow is close to perfection, at least as much as possible for an alta.  
+Its wiring and energy flow is close to perfection, at least as much as possible for an alta.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: The colors are pretty cool on this one. Need to get lights in similar colors in my room some day.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: The colors are pretty cool on this one. Need to get lights in similar colors in my room some day.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Dual Blast
 
-**Dual Blast**: Able to switch resulting energy from ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [[ plasma balls|Plasma-Ball ]] to accelerated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [[ ions|Ion ]].
-Firemodes: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage), ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage).  
+Able to switch resulting energy from [plasma balls](https://ceterai.github.io/MyEnternia/Wiki/plasmaballs) to accelerated [ions](https://ceterai.github.io/MyEnternia/Wiki/ions).
+Firemodes: [plasma](https://ceterai.github.io/MyEnternia/Wiki/Tags/Plasma), [ionic](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ionic).
 
-### Alt Ability
+Parameters:
 
-**Intertwined**: A bi-energy switch with additional attachments.
+- Fire Time: 0.1
+- Base Dps: 9
+- Energy Usage: 36
+- Default Fire Type: `plasma`
+- Fire Types:
+  - Plasma:
+    - Press Type: `blast`
+    - Press Params:
+      - Type: `ct_plasma_medium`
+      - Sound: `plasma`
+    - Hold Time Max:
+  - Ionic:
+    - Press Type: `blast`
+    - Press Params:
+      - Type: `ct_ionic_medium`
+      - Sound: `ionic`
+    - Hold Time Max:
+
+### Intertwined
+
+A bi-energy switch with additional attachments.
 Press - change attachments: none, laser, flashlight;
-Hold - change firemodes.  
+Hold - change firemodes.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Parameters:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- Fire Types:  `plasma`,  `ionic`
+- Attachments:  `none`,  `laser`,  `stabilizer`
 
-</details>
+## Sources
 
-### Loot
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Tags: `alta` `assaultrifle` `electric` `ionic` `legendary` `plasma` `ranged` `weapon`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_bipolaris`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/rifle/ct_bipolaris.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.activeitem)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_bipolaris`
+- Level: `6`
+- Power: `3.85`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`assaultrifle`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Assaultrifle), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`ionic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ionic), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`plasma`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Plasma), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/rifle/ct_bipolaris.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.activeitem)

@@ -1,43 +1,47 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) **Alta Lab Gateway** is an uncommon lvl.4 [[ door|Doors ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A protective bionid blast door.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png" alt="Alta Lab Gateway icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Gateway** is an uncommon door.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A protective 2x5 bionid blast door. **Can be placed both vertically and horizontally.**
 
-- [[ Alta|Alta ]]: Airtight blast door, used mainly in alta labs.
-- [Apex](https://starbounder.org/Apex): This door is entirely secure.
-- [Avian](https://starbounder.org/Avian): A totally sturdy door.
-- [Floran](https://starbounder.org/Floran): Floran hide behind door. Jump out. Ssstab!
-- [Glitch](https://starbounder.org/Glitch): Approving. A flawless door.
-- [Human](https://starbounder.org/Human): An impenetrable executive door.
-- [Hylotl](https://starbounder.org/Hylotl): A robust executive door.
-- [Novakid](https://starbounder.org/Novakid): This door sure is swish.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: Airtight blast door, used mainly in alta labs.
+- Apex: This door is entirely secure.
+- Avian: A totally sturdy door.
+- Floran: Floran hide behind door. Jump out. Ssstab!
+- Glitch: Approving. A flawless door.
+- Human: An impenetrable executive door.
+- Hylotl: A robust executive door.
+- Novakid: This door sure is swish.
 
 </details>
 
-Health: 3.0  
+## Parameters
 
-### Crafting
+- Health: 3.0
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png) Alta Lab Gateway x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png" alt="Alta Lab Gateway icon" loading="lazy" width="auto" height="16px"/> Alta Lab Gateway x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*8*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*2*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- [Alta Lab Archiver](https://ceterai.github.io/MyEnternia/Wiki/AltaLabArchiver)
+- [Alta Mechanic](https://ceterai.github.io/MyEnternia/Wiki/AltaMechanic)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alta` `alta_lab` `door` `mechanical` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_lab_gateway`  
-File path (GitHub link): [`/objects/alta/lab/gateway/ct_alta_lab_gateway.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/gateway/ct_alta_lab_gateway.object)  
+- In-game ID: `ct_alta_lab_gateway`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`door`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Door), [`mechanical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Mechanical), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/alta/lab/gateway/ct_alta_lab_gateway.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/gateway/ct_alta_lab_gateway.object)

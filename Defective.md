@@ -1,20 +1,21 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_defective.png) **Defective** is a [[ status effect|status-effects ]].  
-Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_defective.png" alt="Defective icon" loading="lazy" width="auto" height="16px"/> **Defective** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Default duration: 0s  
+Repeatedly damages enemies around you with electricity. Damage is dependant on your max health.
+
+## Parameters
+
+Default Duration:  
 Effect parameters:
 
 - Animation:
+  - Particles:  `sparks`
+- Bolt Interval: 1.0
+- Jump Distance: 2
+- Damage From Max Health: `True`
+- Damage From Max Health Percent: 0.05
+- Damage Clamp: `True`
 
-  - Particles: `sparks`  
+## Technical Information
 
-- Bolt interval: 1.0  
-- Jump distance: 2  
-- Damage from max health: `True`  
-- Damage from max health percent: 0.05  
-- Damage clamp: `True`  
-
-### Technical Information
-
-In-game ID: `ct_defective`  
-File path (GitHub link): [`/stats/effects/ct_defective.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_defective.statuseffect)  
+- In-game ID: `ct_defective`
+- File: [`/stats/effects/ct_defective.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_defective.statuseffect)

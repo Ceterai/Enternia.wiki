@@ -1,110 +1,207 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) **Datamass** is an uncommon lvl.3 [[ crafting material|generic-items#crafting-materials ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> **Datamass** is a common crafting material.
+
 A compact encrypted data storage that can be used for storing blueprints, codex info and other data. Right now it's empty.  
-A very popular mini-device among [[ altas|Alta ]]. Apart from being used as data storage, it can also be used as automated databases for other [[ alta technology|Alta#technology ]], like AI for [[ alta robotics|Alta#robotics ]].
+A very popular mini-device among [altas](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta). Apart from being used as data storage, it can also be used as automated databases for other [alta technology](https://ceterai.github.io/MyEnternia/Wiki/Alta#technology), like AI for [alta robotics](https://ceterai.github.io/MyEnternia/Wiki/altarobotics).
 
-Looks and works similarly to human USB Drives, except with integrated data protection measures, like encryption, and small shape differences - datamasses are cylindrical, so you don't have to worry about what side to insert it with, and have unified size regulations to be able to fit in most alta devices.  
+Looks and works similarly to human USB Drives, except with integrated data protection measures, like encryption, and small shape differences - datamasses are cylindrical, so you don't have to worry about what side to insert it with, and have unified size regulations to be able to fit in most alta devices.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: It's small enough and has a keychain ring slot. Very convenient. I can use these almost anywhere, the only problem is to find the right data.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: It's small enough and has a keychain ring slot. Very convenient. I can use these almost anywhere, the only problem is to find the right data.
 
-- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
-These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
+Radiomessages on pickup:
 
-</details>
+- You've found an alta datamass. These tiny portable databases tend to contain important encrypted info used by alta crafting stations to unlock various blueprints.  
+These can either be crafted or found in random alta pods on alterash planets.
+
+## Usage
 
 ### Crafting
 
+<details markdown="1"><summary>Can be used to craft: (Expand 105 items)</summary>
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png" alt="A.R.C.O. Research icon" loading="lazy" width="auto" height="16px"/> [A.R.C.O. Research](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Research)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="About Yaara Keepers icon" loading="lazy" width="auto" height="16px"/> [About Yaara Keepers](https://ceterai.github.io/MyEnternia/Wiki/AboutYaaraKeepers)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/aichips/ct_alta_ai_chip.png" alt="Alta Basic A.I. Chip icon" loading="lazy" width="auto" height="16px"/> [Alta Basic A.I. Chip](https://ceterai.github.io/MyEnternia/Wiki/AltaBasicA.I.Chip)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/clean/broom/icon.png" alt="Alta Broom icon" loading="lazy" width="auto" height="16px"/> [Alta Broom](https://ceterai.github.io/MyEnternia/Wiki/AltaBroom)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/brush/icon.png" alt="Alta Brush icon" loading="lazy" width="auto" height="16px"/> [Alta Brush](https://ceterai.github.io/MyEnternia/Wiki/AltaBrush)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/nets/bug_net/icon.png" alt="Alta Bug Net icon" loading="lazy" width="auto" height="16px"/> [Alta Bug Net](https://ceterai.github.io/MyEnternia/Wiki/AltaBugNet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/cleaner/icon.png" alt="Alta Cleaner icon" loading="lazy" width="auto" height="16px"/> [Alta Cleaner](https://ceterai.github.io/MyEnternia/Wiki/AltaCleaner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/climb/climbing_tool/icon.png" alt="Alta Climbing Tool icon" loading="lazy" width="auto" height="16px"/> [Alta Climbing Tool](https://ceterai.github.io/MyEnternia/Wiki/AltaClimbingTool)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png" alt="Alta Datacenter icon" loading="lazy" width="auto" height="16px"/> [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/drill/icon.png" alt="Alta Drill icon" loading="lazy" width="auto" height="16px"/> [Alta Drill](https://ceterai.github.io/MyEnternia/Wiki/AltaDrill)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/energy_drill/icon.png" alt="Alta Energy Laser icon" loading="lazy" width="auto" height="16px"/> [Alta Energy Laser](https://ceterai.github.io/MyEnternia/Wiki/AltaEnergyLaser)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/lights/flashlight/icon.png" alt="Alta Flashlight icon" loading="lazy" width="auto" height="16px"/> [Alta Flashlight](https://ceterai.github.io/MyEnternia/Wiki/AltaFlashlight)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/clean/foam_sprayer/icon.png" alt="Alta Foam Sprayer icon" loading="lazy" width="auto" height="16px"/> [Alta Foam Sprayer](https://ceterai.github.io/MyEnternia/Wiki/AltaFoamSprayer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/grab/grabber/icon.png" alt="Alta Grabber icon" loading="lazy" width="auto" height="16px"/> [Alta Grabber](https://ceterai.github.io/MyEnternia/Wiki/AltaGrabber)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/climb/grappler/icon.png" alt="Alta Grappler icon" loading="lazy" width="auto" height="16px"/> [Alta Grappler](https://ceterai.github.io/MyEnternia/Wiki/AltaGrappler)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/hover_tool/icon.png" alt="Alta Hover Tool icon" loading="lazy" width="auto" height="16px"/> [Alta Hover Tool](https://ceterai.github.io/MyEnternia/Wiki/AltaHoverTool)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/lights/illuminator/icon.png" alt="Alta Illuminator icon" loading="lazy" width="auto" height="16px"/> [Alta Illuminator](https://ceterai.github.io/MyEnternia/Wiki/AltaIlluminator)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/lab.png" alt="Alta Lab Android icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Android](https://ceterai.github.io/MyEnternia/Wiki/AltaLabAndroid)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/cut/lumber_cutter/icon.png" alt="Alta Lumber Cutter icon" loading="lazy" width="auto" height="16px"/> [Alta Lumber Cutter](https://ceterai.github.io/MyEnternia/Wiki/AltaLumberCutter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/mining_drone/icon.png" alt="Alta Mining Drone icon" loading="lazy" width="auto" height="16px"/> [Alta Mining Drone](https://ceterai.github.io/MyEnternia/Wiki/AltaMiningDrone)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/null_hover_tool/icon.png" alt="Alta Null Hover Tool icon" loading="lazy" width="auto" height="16px"/> [Alta Null Hover Tool](https://ceterai.github.io/MyEnternia/Wiki/AltaNullHoverTool)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/clean/pollen_pump/icon.png" alt="Alta Pollen Pump icon" loading="lazy" width="auto" height="16px"/> [Alta Pollen Pump](https://ceterai.github.io/MyEnternia/Wiki/AltaPollenPump)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/power_drill/icon.png" alt="Alta Powerdrill icon" loading="lazy" width="auto" height="16px"/> [Alta Powerdrill](https://ceterai.github.io/MyEnternia/Wiki/AltaPowerdrill)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/grab/preserver/icon.png" alt="Alta Preserver icon" loading="lazy" width="auto" height="16px"/> [Alta Preserver](https://ceterai.github.io/MyEnternia/Wiki/AltaPreserver)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/climb/quick_builder/icon.png" alt="Alta Quick Builder icon" loading="lazy" width="auto" height="16px"/> [Alta Quick Builder](https://ceterai.github.io/MyEnternia/Wiki/AltaQuickBuilder)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/grab/relocator/icon.png" alt="Alta Relocator icon" loading="lazy" width="auto" height="16px"/> [Alta Relocator](https://ceterai.github.io/MyEnternia/Wiki/AltaRelocator)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/rod/icon.png" alt="Alta Rod icon" loading="lazy" width="auto" height="16px"/> [Alta Rod](https://ceterai.github.io/MyEnternia/Wiki/AltaRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/scanner/icon.png" alt="Alta Scanner icon" loading="lazy" width="auto" height="16px"/> [Alta Scanner](https://ceterai.github.io/MyEnternia/Wiki/AltaScanner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/clean/slime_cleaner/icon.png" alt="Alta Slime Cleaner icon" loading="lazy" width="auto" height="16px"/> [Alta Slime Cleaner](https://ceterai.github.io/MyEnternia/Wiki/AltaSlimeCleaner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/clean/slime_sprayer/icon.png" alt="Alta Slime Sprayer icon" loading="lazy" width="auto" height="16px"/> [Alta Slime Sprayer](https://ceterai.github.io/MyEnternia/Wiki/AltaSlimeSprayer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/till/tiller/icon.png" alt="Alta Tiller icon" loading="lazy" width="auto" height="16px"/> [Alta Tiller](https://ceterai.github.io/MyEnternia/Wiki/AltaTiller)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/umbrella/icon.png" alt="Alta Umbrella icon" loading="lazy" width="auto" height="16px"/> [Alta Umbrella](https://ceterai.github.io/MyEnternia/Wiki/AltaUmbrella)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/altan_umbrella/icon.png" alt="Altan Umbrella icon" loading="lazy" width="auto" height="16px"/> [Altan Umbrella](https://ceterai.github.io/MyEnternia/Wiki/AltanUmbrella)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/water/altan_can/icon.png" alt="Altan Watercan icon" loading="lazy" width="auto" height="16px"/> [Altan Watercan](https://ceterai.github.io/MyEnternia/Wiki/AltanWatercan)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Altaponics icon" loading="lazy" width="auto" height="16px"/> [Altaponics](https://ceterai.github.io/MyEnternia/Wiki/Altaponics)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/alta.png" alt="Android icon" loading="lazy" width="auto" height="16px"/> [Android](https://ceterai.github.io/MyEnternia/Wiki/Android)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png" alt="Astera Industries icon" loading="lazy" width="auto" height="16px"/> [Astera Industries](https://ceterai.github.io/MyEnternia/Wiki/AsteraIndustries)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/ayaka_rod/icon.png" alt="Ayaka Rod icon" loading="lazy" width="auto" height="16px"/> [Ayaka Rod](https://ceterai.github.io/MyEnternia/Wiki/AyakaRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/nets/bion_net/icon.png" alt="Bion Bug Net icon" loading="lazy" width="auto" height="16px"/> [Bion Bug Net](https://ceterai.github.io/MyEnternia/Wiki/BionBugNet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/bion_rod/icon.png" alt="Bion Rod icon" loading="lazy" width="auto" height="16px"/> [Bion Rod](https://ceterai.github.io/MyEnternia/Wiki/BionRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/nets/bug_lover/icon.png" alt="Bug Lover icon" loading="lazy" width="auto" height="16px"/> [Bug Lover](https://ceterai.github.io/MyEnternia/Wiki/BugLover)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/scan/cave_detector/icon.png" alt="Cave Detector icon" loading="lazy" width="auto" height="16px"/> [Cave Detector](https://ceterai.github.io/MyEnternia/Wiki/CaveDetector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/celestial_rod/icon.png" alt="Celestial Rod icon" loading="lazy" width="auto" height="16px"/> [Celestial Rod](https://ceterai.github.io/MyEnternia/Wiki/CelestialRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/grab/ceter_relocator/icon.png" alt="Ceter-Relocator icon" loading="lazy" width="auto" height="16px"/> [Ceter-Relocator](https://ceterai.github.io/MyEnternia/Wiki/Ceter-Relocator)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png" alt="Ceterai Project Database icon" loading="lazy" width="auto" height="16px"/> [Ceterai Project Database](https://ceterai.github.io/MyEnternia/Wiki/CeteraiProjectDatabase)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/green_umbrella/icon.png" alt="Ceterteal Umbrella icon" loading="lazy" width="auto" height="16px"/> [Ceterteal Umbrella](https://ceterai.github.io/MyEnternia/Wiki/CetertealUmbrella)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png" alt="Combat Protocol Datamass icon" loading="lazy" width="auto" height="16px"/> [Combat Protocol Datamass](https://ceterai.github.io/MyEnternia/Wiki/CombatProtocolDatamass)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png" alt="Complicated Nature of Bion icon" loading="lazy" width="auto" height="16px"/> [Complicated Nature of Bion](https://ceterai.github.io/MyEnternia/Wiki/ComplicatedNatureofBion)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/cut/composite_cutter/icon.png" alt="Composite Cutter icon" loading="lazy" width="auto" height="16px"/> [Composite Cutter](https://ceterai.github.io/MyEnternia/Wiki/CompositeCutter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/composite_rod/icon.png" alt="Composite Rod icon" loading="lazy" width="auto" height="16px"/> [Composite Rod](https://ceterai.github.io/MyEnternia/Wiki/CompositeRod)
+- `ct_alta_crafting_station2`
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png" alt="EDS Database icon" loading="lazy" width="auto" height="16px"/> [EDS Database](https://ceterai.github.io/MyEnternia/Wiki/EDSDatabase)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"/> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png" alt="Elite Protection Order icon" loading="lazy" width="auto" height="16px"/> [Elite Protection Order](https://ceterai.github.io/MyEnternia/Wiki/EliteProtectionOrder)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"/> [Enchanted Datamass](https://ceterai.github.io/MyEnternia/Wiki/EnchantedDatamass)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rail/energy_hook/icon.png" alt="Energy Hook icon" loading="lazy" width="auto" height="16px"/> [Energy Hook](https://ceterai.github.io/MyEnternia/Wiki/EnergyHook)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/energy_rod/icon.png" alt="Energy Rod icon" loading="lazy" width="auto" height="16px"/> [Energy Rod](https://ceterai.github.io/MyEnternia/Wiki/EnergyRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/cut/erkut/icon.png" alt="Erkut R300 icon" loading="lazy" width="auto" height="16px"/> [Erkut R300](https://ceterai.github.io/MyEnternia/Wiki/ErkutR300)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png" alt="Eva Nature icon" loading="lazy" width="auto" height="16px"/> [Eva Nature](https://ceterai.github.io/MyEnternia/Wiki/EvaNature)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/fossil_cleaner/icon.png" alt="Fossil Cleaner icon" loading="lazy" width="auto" height="16px"/> [Fossil Cleaner](https://ceterai.github.io/MyEnternia/Wiki/FossilCleaner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/ghearun_brush/icon.png" alt="Ghearun Brush icon" loading="lazy" width="auto" height="16px"/> [Ghearun Brush](https://ceterai.github.io/MyEnternia/Wiki/GhearunBrush)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/ghearun_drill/icon.png" alt="Ghearun Drill icon" loading="lazy" width="auto" height="16px"/> [Ghearun Drill](https://ceterai.github.io/MyEnternia/Wiki/GhearunDrill)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png" alt="Ghearun Excavation Protocol icon" loading="lazy" width="auto" height="16px"/> [Ghearun Excavation Protocol](https://ceterai.github.io/MyEnternia/Wiki/GhearunExcavationProtocol)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/water/gyera_can/icon.png" alt="Gyera Watering Can icon" loading="lazy" width="auto" height="16px"/> [Gyera Watering Can](https://ceterai.github.io/MyEnternia/Wiki/GyeraWateringCan)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/nets/haven_catcher/icon.png" alt="Haven Catcher icon" loading="lazy" width="auto" height="16px"/> [Haven Catcher](https://ceterai.github.io/MyEnternia/Wiki/HavenCatcher)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/till/haven_tiller/icon.png" alt="Haven Tiller icon" loading="lazy" width="auto" height="16px"/> [Haven Tiller](https://ceterai.github.io/MyEnternia/Wiki/HavenTiller)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png" alt="Hevika Ordis Welcome Message icon" loading="lazy" width="auto" height="16px"/> [Hevika Ordis Welcome Message](https://ceterai.github.io/MyEnternia/Wiki/HevikaOrdisWelcomeMessage)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/capital.png" alt="Imperial Android icon" loading="lazy" width="auto" height="16px"/> [Imperial Android](https://ceterai.github.io/MyEnternia/Wiki/ImperialAndroid)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png" alt="Ion Core Monitoring icon" loading="lazy" width="auto" height="16px"/> [Ion Core Monitoring](https://ceterai.github.io/MyEnternia/Wiki/IonCoreMonitoring)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/cut/ionic_cutter/icon.png" alt="Ionic Cutter icon" loading="lazy" width="auto" height="16px"/> [Ionic Cutter](https://ceterai.github.io/MyEnternia/Wiki/IonicCutter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/ionic.png" alt="Ionic Drone ★★ icon" loading="lazy" width="auto" height="16px"/> [Ionic Drone ★★](https://ceterai.github.io/MyEnternia/Wiki/IonicDrone)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/purple_umbrella/icon.png" alt="Ionic Umbrella icon" loading="lazy" width="auto" height="16px"/> [Ionic Umbrella](https://ceterai.github.io/MyEnternia/Wiki/IonicUmbrella)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/metrocop.png" alt="Metrocop Set icon" loading="lazy" width="auto" height="16px"/> [Metrocop Set](https://ceterai.github.io/MyEnternia/Wiki/MetrocopSet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/mini.png" alt="Minidrone icon" loading="lazy" width="auto" height="16px"/> [Minidrone](https://ceterai.github.io/MyEnternia/Wiki/Minidrone)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/blue_umbrella/icon.png" alt="Omniblue Umbrella icon" loading="lazy" width="auto" height="16px"/> [Omniblue Umbrella](https://ceterai.github.io/MyEnternia/Wiki/OmniblueUmbrella)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png" alt="On Tavriya Climate icon" loading="lazy" width="auto" height="16px"/> [On Tavriya Climate](https://ceterai.github.io/MyEnternia/Wiki/OnTavriyaClimate)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/scan/ore_detector/icon.png" alt="Ore Detector icon" loading="lazy" width="auto" height="16px"/> [Ore Detector](https://ceterai.github.io/MyEnternia/Wiki/OreDetector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/mine/photon_drill/icon.png" alt="Photon Drill icon" loading="lazy" width="auto" height="16px"/> [Photon Drill](https://ceterai.github.io/MyEnternia/Wiki/PhotonDrill)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png" alt="Protomask icon" loading="lazy" width="auto" height="16px"/> [Protomask](https://ceterai.github.io/MyEnternia/Wiki/Protomask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png" alt="Prototype: The Dreamer icon" loading="lazy" width="auto" height="16px"/> [Prototype: The Dreamer](https://ceterai.github.io/MyEnternia/Wiki/Prototype-TheDreamer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rail/hook/icon.png" alt="Rail Hook icon" loading="lazy" width="auto" height="16px"/> [Rail Hook](https://ceterai.github.io/MyEnternia/Wiki/RailHook)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/helpers/roomba.png" alt="Roomba icon" loading="lazy" width="auto" height="16px"/> [Roomba](https://ceterai.github.io/MyEnternia/Wiki/Roomba)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/scout.png" alt="Scout Drone icon" loading="lazy" width="auto" height="16px"/> [Scout Drone](https://ceterai.github.io/MyEnternia/Wiki/ScoutDrone)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png" alt="Scout Emergencer icon" loading="lazy" width="auto" height="16px"/> [Scout Emergencer](https://ceterai.github.io/MyEnternia/Wiki/ScoutEmergencer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/scout.png" alt="Scout Set icon" loading="lazy" width="auto" height="16px"/> [Scout Set](https://ceterai.github.io/MyEnternia/Wiki/ScoutSet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png" alt="Scout's Lightwear icon" loading="lazy" width="auto" height="16px"/> [Scout's Lightwear](https://ceterai.github.io/MyEnternia/Wiki/Scout'sLightwear)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png" alt="Security Armor icon" loading="lazy" width="auto" height="16px"/> [Security Armor](https://ceterai.github.io/MyEnternia/Wiki/SecurityArmor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/security.png" alt="Security Drone icon" loading="lazy" width="auto" height="16px"/> [Security Drone](https://ceterai.github.io/MyEnternia/Wiki/SecurityDrone)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/legwear/icon.png" alt="Security Greaves icon" loading="lazy" width="auto" height="16px"/> [Security Greaves](https://ceterai.github.io/MyEnternia/Wiki/SecurityGreaves)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png" alt="Security Helmet icon" loading="lazy" width="auto" height="16px"/> [Security Helmet](https://ceterai.github.io/MyEnternia/Wiki/SecurityHelmet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Security Protocol Datamass icon" loading="lazy" width="auto" height="16px"/> [Security Protocol Datamass](https://ceterai.github.io/MyEnternia/Wiki/SecurityProtocolDatamass)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/silk_brush/icon.png" alt="Silk Brush icon" loading="lazy" width="auto" height="16px"/> [Silk Brush](https://ceterai.github.io/MyEnternia/Wiki/SilkBrush)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/till/space_tiller/icon.png" alt="Space Tiller icon" loading="lazy" width="auto" height="16px"/> [Space Tiller](https://ceterai.github.io/MyEnternia/Wiki/SpaceTiller)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/spider.png" alt="Spider Droid icon" loading="lazy" width="auto" height="16px"/> [Spider Droid](https://ceterai.github.io/MyEnternia/Wiki/SpiderDroid)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/star_catcher/icon.png" alt="Star Catcher icon" loading="lazy" width="auto" height="16px"/> [Star Catcher](https://ceterai.github.io/MyEnternia/Wiki/StarCatcher)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rain/star_parasol/icon.png" alt="Star Parasol icon" loading="lazy" width="auto" height="16px"/> [Star Parasol](https://ceterai.github.io/MyEnternia/Wiki/StarParasol)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/brushes/starmatter_brush/icon.png" alt="Starmatter Brush icon" loading="lazy" width="auto" height="16px"/> [Starmatter Brush](https://ceterai.github.io/MyEnternia/Wiki/StarmatterBrush)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png" alt="Velocity Eaters icon" loading="lazy" width="auto" height="16px"/> [Velocity Eaters](https://ceterai.github.io/MyEnternia/Wiki/VelocityEaters)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Viona Miazma Monitoring icon" loading="lazy" width="auto" height="16px"/> [Viona Miazma Monitoring](https://ceterai.github.io/MyEnternia/Wiki/VionaMiazmaMonitoring)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png" alt="VR Headset icon" loading="lazy" width="auto" height="16px"/> [VR Headset](https://ceterai.github.io/MyEnternia/Wiki/VRHeadset)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/helpers/waiter.png" alt="Waiter icon" loading="lazy" width="auto" height="16px"/> [Waiter](https://ceterai.github.io/MyEnternia/Wiki/Waiter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png" alt="Warped Containment icon" loading="lazy" width="auto" height="16px"/> [Warped Containment](https://ceterai.github.io/MyEnternia/Wiki/WarpedContainment)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/rods/warped_rod/icon.png" alt="Warped Rod icon" loading="lazy" width="auto" height="16px"/> [Warped Rod](https://ceterai.github.io/MyEnternia/Wiki/WarpedRod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/watcher.png" alt="Watcher Drone icon" loading="lazy" width="auto" height="16px"/> [Watcher Drone](https://ceterai.github.io/MyEnternia/Wiki/WatcherDrone)
+
+</details>
+
+## Sources
+
 Can be crafted:
 
-- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) Datamass x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" width="10" height="10"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png) [[ Ayaka Wood|Ayaka-Wood ]] x*1*
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> Datamass x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/c/c0/Prism_Shard.png" alt="Prism Shard icon" loading="lazy" width="10px" height="10px"/> [Prism Shard](https://starbounder.org/Prism_Shard) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [Ionic Ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ayaka_wood.png" alt="Ayaka Wood icon" loading="lazy" width="auto" height="16px"/> [Ayaka Wood](https://ceterai.github.io/MyEnternia/Wiki/AyakaWood) x*1*
 
-<details><summary>Can be used to craft: (Expand 35 items)</summary>
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ About Yaara Keepers|About-Yaara-Keepers ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/scanner/icon.png) [[ Alta Scanner|Alta-Scanner ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/astera.png) [[ Astera Industries|Astera-Industries ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Complicated Nature of Bion|Complicated-Nature-of-Bion ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Enchanted Datamass|Enchanted-Datamass ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arknight.png) [[ Eva Nature|Eva-Nature ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/gheatsyn.png) [[ Ghearun Excavation Protocol|Ghearun-Excavation-Protocol ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/hevika.png) [[ Hevika Ordis Welcome Message|Hevika-Ordis-Welcome-Message ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ion Core Monitoring|Ion-Core-Monitoring ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_ionic_drone.png) [[ Ionic Drone ★★|Ionic-Drone-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_metrocop_set.png) [[ Metrocop Set|Metrocop-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_mini_drone.png) [[ Minidrone|Minidrone ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_scout_drone.png) [[ Scout Drone|Scout-Drone ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png) [[ Scout Emergencer|Scout-Emergencer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_alta_scout_set.png) [[ Scout Set|Scout-Set ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_security_drone.png) [[ Security Drone|Security-Drone ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Security Protocol Datamass|Security-Protocol-Datamass ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png) [[ Viona Miazma Monitoring|Viona-Miazma-Monitoring ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) [[ Warped Containment|Warped-Containment ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/pod/icon.png" alt="Alta Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+<details markdown="1"><summary>Given as rent by tenants: (Expand 42 items)</summary>
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-
-</details>
-
-### Loot
-
-Can be found as loot in:
-
-- `ct_alta_gift`
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ Alta Pod|Alta-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alta Tier 1 Loot Crate|Alta-Tier-1-Loot-Crate ]]
-
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 13 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Flooded Alterash Caves|Flooded-Alterash-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_enchanted_loot.png) [[ Enchanted Meadows|Enchanted-Meadows ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Forest|Ayaka-Forest ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Alterash Riversides|Alterash-Riversides ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Gardens|Alterash-Gardens ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Alterash Caves|Alterash-Caves ]] - found in chests
+- [A.R.C.O. Archiver](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Archiver)
+- [A.R.C.O. Field Researcher](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.FieldResearcher)
+- [A.R.C.O. Researcher](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Researcher)
+- [Alta Administrator](https://ceterai.github.io/MyEnternia/Wiki/AltaAdministrator)
+- [Alta Archaeologist](https://ceterai.github.io/MyEnternia/Wiki/AltaArchaeologist)
+- [Alta Archiver](https://ceterai.github.io/MyEnternia/Wiki/AltaArchiver)
+- [Alta Aricologist](https://ceterai.github.io/MyEnternia/Wiki/AltaAricologist)
+- [Alta Biologist](https://ceterai.github.io/MyEnternia/Wiki/AltaBiologist)
+- [Alta Collectioner](https://ceterai.github.io/MyEnternia/Wiki/AltaCollectioner)
+- [Alta Executive](https://ceterai.github.io/MyEnternia/Wiki/AltaExecutive)
+- [Alta Field Researcher](https://ceterai.github.io/MyEnternia/Wiki/AltaFieldResearcher)
+- [Alta Geologist](https://ceterai.github.io/MyEnternia/Wiki/AltaGeologist)
+- [Alta Hive Keeper](https://ceterai.github.io/MyEnternia/Wiki/AltaHiveKeeper)
+- [Alta Lab Archiver](https://ceterai.github.io/MyEnternia/Wiki/AltaLabArchiver)
+- [Alta Lab Researcher](https://ceterai.github.io/MyEnternia/Wiki/AltaLabResearcher)
+- [Alta Medic](https://ceterai.github.io/MyEnternia/Wiki/AltaMedic)
+- [Alta Oceanologist](https://ceterai.github.io/MyEnternia/Wiki/AltaOceanologist)
+- [Alta Official](https://ceterai.github.io/MyEnternia/Wiki/AltaOfficial)
+- [Alta Princess](https://ceterai.github.io/MyEnternia/Wiki/AltaPrincess)
+- [Alta Representative](https://ceterai.github.io/MyEnternia/Wiki/AltaRepresentative)
+- [Alta Researcher](https://ceterai.github.io/MyEnternia/Wiki/AltaResearcher)
+- [Alta Security Commander](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityCommander)
+- [Alta Security Officer](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityOfficer)
+- [Alta Toxicologist](https://ceterai.github.io/MyEnternia/Wiki/AltaToxicologist)
+- [Alta Volcanologist](https://ceterai.github.io/MyEnternia/Wiki/AltaVolcanologist)
+- [Ceterai Archiver](https://ceterai.github.io/MyEnternia/Wiki/CeteraiArchiver)
+- [Ceterai Field Researcher](https://ceterai.github.io/MyEnternia/Wiki/CeteraiFieldResearcher)
+- [Ceterai Researcher](https://ceterai.github.io/MyEnternia/Wiki/CeteraiResearcher)
+- [EDS Archiver](https://ceterai.github.io/MyEnternia/Wiki/EDSArchiver)
+- [EDS Commander](https://ceterai.github.io/MyEnternia/Wiki/EDSCommander)
+- [EDS Officer](https://ceterai.github.io/MyEnternia/Wiki/EDSOfficer)
+- [EDS Researcher](https://ceterai.github.io/MyEnternia/Wiki/EDSResearcher)
+- [Ghearun Archiver](https://ceterai.github.io/MyEnternia/Wiki/GhearunArchiver)
+- [Ghearun Field Researcher](https://ceterai.github.io/MyEnternia/Wiki/GhearunFieldResearcher)
+- [Ghearun Researcher](https://ceterai.github.io/MyEnternia/Wiki/GhearunResearcher)
+- [Hevika Archiver](https://ceterai.github.io/MyEnternia/Wiki/HevikaArchiver)
+- [Hevika Researcher](https://ceterai.github.io/MyEnternia/Wiki/HevikaResearcher)
+- [MKI Researcher](https://ceterai.github.io/MyEnternia/Wiki/MKIResearcher)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
+- [Neiteru Researcher](https://ceterai.github.io/MyEnternia/Wiki/NeiteruResearcher)
+- [Tserera Archiver](https://ceterai.github.io/MyEnternia/Wiki/TsereraArchiver)
+- [Tserera Researcher](https://ceterai.github.io/MyEnternia/Wiki/TsereraResearcher)
 
 </details>
 
-### Technical Information
+Can be obtained from special items:
 
-Tags: `alta` `data_source` `data_storage` `datamass` `reagent` `uncommon`  
-Level: 3  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_datamass`  
-File path (GitHub link): [`/items/generic/crafting/ct_datamass.item`](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/ct_datamass.item)  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier1.png" alt="Tier 1 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 1 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier1Pad)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_datamass`
+- Level: `2`
+- Power: `1.0`
+- Rarity: `Common`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`data_storage`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataStorage), [`datamass`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Datamass), [`electronic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electronic), [`reagent`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Reagent)
+- File: [`/items/generic/crafting/alta/datamass.item`](https://github.com/Ceterai/Enternia/blob/main/items/generic/crafting/alta/datamass.item)

@@ -1,52 +1,60 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) **Yaara Door** is a common lvl.1 [[ door|Doors ]].  
-Can be sold for *12* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A door made from interlocking vines.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/door/icon.png" alt="Yaara Door icon" loading="lazy" width="auto" height="16px"/> **Yaara Door** is a common door.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A door made from interlocking vines.
 
-- [[ Alta|Alta ]]: These doors are somehow made by Yaara Keepers, not entirely sure how they work.
-- [Apex](https://starbounder.org/Apex): I suppose that was made by some Floran.
-- [Avian](https://starbounder.org/Avian): A cute and simple plant door.
-- [Floran](https://starbounder.org/Floran): Floran viness obey commandss. Even yaara onesss. Dumb electrogirls can't open.
-- [Glitch](https://starbounder.org/Glitch): Displeased. I prefer doors that give you more... protection.
-- [Human](https://starbounder.org/Human): Ha-ha, is it really a door? It's just a bunch of tangled vines.
-- [Hylotl](https://starbounder.org/Hylotl): Florans can do really amazing stuff, I would say!
-- [Novakid](https://starbounder.org/Novakid): So, how am I supposed to open it?
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: These doors are somehow made by Yaara Keepers, not entirely sure how they work.
+- Apex: I suppose that was made by some Floran.
+- Avian: A cute and simple plant door.
+- Floran: Floran viness obey commandss. Even yaara onesss. Dumb electrogirls can't open.
+- Glitch: Displeased. I prefer doors that give you more... protection.
+- Human: Ha-ha, is it really a door? It's just a bunch of tangled vines.
+- Hylotl: Florans can do really amazing stuff, I would say!
+- Novakid: So, how am I supposed to open it?
 
 </details>
 
-### Crafting
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/icon.png) Yaara Door x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png) [[ Yaara Root|Yaara-Root ]] x*6*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/door/icon.png" alt="Yaara Door icon" loading="lazy" width="auto" height="16px"/> Yaara Door x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_yaara_root.png" alt="Yaara Root icon" loading="lazy" width="auto" height="16px"/> [Yaara Root](https://ceterai.github.io/MyEnternia/Wiki/YaaraRoot) x*6*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/orb/icon.png" alt="Yaara Orb icon" loading="lazy" width="auto" height="16px"/> [Yaara Orb](https://ceterai.github.io/MyEnternia/Wiki/YaaraOrb)
+
+Can be bought from merchants:
+
+- [Yaara Merchant](https://ceterai.github.io/MyEnternia/Wiki/YaaraMerchant)
+
+<details markdown="1"><summary>Given as rent by tenants: (Expand 7 items)</summary>
+
+- [Yaara Keeper](https://ceterai.github.io/MyEnternia/Wiki/YaaraKeeper)
+- [Yaara Merchant](https://ceterai.github.io/MyEnternia/Wiki/YaaraMerchant)
+- [Yaara Shaman](https://ceterai.github.io/MyEnternia/Wiki/YaaraShaman)
+- [Yaara Sprout](https://ceterai.github.io/MyEnternia/Wiki/YaaraSprout)
+- [Yaarafinger](https://ceterai.github.io/MyEnternia/Wiki/Yaarafinger)
+- [Yaaraling](https://ceterai.github.io/MyEnternia/Wiki/Yaaraling)
+- [Yaaviling](https://ceterai.github.io/MyEnternia/Wiki/Yaaviling)
 
 </details>
 
-### Loot
+Can be obtained from special items:
 
-Can be found as loot in:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_yaara_loot.png" alt="Yaara Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Yaara Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/YaaraLootCrate)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Loot Crate|Yaara-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/ct_yaara_orb/icon.png) [[ Yaara Orb|Yaara-Orb ]]
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Found In Biomes
+## Technical Information
 
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - found in chests
-
-### Technical Information
-
-Tags: `common` `door` `floran` `yaara`  
-Level: 1  
-Race: [Floran](https://starbounder.org/Floran)  
-In-game ID: `ct_yaara_door`  
-File path (GitHub link): [`/objects/biome/alterash/yaara/decorative/ct_yaara_door/ct_yaara_door.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/ct_yaara_door/ct_yaara_door.object)  
+- In-game ID: `ct_yaara_door`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`door`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Door), [`floran`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Floran), [`yaara`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Yaara)
+- File: [`/objects/biome/alterash/yaara/decorative/door/ct_yaara_door.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/yaara/decorative/door/ct_yaara_door.object)

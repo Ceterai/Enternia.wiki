@@ -1,76 +1,45 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.png) **Companion Drone ★★** is an uncommon lvl.4 [[ monster spawner|throwable-items#monster-spawners ]].  
-Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/companion.png" alt="Companion Drone ★★ icon" loading="lazy" width="auto" height="16px"/> **Companion Drone ★★** is an uncommon throwable item.
+
 This drone is now your personal companion! Treat it with care and support.  
-It reminds you of something, but you can't quite put your finger on it...  
+It reminds you of something, but you can't quite put your finger on it...
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: I like this nice visor shape, as well as these friendly colors! ❤ Can I keep it? Pleeease!..
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: I like this nice visor shape, as well as these friendly colors! ❤ Can I keep it? Pleeease!..
 
-- Seems like you've accquired an [[ Alta Robotic|Alta#robotics ]], or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
+Radiomessages on pickup:
 
-</details>
+- Seems like you've acquired an Alta Robotic, or simply a Drone Spawner. You can activate it to deploy a friendly drone (or droid). Unfortunately, you won't be able to further control it or deactivate it back.
 
-### Primary Ability
+## Parameters
 
-**Likes Cake (fool)**: Will swoop at enemies when in range. Will explode with <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) particles on destruction.  
-All smart drones know for sure that cake is a lie, but this one isn't convinced.  
+### Likes Cake (fool)
 
-### Passive Ability
+Will swoop at enemies when in range. Will explode with [electric](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric) particles on destruction.  
+All smart drones know for sure that cake is a lie, but this one isn't convinced.
 
-**Scouting Drone**: Has status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png) [[ Sensitive Electronics|Sensitive-Electronics ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png) [[ Autoanalyzer|Autoanalyzer ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png) [[ Omniblue Vision|Omniblue-Vision ]].
+### Scouting Drone
+
+Has status effects: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_sensitive_electronics.png" alt="Sensitive Electronics icon" loading="lazy" width="auto" height="16px"/> [Sensitive Electronics](https://ceterai.github.io/MyEnternia/Wiki/SensitiveElectronics), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_autoanalyzer.png" alt="Autoanalyzer icon" loading="lazy" width="auto" height="16px"/> [Autoanalyzer](https://ceterai.github.io/MyEnternia/Wiki/Autoanalyzer), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_omniblue_light/ct_omniblue_vision.png" alt="Omniblue Vision icon" loading="lazy" width="auto" height="16px"/> [Omniblue Vision](https://ceterai.github.io/MyEnternia/Wiki/OmniblueVision).
 Deals physical damage on touch.  
-This set of functions is often attributed to scouting drones, as well as personal drones, although not as often.  
+This set of functions is often attributed to scouting drones, as well as personal drones, although not as often.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Sources
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be bought from merchants:
 
-</details>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+## Technical Information
 
-Contains following **default** loot:
-
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- loot pool `ct_alta_tier1` x*1* (weight: 0.99):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]] x*1* (weight: 0.009)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]] x*1* (weight: 0.001)
-- loot pool `ct_alta_tier1` x*1* (weight: always present):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-
-Contains following **bow** loot:
-
-- for level **1+** (pool rounds:  (weight: 0.1), x*1* (weight: 0.9)):
-- <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.99)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_back/icon.png) [[ Security Droid Powermod ★|Security-Droid-Powermod-★ ]] x*1* (weight: 0.01)
-- loot pool `ct_alta_tier1` x*1* (weight: always present):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-- loot pool `ct_alta_tier1` x*1* (weight: always present):
-  - for level **1+** (pool rounds:  (weight: 0.75), x*1* (weight: 0.25)):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*1* (weight: 0.35)
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1* (weight: 0.65)
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_robotics` `drone` `portal` `spawner` `throwable` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_alta_tier2_class1` `ct_alta_tier2_class2`  
-In-game ID: `ct_alta_companion_drone`  
-File path (GitHub link): [`/items/active/unsorted/alta/spawner/ct_alta_companion_drone.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/spawner/ct_alta_companion_drone.activeitem)  
+- In-game ID: `ct_alta_companion_drone`
+- Level: `4`
+- Power: `3.0`
+- Rarity: `Uncommon`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`drone`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Drone), [`portal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Portal), [`robotics`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Robotics), [`spawner`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Spawner), [`throwable`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Throwable), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/active/alta/spawners/drones/companion.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/spawners/drones/companion.activeitem)

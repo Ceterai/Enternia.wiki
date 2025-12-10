@@ -1,91 +1,94 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) **Warped Containment** is an uncommon lvl.4 [[ codex item|codexes#codex-items ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ datamass|Datamass ]] contains information and instructions on how to (somewhat) contain or limit ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped|Warped ]] growth. Judging by the look of the datamass, doesn't seem like it worked really well.  
-The datamass is partially covered in warped growth. This indicates that it was left out near such for a bit too long. Thankfully, the data inside seems to be intact.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png" alt="Warped Containment icon" loading="lazy" width="auto" height="16px"/> **Warped Containment** is an uncommon codex entry.
 
-Race descriptions:
+This <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> [datamass](https://ceterai.github.io/MyEnternia/Wiki/Datamass) contains information and instructions on how to (somewhat) contain or limit <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png" alt="icon" width="16" height="16"/> [warped](https://ceterai.github.io/MyEnternia/Wiki/Warped) growth. Judging by the look of the datamass, doesn't seem like it worked really well.  
+The datamass is partially covered in warped growth. This indicates that it was left out near such for a bit too long. Thankfully, the data inside seems to be intact.
 
-- [[ Alta|Alta ]]: The spread of warped growth is a prominent topic, especially since it tends to contaminate yaara groves and many underground facilities.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 2 items)</summary>
+Species descriptions:
 
-- You've found an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ alta datamass|Datamass ]]. These tiny portable databases tend to contain important encrypted info used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ alta crafting stations|Alta-Crafting-Station ]] to unlock various blueprints.  
-These can either be crafted or found in random ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/pod/icon.png) [[ alta pods|Alta-Pod ]] on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets.
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+- Alta: The spread of warped growth is a prominent topic, especially since it tends to contaminate yaara groves and many underground facilities.
+
+Radiomessages on pickup:
+
+- You've found an alta datamass. These tiny portable databases tend to contain important encrypted info used by alta crafting stations to unlock various blueprints.  
+These can either be crafted or found in random alta pods on alterash planets.
+- Beware of the warped items you just acquired. Warped is a form of wild growth found mainly on alterash planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
 
-</details>
+### Contents
 
-Contains following information:
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png" alt="icon" width="16" height="16"/> [warped](https://ceterai.github.io/MyEnternia/Wiki/Warped) growth is an uncontrollable, constantly mutating and slowly expanding plant matter.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] growth is an uncontrollable, constantly mutating and slowly expanding plant matter.  
-
-While mostly harmless by itself, the dangers of warped climate comes from both expansion and other warped-compatible life that appears in it.  
+While mostly harmless by itself, the dangers of warped climate comes from both expansion and other warped-compatible life that appears in it.
 
 It's very hard to control the warped expansion, but it can be contained with certain precautions.
 
-Still, its containment is one of primary goals as of right now, since it endangers ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ yaara groves|Yaara-Grove ]] it expands on.  
+Still, its containment is one of primary goals as of right now, since it endangers [yaara groves](https://ceterai.github.io/MyEnternia/Wiki/YaaraGrove) it expands on.
 
-The warped growth itself consists of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [glow fibres](https://starbounder.org/Glow_Fibre) and [[ yonnur|Warped#yonnur ]].  
+The warped growth itself consists of <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" alt="Glow Fibre icon" loading="lazy" width="15px" height="14px"/> [glow fibres](https://starbounder.org/Glow_Fibre) and [yonnur](https://ceterai.github.io/MyEnternia/Wiki/Warped#yonnur).
 
-[[ Yonnur|Warped#yonnur ]] is a bioluminescent liquid that is often used by altas for illumination, in things like an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]].
+[yonnur](https://ceterai.github.io/MyEnternia/Wiki/Warped#yonnur) is a bioluminescent liquid that is often used by altas for illumination, in things like an <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png" alt="Alta Lab Capsule With Yonnur icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule With Yonnur](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsuleWithYonnur).
 
-In order to properly contain the growth, all glow fibre veins and bulbs containing yonnur need to be properly frozen or curdled.  
+In order to properly contain the growth, all glow fibre veins and bulbs containing yonnur need to be properly frozen or curdled.
 
-This can be done via specialized alta devices, or with cryogenic materials like <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" width="8" height="16"/> [cryonic extracts](https://starbounder.org/Cryonic_Extract) and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].
+This can be done via specialized alta devices, or with cryogenic materials like <img src="https://starbounder.org/mediawiki/images/d/d0/Cryonic_Extract.png" alt="Cryonic Extract icon" loading="lazy" width="8px" height="16px"/> [cryonic extracts](https://starbounder.org/Cryonic_Extract) and <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png" alt="icon" width="16" height="16"/> [isoslime](https://ceterai.github.io/MyEnternia/Wiki/Isoslime).
 
-As for the warped-compatible life, it includes venomous plants like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png) [[ nivera|Nivera ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ warped hives|Warped-Hive ]], [[ warped hive trees|warped-hive-trees ]] and monsters like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/projectiles/simple/ct_warped_swarm/icon.png) [[ warped flies|Warped-Swarm ]], [[ bruteflies|bruteflies ]], [[ warped sporgus|warped-sporgus ]], [[ warped anglures|warped-anglures ]], but it can also contain mostly harmless plants, like [[ archulins|archulins ]].  
+As for the warped-compatible life, it includes venomous plants like <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_nivera_thorns/icon.png" alt="icon" width="16" height="16"/> [nivera](https://ceterai.github.io/MyEnternia/Wiki/Nivera), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png" alt="Warped Hive icon" loading="lazy" width="auto" height="16px"/> [warped hives](https://ceterai.github.io/MyEnternia/Wiki/WarpedHive), [warped hive trees](https://ceterai.github.io/MyEnternia/Wiki/warpedhivetrees) and monsters like [warped flies](https://ceterai.github.io/MyEnternia/Wiki/warpedflies), [bruteflies](https://ceterai.github.io/MyEnternia/Wiki/bruteflies), [warped sporgus](https://ceterai.github.io/MyEnternia/Wiki/warpedsporgus), [warped anglures](https://ceterai.github.io/MyEnternia/Wiki/warpedanglures), but it can also contain mostly harmless plants, like [archulins](https://ceterai.github.io/MyEnternia/Wiki/archulins).
 
-[[ Archulins|Archulins ]] are bitter berries that can be used as cooking ingridients for simple alta dishes like [[ archilibites|archilibites ]].
+[Archulins](https://ceterai.github.io/MyEnternia/Wiki/Archulins) are bitter berries that can be used as cooking ingredients for simple alta dishes like [archilibites](https://ceterai.github.io/MyEnternia/Wiki/archilibites).
+
+## Usage
 
 ### Crafting
 
-Can be crafted:
+Unlocks blueprints for:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png) Warped Containment x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_datamass.png) [[ Datamass|Datamass ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/bushes/warped/icon.png" alt="Potted Warped Bush icon" loading="lazy" width="auto" height="16px"/> [Potted Warped Bush](https://ceterai.github.io/MyEnternia/Wiki/PottedWarpedBush)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png" alt="Warped Containment icon" loading="lazy" width="auto" height="16px"/> [Warped Containment](https://ceterai.github.io/MyEnternia/Wiki/WarpedContainment)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_warped_tree.png" alt="Warped Tree ★ icon" loading="lazy" width="auto" height="16px"/> [Warped Tree ★](https://ceterai.github.io/MyEnternia/Wiki/WarpedTree)
 
 Can be used to craft:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png" alt="A Sentia's Crown icon" loading="lazy" width="auto" height="16px"/> [A Sentia's Crown](https://ceterai.github.io/MyEnternia/Wiki/ASentia'sCrown)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png" alt="Glowing Kingdom icon" loading="lazy" width="auto" height="16px"/> [Glowing Kingdom](https://ceterai.github.io/MyEnternia/Wiki/GlowingKingdom)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png" alt="Nivera Cultivation icon" loading="lazy" width="auto" height="16px"/> [Nivera Cultivation](https://ceterai.github.io/MyEnternia/Wiki/NiveraCultivation)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+## Sources
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+Blueprint unlocked by obtaining:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png" alt="Warped Containment icon" loading="lazy" width="auto" height="16px"/> [Warped Containment](https://ceterai.github.io/MyEnternia/Wiki/WarpedContainment)
 
-### Loot
+Can be crafted:
 
-Can be found as loot in:
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/warped.png" alt="Warped Containment icon" loading="lazy" width="auto" height="16px"/> Warped Containment x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/datamass.png" alt="Datamass icon" loading="lazy" width="auto" height="16px"/> [Datamass](https://ceterai.github.io/MyEnternia/Wiki/Datamass) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"/> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite) x*1*
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+Found naturally in containers:
 
-### Found In Biomes
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
 
-Can be found in following biomes:
+Can be bought from merchants:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-### Technical Information
+Given as rent by tenants:
 
-Tags: `alta` `data_source` `datamass` `uncommon` `warped`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_warped-codex`  
-File path (GitHub link): [`/codex/alta/ct_warped.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_warped.codex)  
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
----
+Can be obtained from special items:
 
-## Related Resources
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
 
-### [[ Codexes ]]
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ A Sentia's Crown|A-Sentia's-Crown ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png) [[ Glowing Kingdom|Glowing-Kingdom ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/warped.png) [[ Nivera Cultivation|Nivera-Cultivation ]]
+## Technical Information
+
+- In-game ID: `ct_warped-codex`
+- Level: `4`
+- Power: `1.0`
+- Rarity: `Uncommon`
+- Tags: [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`datamass`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Datamass), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped)
+- File: [`/codex/alta/ct_warped.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_warped.codex)

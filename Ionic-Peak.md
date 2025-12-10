@@ -1,16 +1,20 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_peak.png) **Ionic Peak** is a [[ weather type|weather ]].  
-You feel very nauseous. Millions of invisible ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_ionic.png) [ionic](Enternia#damage) specs travel through your body, applying ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]].  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/cockpit/weather/ct_ionic_peak.png" alt="Ionic Peak icon" loading="lazy" width="auto" height="16px"/> **Ionic Peak** is a special [weather condition](https://ceterai.github.io/MyEnternia/Wiki/Weather).
+
+You feel very nauseous. Millions of invisible [ionic](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ionic) specs travel through your body, applying <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png" alt="Ionic Stroke icon" loading="lazy" width="auto" height="16px"/> [Ionic Stroke](https://ceterai.github.io/MyEnternia/Wiki/IonicStroke).  
 The biggest danger of this wheather condition comes from it's invisibleness - you might not notice the difference until it's too late.  
+Alta: It's like eternal heat but instead you feel completely drained and tired. Not a very pleasant thing ro experience.
 
-Race descriptions:
+## Parameters
 
-- [[ Alta|Alta ]]: It's like eternal heat but instead you feel completely drained and tired. Not a very pleasant thing ro experience.
+Threat level is around `0.5`.
 
-Threat level: 0.5  
+Will last from `50` to `400` seconds.
 
-Status effects: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png) [[ Ionic Stroke|Ionic-Stroke ]]  
+Will apply following effects:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_stroke.png" alt="Ionic Stroke icon" loading="lazy" width="auto" height="16px"/> [Ionic Stroke](https://ceterai.github.io/MyEnternia/Wiki/IonicStroke)
 
-In-game ID: `ct_ionic_peak`  
-File path (GitHub link): [`/weather/alterash/ct_ionic_peak.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_peak.weather)  
+## Technical Information
+
+- In-game ID: `ct_ionic_peak`
+- File: [`/weather/alterash/ct_ionic_peak.weather`](https://github.com/Ceterai/Enternia/blob/main/weather/alterash/ct_ionic_peak.weather)

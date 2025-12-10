@@ -1,43 +1,42 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) **Alta Lab Console** is an uncommon lvl.4 [[ wired object|Wired-objects ]].  
-Can be sold for *50* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A control console.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png" alt="Alta Lab Console icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Console** is an uncommon wiring component.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A control console.
 
-- [[ Alta|Alta ]]: Although considered an outdated tech by altas, these consoles can still be found in some labs.
-- [Apex](https://starbounder.org/Apex): A control console for some unknown thing.
-- [Avian](https://starbounder.org/Avian): A control console.
-- [Floran](https://starbounder.org/Floran): Floran can use thisss... But not sure what for.
-- [Glitch](https://starbounder.org/Glitch): Concerned. I cannot determine what this console is used for.
-- [Human](https://starbounder.org/Human): A console. I can turn it on and off again.
-- [Hylotl](https://starbounder.org/Hylotl): A console for something unknown.
-- [Novakid](https://starbounder.org/Novakid): If I press enough buttons it might do somethin'.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: Although considered an outdated tech by altas, these consoles can still be found in some labs.
+- Apex: A control console for some unknown thing.
+- Avian: A control console.
+- Floran: Floran can use thisss... But not sure what for.
+- Glitch: Concerned. I cannot determine what this console is used for.
+- Human: A console. I can turn it on and off again.
+- Hylotl: A console for something unknown.
+- Novakid: If I press enough buttons it might do somethin'.
 
 </details>
 
-Health: 2.0  
+## Parameters
 
-### Crafting
+- Health: 2.0
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png) Alta Lab Console x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/console/icon.png" alt="Alta Lab Console icon" loading="lazy" width="auto" height="16px"/> Alta Lab Console x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*2*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Technical Information
 
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_lab` `uncommon` `wired`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_lab_console`  
-File path (GitHub link): [`/objects/alta/lab/console/ct_alta_lab_console.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/console/ct_alta_lab_console.object)  
+- In-game ID: `ct_alta_lab_console`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`wired`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Wired)
+- File: [`/objects/alta/lab/console/ct_alta_lab_console.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/console/ct_alta_lab_console.object)

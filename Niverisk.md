@@ -1,74 +1,73 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk.png) **Niverisk** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
-Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk.png" alt="Niverisk icon" loading="lazy" width="auto" height="16px"/> **Niverisk** is a rare two-handed poisonous spear.
+
 **WIP**. A venomous spear made of nivera thorns. Strange scars on its bone handle look similar to a signature.  
-It's unknown who's bone exactly this is, or if it's even a bone to begin with. If you examine it real closely, you might sense a slight pleasant smell of parfumes.  
+It's unknown who's bone exactly this is, or if it's even a bone to begin with. If you examine it real closely, you might sense a slight pleasant smell of parfumes.
 
-Race descriptions:
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk_2.png" alt="Estria's Kiss ★ icon" loading="lazy" width="auto" height="16px"/> [Estria's Kiss ★](https://ceterai.github.io/MyEnternia/Wiki/Estria'sKiss) at the Weapon Upgrade Anvil.
 
-- [[ Alta|Alta ]]: I don't think I should touch this. But I kinda want to... Nope! I might prick a finger, and it seems slightly poisonous.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 2 items)</summary>
+Species descriptions:
+
+- Alta: I don't think I should touch this. But I kinda want to... Nope! I might prick a finger, and it seems slightly poisonous.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
+- Beware of the warped items you just acquired. Warped is a form of wild growth found mainly on alterash planets, that tends to spread uncontrollably and contaminate everything in its path.  
 Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Estria's Wrath
 
-**Estria's Wrath**: **WIP**. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
+**WIP**. A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
 Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
-Seems like its previous owner could handle it with ease, but numerous spikes might not make it as easy for someone less experienced.  
+Seems like its previous owner could handle it with ease, but numerous spikes might not make it as easy for someone less experienced.
 
-### Alt Ability
+Parameters:
 
-**Circles Of Love**: Hold to perform a venom-spreading spear spin.  
-Moderately poisonous, its main purpose is to immobilize its victims.  
+- Fire Time: 0.6
+- Base Dps: 12
+- Damage Config:
+  - Damage Source Kind: `<elementalType>spear`
+  - Knockback Mode: `aim`
+  - Knockback: 10
+  - Timeout Group: `primary`
+- Hold Damage Multiplier: 0.1
+- Hold Damage Config:
+  - Timeout Group: `hold`
+  - Timeout: 0.5
 
-### Item Variants
+### Circles Of Love
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk_2.png) **Estria's Kiss ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This nivera spear gives off a strong scent of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] and unknown pheromones. Holding it somehow feels a little wrong...  
-It belongs to *Estria*, one of the [[ queens of thorns|queens-of-thorns ]]. She used this spear to lure in and capture unsuspecting altas, in order to try and make friends. The venom isn't meant to be harmful to altas, as much as restrict their movement, preventing them from running away easily.  
+Hold to perform a venom-spreading spear spin.  
+Moderately poisonous, its main purpose is to immobilize its victims.
 
-#### Upgraded Primary Ability
+## Sources
 
-**Estria's Love**: A sequence of 4 (+1) light strikes. Hold to perform a Super Heavy Slash.
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus electric damage.  
-Filled with Estria's pheromones and venom, these attacks present a lesser threat to robotic creatures, but are quite effective against pretty much anyone else.  
+Found naturally in containers:
 
-#### Upgraded Alt Ability
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
 
-**Circles Of Lust**: Hold to perform a venom-spreading spear spin.  
-Moderately poisonous, its main purpose is to immobilize its victims.  
+Can be bought from merchants:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be obtained from special items:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found as loot in:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
-
-### Found In Biomes
-
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
-
-### Technical Information
-
-Tags: `melee` `nivera` `poison` `rare` `spear` `upgradeableweapon` `warped` `weapon`  
-Level: 5  
-In-game ID: `ct_niverisk`  
-File path (GitHub link): [`/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem)  
+- In-game ID: `ct_niverisk`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`melee`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Melee), [`nivera`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nivera), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`spear`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Spear), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_niverisk.activeitem)

@@ -1,41 +1,71 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) **Viter-Shai ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ shotgun|active-items#shotguns ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-The promise of an unknown traveller that should be kept at all costs is ingraved forever into the side of this misterious cannon.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png" alt="Viter-Shai ★ icon" loading="lazy" width="auto" height="16px"/> **Viter-Shai ★** is a legendary two-handed fiery shotgun.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+The promise of an unknown traveller that should be kept at all costs is ingraved forever into the side of this misterious cannon.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Promises Of Vitero
 
-**Promises Of Vitero**: Launches Dragon Fire charges from energy particles.
+Launches Dragon Fire charges from energy particles.
 Press - bursts with small Dragon Fire charges;
-Hold - launches a Dragon Fire rocket.  
+Hold - launches a Dragon Fire rocket.
 
-### Alt Ability
+Parameters:
 
-**Aina Veritas**: Launches a Fire Boomerang on press, and Remote Sticky Nades on hold.  
+- Base Dps: 9
+- Energy Usage: 36
+- Fire Time: 0.9
+- Press Type: `burst`
+- Press Params:
+  - Type: `dragonfiresmall`
+  - Inaccuracy: 0.11
+- Hold Type: `rocket`
+- Hold Params:
+  - Type: `dragonfirelarge`
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+### Aina Veritas
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Launches a Fire Boomerang on press, and Remote Sticky Nades on hold.
 
-</details>
+Parameters:
 
-### Loot
+- Base Dps: 9
+- Energy Usage: 40
+- Fire Time: 2.2
+- Press Type: `nade`
+- Press Params:
+  - Type: `fireboomerang_l6`
+- Hold Type: `burst`
+- Hold Params:
+  - Type: `remotestickygrenade`
+  - Inaccuracy: 0.26
+  - Count: 3
+- Hold Time Max: 0.55
 
-Can be found as loot in:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be bought from merchants:
 
-### Technical Information
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-Tags: `alta` `cannon` `fire` `grenadelauncher` `legendary` `ranged` `shotgun` `weapon`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_vitershai`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/cannon/ct_vitershai.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.activeitem)  
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_vitershai`
+- Level: `6`
+- Power: `3.85`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`cannon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cannon), [`fire`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Fire), [`grenadelauncher`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Grenadelauncher), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`shotgun`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shotgun), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/cannon/ct_vitershai.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.activeitem)

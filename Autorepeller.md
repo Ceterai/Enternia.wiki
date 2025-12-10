@@ -1,16 +1,25 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png) **Autorepeller** is a [[ status effect|status-effects ]].  
-Launches an ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_impulse.png) [impulse](Ceternia#damage) wave around you whenever you're hit.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_hit_burst/ct_autorepeller.png" alt="Autorepeller icon" loading="lazy" width="auto" height="16px"/> **Autorepeller** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Blocking stat: `emiJam`  
-Default duration: 60s  
+Launches an [impulse](https://ceterai.github.io/MyEnternia/Wiki/Tags/Impulse) wave around you whenever you're hit.
+
+Applied by following items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png" alt="GR Guard ★ icon" loading="lazy" width="auto" height="16px"/> [GR Guard ★](https://ceterai.github.io/MyEnternia/Wiki/GRGuard)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png" alt="Repelling Stim Pack ★ icon" loading="lazy" width="auto" height="16px"/> [Repelling Stim Pack ★](https://ceterai.github.io/MyEnternia/Wiki/RepellingStimPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png" alt="Security Armor icon" loading="lazy" width="auto" height="16px"/> [Security Armor](https://ceterai.github.io/MyEnternia/Wiki/SecurityArmor)
+
+## Parameters
+
+Blocking Stat: `emiJam`  
+Default Duration: 60s  
 Effect parameters:
 
-- Range: 3  
-- Damage projectile type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png) [[ Impulse Wave Blast Projectile|Impulse-Wave-Blast-Projectile ]]  
-- Damage multiplier: 1  
-- Cooldown: 1  
+- Range: 3
+- Damage Projectile Type: `ct_impulse_wave_blast`
+- Damage Multiplier: 1
+- Cooldown: 1
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_autorepeller`  
-File path (GitHub link): [`/stats/effects/ct_hit_burst/ct_autorepeller.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_hit_burst/ct_autorepeller.statuseffect)  
+- In-game ID: `ct_autorepeller`
+- File: [`/stats/effects/ct_hit_burst/ct_autorepeller.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_hit_burst/ct_autorepeller.statuseffect)

@@ -190,6 +190,9 @@ ALIASES = {
     'impulse status immunity': 'Ceternia#immunity',
     'plasma status immunity': 'Alternia#immunity',
     'ionic status immunity': 'Enternia#immunity',
+    'impulse immunity': 'Ceternia#immunity',
+    'plasma immunity': 'Alternia#immunity',
+    'ionic immunity': 'Enternia#immunity',
 
     'tsyntex process': 'Gheatsyn#crystals',
     'yonnur': 'Warped#yonnur',
@@ -273,6 +276,9 @@ ICONS = {
     'impulse status immunity': ROOT + '/stats/effects/ct_impulse_block.png',
     'plasma status immunity': ROOT + '/stats/effects/ct_plasma_block.png',
     'ionic status immunity': ROOT + '/stats/effects/ct_ionicblockade.png',
+    'impulse immunity': ROOT + '/stats/effects/ct_impulse_block.png',
+    'plasma immunity': ROOT + '/stats/effects/ct_plasma_block.png',
+    'ionic immunity': ROOT + '/stats/effects/ct_ionicblockade.png',
 }
 
 WIKI_LINKS = {
@@ -285,6 +291,7 @@ WIKI_LINKS = {
     'cloud': ("Cloud", "https://starbounder.org/Cloud", "https://starbounder.org/mediawiki/images/d/d2/Cloud.png", 16, 16),
     'electric resistance': ('Electric Resistance', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
     'electricStatusImmunity': ('Electric Status Immunity', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
+    'electric immunity': ('Electric Immunity', 'https://starbounder.org/Electric_Resistance', 'https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png', 16, 16),
     'electrified': ('Electrified', 'https://starbounder.org/Electrified', 'https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png', 16, 16),
     'ct_impulse': ('Impulse', 'Ceternia#damage', ROOT + '/damage/ct_impulse.png', 16, 16),
     'ct_plasma': ('Plasma', 'Alternia#damage', ROOT + '/damage/ct_plasma.png', 16, 16),

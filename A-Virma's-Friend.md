@@ -1,59 +1,61 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) **A Virma's Friend** is a rare lvl.3 [[ codex item|codexes#codex-items ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This alta ebook tells a fairytail about an alta who was living in a forest and was able to talk to ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ aya virma|Aya-Virma ]] plants.  
-Obviously, no alta is truly able to talk to plants and command them, but there are cases close to that, and special education courses are put in place for [[ alta gardeners|alta-gardeners ]] and [[ virma tamers|virma-tamers ]] that teach them proper communication with different intelligent creatures, like virmas.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="A Virma's Friend icon" loading="lazy" width="auto" height="16px"/> **A Virma's Friend** is an uncommon codex entry.
 
-Race descriptions:
+This alta ebook tells a fairy tale about an alta who was living in a forest and was able to talk to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png" alt="Aya Virma icon" loading="lazy" width="auto" height="16px"/> [aya virma](https://ceterai.github.io/MyEnternia/Wiki/AyaVirma) plants.  
+Obviously, no alta is truly able to talk to plants and command them, but there are cases close to that, and special education courses are put in place for [alta gardeners](https://ceterai.github.io/MyEnternia/Wiki/AltaGardener) and [virma tamers](https://ceterai.github.io/MyEnternia/Wiki/virmatamers) that teach them proper communication with different intelligent creatures, like virmas.
 
-- [[ Alta|Alta ]]: Wouldn't it be cool to become a virma tamer some day? And have a tentacle monster plant to protect you from all the silly poi?
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
 
-- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+- Alta: Wouldn't it be cool to become a virma tamer some day? And have a tentacle monster plant to protect you from all the silly poi?
 
-</details>
+Radiomessages on pickup:
 
-Contains following information:
+- You've found an alta ebook - a collimator electronic reader usually used as a reusable substitute for books. Often crafted in alta datacenters.
 
-There's a powerful virmamancer living in the woods, the legends say she rules over all virmas in those woods and they do anything she wants on just a single command.  
+### Contents
 
-Not many know, but the virmamancer is actually just a kind litlle alta gardener, who loved growing and studying plants so much she was able to find a common language even with the wild virmas in the forest.
+There's a powerful virmamancer living in the woods, the legends say she rules over all virmas in those woods and they do anything she wants on just a single command.
+
+Not many know, but the virmamancer is actually just a kind little alta gardener, who loved growing and studying plants so much she was able to find a common language even with the wild virmas in the forest.
 
 They quickly became great friends, and were able to live together despite seemingly ominous language barriers.
 
+## Usage
+
 ### Crafting
+
+Unlocks blueprints for:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="A Virma's Friend icon" loading="lazy" width="auto" height="16px"/> [A Virma's Friend](https://ceterai.github.io/MyEnternia/Wiki/AVirma'sFriend)
+
+## Sources
+
+Blueprint unlocked by obtaining:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="A Virma's Friend icon" loading="lazy" width="auto" height="16px"/> [A Virma's Friend](https://ceterai.github.io/MyEnternia/Wiki/AVirma'sFriend)
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) A Virma's Friend x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png) [[ Elin's Invite|Elin's-Invite ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png" alt="A Virma's Friend icon" loading="lazy" width="auto" height="16px"/> A Virma's Friend x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png" alt="Guide to My Enternia icon" loading="lazy" width="auto" height="16px"/> [Guide to My Enternia](https://ceterai.github.io/MyEnternia/Wiki/GuidetoMyEnternia) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"/> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://starbounder.org/mediawiki/images/3/35/Alien_Chest.png" alt="Alien Chest icon" loading="lazy" width="12px" height="9.75px"/> [Alien Chest](https://starbounder.org/Alien_Chest)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_ayaka_loot.png" alt="Ayaka Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Ayaka Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/AyakaLootCrate)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ayaka_loot.png) [[ Ayaka Loot Crate|Ayaka-Loot-Crate ]]
+## Technical Information
 
-### Technical Information
-
-Tags: `alta` `ayaka` `data_source` `ebook` `rare`  
-Level: 3  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_virma-codex`  
-File path (GitHub link): [`/codex/alta/ct_virma.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_virma.codex)  
-
----
-
-## Related Resources
-
-### [[ Codexes ]]
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/ayaka.png) [[ Ayaka Gardener's Notes|Ayaka-Gardener's-Notes ]]
+- In-game ID: `ct_virma-codex`
+- Level: `3`
+- Power: `1.0`
+- Rarity: `Uncommon`
+- Tags: [`ayaka`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ayaka), [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`ebook`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ebook), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/codex/alta/ct_virma.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_virma.codex)

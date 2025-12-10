@@ -1,39 +1,73 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.png) **Ion Launcher WIP** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ rocket launcher|active-items#rocket-launchers ]].  
-Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This custom-made ion rocket launcher was used to suppress constant avalanches on Iceterion. No one knows how it got here.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.png" alt="Ion Launcher WIP icon" loading="lazy" width="auto" height="16px"/> **Ion Launcher WIP** is a legendary two-handed electric rocket launcher.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+This custom-made ion rocket launcher was used to suppress constant avalanches on Iceterion. No one knows how it got here.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Inzhiva Suppressor
 
-**Inzhiva Suppressor**: Launches stabilizing Ion Rockets that deal electric damage.  
+Launches stabilizing Ion Rockets that deal electric damage.
 
-### Alt Ability
+Parameters:
 
-This ability has no description.  
+- Base Dps: 9
+- Energy Usage: 36
+- Fire Time: 1.2
+- Press Type: `blast`
+- Press Params:
+  - Type: `ct_ionic_large`
+  - Inaccuracy:
+  - Params:
+    - Time To Live: 5.0
+- Hold Type: `blast`
+- Hold Params:
+  - Type: `ct_ionic_large`
+  - Inaccuracy: 0.02
+  - Params:
+    - Knockback: 15
+    - Time To Live: 5.0
+  - Count: 2
+  - Interval: 0.1
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+### Secondary Ability
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Alternative ability of the item, activated with right mouse button.
 
-</details>
+Parameters:
 
-### Loot
+- Elemental Config:
 
-Can be found as loot in:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Ion Core Loot Crate|Ion-Core-Loot-Crate ]]
+## Sources
 
-### Technical Information
+Found naturally in containers:
 
-Tags: `electric` `ionic` `legendary` `ranged` `rocketlauncher` `weapon`  
-Level: 6  
-In-game ID: `ct_ion_launcher`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.activeitem)  
+- <img src="https://starbounder.org/mediawiki/images/9/9f/Hi-Tech_Chest_%28Blue%29.png" alt="Hi-Tech Chest (Blue) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Blue)](https://starbounder.org/Hi-Tech_Chest_(Blue))
+- <img src="https://starbounder.org/mediawiki/images/8/88/Hi-Tech_Chest_%28Green%29.png" alt="Hi-Tech Chest (Green) icon" loading="lazy" width="12px" height="9px"/> [Hi-Tech Chest (Green)](https://starbounder.org/Hi-Tech_Chest_(Green))
+
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_ion_core_loot.png" alt="Ion Core Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Ion Core Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/IonCoreLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_ion_launcher`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Tags: [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`ionic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ionic), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rocketlauncher`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rocketlauncher), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.activeitem)

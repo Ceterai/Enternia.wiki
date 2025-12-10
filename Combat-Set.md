@@ -1,55 +1,50 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_combat_set.png) **Combat Set** is a rare lvl.5 [[ equipment set|loot-items#equipment-sets ]].  
-Can be sold for *1920* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Contains full equipment set of an [[ alta|Alta ]] army soldier, including a lore codex of this set.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/combat.png" alt="Combat Set icon" loading="lazy" width="auto" height="16px"/> **Combat Set** is a rare loot item.
+
+Contains full equipment set of an [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) army soldier, including a lore codex of this set.
 Is cheaper to craft this way than separately.  
-This standard combat equipment is designed with a balance between protection and mobility. Additionaly, special life support systems are in place to increase the surviveability as well.  
+This standard combat equipment is designed with a balance between protection and mobility. Additionaly, special life support systems are in place to increase the surviveability as well.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: I think I'd be proud to wear this. Although it does feel a little scary. War is bad and can never be justified.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: I think I'd be proud to wear this. Although it does feel a little scary. War is bad and can never be justified.
+
+Radiomessages on pickup:
 
 - Looks like you have acquired a set of alta equipment. These usually contain a full set of armor with corresponding documentation. Due to being created in bulk, sets are often much cheaper to craft than it is to craft their components separately.
 
-</details>
+## Loot
 
-### Crafting
+When used:
+
+- for threat level **1+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png" alt="Combat Mask icon" loading="lazy" width="auto" height="16px"/> [Combat Mask](https://ceterai.github.io/MyEnternia/Wiki/CombatMask) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/chest/icon.png" alt="Combat Uniform icon" loading="lazy" width="auto" height="16px"/> [Combat Uniform](https://ceterai.github.io/MyEnternia/Wiki/CombatUniform) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png" alt="Combat Off-Roaders icon" loading="lazy" width="auto" height="16px"/> [Combat Off-Roaders](https://ceterai.github.io/MyEnternia/Wiki/CombatOff-Roaders) x*1* (always present)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png" alt="Tech Docs: Combat Set icon" loading="lazy" width="auto" height="16px"/> [Tech Docs: Combat Set](https://ceterai.github.io/MyEnternia/Wiki/TechDocs-CombatSet) x*1* (always present)
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [[ Alta Crafting Station ]] (takes 5s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_combat_set.png) Combat Set x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*3*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*6*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*20*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon3.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 5s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/sets/combat.png" alt="Combat Set icon" loading="lazy" width="auto" height="16px"/> Combat Set x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*3*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*6*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*20*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Loot
+## Technical Information
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
-
-Contains following **treasure** loot:
-
-- for level **1+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png) [[ Combat Mask|Combat-Mask ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/chest/icon.png) [[ Combat Uniform|Combat-Uniform ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]] x*1* (weight: always present)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: always present)
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `combat` `rare` `set`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-Loot table ID(s): `ct_combat_set`  
-In-game ID: `ct_combat_set`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/sets/ct_combat_set.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/sets/ct_combat_set.activeitem)  
+- In-game ID: `ct_combat_set`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`combat`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Combat), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`set`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Set)
+- File: [`/items/active/alta/sets/combat.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/sets/combat.activeitem)

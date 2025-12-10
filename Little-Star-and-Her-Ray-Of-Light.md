@@ -1,111 +1,125 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) **Little Star and Her Ray Of Light** is a legendary lvl.7 [[ codex item|codexes#codex-items ]].  
-Can be sold for *192* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and Her Ray Of Light icon" loading="lazy" width="auto" height="16px"/> **Little Star and Her Ray Of Light** is a legendary codex entry.
+
 An ebook containing a story about love between two unexpected beings and a hopeful happy ending.  
-This story shows the destructive power of radiation and its effects on stardust, which are the reason for the existance of manu phospholion-related regulations.  
+This story shows the destructive power of radiation and its effects on stardust, which are the reason for the existence of manu phospholion-related regulations.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: I've heard this story is about a real asta, who once met an actual time drifter, thinking it's a ray of light. Very lovely.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: I've heard this story is about a real asta, who once met an actual time drifter, thinking it's a ray of light. Very lovely.
 
-- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+Radiomessages on pickup:
 
-</details>
+- You've found an alta ebook - a collimator electronic reader usually used as a reusable substitute for books. Often crafted in alta datacenters.
 
-Contains following information:
+### Contents
 
-One day, while plowing through the endless expanses of Io, a little star saw a mysterious ray of light in the distance.  
+One day, while plowing through the endless expanses of Io, a little star saw a mysterious ray of light in the distance.
 
-He didn't come from anywhere and didn't go anywhere. He just hovered in place and seemed to watch the flow of stars.  
+He didn't come from anywhere and didn't go anywhere. He just hovered in place and seemed to watch the flow of stars.
 
 Little Star had never seen rays standing still, not rushing somewhere far away until they were reflected a whole bunch of times and dissolved in the darkness.
 
-Surprised to the core, she could not help but take a look.  
+Surprised to the core, she could not help but take a look.
 
-Having flown closer to the ray, she began asking him - who is he? Where is he from? Why isn't he flying anywhere?  
+Having flown closer to the ray, she began asking him - who is he? Where is he from? Why isn't he flying anywhere?
 
 But the ray did not seem to notice her. Or he simply wasn't paying attention. Or maybe he deliberately ignored her altogether?
 
-The little star felt sad, and she got a little angry with him. "Fine then! I'll go on traveling. And you sit here, I don't care!" - she said angrily and flew away.  
+The little star felt sad, and she got a little angry with him. "Fine then! I'll go on traveling. And you sit here, I don't care!" - she said angrily and flew away.
 
 But the little ray did not ignore her. And he noticed her a long time ago, and immediately paid attention.
 
-But the ray itself was not like everyone else, unlike ordinary rays. He came from very, very distant lands, and had never seen such a beautiful and interesting star, and therefore simply did not know how to react.  
+But the ray itself was not like everyone else, unlike ordinary rays. He came from very, very distant lands, and had never seen such a beautiful and interesting star, and therefore simply did not know how to react.
 
 You can't just go and... talk to her! What if she doesn't understand? Or even worse - what if she won't like the ray?
 
 And even when the star hovered around him, bombarding him with questions, he could not bring himself to answer her somehow.  
 The reason for this was not only shyness, but also the very nature of the little ray: he was used to simply observing things from afar and not interfering in their lives, and it was very difficult for him to do otherwise, even when the star itself flew up and greeted him.
 
-It's just a pity that the star didn't understand this. She flew away, afraid to look back and see that the ray was still standing still.  
+It's just a pity that the star didn't understand this. She flew away, afraid to look back and see that the ray was still standing still.
 
-But the little ray understood her. And with every second of distance he became sadder and sadder. What if... that's it?  
+But the little ray understood her. And with every second of distance he became sadder and sadder. What if... that's it?
 
 What if this was the last time that little star spoke to him? What if he never sees her again?..
 
-The little ray thought about that for a long time, until every thought about her made him feel sad.  
+The little ray thought about that for a long time, until every thought about her made him feel sad.
 
 And so, at some point the ray could no longer stand it. He turned in the direction in which the star had flown, and, although he could no longer see her in the cosmic canvas, he rushed forward with incredible, unprecedented speed. At the speed of... a ray of light.
 
 And he had to fly a lot. Fly, search, find, because a star is not a ray of light, she did not like to sit still, or just fly in a straight line. She jumped from planet to planet, from asteroid to asteroid, ran across vast fields, hid in caves, swam in rivers, rushed through the forests.  
 Her way of life was very different from the ray's, and that was why it was so difficult for him to find her. But the little ray did not give up.
 
-And suddenly the ray saw a familiar flicker.  
+And suddenly the ray saw a familiar flicker.
 
-Even though he was very tired after a long flight, he seemed to get his second wind and sharply rushed towards the star. It was her, it really was her!  
+Even though he was very tired after a long flight, he seemed to get his second wind and sharply rushed towards the star. It was her, it really was her!
 
 But it looked like she needed help.
 
 The star was dying. That careless silly girl flew through radioactive phosphoion arrays and fell onto the nearest planet, slowly losing its stardust, crumbling and scattering in the wind.
 
-"How... dark..." she said in response to the little ray's joyful greeting, and he immediately realized that she felt bad.  
+"How... dark..." she said in response to the little ray's joyful greeting, and he immediately realized that she felt bad.
 
-"I'll help," he said, although he had never really helped anyone that much before.  
+"I'll help," he said, although he had never really helped anyone that much before.
 
 And even though he didn't know exactly how to help the little star, he decided that he would give her a piece of himself.
 
-"Only darkness... And nothing... else..." the star quietly suffered.  
+"Only darkness... And nothing... else..." the star quietly suffered.
 
-"Then... I will be your light." - whispered the little ray and... kissed her. The star quieted down a little, and the ray became worried.  
+"Then... I will be your light." - whispered the little ray and... kissed her. The star quieted down a little, and the ray became worried.
 
 He began to rush around her and collect stardust that had already scattered. He brought it to the star and noticed that no more dust flew off her.
 
-Filled with hope, he gave the remaining dust to the star and hugged her tightly.  
+Filled with hope, he gave the remaining dust to the star and hugged her tightly.
 
-"Thank you..." the powerless star said quietly, and also hugged him back. "Stay with me," she asked, "please. At least for a little while."  
+"Thank you..." the powerless star said quietly, and also hugged him back. "Stay with me," she asked, "please. At least for a little while."
 
 The little ray, glowing with excitement, agreed. "I will stay, but I will have to go.
 
-I'm sorry that I won't be able to travel with you, but I promise to forever light your path, so that you...  
+I'm sorry that I won't be able to travel with you, but I promise to forever light your path, so that you...
 
 ...won't have to ever be afraid."
 
+## Usage
+
 ### Crafting
+
+Unlocks blueprints for:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and Her Ray Of Light icon" loading="lazy" width="auto" height="16px"/> [Little Star and Her Ray Of Light](https://ceterai.github.io/MyEnternia/Wiki/LittleStarandHerRayOfLight)
+
+## Sources
+
+Blueprint unlocked by obtaining:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and Her Ray Of Light icon" loading="lazy" width="auto" height="16px"/> [Little Star and Her Ray Of Light](https://ceterai.github.io/MyEnternia/Wiki/LittleStarandHerRayOfLight)
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) Little Star and Her Ray Of Light x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png) [[ Life, Value And Meaning|Life,-Value-And-Meaning ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Little Star and Her Ray Of Light icon" loading="lazy" width="auto" height="16px"/> Little Star and Her Ray Of Light x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png" alt="Guide to My Enternia icon" loading="lazy" width="auto" height="16px"/> [Guide to My Enternia](https://ceterai.github.io/MyEnternia/Wiki/GuidetoMyEnternia) x*1*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/stardust.png" alt="Life, Value And Meaning icon" loading="lazy" width="auto" height="16px"/> [Life, Value And Meaning](https://ceterai.github.io/MyEnternia/Wiki/Life,ValueAndMeaning) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://starbounder.org/mediawiki/images/b/ba/Giant_Flower_Chest.png" alt="Giant Flower Chest icon" loading="lazy" width="12px" height="9.75px"/> [Giant Flower Chest](https://starbounder.org/Giant_Flower_Chest)
 
-</details>
+Can be bought from merchants:
 
-### Loot
+- [Stardust Merchant](https://ceterai.github.io/MyEnternia/Wiki/StardustMerchant)
 
-Can be found as loot in:
+Can be obtained from special items:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_koywa_loot.png) [[ Koywa Loot Crate|Koywa-Loot-Crate ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_koywa_loot.png" alt="Koywa Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Koywa Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/KoywaLootCrate)
 
-### Technical Information
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Tags: `alta` `data_source` `ebook` `legendary` `lenn` `love` `tiana`  
-Level: 7  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_love-codex`  
-File path (GitHub link): [`/codex/alta/ct_love.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_love.codex)  
+## Technical Information
+
+- In-game ID: `ct_love-codex`
+- Level: `7`
+- Power: `1.0`
+- Rarity: `Legendary`
+- Tags: [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`ebook`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ebook), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`lenn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Lenn), [`love`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Love), [`tiana`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tiana)
+- File: [`/codex/alta/ct_love.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_love.codex)

@@ -1,53 +1,44 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.png) **Smug Agaranic Shroom** is a common lvl.1 [[ decorative object|Decorative-objects ]].  
-Can be sold for *16* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A greenish mushroom.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.png" alt="Smug Agaranic Shroom icon" loading="lazy" width="auto" height="16px"/> **Smug Agaranic Shroom** is a common decorative object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A greenish mushroom.
 
-- [[ Alta|Alta ]]: An agaranic. Probably contains a useful biosample.
-- [Apex](https://starbounder.org/Apex): It's cuter than the Agarans.
-- [Avian](https://starbounder.org/Avian): I wonder what purpose this mushroom serves.
-- [Floran](https://starbounder.org/Floran): Floran know your sssecret, little shroomy. Floran keep quiet.
-- [Glitch](https://starbounder.org/Glitch): Amused. This is a living Agaran, cleverly disguised.
-- [Human](https://starbounder.org/Human): Needs more caterpillar.
-- [Hylotl](https://starbounder.org/Hylotl): A vile mushroom of Agaran origin.
-- [Novakid](https://starbounder.org/Novakid): What's so special about this mushroom?
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 4  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: An agaranic. Probably contains a useful biosample.
+- Apex: It's cuter than the Agarans.
+- Avian: I wonder what purpose this mushroom serves.
+- Floran: Floran know your sssecret, little shroomy. Floran keep quiet.
+- Glitch: Amused. This is a living Agaran, cleverly disguised.
+- Human: Needs more caterpillar.
+- Hylotl: A vile mushroom of Agaran origin.
+- Novakid: What's so special about this mushroom?
 
 </details>
 
-### Loot
+## Parameters
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+- Health: 4
 
-Contains following **drop option 1** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+**:
-- <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" width="12" height="9"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 1.0)
+## Loot
 
-</details>
+Drops following **drop option 1** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://starbounder.org/mediawiki/images/4/40/Bio_Sample.png" alt="Bio Sample icon" loading="lazy" width="12px" height="9px"/> [Bio Sample](https://starbounder.org/Bio_Sample) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `agaranic` `alterash_prime` `common` `generic` `nature` `shroom`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_agaranic2`  
-File path (GitHub link): [`/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.object)  
+- In-game ID: `ct_agaranic2`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`agaranic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Agaranic), [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature), [`shroom`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shroom)
+- File: [`/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/shrooms/agaranic/ct_agaranic2.object)

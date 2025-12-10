@@ -1,133 +1,52 @@
+This mod adds a total of 181 tenants.
 
-- [Casual](#casual)
-  - [Official](#official)
-  - [Scientific](#scientific)
-  - [Misc](#misc)
-  - [Tropical](#tropical)
-  - [Special](#special)
-- [Merchants](#merchants)
-  - [Biome Merchants](#biome-merchants)
-- [Guards](#guards)
-  - [Level 3](#level-3)
-  - [Level 4](#level-4)
-  - [Level 5](#level-5)
-  - [Level 6](#level-6)
-  - [Level 7 and above](#level-7-and-above)
-  - [Unleveled](#unleveled)
-  - [Androids](#androids)
+## Alta
 
-## Casual
+### Casual
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/casual1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/casual1.png)
 </td><td>
 
-Type: **Alta**
+Type: **Alta NPC**
 
 Tags: `alta` (6)
 
 Regular alta dressed up in casual attire - simple, easy to put on and maintain clothes, made according to latest protocols. These clothes don't restrict movement and are quite comfortable to wear.
+
 <details>
 <summary>Examples: (Expand)</summary>
 
-![ ](images/sprites/casual1.png)
-![ ](images/sprites/casual2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/casual1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/casual2.png)
 
-![ ](images/tenants/casual14.png)
-![ ](images/tenants/casual10.png)
-![ ](images/tenants/casual6.png)
-![ ](images/tenants/casual7.png)
-![ ](images/tenants/casual8.png)
-![ ](images/tenants/casual9.png)
-![ ](images/tenants/casual5.png)
-![ ](images/tenants/casual13.png)
-![ ](images/tenants/casual11.png)
-![ ](images/tenants/casual15.png)
-![ ](images/tenants/casual16.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual14.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual10.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual6.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual7.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual8.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual9.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual5.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual13.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual11.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual15.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/casual16.png)
+
 </details>
+
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/social1.png)
-</td><td>
-
-Type: **Alta Social Worker**
-
-Tags: `alta` (8), `patriotic` (8)
-
-Altas who volunteer to clean public spaces and help people in need.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/social1.png)
-![ ](images/tenants/social2.png)
-![ ](images/tenants/social3.png)
-![ ](images/tenants/social4.png)
-![ ](images/tenants/social5.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/gamer2.png)
-</td><td>
-
-Type: **Alta Gamer**
-
-Tags: `alta` (8), `party` (8)
-
-This alta is a heavy fan of gaming and various types of entertainment.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/gamer1.png)
-![ ](images/tenants/gamer2.png)
-![ ](images/tenants/gamer3.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/peace1.png)
-</td><td>
-
-Type: **Alta from the Outpost**
-
-Tags: `alta` (8), `outpost` (18)
-
-An alta that frequents various outposts. Often has protectorate-related insignias and clothes usually seem on other species.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/sprites/raw/npcs/outpost1.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/dancer2.png)
-</td><td>
-
-Type: **Alta Dancer**
-
-Tags: `alta` (8), `musical` (8)
-
-A professional alta dancer. Can be often seen in clubs and dancing events. Likes clothing that doesn't restrict her movement.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/dancer1.png)
-![ ](images/tenants/dancer5.png)
-![ ](images/tenants/dancer3.png)
-![ ](images/tenants/dancer2.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/calin1.png)
 </td><td>
 
 Type: **Alta in a Calin Dress**
@@ -135,1563 +54,2599 @@ Type: **Alta in a Calin Dress**
 Tags: `alta` (6), `calin` (8)
 
 An alta in a beautiful calin-themed dress.
+
 <details>
 <summary>Examples: (Expand)</summary>
 
-![ ](images/tenants/calin1.png)
-![ ](images/tenants/calin2.png)
-![ ](images/tenants/calin3.png)
-![ ](images/tenants/calin4.png)
-![ ](images/tenants/calin5.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin5.png)
+
 </details>
+
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/capital1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/capital1.png)
 </td><td>
 
 Type: **Alta from a Capital**
 
-Tags: `alta_capital` (8)
+Tags: `alta` (8), `capital` (8)
 
 Regular alta dressed up in casual attire in alta capital-themed colors.
-</td></tr>
-</td></table>
 
-### Official
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/dancer2.png)
+</td><td>
+
+Type: **Alta Dancer**
+
+Tags: `alta` (8), `musical` (8)
+
+A professional alta dancer. Can be often seen in clubs and dancing events. Likes clothing that doesn't restrict her movement.
+
+<details>
+<summary>Examples: (Expand)</summary>
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/dancer1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/dancer5.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/dancer3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/dancer2.png)
+
+</details>
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/gamer2.png)
+</td><td>
+
+Type: **Alta Gamer**
+
+Tags: `alta` (8), `party` (8)
+
+This alta is a heavy fan of gaming and various types of entertainment.
+
+<details>
+<summary>Examples: (Expand)</summary>
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/gamer1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/gamer2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/gamer3.png)
+
+</details>
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Snow Girl**
+
+Tags: `alta` (12), `ice` (24)
+
+An alta cosplaying as a snowgirl. Nothing to see here. Move along.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Warm Girl**
+
+Tags: `alta` (8), `ice` (6)
+
+An alta dressed up in warm clothes for the cold. These blue scarfs are given out by local outposts to help keep altas warm.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Artist** (merchant)
+
+Tags: `alta` (8), `pretty` (16)
+
+An aspiring alta artist pursuing her hobby. Would you like to support her?
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Bartender** (merchant)
+
+Tags: `alta` (8), `cooking` (8), `commerce` (8)
+
+A cafe worker that can serve non-alcoholic drinks.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Gyera Botanist** (merchant)
+
+Tags: `alta` (12), `farming` (8), `garden` (8), `science` (8), `commerce` (8), `storage` (8), `rare` (6)
+
+This alta researcher is part of Iora Gyera Ordis, researching plants, farming, crystal growing, coral handling and more!.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Chef** (merchant)
+
+Tags: `alta` (8), `cooking` (20)
+
+A professional alta chef. Can cook pretty much anything.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Collectioner** (merchant)
+
+Tags: `alta` (12), `valuable` (32)
+
+A profficient collectioner with a stash of rare items. Care to have a look?
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Designer** (merchant)
+
+Tags: `alta` (8), `pretty` (8), `valuable` (16)
+
+An aspiring alta designer with some creative, well, designs right with her.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Poner** (merchant)
+
+Tags: `alta` (8), `farming` (24), `commerce` (8)
+
+An alta farmer taking care of her greenhouse. She's ready to share her goods with you!
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Gardener** (merchant)
+
+Tags: `alta` (8), `garden` (24), `commerce` (8)
+
+An alta gardener taking care of her garden. She's ready to share her goods with you!
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Gyera Archiver** (merchant)
+
+Tags: `alta` (12), `gyera` (12), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Iora Gyera Ordis, focusing on preserving plant, crystal and coral species.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Party Girl** (merchant)
+
+Tags: `alta` (8), `party` (18)
+
+This alta likes to party a lot, and also help others organize their own parties too!
+
+</td></tr>
+
+</table>
+
+#### Official
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/official1.png)
+</td><td>
+
+Type: **Alta Representative**
+
+Tags: `alta` (12), `capital` (12), `executive` (12)
+
+An alta official representing a capital city.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Administrator**
+
+Tags: `alta` (12), `citadel` (12), `executive` (12)
+
+This alta official is responsible for running an alta capital from its citadel. Or at least an alta city.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Executive**
+
+Tags: `alta` (12), `city` (12), `executive` (12)
+
+An alta city official managing city frameworks.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **EDS Commander**
+
+Tags: `eds` (12), `executive` (12)
+
+An EDS official responsible for organizing operations from their command center.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
 </td><td>
 
 Type: **Alta Official**
 
-Tags: `alta` (8), `executive` (12)
+Tags: `alta` (12), `executive` (12)
 
-A regular alta official, properly educated about other species.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta official with various responsibilities in a small infrastructure.
 
-![ ](images/sprites/official1.png)
-![ ](images/sprites/official2.png)
-![ ](images/sprites/official3.png)
-
-![ ](images/tenants/official1.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/eds1.png)
 </td><td>
 
-Type: **Alta EDS Officer**
+Type: **Alta Security Commander**
+
+Tags: `alta_security` (12), `executive` (12)
+
+A security official responsible for organizing operations from their command center.
+
+</td></tr>
+
+</table>
+
+#### Service
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Agent** (merchant)
+
+Tags: `alta` (8), `combat` (8), `storage` (8), `commerce` (8)
+
+A proffesional alta secial service member able to provide according goods.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Cargo Agent** (merchant)
+
+Tags: `alta` (8), `cargo` (12), `commerce` (12)
+
+A shipment manager able to manipulate various shipments.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **EDS Officer**
 
 Tags: `eds` (8)
 
-An alta official in an EDS uniform. Secretly armed with an energy tool.
-<details>
-<summary>Examples: (Expand)</summary>
+An EDS member responsible for most non-field EDS activity.
 
-![ ](images/tenants/eds1.png)
-![ ](images/tenants/eds2.png)
-![ ](images/tenants/eds3.png)
-![ ](images/tenants/eds4.png)
-![ ](images/tenants/eds5.png)
-![ ](images/tenants/eds6.png)
-![ ](images/tenants/eds7.png)
-![ ](images/tenants/eds8.png)
-![ ](images/tenants/eds9.png)
-![ ](images/tenants/eds10.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/official3.png)
 </td><td>
 
-Type: **Alta Commander**
+Type: **Alta Merchant** (merchant)
 
-Tags: `alta_citadel` (8)
+Tags: `alta` (12), `storage` (8), `commerce` (8)
 
-A citadel commander overviewing surrounding capital.
-<details>
-<summary>Examples: (Expand)</summary>
+This versatile alta trader has quite a lot of various goods for sale.
 
-![ ](images/sprites/official1.png)
-![ ](images/sprites/official2.png)
-![ ](images/sprites/official3.png)
-
-![ ](images/tenants/official1.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/office1.png)
 </td><td>
 
-Type: **Alta Office Worker**
+Type: **Alta Security Officer**
 
-Tags: `alta` (8), `office` (18)
+Tags: `alta_security` (8)
 
-An alta in an office environment. While strict uniforms are not a requirement at alta workplaces, putting on a tie adds a nice accent.
+A security representative responsible for most non-field security work.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Servicer** (merchant)
+
+Tags: `commerce` (12), `alta` (12), `city` (12)
+
+A service worker that can provide you with neat essentials.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/social1.png)
+</td><td>
+
+Type: **Alta Social Worker**
+
+Tags: `alta` (8), `patriotic` (8)
+
+Altas who volunteer to clean public spaces and help people in need.
+
 <details>
 <summary>Examples: (Expand)</summary>
 
-![ ](images/tenants/office2.png)
-![ ](images/tenants/office3.png)
-![ ](images/tenants/office4.png)
-![ ](images/tenants/office5.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/social1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/social2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/social3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/social4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/social5.png)
 
-Beta version  
-![ ](images/tenants/office1.png)
 </details>
-</td></table>
 
-### Scientific
+</td></tr>
+
+</table>
+
+#### Tech
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/hevika1.png)
 </td><td>
 
-Type: **Tserera Reseracher** WIP
+Type: **Alta Engineer** (merchant)
 
-Tags: `alta` (8), `knowledge` (8)
+Tags: `alta` (4), `electronic` (8), `electric` (8)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/sprites/raw/sets/image102.png)
-![ ](images/tenants/pirate4.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/lab1.png)
-</td><td>
-
-Type: **Alta Researcher** WIP
-
-Tags: `alta_lab` (18)
-
-No description yet.
-Examples to be added.
+Alta electronics and light machinery expert, that can also sell you a couple of spare parts.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/science1.png)
 </td><td>
 
-Type: **Alta Scientist** WIP
+Type: **Alta Mechanic** (merchant)
 
-Tags: `alta` (8), `apexresearchlab` (18)
+Tags: `alta` (4), `mechanical` (16)
 
-No description yet.
-Examples to be added.
+Alta robotics and heavy machinery expert, that can also sell you a couple of spare parts.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/arco1.png)
-</td><td>
-
-Type: **A.R.C.O. Researcher** WIP
-
-Tags: `alta` (8), `science` (18)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/sprites/arco2.png)
-![ ](images/tenants/pirate3.png)
-![ ](images/tenants/pirate4.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/hevika1.png)
-</td><td>
-
-Type: **Hevika Researcher** WIP
-
-Tags: `alta` (8), `hevika` (18)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/ghearun_field1.png)
-</td><td>
-
-Type: **Ghearun Researcher** WIP
-
-Tags: `alta` (8), `gheatsyn` (18)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/ceterai1.png)
-</td><td>
-
-Type: **Project Ceterai Researcher** WIP
-
-Tags: `alta` (8), `ceterai` (12)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/aqua1.png)
-</td><td>
-
-Type: **Aquatic Researcher** WIP
-
-Tags: `alta` (8), `wave` (18)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/lava1.png)
-</td><td>
-
-Type: **Pyromantic Researcher** WIP
-
-Tags: `alta` (8), `volcanic` (18)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/toxic2.png)
-</td><td>
-
-Type: **Toxonic Researcher** WIP
-
-Tags: `alta` (8), `toxic` (18)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/sprites/toxic1.png)
-![ ](images/tenants/pirate3.png)
-![ ](images/tenants/pirate4.png)
-</details>
-</td></table>
-
-### Misc
-
-<table> <tbody valign="top">
-<tr valign="middle"><th>
-Sprite
-</th> <th>
-Description </th></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/traveller1.png)
-</td><td>
-
-Type: **Alta Traveler**
-
-Tags: `alta` (8), `traveller` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/traveller1.png)
-![ ](images/tenants/traveller2.png)
-![ ](images/tenants/traveller3.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/explorer1.png)
-</td><td>
-
-Type: **Alta Explorer**
-
-Tags: `alta` (8), `explorer` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/explorer1.png)
-![ ](images/tenants/explorer2.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/neon1.png)
-</td><td>
-
-Type: **Alta Neon Dancer**
-
-Tags: `alta` (8), `neon` (18)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/neon1.png)
-![ ](images/tenants/neon2.png)
-![ ](images/tenants/neon3.png)
-![ ](images/tenants/neon4.png)
-![ ](images/tenants/neon5.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/miner1.png)
 </td><td>
 
 Type: **Alta Miner**
 
 Tags: `alta` (8), `mining` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+Since altas use machines to do the actual crystal mining for them, this one is meant to maintain them.
 
-![ ](images/tenants/miner1.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/resque1.png)
 </td><td>
 
-Type: **Alta Resquer**
+Type: **Alta Resque Worker**
 
 Tags: `alta` (8), `wreck` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta in an easily recognizable high-vis resque uniform. In her free time, she cleans up wrecks and debris.
 
-![ ](images/tenants/resque1.png)
-![ ](images/tenants/resque2.png)
 </td></tr>
-<tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/supervisor1.png)
-</td><td>
+</table>
 
-Type: **Alta Supervisor**
-
-Tags: `alta` (8), `humanbunker` (18)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/supervisor1.png)
-![ ](images/tenants/supervisor2.png)
-![ ](images/tenants/supervisor3.png)
-</details>
-</details>
-</td></table>
-
-### Tropical
+### Scientific
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/island1.png)
 </td><td>
 
-Type: **Alta Kimono**
+Type: **Alta Field Researcher**
 
-Tags: `alta` (6), `island` (18)
+Tags: `alta` (8), `science` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta researcher is performing her independent research in order to advance progress for all altas.
 
-![ ](images/tenants/island1.png)
-![ ](images/tenants/island2.png)
-![ ](images/tenants/island3.png)
-![ ](images/tenants/island4.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/oasis1.png)
 </td><td>
 
-Type: **Alta Swimsuit**
+Type: **Alta Researcher**
 
-Tags: `alta` (6), `oasis` (18)
+Tags: `alta` (8), `science` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta researcher is performing her independent research in order to advance progress for all altas.
 
-![ ](images/tenants/oasis1.png)
-![ ](images/tenants/oasis2.png)
-![ ](images/tenants/oasis3.png)
-![ ](images/tenants/oasis4.png)
-![ ](images/tenants/oasis5.png)
-![ ](images/tenants/oasis6.png)
-![ ](images/tenants/oasis7.png)
-![ ](images/tenants/oasis8.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/sea1.png)
 </td><td>
 
-Type: **Alta Summer Dress**
+Type: **Alta Archiver** (merchant)
 
-Tags: `alta` (6), `sea` (18)
+Tags: `alta` (12), `science` (18), `commerce` (18), `storage` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta researcher is performing her independent research in order to advance progress for all altas.
 
-![ ](images/sprites/raw/npcs/sea2.png)
-![ ](images/sprites/raw/npcs/sea3.png)
-![ ](images/tenants/sea1.png)
-![ ](images/tenants/sea2.png)
-![ ](images/tenants/sea3.png)
-![ ](images/tenants/sea4.png)
-</details>
 </td></tr>
+
+</table>
+
+#### A.R.C.O
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/koywa1.png)
 </td><td>
 
-Type: **Alta Koywa Dancer**
+Type: **A.R.C.O. Security Guard** (guard)
 
-Tags: `koywa` (12)
+Tags: `combat` (12), `arco` (12)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta security unit protecting according field researchers and other A.R.C.O. personnel.
 
-![ ](images/tenants/koywa1.png)
-![ ](images/tenants/koywa2.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/pirate1.png)
 </td><td>
 
-Type: **Alta Pirate**
+Type: **A.R.C.O. Field Researcher**
+
+Tags: `alta` (8), `arco` (18)
+
+This alta researcher is part of Arc Ordis, focusing on environmental studies and related technology.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **A.R.C.O. Researcher**
+
+Tags: `alta` (8), `arco` (18)
+
+This alta researcher is part of Arc Ordis, focusing on environmental studies and related technology.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **A.R.C.O. Archiver** (merchant)
+
+Tags: `alta` (12), `arco` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Arc Ordis, focusing on environmental studies and related technology.
+
+</td></tr>
+
+</table>
+
+#### EDS
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **EDS Researcher**
+
+Tags: `eds` (12), `science` (12)
+
+This alta researcher is part of EDS, focusing on protective technology and high-power energy.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **EDS Archiver** (merchant)
+
+Tags: `eds` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of EDS, focusing on protective technology and high-power energy.
+
+</td></tr>
+
+</table>
+
+#### Hevika Ordis
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Hevika Researcher**
+
+Tags: `alta` (8), `hevika` (18)
+
+This alta researcher is part of Hevika Ordis, focusing on ionic energy research and hevika crystals.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Hevika Archiver** (merchant)
+
+Tags: `alta` (12), `hevika` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Hevika Ordis, focusing on ionic energy research and hevika crystals.
+
+</td></tr>
+
+</table>
+
+#### Ghearun
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ghearun Field Researcher**
+
+Tags: `alta` (8), `gheatsyn` (18)
+
+This alta researcher is part of Ghearun, focusing on geological research and mining crystals.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ghearun Researcher**
+
+Tags: `alta` (8), `gheatsyn` (18)
+
+This alta researcher is part of Ghearun, focusing on geological research and mining crystals.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ghearun Archiver** (merchant)
+
+Tags: `alta` (12), `gheatsyn` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Ghearun, focusing on geological research and mining crystals.
+
+</td></tr>
+
+</table>
+
+#### Ceterai Project
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ceterai Field Researcher**
+
+Tags: `alta` (8), `ceterai` (18)
+
+This alta researcher is part of the Ceterai Project, focusing on studying stardust, Io, and the concept of Ceterai.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ceterai Researcher**
+
+Tags: `alta` (8), `ceterai` (18)
+
+This alta researcher is part of the Ceterai Project, focusing on studying stardust, Io, and the concept of Ceterai.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Ceterai Archiver** (merchant)
+
+Tags: `alta` (12), `ceterai` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of the Ceterai Project, focusing on studying stardust, Io, and the concept of Ceterai.
+
+</td></tr>
+
+</table>
+
+#### Neiteru-1
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Neiteru Researcher**
+
+Tags: `alta` (8), `neiteru` (18)
+
+This alta researcher is part of Neiteru, most likely Neiteru-1, focusing on highly destructive technology and testing the limits of reality.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Neiteru Archiver** (merchant)
+
+Tags: `alta` (12), `neiteru` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Neiteru, most likely Neiteru-1, focusing on highly destructive technology and testing the limits of reality.
+
+</td></tr>
+
+</table>
+
+#### Alta Lab
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Lab Guard** (guard)
+
+Tags: `combat` (12), `alta_lab` (8)
+
+An alta security unit protecting general alta laboratories and their personnel.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Lab Researcher**
+
+Tags: `alta_lab` (18)
+
+This alta researcher is part of general alta research labs, focusing on general energy research.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Lab Archiver** (merchant)
+
+Tags: `alta_lab` (18), `commerce` (18), `storage` (18)
+
+This alta researcher is part of general alta research labs, focusing on general energy research.
+
+</td></tr>
+
+</table>
+
+#### Tserera
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Tserera Researcher**
+
+Tags: `alta` (8), `knowledge` (8)
+
+This alta researcher is part of Tserera, focusing on common alta tech.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Tserera Archiver** (merchant)
+
+Tags: `alta` (12), `knowledge` (12), `commerce` (18), `storage` (18)
+
+This alta researcher is part of Tserera, focusing on common alta tech.
+
+</td></tr>
+
+</table>
+
+#### Themed Researchers
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Oceanologist**
+
+Tags: `alta` (8), `ocean` (18)
+
+This alta researcher is most interested in studying aquatic environments - oceans, rivers and lakes.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Archaeologist**
+
+Tags: `alta` (8), `fossil` (18)
+
+This alta researcher is most interested in studying archaic environments - fossils, bones and dig sites.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Aricologist**
+
+Tags: `alta` (8), `aric` (18)
+
+This alta researcher is most interested in studying aric environments - mushrooms, spores and mycelium.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Biologist**
+
+Tags: `alta` (8), `cell` (18)
+
+This alta researcher is most interested in studying biological environments - cells, organic matter and physiology.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Geologist**
+
+Tags: `alta` (8), `geode` (18)
+
+This alta researcher is most interested in studying ground environments - rocks, minerals and caves.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Hive Keeper**
+
+Tags: `alta` (8), `hive` (18)
+
+This alta researcher is most interested in studying hive environments - bugs, claws and orbides.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Volcanologist**
+
+Tags: `alta` (8), `volcanic` (18)
+
+This alta researcher is most interested in studying hot environments - magma, lava and fire.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Toxicologist**
+
+Tags: `alta` (8), `toxic` (18)
+
+This alta researcher is most interested in studying toxic environments - poisons, venoms and gasses.
+
+</td></tr>
+
+</table>
+
+### Themed
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Alien Girl**
+
+Tags: `alta` (6), `alien` (18)
+
+An alta cosplaying as an alien creature.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Warped Girl**
+
+Tags: `alta` (6), `warped` (18)
+
+An alta cosplaying as a warped creature.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Albino Shark Cosplayer**
+
+Tags: `alta` (6), `ocean` (18)
+
+An alta cosplaying a monster from human history. Allegedly.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Banana**
+
+Tags: `alta` (6), `apexvillage` (18)
+
+An alta cosplaying a monster from apex history. Allegedly.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Dinogirl**
+
+Tags: `alta` (6), `gnome` (18)
+
+An alta cosplaying a monster from human history. Allegedly.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Gold Knight** (guard)
+
+Tags: `alta` (6), `hoard` (18)
+
+Likely just an alta cosplaying glitch knights as her fascination. Likely...
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Househead**
+
+Tags: `alta` (12), `gnome` (24)
+
+An alta cosplaying as a house. Yes, really.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Huntress** (guard)
+
+Tags: `alta` (6), `floranhuntinggrounds` (18)
+
+Likely just an alta cosplaying floran hunters as her fascination. Likely...
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Knight** (guard)
+
+Tags: `alta` (6), `glitchcastle` (18)
+
+Likely just an alta cosplaying glitch knights as her fascination. Likely...
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Pirate** (guard)
 
 Tags: `alta` (6), `avianairship` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+Likely just an alta cosplaying avian pirates as her fascination. Likely...
 
-![ ](images/tenants/pirate3.png)
-![ ](images/tenants/pirate4.png)
-![ ](images/tenants/pirate5.png)
-![ ](images/tenants/pirate6.png)
-![ ](images/tenants/pirate7.png)
-![ ](images/tenants/pirate8.png)
-![ ](images/tenants/pirate9.png)
-![ ](images/tenants/pirate10.png)
-![ ](images/tenants/pirate11.png)
-![ ](images/tenants/pirate12.png)
-![ ](images/tenants/pirate13.png)
-![ ](images/tenants/pirate14.png)
-![ ](images/tenants/pirate15.png)
-![ ](images/tenants/pirate16.png)
-![ ](images/tenants/pirate17.png)
+</td></tr>
 
-Floran option (not available):  
-![ ](images/tenants/pirate1.png)
-![ ](images/tenants/pirate2.png)
-</details>
-</td></table>
+<tr><td valign="middle" align="middle">
 
-### Special
+</td><td>
+
+Type: **Alta Plantain Girl**
+
+Tags: `alta` (12), `apexvillage` (24)
+
+An alta cosplaying a super hero from apex folklore.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Shark Cosplayer**
+
+Tags: `alta` (6), `ocean` (18)
+
+An alta cosplaying a monster from human history. Allegedly.
+
+</td></tr>
+
+</table>
+
+#### Travel
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/peace1.png)
+</td><td>
+
+Type: **Alta Explorer**
+
+Tags: `alta` (8), `explorer` (8)
+
+An alta fully equipped to explore the furthest ends of different planets.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Traveller**
+
+Tags: `alta` (8), `traveller` (8)
+
+A regular alta traveller on a regular camping trip.
+
+</td></tr>
+
+</table>
+
+#### Order
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
 </td><td>
 
 Type: **Alta Peacekeeper**
 
 Tags: `alta` (8), `peacekeeper` (18)
 
-No description yet.
+This alta is part of the interplanetary peacekeeper organization. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Protectorate Student**
+
+Tags: `alta` (8), `protectorate` (18)
+
+This alta was one of the students back at protectorate. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+</table>
+
+#### MKI
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Archiver** (merchant)
+
+Tags: `alta` (12), `apexresearchlab` (24), `storage` (12), `commerce` (18)
+
+This alta is archiving the outcomes of MiniKnog Infiltration research and can share found knowledge for a price. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Commander** (guard)
+
+Tags: `alta` (12), `apexmansion` (12)
+
+This alta is wearing an apex commander uniform to infiltrate Miniknog. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Infiltrator** (guard)
+
+Tags: `alta` (12), `apexresearchlab` (18), `combat` (18)
+
+This alta is a part of the MiniKnog Infiltration project. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Intruder** (guard)
+
+Tags: `alta` (12), `apexresearchlab` (18), `combat` (24), `tier4` (18)
+
+This alta is the final result of the MiniKnog Infiltration project. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Navy** (guard)
+
+Tags: `alta` (12), `apex` (12), `combat` (12)
+
+This alta is wearing an apex navy uniform to infiltrate Miniknog. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Officer**
+
+Tags: `alta` (8), `apex` (12)
+
+This alta is wearing an apex officer uniform to infiltrate Miniknog. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Researcher**
+
+Tags: `alta` (8), `apexresearchlab` (18)
+
+This alta is part of the MiniKnog Infiltration research group that studies Miniknog technology. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **MKI Specialist**
+
+Tags: `alta` (12), `apex` (12), `electronic` (12)
+
+This alta is wearing an apex specialist uniform to infiltrate Miniknog. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+</table>
+
+#### Human
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Lunar Guard** (guard)
+
+Tags: `alta` (12), `lunarbase` (18), `combat` (18)
+
+An alta astronaut helping human miners. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta FHC Operative** (guard)
+
+Tags: `alta` (8), `astronaut` (18)
+
+This alta is a former member of the First Human Contact initiative. After protectorate events, she no longer has to follow her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Earth Fan**
+
+Tags: `alta` (8), `office` (18)
+
+An alta in human clothes. Some might not spot the difference.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Lunar Miner**
+
+Tags: `alta` (8), `lunarbase` (18)
+
+An alta helping humans mine erchius. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Office Worker**
+
+Tags: `alta` (8), `office` (18)
+
+An alta working with papers. While the uniform is not native to altas, she wears it as part of her mission.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/peace1.png)
+</td><td>
+
+Type: **Alta from the Outpost**
+
+Tags: `alta` (8), `outpost` (18)
+
+An alta that frequents various outposts. Often has protectorate-related insignias and clothes usually seen on other species.
+
 <details>
 <summary>Examples: (Expand)</summary>
 
-![ ](images/tenants/peace1.png)
-![ ](images/tenants/peace2.png)
-![ ](images/tenants/peace3.png)
-![ ](images/tenants/peace4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/outpost1.png)
+
 </details>
+
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/retro1.png)
 </td><td>
 
-Type: **Alta Retro Crewmate**
+Type: **Alta Supervisor** (guard)
 
-Tags: `alta` (8), `retroscifi` (18)
+Tags: `alta` (8), `humanbunker` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta designated to look after humans. While the uniform is not native to altas, she wears it as part of her mission.
 
-![ ](images/tenants/retro1.png)
-![ ](images/tenants/retro2.png)
-</details>
 </td></tr>
+
+</table>
+
+#### Nature
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/sets/rainbow1.png)
 </td><td>
 
-Type: **Alta Rainbow Warrior**
+Type: **Cal Merchant** (merchant)
+
+Tags: `alta` (8), `commerce` (6), `crystal` (14)
+
+This alta sells lots of crystals, crystalline and crystallic objects.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Stardust Merchant** (merchant)
+
+Tags: `alta` (8), `commerce` (8), `stardust` (14)
+
+This alta sells lots of stardust-enchanted things.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Viona Merchant** (merchant)
+
+Tags: `alta` (8), `viona` (14)
+
+This alta sells items and things affected by vionia, or enchanted energy.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Warped Merchant** (merchant)
+
+Tags: `alta` (8), `commerce` (6), `warped` (14)
+
+This alta sells lots of warpted growth and related things.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaara Merchant** (merchant)
+
+Tags: `commerce` (8), `yaara` (14)
+
+This merchant sells lots yaara-related things.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Shadow Gardener**
+
+Tags: `alta` (6), `dark` (8)
+
+An alta watching over a dark stone garden.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Stone Gardener**
+
+Tags: `alta` (6), `stonecave` (8)
+
+An alta watching over a stone garden.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Arigaran**
+
+Tags: `aric` (18), `combat` (18)
+
+A subtype of agarans coming from one of alterash prime planets.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Arigaran Merchant**
+
+Tags: `aric` (18), `commerce` (18)
+
+This arigaran wants to sell you stuff straight from the aric patches.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaara Sprout**
+
+Tags: `yaara` (18), `floran` (18)
+
+A floran born in a yaara grove, connected to it with their heart. This basic villager-type floran can give regular quests and become a basic crewmember.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaarafinger**
+
+Tags: `yaara` (18), `floran` (18), `legendary` (18)
+
+A floran born in a yaara grove, meant to lead other florans in their grove to prosperity and security.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaaraling**
+
+Tags: `yaara` (6)
+
+A diona that came together from various sentient critters of a yaara grove. Like most dionas, they're peaceful in nature.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaaviling**
+
+Tags: `yaara` (12), `giantflower` (12)
+
+A diona that came together from various sentient critters of a yaara grove. This one has a yaara eye growing on top of it.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaara Keeper**
+
+Tags: `yaara` (18), `floran` (18), `combat` (18)
+
+A floran born in a yaara grove, ready to defend their home.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Yaara Shaman**
+
+Tags: `yaara` (18), `floran` (18), `rare` (18)
+
+A floran born in a yaara grove, connected to it with their heart.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Aric Ghost**
+
+Tags: `aric` (18)
+
+It lurks beneath toxic mushrooms... silently.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Viona Creature**
+
+Tags: `odd` (8), `viona` (8)
+
+An undescribable being created by viona. Can it see you?..
+
+</td></tr>
+
+</table>
+
+#### Colorful
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Neon Dancer**
+
+Tags: `alta` (8), `neon` (18)
+
+An alta dancer under neon spotlights creating a vibrant show.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Princess**
+
+Tags: `alta` (8), `pastel` (18)
+
+An alta in a pricess dress. At least that's what altas think princesses look like.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Rainbow Girl** (guard)
 
 Tags: `alta` (8), `colourful` (18)
 
-No description yet.
+A rainbow alta warrior that will defend her sisters at all costs.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Vibrant Dancer**
+
+Tags: `alta` (8), `colourful` (18), `neon` (18)
+
+An alta in a vibrant neon suit about to dance a vibrant neon dance.
+
+</td></tr>
+
+</table>
+
+#### Tropical
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Bedtimer**
+
+Tags: `alta` (8), `pastel` (6), `colourful` (6), `sea` (4)
+
+An alta on a sleepover! Why isn't she sleeping?
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Hula Dancer**
+
+Tags: `alta` (8), `koywa` (8), `human` (8)
+
+An alta dancer who grew liking to certain parts of human culture, especially hula.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/calin1.png)
+</td><td>
+
+Type: **Alta Festival Girl**
+
+Tags: `alta` (6), `island` (18)
+
+A festival visitor with a festive spirit and a pretty robe to go along with it.
+
 <details>
 <summary>Examples: (Expand)</summary>
 
-![ ](images/sprites/raw/sets/rainbow2.png)
-![ ](images/sprites/raw/sets/rainbow3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin5.png)
+
 </details>
+
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/xmas1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/calin1.png)
+</td><td>
+
+Type: **Alta Koywa Dancer**
+
+Tags: `koywa` (12)
+
+A professional koywa dancer in a koywa skirt, likely performing a koywa dance.
+
+<details>
+<summary>Examples: (Expand)</summary>
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin5.png)
+
+</details>
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/calin1.png)
+</td><td>
+
+Type: **Alta Swimmer**
+
+Tags: `alta` (6), `oasis` (18)
+
+Just an alta at the beach - swimsuits, snorkels, party stuff.
+
+<details>
+<summary>Examples: (Expand)</summary>
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin5.png)
+
+</details>
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Floran Prisoner**
+
+Tags: `alta` (8), `floranprison` (10)
+
+Yaara keepers have captured an alta and are holding her in their prison. She seems to be in good health, but is likely very scared and confused. Perhaps you can help her find a way out of this place.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/sprites/raw/npcs/calin1.png)
+</td><td>
+
+Type: **Alta Resort Girl**
+
+Tags: `alta` (6), `sea` (18)
+
+An alta visiting a riverside resort. Often in sunglasses or a beautiful sunny hat.
+
+<details>
+<summary>Examples: (Expand)</summary>
+
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin1.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin2.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin3.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin4.png)
+![ ](https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/tenants/calin5.png)
+
+</details>
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Slimegirl**
+
+Tags: `alta` (8), `slime` (10)
+
+An alta on a sleepover! Why isn't she sleeping?
+
+</td></tr>
+
+</table>
+
+#### Holiday
+
+<table> <tbody valign="top">
+
+<tr valign="middle"><th>
+Sprite
+</th> <th>
+Description </th></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Ceternity Girl**
+
+Tags: `alta` (4), `ceternity` (10)
+
+An alta dressed up in spooky clothes. She's celebrating Ceternity!
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Halloween Girl**
+
+Tags: `alta` (4), `halloween` (10)
+
+An alta dressed up in spooky clothes. She's celebrating Ceternity! Or Halloween, as known among humans.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Harrowing Girl**
+
+Tags: `alta` (4), `harrowing` (10)
+
+An alta dressed up in spooky clothes. She's celebrating Ceternity! Or The Harrowing, as known among elithian alliance species.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Ceternity Merchant** (merchant)
+
+Tags: `alta` (4), `ceternity` (16), `storage` (18), `commerce` (12)
+
+This alta is celebrating Ceternity, and she's selling some festive goods!
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Spooky Girl**
+
+Tags: `alta` (4), `spooky` (10)
+
+An alta dressed up in spooky clothes. She's celebrating Ceternity!
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Christmas Girl** (merchant)
+
+Tags: `alta` (12), `christmas` (18), `storage` (18), `commerce` (12)
+
+An alta dressed up in human festive clothes giving out presents. While the culture is not native to altas, she wears it either to celebrate, as cosplay, or to fit in with natives.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
 </td><td>
 
 Type: **Alta Holiday Girl**
 
 Tags: `alta` (6), `christmas` (8)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta dressed up in human festive clothes. While the culture is not native to altas, she wears it either to celebrate, as cosplay, or to fit in with natives.
 
-![ ](images/tenants/xmas1.png)
-![ ](images/tenants/xmas2.png)
-![ ](images/tenants/xmas3.png)
-</details>
-</td></table>
+</td></tr>
 
-## Merchants
+</table>
+
+#### Track
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/artist3.png)
 </td><td>
 
-Type: **Alta Artist**
+Type: **Alta Brigadier** (guard)
 
-Tags: `alta` (8), `pretty` (16)
+Tags: `alta` (12), `retroscifi` (18), `combat` (12)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta is guarding a special interspecies team of space explorers. While the uniform is not native to altas, she wears it as part of her mission.
 
-![ ](images/sprites/artist1.png)
-![ ](images/sprites/artist2.png)
-![ ](images/sprites/artist3.png)
-![ ](images/sprites/artist4.png)
-![ ](images/sprites/artist5.png)
-![ ](images/tenants/artist1.png)
-![ ](images/tenants/artist2.png)
-![ ](images/tenants/artist3.png)
-![ ](images/tenants/artist4.png)
-![ ](images/tenants/artist5.png)
-![ ](images/tenants/artist6.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/artist1.png)
-![ ](images/ui/artist2.png)
-![ ](images/ui/artist3.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/party1.png)
 </td><td>
 
-Type: **Alta Party Girl**
+Type: **Alta Trackmate**
 
-Tags: `alta` (8), `party` (18)
+Tags: `alta` (8), `retroscifi` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta is part of a special interspecies team of space explorers. While the uniform is not native to altas, she wears it as part of her mission.
 
-![ ](images/tenants/party1.png)
-![ ](images/tenants/party2.png)
-![ ](images/tenants/party3.png)
-![ ](images/tenants/party4.png)
-![ ](images/tenants/party5.png)
-
-Old variant:
-
-![ ](images/sprites/party1.png)
-</details>
 </td></tr>
-<tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/designer1.png)
-</td><td>
+</table>
 
-Type: **Alta Designer**
-
-Tags: `alta` (8), `pretty` (8), `valuable` (16)
-
-An alta skilled at making and designing various clothing and accessories.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/designer1.png)
-![ ](images/tenants/designer2.png)
-![ ](images/tenants/designer3.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/designer1.png)
-![ ](images/ui/designer2.png)
-![ ](images/ui/designer3.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/collectioner1.png)
-</td><td>
-
-Type: **Alta Collectioner**
-
-Tags: `alta` (12), `valuable` (32)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/collectioner1.png)
-![ ](images/tenants/collectioner2.png)
-![ ](images/tenants/collectioner3.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/collectioner1.png)
-![ ](images/ui/collectioner2.png)
-![ ](images/ui/collectioner3.png)
-![ ](images/ui/collectioner4.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/merchant1.png)
-</td><td>
-
-Type: **Alta Merchant**
-
-Tags: `alta` (12), `commerce` (8), `storage` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/merchant1.png)
-![ ](images/tenants/merchant2.png)
-![ ](images/tenants/merchant3.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/servicer1.png)
-</td><td>
-
-Type: **Alta Servicer**
-
-Tags: `alta_city` (8), `commerce` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/servicer1.png)
-![ ](images/tenants/servicer2.png)
-![ ](images/tenants/servicer3.png)
-![ ](images/tenants/servicer4.png)
-![ ](images/tenants/servicer5.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/servicer1.png)
-![ ](images/ui/servicer2.png)
-![ ](images/ui/servicer3.png)
-![ ](images/ui/servicer4.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/agent1.png)
-</td><td>
-
-Type: **Alta Agent**
-
-Tags: `alta` (8), `combat` (8), `storage` (8), `commerce` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/agent2.png)
-![ ](images/tenants/agent3.png)
-
-Old variant:
-
-![ ](images/tenants/agent1.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/servicer2.png)
-</td><td>
-
-Type: **Alta Cargo Manager**
-
-Tags: `alta` (8), `cargo` (12), `commerce` (12)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/cargo1.png)
-![ ](images/tenants/cargo2.png)
-![ ](images/tenants/cargo3.png)
-![ ](images/tenants/cargo4.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/engineer1.png)
-</td><td>
-
-Type: **Alta Engineer**
-
-Tags: `alta` (4), `electronic` (8), `electric` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/engineer1.png)
-![ ](images/tenants/engineer2.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/mechanic1.png)
-</td><td>
-
-Type: **Alta Mechanic**
-
-Tags: `alta` (4), `mechanical` (16)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/mechanic1.png)
-![ ](images/tenants/mechanic2.png)
-![ ](images/tenants/mechanic3.png)
-![ ](images/tenants/mechanic4.png)
-![ ](images/tenants/mechanic5.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/chef1.png)
-</td><td>
-
-Type: **Alta Chef**
-
-Tags: `alta` (8), `cooking` (20)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/chef1.png)
-![ ](images/tenants/chef2.png)
-![ ](images/tenants/chef3.png)
-
-Old variant:
-
-![ ](images/sprites/raw/npcs/chef1.png)
-![ ](images/sprites/raw/npcs/chef2.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/bartender1.png)
-</td><td>
-
-Type: **Alta Bartender**
-
-Tags: `alta` (8), `commerce` (8), `cooking` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/bartender1.png)
-![ ](images/tenants/bartender2.png)
-![ ](images/tenants/bartender3.png)
-![ ](images/tenants/bartender4.png)
-![ ](images/tenants/bartender5.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/gardener1.png)
-</td><td>
-
-Type: **Alta Gardener**
-
-Tags: `alta_garden` (8), `commerce` (8)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/gardener1.png)
-![ ](images/tenants/gardener2.png)
-![ ](images/tenants/gardener3.png)
-![ ](images/tenants/gardener4.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/gardener1.png)
-![ ](images/ui/gardener2.png)
-![ ](images/ui/gardener3.png)
-</details>
-</td></table>
-
-### Biome Merchants
+#### Tiered
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/crystal1.png)
 </td><td>
 
-Type: **Crystal Merchant**
+Type: **Alta Copper Girl**
 
-Tags: `alta` (8), `commerce` (6), `crystal` (14)
+Tags: `alta` (8), `copper` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta is cosplaying as a copper warrior. Probably.
 
-![ ](images/tenants/crystal1.png)
-![ ](images/tenants/crystal2.png)
-![ ](images/tenants/crystal3.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/crystal1.png)
-![ ](images/ui/crystal2.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/viona1.png)
 </td><td>
 
-Type: **Enchanted Alta**
+Type: **Alta Iron Girl**
 
-Tags: `alta` (8), `viona` (14)
+Tags: `alta` (8), `tier1` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta is cosplaying as an iron warrior. Probably.
 
-![ ](images/tenants/viona1.png)
-![ ](images/tenants/viona2.png)
-![ ](images/tenants/viona3.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/viona1.png)
-![ ](images/ui/viona2.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/yaara1.png)
 </td><td>
 
-Type: **Yaara Merchant**
+Type: **Alta Impervium Protecta**
 
-Tags: `commerce` (8), `viona` (14)
+Tags: `alta` (8), `tier10` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta protecta in impervium armor.
 
-![ ](images/tenants/yaara1.png)
-![ ](images/tenants/yaara2.png)
-![ ](images/tenants/yaara3.png)
-![ ](images/tenants/yaara4.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/yaara1.png)
-![ ](images/ui/yaara2.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/warped1.png)
 </td><td>
 
-Type: **Warped Alta Merchant**
+Type: **Alta Tungsten Girl**
 
-Tags: `alta` (8), `commerce` (6), `warped` (14)
+Tags: `alta` (8), `tier2` (18)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+This alta is cosplaying as a tungsten warrior. Probably.
 
-![ ](images/tenants/warped1.png)
-![ ](images/tenants/warped2.png)
-</details>
-<details><summary>Assortment examples: (Expand)</summary>
-
-![ ](images/ui/warped1.png)
-![ ](images/ui/warped2.png)
-</details>
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/sets/stardust_cape.png)
 </td><td>
 
-Type: **Stardust Alta**
+Type: **Alta Titanium Girl**
 
-Tags: `alta` (8), `commerce` (8), `stardust` (14)
+Tags: `alta` (8), `tier3` (18)
 
-No description yet.
-Examples to be added.
+This alta is cosplaying as a titanium warrior. Probably.
 
-</td></table>
+</td></tr>
 
-## Guards
+<tr><td valign="middle" align="middle">
 
-### Level 3
+</td><td>
+
+Type: **Alta Durasteel Girl**
+
+Tags: `alta` (8), `tier4` (18)
+
+This alta is cosplaying as a durasteel warrior. Probably.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Aegisalt Protecta**
+
+Tags: `alta` (8), `tier5` (18)
+
+An alta protecta in aegisalt armor.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Ferozium Protecta**
+
+Tags: `alta` (8), `tier6` (18)
+
+An alta protecta in ferozium armor.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Violium Protecta**
+
+Tags: `alta` (8), `tier7` (18)
+
+An alta protecta in violium armor.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Solarium Protecta**
+
+Tags: `alta` (8), `tier8` (18)
+
+An alta protecta in solarium armor.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Diamond Protecta**
+
+Tags: `alta` (8), `tier9` (18)
+
+An alta protecta in diamond armor.
+
+</td></tr>
+
+</table>
+
+### Guards
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/metrocop1.png)
 </td><td>
 
-Type: **Alta Metrocop**
+Type: **EDS Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (8), `eds` (8)
 
-No description yet.
-Examples to be added.
+A generic EDS protector alta. Has different equipment based on threat level.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/scout1.png)
 </td><td>
 
-Type: **Alta Scout**
+Type: **Faradea Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (8), `faradea` (8)
 
-No description yet.
-Examples to be added.
+A generic Faradea merc alta. Has different equipment based on threat level.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/medic1.png)
 </td><td>
 
-Type: **Alta Medic**
+Type: **Alta Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (8), `alta` (8)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+A generic protector alta. Has different equipment based on threat level.
 
-![ ](images/tenants/medic1.png)
-![ ](images/tenants/medic2.png)
-![ ](images/tenants/medic3.png)
-![ ](images/tenants/medic4.png)
-</details>
-</td></table>
+</td></tr>
 
-### Level 4
+</table>
+
+#### Level 3
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/security1.png)
 </td><td>
 
-Type: **Security Guard**
+Type: **Alta Medic** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (8), `aid` (8)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/sprites/security1.png)
-![ ](images/sprites/security2.png)
-![ ](images/sprites/raw/npcs/security1.png)
-
-![ ](images/tenants/security1.png)
-![ ](images/tenants/security2.png)
-![ ](images/tenants/security3.png)
-![ ](images/tenants/security4.png)
-![ ](images/tenants/security5.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/security2.png)
-</td><td>
-
-Type: **Security Captain**
-
-Tags: `alta` (6)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/security_captain1.png)
-![ ](images/tenants/security_captain2.png)
-![ ](images/tenants/security_captain3.png)
-</details>
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/elin1.png)
-</td><td>
-
-Type: **Elin Guard**
-
-Tags: `alta` (6)
-
-No description yet.
-Examples to be added.
+An alta ready to assist other altas in need, anywhere and anytime.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/thermo1.png)
 </td><td>
 
-Type: **Thermo Guard**
+Type: **Alta Metrocop** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `alta` (12), `city` (12)
 
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
+An alta analog of human police, equipped to easily traverse the city on her legs.
 
-![ ](images/tenants/thermo1.png)
-![ ](images/tenants/thermo2.png)
-![ ](images/tenants/thermo3.png)
-![ ](images/tenants/thermo4.png)
-![ ](images/tenants/thermo5.png)
-</details>
-</td></table>
+</td></tr>
 
-### Level 5
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Alta Scout** (guard)
+
+Tags: `alta_scout` (12), `combat` (4)
+
+A highly versatile scouting unit able to traverse difficult landscape with exceptional ease.
+
+</td></tr>
+
+</table>
+
+#### Level 4
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/combat1.png)
 </td><td>
 
-Type: **Alta Soldier**
+Type: **Elin Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (12), `yaara` (12)
 
-No description yet.
-Examples to be added.
+An alta security unit guarding the Elin Gardens from intruders.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/lab_security1.png)
 </td><td>
 
-Type: **Alta Lab Guard**
+Type: **Alta Security Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `alta_security` (8), `combat` (8)
 
-No description yet.
-Examples to be added.
+An alta security unit protecting vital infrastructure, commonly found in alta cities.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/eds_guard2.png)
 </td><td>
 
-Type: **EDS Security Guard**
+Type: **Alta Security Captain** (guard)
 
-Tags: `alta` (6)
+Tags: `alta_security` (12), `patriotic` (4), `combat` (8)
 
-No description yet.
-Examples to be added.
+An alta security unit commanding other units in her squad.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-WIP
 </td><td>
 
-Type: **Faradea Merc**
+Type: **Thermounit** (guard)
 
-Tags: `alta` (6)
+Tags: `koywa` (12), `combat` (16)
 
-No description yet.
-Examples to be added.
+A special camo unit meant to make the overgrown places on alta planets more habitable.
 
 </td></tr>
-<tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/sona1.png)
-</td><td>
+</table>
 
-Type: **Sona Soldier**
-
-Tags: `alta` (6)
-
-No description yet.
-Examples to be added.
-
-</td></tr>
-<tr><td valign="middle" align="middle">
-
-![ ](images/sprites/raw/npcs/arknight1.png)
-</td><td>
-
-Type: **Arknight**
-
-Tags: `alta` (6)
-
-No description yet.
-<details>
-<summary>Examples: (Expand)</summary>
-
-![ ](images/tenants/arknight1.png)
-</details>
-</td></table>
-
-### Level 6
+#### Level 5
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/combat_captain1.png)
 </td><td>
 
-Type: **Alta Captain**
+Type: **Arknight** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `rainbow` (8), `alta` (8)
 
-No description yet.
-Examples to be added.
+An order keeper from the sky above, ready to assist any alta in trouble.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/eds_soldier1.png)
 </td><td>
 
-Type: **EDS Heavy Guard**
+Type: **Alta Soldier** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `rare` (6), `alta` (12)
 
-No description yet.
-Examples to be added.
+An alta army member with universal equipment.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/elite1.png)
 </td><td>
 
-Type: **Elite Guard**
+Type: **EDS Security** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `rare` (6), `eds` (8)
 
-No description yet.
-Examples to be added.
+An EDS member with standard protective equipment.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/capital_security1.png)
 </td><td>
 
-Type: **Imperial Guard**
+Type: **Faradea Merc** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `rare` (6), `faradea` (8)
 
-No description yet.
-Examples to be added.
+A freedom-loving alta on a bounty. Or a treasure hunt. Or a contract. Or just passing by.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/dreamer1.png)
 </td><td>
 
-Type: **Dreamer**
+Type: **Sona Soldier** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (8), `combat` (8), `ice` (8)
 
-No description yet.
-Examples to be added.
+An alta soldier prepared for cold environments.
 
 </td></tr>
-<tr><td valign="middle" align="middle">
 
-WIP
-</td><td>
+</table>
 
-Type: **Faradea Scavenger**
-
-Tags: `alta` (6)
-
-No description yet.
-Examples to be added.
-
-</td></table>
-
-### Level 7 and above
+#### Level 6
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/sets/omniblue.png)
 </td><td>
 
-Type: **Citadel Guard**
+Type: **Imperial Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (8), `combat` (12), `capital` (8)
 
-No description yet.
-Examples to be added.
+This heavily equipped alta guard is meant to protect alta capitals.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-WIP
 </td><td>
 
-Type: **Faradea Legend**
+Type: **Alta Army Captain** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (8), `tier4` (8), `rare` (6), `alta` (8)
 
-No description yet.
-Examples to be added.
+This alta commands combat operations executed by regular alta army.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/sets/astera.png)
 </td><td>
 
-Type: **Spacedrifter**
+Type: **Dreamer** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (8), `combat` (12), `opulent` (12)
 
-No description yet.
-Examples to be added.
+This alta is a dreamer. Not that kind of dreamer - this one is a powerful independant hunter, remaining in a constant state of half-dreaming.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/stardust1.png)
 </td><td>
 
-Type: **Stardust Scout**
+Type: **EDS Heavy Soldier** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `legendary` (6), `eds` (8)
 
-No description yet.
-Examples to be added.
+This heavily equipped EDS soldier is meant to protect highest security EDS objects.
 
-</td></table>
+</td></tr>
 
-### Unleveled
+<tr><td valign="middle" align="middle">
 
-These guards dave different armor, level and aeqipment depending on the level of the world.
+</td><td>
+
+Type: **Elite Guard** (guard)
+
+Tags: `combat` (12), `alta_ship` (8)
+
+This heavily equipped alta guard is meant to protect high security objects, like motherships and capitals.
+
+</td></tr>
+
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Faradea Scavenger** (guard)
+
+Tags: `combat` (12), `legendary` (6), `faradea` (8)
+
+A highly experienced faradea merc, used to field combat and difficult adventures.
+
+</td></tr>
+
+</table>
+
+#### Level 7 and above
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/tenants/guard1l1.png)
 </td><td>
 
-Type: **Alta Guard**
+Type: **Citadel Guard** (guard)
 
-Tags: `alta` (6)
+Tags: `alta` (12), `citadel` (12), `combat` (12)
 
-No description yet.
-Examples to be added.
+WIP. These guards are granted the most efficient equipment Alliana has to offer - all in order to protect one of alta citadels they reside in.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/tenants/eds1l1.png)
 </td><td>
 
-Type: **EDS Guard**
+Type: **Faradea Legend** (guard)
 
-Tags: `alta` (6)
+Tags: `combat` (12), `legendary` (12), `faradea` (12)
 
-No description yet.
-Examples to be added.
+WIP. A true faradea merc, legendary for their deeds.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-WIP
 </td><td>
 
-Type: **Faradea Guard**
+Type: **Spacedrifter** (guard)
 
-Tags: `alta` (6)
+Tags: `alta_ship` (8), `combat` (14), `space` (14)
 
-No description yet.
-Examples to be added.
+WIP. An alta traveler, roaming the space and taking on cosmic adventures.
 
-</td></table>
+</td></tr>
 
-### Androids
+<tr><td valign="middle" align="middle">
+
+</td><td>
+
+Type: **Stardust Scout** (guard)
+
+Tags: `alta` (8), `combat` (12), `space` (12), `stardust` (6)
+
+WIP. A true alta protector, following the call of stardust.
+
+</td></tr>
+
+</table>
+
+#### Unleveled
+
+#### Androids
 
 <table> <tbody valign="top">
+
 <tr valign="middle"><th>
 Sprite
 </th> <th>
 Description </th></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/scout2.png)
 </td><td>
 
-Type: **Alta Android**
+Type: **Alta Android** (guard)
 
-Tags: `alta_robotics` (8)
+Tags: `alta` (8), `robotics` (8)
 
-No description yet.
-Examples to be added.
+A tier 1 alta robotic, android type. Performs general preset tasks.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/security3.png)
 </td><td>
 
-Type: **Security Android**
+Type: **A.R.C.O. Android** (guard)
 
-Tags: `alta_robotics` (8), `alta_security` (8)
+Tags: `alta` (8), `electronic` (12), `robotics` (8)
 
-No description yet.
-Examples to be added.
+A tier 3 alta robotic, android type. Assists during A.R.C.O. research.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-WIP
 </td><td>
 
-Type: **Lab Security Android**
+Type: **Imperial Android** (guard)
 
-Tags: `alta_robotics` (8), `alta_lab` (8)
+Tags: `alta` (8), `robotics` (8), `capital` (8)
 
-No description yet.
-Examples to be added.
+A tier 4 alta robotic, android type. Protects alta capitals alongside elite guards.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/arco_android1.png)
 </td><td>
 
-Type: **Arco Android**
+Type: **C.T. Android** (guard)
 
-Tags: `alta_robotics` (8), `electronic` (12)
+Tags: `alta` (8), `alternia` (12), `robotics` (8)
 
-No description yet.
-Examples to be added.
+A tier 4 alta robotic, android type. Assists during Project Ceterai research.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/colors/image117.png)
 </td><td>
 
-Type: **Combat Android**
+Type: **Combat Android** (guard)
 
-Tags: `alta_robotics` (8), `combat` (12), `tier4` (12)
+Tags: `alta` (8), `robotics` (8), `combat` (12), `tier4` (12)
 
-No description yet.
-Examples to be added.
+A tier 3 alta robotic, android type. Assists in various alta combat missions.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/eds_android1.png)
 </td><td>
 
-Type: **EDS Android**
+Type: **Dreamer Android** (guard)
 
-Tags: `alta_robotics` (8), `combat` (8), `eds` (8)
+Tags: `alta` (8), `robotics` (8), `combat` (8), `opulent` (12)
 
-No description yet.
-Examples to be added.
+A tier 4 alta robotic, android type. Meant to gather the dreaming essence on enterash planets.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/elite_android1.png)
 </td><td>
 
-Type: **Elite Android**
+Type: **EDS Android** (guard)
 
-Tags: `alta_robotics` (8), `alta_ship` (8)
+Tags: `alta` (8), `robotics` (8), `combat` (8), `eds` (8)
 
-No description yet.
-Examples to be added.
+A tier 3 alta robotic, android type. Assists in various EDS missions.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/ceterai_android1.png)
 </td><td>
 
-Type: **Ceterai Android**
+Type: **Elite Android** (guard)
 
-Tags: `alta_robotics` (8), `alternia` (12)
+Tags: `alta` (8), `robotics` (8), `alta_ship` (8)
 
-No description yet.
-Examples to be added.
+A tier 4 alta robotic, android type. Protects high security objects along elite guards.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-![ ](images/sprites/raw/npcs/dreamer_android1.png)
 </td><td>
 
-Type: **Dreamer Android**
+Type: **Alta Lab Android** (guard)
 
-Tags: `alta_robotics` (8), `combat` (8), `opulent` (12)
+Tags: `alta` (8), `robotics` (8), `alta_lab` (8)
 
-No description yet.
-Examples to be added.
+A tier 3 alta robotic, android type. Protects general alta labs.
 
 </td></tr>
+
 <tr><td valign="middle" align="middle">
 
-WIP
 </td><td>
 
-Type: **Imperial Android**
+Type: **Alta Security Android** (guard)
 
-Tags: `alta_robotics` (8), `alta_capital` (8)
+Tags: `alta` (8), `robotics` (8), `alta_security` (8)
 
-No description yet.
-Examples to be added.
+A tier 2 alta robotic, android type. Protects alta cities and secure objects.
 
-</td></table>
+</td></tr>
+
+</table>

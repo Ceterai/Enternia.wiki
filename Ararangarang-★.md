@@ -1,0 +1,50 @@
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang_2.png" alt="Ararangarang ★ icon" loading="lazy" width="auto" height="16px"/> **Ararangarang ★** is a legendary one-handed poisonous boomerang.
+
+Fueled by <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust), this thing is now blooming with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_shroomic_loot.png" alt="icon" width="16" height="16"/> [aric](https://ceterai.github.io/MyEnternia/Wiki/Aric) lifeforms. So pretty!
+
+The shards now also inflict poison.
+
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png" alt="Ararang icon" loading="lazy" width="auto" height="16px"/> [Ararang](https://ceterai.github.io/MyEnternia/Wiki/Ararang).
+
+## Ingame
+
+Radiomessages on pickup:
+
+- You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
+
+## Parameters
+
+### Primary Ability
+
+Main ability of the item, activated with left mouse button.
+
+Parameters:
+
+- Base Dps: 4
+- Energy Usage: 16
+- Fire Time: 0.6
+- Type: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png" alt="Ararang icon" loading="lazy" width="auto" height="16px"/> [Ararang](https://ceterai.github.io/MyEnternia/Wiki/Ararang)
+- Params:
+  - Knockback:
+  - Ignore Terrain:
+  - Control Force: 30
+  - Pickup Distance: 1.0
+  - Snap Distance: 2.0
+
+## Sources
+
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+
+Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have it installed).
+
+## Technical Information
+
+- In-game ID: `ct_ararang-upgrade`
+- Level: `6`
+- Power: `3.85`
+- Rarity: `Legendary`
+- Tags: [`boomerang`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Boomerang), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`poison`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/unique/ct_ararang.activeitem)

@@ -1,70 +1,65 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) **EDS Container** is a rare lvl.5 [[ storage object|Storage-objects ]].  
-Can be sold for *48* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A small ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] cargo crate. No doubt it has cargo in it.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png" alt="EDS Container icon" loading="lazy" width="auto" height="16px"/> **EDS Container** is a rare storage unit.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A small [EDS](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds) cargo crate. No doubt it has cargo in it.
 
-- [[ Alta|Alta ]]: A shipping EDS container. Highly reinforced to withstand the harshest environments.
-- [Apex](https://starbounder.org/Apex): A mysterious cargo crate.
-- [Avian](https://starbounder.org/Avian): I wonder what's in here.
-- [Floran](https://starbounder.org/Floran): Floran ship Floran in cargo crate. Leap out. Sssurprise!
-- [Glitch](https://starbounder.org/Glitch): Intrigued. A cargo container - anything could be inside.
-- [Human](https://starbounder.org/Human): Ooh, cargo!
-- [Hylotl](https://starbounder.org/Hylotl): A cargo crate of modern design.
-- [Novakid](https://starbounder.org/Novakid): A basic lookin' crate. Could hold valuable cargo...
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- The item you've just picked up seems to have visual EDS markings on it. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS|EDS ]] is an alta formation focused on protecting altas from all possible threats, and thus all related items and objects often reflect that goal in their characteristics.  
-Unfortunately, it seems like EDS's automated defence system went out of control recently, so I'd suggest avoiding contact with still active facilities.
+- Alta: A shipping EDS container. Highly reinforced to withstand the harshest environments.
+- Apex: A mysterious cargo crate.
+- Avian: I wonder what's in here.
+- Floran: Floran ship Floran in cargo crate. Leap out. Sssurprise!
+- Glitch: Intrigued. A cargo container - anything could be inside.
+- Human: Ooh, cargo!
+- Hylotl: A cargo crate of modern design.
+- Novakid: A basic lookin' crate. Could hold valuable cargo...
 
 </details>
 
-Slot count: 16  
+## Parameters
 
-Health: 4.0  
+- Slot Count: 16
 
-### Crafting
+- Health: 4.0
+
+## Usage
+
+### Storage
+
+Can store items, slot count is outlined in parameters. Does **NOT** preserve food.
+
+#### Enhanced Storage
+
+The amount of slots can be extended by installing <img src="https://steamuserimages-a.akamaihd.net/ugc/1759188247844907066/5E39527D4F5A703B1C1A3D3C4F23912ACE01BA04/" alt="Enhanced Storage icon" width="16" height="16"/> [Enhanced Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=731220462) and <img src="https://steamuserimages-a.akamaihd.net/ugc/2536171416446224897/121F4BD59A80D194E06AB1E25B7FE5DB46381E34/" alt="Enhanced Storage Patch icon" width="16" height="16"/> [My Enternia Enhanced Storage Patch](https://ceterai.github.io/MyEnternia/Mods/MyEnterniaEnhancedStoragePatch/).
+
+#### Sorting & More
+
+You can sort items and have them not drop when destroyed with <img src="https://steamuserimages-a.akamaihd.net/ugc/447365001613662375/EDF6BC015301AF4EE92EB95442DCFF0FB6D6B480/" alt="Improved Containers icon" width="16" height="16"/> [Improved Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=729427606) (if you have it installed).
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png) EDS Container x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*2*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/container/icon.png" alt="EDS Container icon" loading="lazy" width="auto" height="16px"/> EDS Container x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/eds.png" alt="EDS Armor icon" loading="lazy" width="auto" height="16px"/> [EDS Armor](https://ceterai.github.io/MyEnternia/Wiki/EDSArmor) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*2*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png" alt="EDS Pod ★★ icon" loading="lazy" width="auto" height="16px"/> [EDS Pod ★★](https://ceterai.github.io/MyEnternia/Wiki/EDSPod)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_eds_loot.png" alt="EDS Loot Crate icon" loading="lazy" width="auto" height="16px"/> [EDS Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/EDSLootCrate)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Loot Crate|EDS-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/pod/icon.png) [[ EDS Pod|EDS-Pod ]]
+## Technical Information
 
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 5 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Snowy Alterash Ridges|Snowy-Alterash-Ridges ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Electric Crystal Caves|Electric-Crystal-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eds_loot.png) [[ EDS Grounds|EDS-Grounds ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Deep Caves|Alterash-Deep-Caves ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alta Prime Labs|Alta-Prime-Labs ]] - found in chests
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `cargo` `eds` `rare` `storage`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_eds_container`  
-File path (GitHub link): [`/objects/alta/eds/decorative/container/ct_eds_container.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/container/ct_eds_container.object)  
+- In-game ID: `ct_eds_container`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`cargo`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cargo), [`eds`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Eds), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`storage`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Storage)
+- File: [`/objects/alta/eds/decorative/container/ct_eds_container.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/eds/decorative/container/ct_eds_container.object)

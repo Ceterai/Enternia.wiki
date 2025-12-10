@@ -1,41 +1,39 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png) **Irradiated Phosphobubble** is a common <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) [[ trap|Traps ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A bulb of irradiated ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png) [[ phospholion|Phospholion ]].  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/icon.png" alt="Irradiated Phosphobubble icon" loading="lazy" width="auto" height="16px"/> **Irradiated Phosphobubble** is a common fiery trap.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A bulb of irradiated <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phospholion.png" alt="icon" width="16" height="16"/> [phospholion](https://ceterai.github.io/MyEnternia/Wiki/Phospholion).
 
-- [[ Alta|Alta ]]: This phospholion deposit collected too much radiation. Better be careful.
-- [Apex](https://starbounder.org/Apex): This seems lie it's about to burst, better be careful.
-- [Avian](https://starbounder.org/Avian): Uh oh! I do not want to step near this.
-- [Floran](https://starbounder.org/Floran): Watch your ssstep!
-- [Glitch](https://starbounder.org/Glitch): Cautious. An active phosphobulb, I had better be careful.
-- [Human](https://starbounder.org/Human): I don't want to risk it, this thing could explode.
-- [Hylotl](https://starbounder.org/Hylotl): Phosphobulbs, smaller than sea mines but still lethal.
-- [Novakid](https://starbounder.org/Novakid): This thing could still blow!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-This object **doesn't drop itself** when broken.  
-
-Health: 4  
-
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
-
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- Alta: This phospholion deposit collected too much radiation. Better be careful.
+- Apex: This seems lie it's about to burst, better be careful.
+- Avian: Uh oh! I do not want to step near this.
+- Floran: Watch your ssstep!
+- Glitch: Cautious. An active phosphobulb, I had better be careful.
+- Human: I don't want to risk it, this thing could explode.
+- Hylotl: Phosphobulbs, smaller than sea mines but still lethal.
+- Novakid: This thing could still blow!
 
 </details>
 
-### Found In Biomes
+## Parameters
 
-Can be found in following biomes:
+- Knockback: 10
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_phospholion_loot.png) [[ Phospholion Mines|Phospholion-Mines ]] - spawns in the biome
+- Health: 4
 
-### Technical Information
+This object **doesn't drop itself** when broken.
 
-Tags: `alterash_prime` `common` `fire` `generic` `nature` `phospholion`  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_phosphobulb3`  
-File path (GitHub link): [`/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb3.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb3.object)  
+## Sources
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_phosphobulb3`
+- Level: `0`
+- Power: `64`
+- Rarity: `Common`
+- Colony tags: [`alterash_prime`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AlterashPrime), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`fire`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Fire), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature), [`phospholion`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Phospholion)
+- File: [`/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb3.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash_prime/phospholion/ct_phosphobulbs/ct_phosphobulb3.object)

@@ -1,67 +1,60 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Calin Shield** is an uncommon lvl.4 [[ shield|active-items#shields ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Calin Shield icon" loading="lazy" width="auto" height="16px"/> **Calin Shield** is an uncommon shield.
+
 A shield made of charged crystals with a sharpened surface. Pulsating energy stuggers any attackers on impact.  
-It overwhelmes the shield's body, smoothing its texture yet gripping it to your hand, making the grab sturdier and more certain.  
+It overwhelmes the shield's body, smoothing its texture yet gripping it to your hand, making the grab sturdier and more certain.
 
-Race descriptions:
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Crystal Heart ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Heart ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalHeart) at the Weapon Upgrade Anvil.
 
-- [[ Alta|Alta ]]: Its made entirely out of crystals! Like... a crystal? I bet I could make some cute bracelets out of it.
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
+
+- Alta: Its made entirely out of crystals! Like... a crystal? I bet I could make some cute bracelets out of it.
+
+Radiomessages on pickup:
 
 - You're holding an alta shield. My database shows an enhanced set of features, loading a proper description for you. Protection is known to be a prominent topic in alta culture and a big research field as well, so this might be worth checking out.
 
-</details>
+## Parameters
 
-Shield parameters:
+- Shield Health: 48
+- Min time: 0.2s
+- Cooldown: 0.45s
+- Knockback: 10
 
-- health: 48
-- min time: 0.2
-- cooldown: 0.45
-- knockback: 10
+Applies effects on knockback:
 
-### Primary Ability
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"/> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis)
 
-**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
-Activate block fast enough (parry time) to perform a perfect block.  
+### Polarized Surface
 
-### Item Variants
+Inflicts <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"/> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis) on hit.
+Activate block fast enough (parry time) to perform a perfect block.
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) **Crystal Heart ★** is a legendary lvl.6 [[ shield|active-items#shields ]].  
-Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A crystal shield enhanced with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Now you can feel it pulsate with new energy, see the sparks come off of it into nowhere.  
-It's barely visible cosmic shimmer is almost hypnotizing.  
+## Sources
 
-#### Upgraded Primary Ability
+Found naturally in containers:
 
-**Polarized Surface**: Inflicts ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png) [[ Pulse Paralysis|Pulse-Paralysis ]] on hit.
-Activate block fast enough (parry time) to perform a perfect block.  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chest/icon.png" alt="Calin Chest icon" loading="lazy" width="auto" height="16px"/> [Calin Chest](https://ceterai.github.io/MyEnternia/Wiki/CalinChest)
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Cal Merchant](https://ceterai.github.io/MyEnternia/Wiki/CalMerchant)
 
-</details>
+Can be obtained from special items:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_calin_loot.png" alt="Calin Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Calin Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CalinLootCrate)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Can be found as loot in:
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+## Technical Information
 
-### Found In Biomes
-
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
-
-### Technical Information
-
-Tags: `calin` `crystal` `shield` `uncommon` `upgradeableweapon`  
-Level: 4  
-In-game ID: `ct_calin_shield`  
-File path (GitHub link): [`/items/active/shields/ct_calin_shield.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_calin_shield.activeitem)  
+- In-game ID: `ct_calin_shield`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Tags: [`calin`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Calin), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`shield`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shield), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon)
+- File: [`/items/active/shields/ct_calin_shield.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/shields/ct_calin_shield.activeitem)

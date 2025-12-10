@@ -1,24 +1,31 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png) **Broken Alta Ship Locker** is a rare lvl.1 [[ decorative object|Decorative-objects ]].  
-Can be sold for *64* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A locker. Store some stuff, why don't you?  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png" alt="Broken Alta Ship Locker icon" loading="lazy" width="auto" height="16px"/> **Broken Alta Ship Locker** is a common decorative object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A locker. Store some stuff, why don't you?
 
-- [[ Alta|Alta ]]: A broken storage system designed for a ship.
-- [Apex](https://starbounder.org/Apex): A broken storage system.
-- [Avian](https://starbounder.org/Avian): Broken storage locker.
-- [Floran](https://starbounder.org/Floran): Floran sstore many usseful thingss in here for exploring universse, when it isss fixed.
-- [Glitch](https://starbounder.org/Glitch): Distressed. This ship's storage system is malfunctioning.
-- [Human](https://starbounder.org/Human): A storage locker. It doesn't seem to be working.
-- [Hylotl](https://starbounder.org/Hylotl): Storage. It's not currently powered.
-- [Novakid](https://starbounder.org/Novakid): A locker. Ain't much use 'til it's fixed.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: A broken storage system designed for a ship.
+- Apex: A broken storage system.
+- Avian: Broken storage locker.
+- Floran: Floran sstore many usseful thingss in here for exploring universse, when it isss fixed.
+- Glitch: Distressed. This ship's storage system is malfunctioning.
+- Human: A storage locker. It doesn't seem to be working.
+- Hylotl: Storage. It's not currently powered.
+- Novakid: A locker. Ain't much use 'til it's fixed.
 
 </details>
 
-### Technical Information
+## Sources
 
-Tags: `alta` `alta_ruin` `alta_ship` `rare` `storage`  
-Level: 1  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_ship_locker_broken`  
-File path (GitHub link): [`/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_alta_ship_locker_broken`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_ruin`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaRuin), [`alta_ship`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaShip), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`storage`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Storage)
+- File: [`/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/ship/special/locker/ct_alta_ship_locker_broken.object)

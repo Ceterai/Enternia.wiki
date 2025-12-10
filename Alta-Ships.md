@@ -1,76 +1,84 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) **Alta Ships** is a legendary lvl.6 [[ codex item|codexes#codex-items ]].  
-Can be sold for *140* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png" alt="Alta Ships icon" loading="lazy" width="auto" height="16px"/> **Alta Ships** is a legendary codex entry.
+
 A piece of information about alta spaceports and space travel industry.  
-This document explains the common design choices and safety protocols behind most things you can find on an alta ship.  
+This document explains the common design choices and safety protocols behind most things you can find on an alta ship.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: Safety is important, so I'm glad that desicions around modular ship parts are being given this much thought.
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: Safety is important, so I'm glad that decisions around modular ship parts are being given this much thought.
 
-- You've found an alta ebook - a collimator electronic reader usually used for as a reusable substitude for books. Often crafted in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ alta datacenters|Alta-Datacenter ]].
+Radiomessages on pickup:
 
-</details>
+- You've found an alta ebook - a collimator electronic reader usually used as a reusable substitute for books. Often crafted in alta datacenters.
 
-Contains following information:
+### Contents
 
-Altas are proud of their space construction industry. Spaceships of all sizes and purposes, divided by categories, models and types.  
+Altas are proud of their space construction industry. Spaceships of all sizes and purposes, divided by categories, models and types.
 
-Prowling the expanses of space over long distances, for short flights, for trade, for recreation.  
+Prowling the expanses of space over long distances, for short flights, for trade, for recreation.
 
-Space stations, starships, cruisers and even the [[ Al'deron|Al'deron ]] mothership are the pride of many [[ alta architects|alta-architects ]] and [[ alta scientists|alta-scientists ]].
+Space stations, starships, cruisers and even the [Al'deron](https://ceterai.github.io/MyEnternia/Wiki/Al'deron) mothership are the pride of many [alta architects](https://ceterai.github.io/MyEnternia/Wiki/altaarchitects) and [alta scientists](https://ceterai.github.io/MyEnternia/Wiki/altascientists).
 
-All ships, as is customary among altas, are subject to their own general standards and protocols.  
+All ships, as is customary among altas, are subject to their own general standards and protocols.
 
-Both in the form of communication rules and designations, and in the form of requirements for equipment and technologies.  
+Both in the form of communication rules and designations, and in the form of requirements for equipment and technologies.
 
 So, in the case of any space mechanisms, the main conditions are always air-tightness, certain levels of reliability and stability, convenience and modularity.
 
-Many parts of a typical alta spaceship can exist on their own, rather than as an integral part of the ship itself.  
+Many parts of a typical alta spaceship can exist on their own, rather than as an integral part of the ship itself.
 
-Good examples of such part technologies would be [[ alta ship shelves|alta-ship-shelves ]], ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png) [[ alta ship tables|Alta-Ship-Table ]], and even ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png) [[ alta ship beds|Alta-Ship-Bed ]] with protective screens.
+Good examples of such part technologies would be [alta ship shelves](https://ceterai.github.io/MyEnternia/Wiki/altashipshelves), <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/table/icon.png" alt="Alta Ship Table icon" loading="lazy" width="auto" height="16px"/> [alta ship tables](https://ceterai.github.io/MyEnternia/Wiki/AltaShipTable), and even <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/bed/icon.png" alt="Alta Ship Bed icon" loading="lazy" width="auto" height="16px"/> [alta ship beds](https://ceterai.github.io/MyEnternia/Wiki/AltaShipBed) with protective screens.
 
-If air-tight, many ship devices can continue to operate in any conditions - both underwater and in the vacuum of space. This includes both ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png) [[ alta ship terminals|Alta-Ship-Terminal ]] and the simplest [[ alta ship lamps|alta-ship-lamps ]].  
+If air-tight, many ship devices can continue to operate in any conditions - both underwater and in the vacuum of space. This includes both <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/terminal/icon.png" alt="Alta Ship Terminal icon" loading="lazy" width="auto" height="16px"/> [alta ship terminals](https://ceterai.github.io/MyEnternia/Wiki/AltaShipTerminal) and the simplest [alta ship lamps](https://ceterai.github.io/MyEnternia/Wiki/altashiplamps).
 
-But the main example of tightness and reliability are [[ alta ship gateways|alta-ship-gateways ]] - massive blast-proof structures that can keep most problems on the other side.
+But the main example of tightness and reliability are [alta ship gateways](https://ceterai.github.io/MyEnternia/Wiki/altashipgateways) - massive blast-proof structures that can keep most problems on the other side.
 
-In the case of cargo ships, the main objects on board will be the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png) [[ alta ship containers|Alta-Ship-Container ]] - sealed pods with many fastenings and protective mechanisms.  
+In the case of cargo ships, the main objects on board will be the <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/container/icon.png" alt="Alta Ship Container icon" loading="lazy" width="auto" height="16px"/> [alta ship containers](https://ceterai.github.io/MyEnternia/Wiki/AltaShipContainer) - sealed pods with many fastenings and protective mechanisms.
 
-Although regular ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ alta ship pods|Alta-Ship-Pod ]] are also suitable for carrying cargo, containers provide additional protection and greater capacity due to the ease of manual handling - containers are designed specifically for operating cargo-carrying mechanisms, while pods are designed for direct use by altas.
+Although regular <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png" alt="Alta Ship Pod icon" loading="lazy" width="auto" height="16px"/> [alta ship pods](https://ceterai.github.io/MyEnternia/Wiki/AltaShipPod) are also suitable for carrying cargo, containers provide additional protection and greater capacity due to the ease of manual handling - containers are designed specifically for operating cargo-carrying mechanisms, while pods are designed for direct use by altas.
+
+## Usage
 
 ### Crafting
 
+Unlocks blueprints for:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png" alt="Alta Ships icon" loading="lazy" width="auto" height="16px"/> [Alta Ships](https://ceterai.github.io/MyEnternia/Wiki/AltaShips)
+
+## Sources
+
+Blueprint unlocked by obtaining:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png" alt="Alta Ships icon" loading="lazy" width="auto" height="16px"/> [Alta Ships](https://ceterai.github.io/MyEnternia/Wiki/AltaShips)
+
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [[ Alta Datacenter|Alta-Datacenter ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png) Alta Ships x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png) [[ Guide to My Enternia|Guide-to-My-Enternia ]] x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/datacenter/icon.png) [Alta Datacenter](https://ceterai.github.io/MyEnternia/Wiki/AltaDatacenter) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/ship.png" alt="Alta Ships icon" loading="lazy" width="auto" height="16px"/> Alta Ships x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png" alt="Guide to My Enternia icon" loading="lazy" width="auto" height="16px"/> [Guide to My Enternia](https://ceterai.github.io/MyEnternia/Wiki/GuidetoMyEnternia) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 2 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png" alt="Alta Ship Pod icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Pod](https://ceterai.github.io/MyEnternia/Wiki/AltaShipPod)
+- <img src="https://starbounder.org/mediawiki/images/e/e4/Large_Shipping_Container.png" alt="Large Shipping Container icon" loading="lazy" width="30px" height="12px"/> [Large Shipping Container](https://starbounder.org/Large_Shipping_Container)
 
-</details>
+Can be bought from merchants:
 
-### Loot
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Alta Servicer](https://ceterai.github.io/MyEnternia/Wiki/AltaServicer)
 
-Can be found as loot in:
+Can be obtained from special items:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/pod/icon.png) [[ Alta Ship Pod|Alta-Ship-Pod ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier4.png) [[ Alta Tier 4 Loot Crate|Alta-Tier-4-Loot-Crate ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier4.png" alt="Tier 4 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 4 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier4Pad)
 
-### Found In Biomes
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found in following biomes:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Enternia Asteroids|Enternia-Asteroids ]] - found in chests
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_ion_core_loot.png) [[ Barren Ion Core|Barren-Ion-Core ]] - found in chests
-
-### Technical Information
-
-Tags: `alta` `alta_ship` `data_source` `ebook` `legendary`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_ship-codex`  
-File path (GitHub link): [`/codex/alta/ct_alta_ship.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_ship.codex)  
+- In-game ID: `ct_alta_ship-codex`
+- Level: `6`
+- Power: `1.0`
+- Rarity: `Legendary`
+- Tags: [`alta_ship`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaShip), [`data_source`](https://ceterai.github.io/MyEnternia/Wiki/Tags/DataSource), [`ebook`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ebook), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary)
+- File: [`/codex/alta/ct_alta_ship.codex`](https://github.com/Ceterai/Enternia/blob/main/codex/alta/ct_alta_ship.codex)

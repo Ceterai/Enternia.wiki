@@ -1,62 +1,63 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) **Warped Lamp** is a common lvl.1 [[ light|Lights ]].  
-Can be sold for *8* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Some red vines with glowing bits entangled into a lamp-like form. Are they alive?  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/lamp/icon.png" alt="Warped Lamp icon" loading="lazy" width="auto" height="16px"/> **Warped Lamp** is a common light source.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+Some red vines with glowing bits entangled into a lamp-like form. Are they alive?
 
-- [[ Alta|Alta ]]: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
-- [Apex](https://starbounder.org/Apex): A plant with glowing elements.
-- [Avian](https://starbounder.org/Avian): A luminous yucky living bush.
-- [Floran](https://starbounder.org/Floran): Warpy plantss are evil, but plant lightss can't burn Floran. Floran win.
-- [Glitch](https://starbounder.org/Glitch): Uncertain. It would be a pretty lamp, if it wasn't alive.
-- [Human](https://starbounder.org/Human): Lets pretend that this is a Christmas tree.
-- [Hylotl](https://starbounder.org/Hylotl): A plexus of these vines creates together a fine lamp. If you can forget about that it's a living being.
-- [Novakid](https://starbounder.org/Novakid): What a handy living lamp.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
-Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+- Alta: This growth is called 'nioxu'. It's a wine-like plant, similar to nivera, except harmless and pretty.
+- Apex: A plant with glowing elements.
+- Avian: A luminous yucky living bush.
+- Floran: Warpy plantss are evil, but plant lightss can't burn Floran. Floran win.
+- Glitch: Uncertain. It would be a pretty lamp, if it wasn't alive.
+- Human: Lets pretend that this is a Christmas tree.
+- Hylotl: A plexus of these vines creates together a fine lamp. If you can forget about that it's a living being.
+- Novakid: What a handy living lamp.
 
 </details>
+
+## Usage
 
 ### Crafting
 
+Can be used to craft:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/bushes/warped/icon.png" alt="Potted Warped Bush icon" loading="lazy" width="auto" height="16px"/> [Potted Warped Bush](https://ceterai.github.io/MyEnternia/Wiki/PottedWarpedBush)
+
+## Sources
+
 Can be crafted:
 
-- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [[ Alta Constructor ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/icon.png) Warped Lamp x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png) [[ Warped Fumes|Warped-Fumes ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" width="15" height="14"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*1*
+- Tier 2 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon2.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/lamp/icon.png" alt="Warped Lamp icon" loading="lazy" width="auto" height="16px"/> Warped Lamp x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_glowbomb.png" alt="Warped Fumes icon" loading="lazy" width="auto" height="16px"/> [Warped Fumes](https://ceterai.github.io/MyEnternia/Wiki/WarpedFumes) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/f/f8/Glow_Fibre.png" alt="Glow Fibre icon" loading="lazy" width="15px" height="14px"/> [Glow Fibre](https://starbounder.org/Glow_Fibre) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*1*
   - `wire` x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Found naturally in containers:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
 
-</details>
+Can be bought from merchants:
 
-### Loot
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-Can be found as loot in:
+Given as rent by tenants:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-### Found In Biomes
+Can be obtained from special items:
 
-Can be found in following biomes:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `common` `generic` `light` `warped`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_warped_lamp`  
-File path (GitHub link): [`/objects/biome/alterash/warped/decorative/ct_warped_lamp/ct_warped_lamp.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/ct_warped_lamp/ct_warped_lamp.object)  
+- In-game ID: `ct_warped_lamp`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`light`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Light), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped)
+- File: [`/objects/biome/alterash/warped/decorative/lamp/ct_warped_lamp.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/decorative/lamp/ct_warped_lamp.object)

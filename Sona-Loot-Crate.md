@@ -1,68 +1,68 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) **Sona Loot Crate** is an uncommon lvl.3 2-handed [[ loot crate item|loot-items#loot-crate-items ]].  
-Can be sold for *32* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_sona_loot.png" alt="Sona Loot Crate icon" loading="lazy" width="auto" height="16px"/> **Sona Loot Crate** is an uncommon loot item.
+
 Contains random loot from alterash snowy chests.  
-An alta pad with heat-preserving casing for usage in below-zero environments. Usually contains warm materials and thermo-clothing.  
+An alta pad with heat-preserving casing for usage in below-zero environments. Usually contains warm materials and thermo-clothing.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: These pads preserve heat and contain warm clothes inside. I think they're usually used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldiers|Sona-Soldier-Helmet ]] in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: These pads preserve heat and contain warm clothes inside. I think they're usually used by [sona soldiers](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldier) in [tavriya](https://ceterai.github.io/MyEnternia/Wiki/Tavriya).
 
-- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tighly. **You won't be able to put things back if you open it.**
+Radiomessages on pickup:
 
-</details>
+- I detected an alta loot crate in your inventory. These minipods contain random loot from related chests and pods. Altas use them for fast compact transfer, thus everything inside is packed tightly. You won't be able to put things back if you open it.
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+## Loot
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+When used:
 
-</details>
-
-### Loot
-
-<details><summary>Full list of possible loot: (Expand many items)</summary>
-
-Contains following **treasure** loot:
-
-- for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
-- `snowflake` x*4* (weight: 0.1)
-- <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" width="10" height="10"/> [Ice](https://starbounder.org/Ice) x*2* (weight: 0.1)
-- `snowball` x*4* (weight: 0.1)
-- `mediumsnowball` x*2* (weight: 0.1)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 0.04)
-- `icespherechest` x*1* (weight: 0.035)
-- `icechest` x*1* (weight: 0.035)
+- for threat level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.4), x*5* (weight: 0.4), x*6* (weight: 0.1)):
+- `snowflake` x*4* (weight: 0.08)
+- <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"/> [Ice](https://starbounder.org/Ice) x*2* (weight: 0.08)
+- `snowball` x*8* (weight: 0.12)
+- `mediumsnowball` x*4* (weight: 0.08)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/glowsticks/bionid.png" alt="Bionid Glowstick icon" loading="lazy" width="auto" height="16px"/> [Bionid Glowstick](https://ceterai.github.io/MyEnternia/Wiki/BionidGlowstick) x*2* (weight: 0.08)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png" alt="Frozen Energy Ball icon" loading="lazy" width="auto" height="16px"/> [Frozen Energy Ball](https://ceterai.github.io/MyEnternia/Wiki/FrozenEnergyBall) x*1* (weight: 0.04)
+- `icespherechest` x*1* (weight: 0.025)
+- `icechest` x*1* (weight: 0.025)
 - `icemachine` x*1* (weight: 0.03)
 - `icebed` x*1* (weight: 0.05)
 - `icechair` x*1* (weight: 0.07)
 - `icedoor` x*1* (weight: 0.05)
 - `icetable` x*1* (weight: 0.05)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/pots/crops/sona/icon.png" alt="Potted Sonava icon" loading="lazy" width="auto" height="16px"/> [Potted Sonava](https://ceterai.github.io/MyEnternia/Wiki/PottedSonava) x*1* (weight: 0.02)
 - `alienskullhead` x*1* (weight: 0.035)
 - `iceboomerang` x*1* (weight: 0.005)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]] x*1* (weight: 0.018)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]] x*1* (weight: 0.018)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png) [[ Brontor|Brontor ]] x*1* (weight: 0.004)
-- `snowcone` x*1* (weight: 0.03)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png) [[ Frozen Energy Ball|Frozen-Energy-Ball ]] x*1* (weight: 0.03)
-- `snowflakeshuriken` x*2* (weight: 0.03)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png" alt="Sona Rifle SG5 icon" loading="lazy" width="auto" height="16px"/> [Sona Rifle SG5](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5) x*1* (weight: 0.018)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png" alt="Sona Soldier Helmet icon" loading="lazy" width="auto" height="16px"/> [Sona Soldier Helmet](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldierHelmet) x*1* (weight: 0.018)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png" alt="Brontor icon" loading="lazy" width="auto" height="16px"/> [Brontor](https://ceterai.github.io/MyEnternia/Wiki/Brontor) x*1* (weight: 0.004)
+- `snowcone` x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/ionic/ct_frozen_energy_ball/icon.png" alt="Frozen Energy Ball icon" loading="lazy" width="auto" height="16px"/> [Frozen Energy Ball](https://ceterai.github.io/MyEnternia/Wiki/FrozenEnergyBall) x*1* (weight: 0.03)
+- `snowflakeshuriken` x*2* (weight: 0.02)
 - `snowflakeshuriken` x*3* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png) [[ Sona Soldier's Notes|Sona-Soldier's-Notes ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png) [[ On Tavriya Climate|On-Tavriya-Climate ]] x*1* (weight: 0.02)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]] x*1* (weight: 0.02)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/sona.png" alt="Sona Soldier's Notes icon" loading="lazy" width="auto" height="16px"/> [Sona Soldier's Notes](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldier'sNotes) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/sona.png" alt="On Tavriya Climate icon" loading="lazy" width="auto" height="16px"/> [On Tavriya Climate](https://ceterai.github.io/MyEnternia/Wiki/OnTavriyaClimate) x*1* (weight: 0.01)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_sona_loot.png" alt="Sona Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Sona Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/SonaLootCrate) x*1* (weight: 0.02)
 
-</details>
+## Sources
 
-Can be found as loot in:
+Found naturally in containers:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
+- `icechest`
+- `icespherechest`
 
-### Technical Information
+Can be obtained from special items:
 
-Tags: `loot` `sona` `tavriya` `uncommon`  
-Level: 3  
-Loot table ID(s): `ct_sona_loot`  
-In-game ID: `ct_sona_loot`  
-File path (GitHub link): [`/items/active/unsorted/alta/loot/ct_sona_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/unsorted/alta/loot/ct_sona_loot.activeitem)  
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_sona_loot.png" alt="Sona Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Sona Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/SonaLootCrate)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_sona_loot`
+- Level: `3`
+- Power: `2.0`
+- Rarity: `Uncommon`
+- Tags: [`loot`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Loot), [`sona`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Sona), [`tavriya`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tavriya), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/items/active/alta/loot/biome/ct_sona_loot.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/alta/loot/biome/ct_sona_loot.activeitem)

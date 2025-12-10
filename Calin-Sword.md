@@ -1,62 +1,79 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png) **Calin Sword** is an uncommon lvl.4 [physical](https://starbounder.org/Damage) [[ shortsword|active-items#shortswords ]].  
-Can be sold for *240* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png" alt="Calin Sword icon" loading="lazy" width="auto" height="16px"/> **Calin Sword** is an uncommon one-handed shortsword.
+
 **WIP**. A sword made out of pure crystals. Seems like it's slowly gathering the energy around it...  
-This sword was hand-made by an alta enthusiast who found a way to harden calin crystals in a way that would allow them to stay sharp and in one piece, while keeping their energy conduction capability.  
+This sword was hand-made by an alta enthusiast who found a way to harden calin crystals in a way that would allow them to stay sharp and in one piece, while keeping their energy conduction capability.
 
-Race descriptions:
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword_2.png" alt="Crystal Blade ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Blade ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalBlade) at the Weapon Upgrade Anvil.
 
-- [[ Alta|Alta ]]: A simple yet sturdy alta creation. I like how it shines with the enrgy bursts from the inside. Maybe this is the so-called **cal-core** mastered to perfection?
+## Ingame
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Species descriptions:
+
+- Alta: A simple yet sturdy alta creation. I like how it shines with the enrgy bursts from the inside. Maybe this is the so-called **cal-core** mastered to perfection?
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Crystal Powers
 
-**Crystal Powers**: **WIP**. A sequence of 3 light strikes. Hold to perform a [[ Trail Dash|Weapons#Trail-Dash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
-Enters a charged state every 10 seconds, making next 4 hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
-The indent patterns on the blade help directing the impulses in the right direction during the swing.  
+**WIP**. A sequence of 3 light strikes. Hold to perform a [trail dash](https://ceterai.github.io/MyEnternia/Wiki/Weapons#Trail-Dash). Hold in air to [downstab](https://ceterai.github.io/MyEnternia/Wiki/Weapons#Downstab).  
+Enters a charged state every 10 seconds, making next 4 hits deal bonus [electric](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric) damage.  
+The indent patterns on the blade help directing the impulses in the right direction during the swing.
 
-### Item Variants
+Parameters:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword_2.png) **Crystal Blade ★** is a legendary lvl.6 [physical](https://starbounder.org/Damage) [[ shortsword|active-items#shortswords ]].  
-Can be sold for *364* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_sample/icon.png) [[ calin|Calin ]] sword made out of refined crystals and ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]]. Seems like it's quickly gathering the energy around it...  
-The now one-sided blade is structured to put all the force on the impacting side, including alternative indent patterns.  
+- Base Dps: 6
+- Fire Time: 0.625
+- Steps: 
+- Damage Factor: 1.0
+- Energy Factor:
+- Knockback: 10.0
+- Swoosh: `swoosh_small1`
+- Swoosh Offset:  -1.0,  -0.25,  2.5,  2.0
+- Swoosh Sound: `primary_press`, 
+- Damage Factor: 0.6
+- Energy Factor:
+- Knockback: 20.0
+- Swoosh: `swoosh_small2`
+- Swoosh Offset: ,  -0.5,  2.5,  1.0
+- Swoosh Sound: `primary_press2`, 
+- Damage Factor: 1.4
+- Energy Factor:
+- Knockback: 10.0
+- Swoosh: `swoosh_small2`
+- Swoosh Offset: ,  -0.25,  2.5,  1.0
+- Swoosh Sound: `primary_press`
+- Damage Config:
+  - Damage Source Kind: `shortsword`
+  - Timeout: 0.5
 
-#### Upgraded Primary Ability
+## Sources
 
-**Crystal Might**: A sequence of 4 (+1) light strikes. Hold to perform a [[ Trail Dash|Weapons#Trail-Dash ]]. Hold in air to [[ Downstab|Weapons#Downstab ]].  
-Enters a charged state every 5 (-5) seconds, making next 5 (+1) hits deal bonus <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) damage.  
-The new energy flow is able to concentrate faster, building up at the impact rim.  
+Found naturally in containers:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/chest/icon.png" alt="Calin Chest icon" loading="lazy" width="auto" height="16px"/> [Calin Chest](https://ceterai.github.io/MyEnternia/Wiki/CalinChest)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be bought from merchants:
 
-</details>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-### Loot
+Can be obtained from special items:
 
-Can be found as loot in:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_calin_loot.png" alt="Calin Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Calin Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CalinLootCrate)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/ct_calin_chest/icon.png) [[ Calin Chest|Calin-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calin Loot Crate|Calin-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Found In Biomes
+## Technical Information
 
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_calin_loot.png) [[ Calocaves|Calocaves ]] - found in chests
-
-### Technical Information
-
-Tags: `calin` `crystal` `melee` `physical` `shortsword` `sword` `uncommon` `upgradeableweapon` `weapon`  
-Level: 4  
-In-game ID: `ct_calin_sword`  
-File path (GitHub link): [`/items/active/weapons/melee/alta/light/ct_calin_sword.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_calin_sword.activeitem)  
+- In-game ID: `ct_calin_sword`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Tags: [`calin`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Calin), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`melee`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Melee), [`physical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Physical), [`shortsword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shortsword), [`sword`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Sword), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/melee/alta/light/ct_calin_sword.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/light/ct_calin_sword.activeitem)

@@ -1,50 +1,95 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.png) **Phase Cannon ★★★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ unique weapon|active-items#unique-weapons ]].  
-Can be sold for *672* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-The eternal heat produced by this mysterious artifact can cause small phase states with charged ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy.  
-The counterpart to that is the size and overall mass of this tool - it might be a bit too hard to hold it up without an exoskeleton...  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.png" alt="Phase Cannon ★★★ icon" loading="lazy" width="auto" height="16px"/> **Phase Cannon ★★★** is a legendary two-handed electric unique weapon.
 
-Race descriptions:
+The eternal heat produced by this mysterious artifact can cause small phase states with charged <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy.  
+The counterpart to that is the size and overall mass of this tool - it might be a bit too hard to hold it up without an exoskeleton...
 
-- [[ Alta|Alta ]]: Okay, NOW we're talking.
+## Ingame
 
-#### Zeta Charges
+Species descriptions:
 
-Phase charges, or zeta charges, are a special type of radiation causing certain targets to enter a **phase corruption**. This corruption is a form of a space-time distortion around and inside the target. These distortions might be extremely harmful to most things with a structured consistence. It's not as effective against less structured matter, like ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png) [[ isoslime|Isoslime ]].
+- Alta: Okay, NOW we're talking.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Phasebeam
 
-**Phasebeam**: A powerful beam of ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] energy, able to polarize everything in its path.  
-A powerful generator is able to produce a continous stream while using a relatively small amount of energy.  
+A powerful beam of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy, able to polarize everything in its path.  
+A powerful generator is able to produce a continous stream while using a relatively small amount of energy.
 
-### Alt Ability
+Parameters:
 
-**Phase Charge**: Charges up a sphere and launches it forward at a low speed.  
-This sphere is a point of concentrated energy, able to exist for a prolonged periods of time.  
+- Base Dps: 12
+- Fire Time: 0.2
+- Energy Usage: 44
+- Damage Config:
+  - Damage Source Kind: `plasma`
+  - Knockback: 2
+- Beam Length: 50
+- Chain:
+  - Start Offset: 
+  - Segment Image: `/items/active/weapons/ranged/unrand/neolaserlauncher/beam.png`
+  - End Segment Image: `/items/active/weapons/ranged/unrand/neolaserlauncher/beam.png`
+  - Segment Size: 1.0
+  - Overdraw Length:
+  - Taper:
+  - Jitter: 0.125
+  - Waveform:
+    - Frequency: 1.0
+    - Amplitude: 0.25
+    - Movement:
+  - Fullbright: `True`
+  - Light:  249,  21,  207
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+### Phase Charge
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Charges up a sphere and launches it forward at a low speed.  
+This sphere is a point of concentrated energy, able to exist for a prolonged periods of time.
 
-</details>
+Parameters:
 
-### Loot
+- Base Dps: 12
+- Fire Time: 0.9
+- Energy Usage: 48
+- Press Type: `blast`
+- Press Params:
+  - Type: `chargeshotsmall`
+  - Inaccuracy:
+  - Params:
+    - Speed: 20
+    - Knockback:
+    - Time To Live: 5.0
+- Hold Type: `clouds`
+- Hold Params:
+  - Type: `chargeshotlarge`
+  - Inaccuracy:
+  - Count: 1
+  - Params:
+    - Speed: 10
+    - Knockback:
+    - Time To Live: 5.0
 
-Can be found as loot in:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be bought from merchants:
 
-### Technical Information
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-Tags: `alta` `beam` `electric` `legendary` `ranged` `stardust` `staris` `weapon`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_phase_cannon`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.activeitem)  
+Can be obtained from special items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_phase_cannon`
+- Level: `6`
+- Power: `4.54`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`stardust`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Stardust), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.activeitem)

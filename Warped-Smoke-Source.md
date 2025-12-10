@@ -1,54 +1,47 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png) **Warped Smoke Source** is a common lvl.1 [[ breakable|Breakables ]].  
-Can be sold for *21* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Red smoke billows from this point.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/ct_warped_smoker/icon.png" alt="Warped Smoke Source icon" loading="lazy" width="auto" height="16px"/> **Warped Smoke Source** is a common breakable object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+Red smoke billows from this point.
 
-- [[ Alta|Alta ]]: This is a natural source of red smoke. Unlike warped fumes, this kind is pretty harmless.
-- [Apex](https://starbounder.org/Apex): Smoke seems to be coming from somewhere nearby.
-- [Avian](https://starbounder.org/Avian): This smoke is getting in my feathers!
-- [Floran](https://starbounder.org/Floran): Floran doessn't like red sssmoke, it lookss like those warpy fumesss. They hurt Floran!
-- [Glitch](https://starbounder.org/Glitch): Confused. This smoke must have an origin.
-- [Human](https://starbounder.org/Human): This smoke must be coming from somewhere.
-- [Hylotl](https://starbounder.org/Hylotl): Smoke, but no fire? Quite the conundrum.
-- [Novakid](https://starbounder.org/Novakid): I see smoke, did someone leave a kettle boilin'?
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- Beware of the warped items you just accquired. ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_warped_hive.png) [[ Warped|Warped ]] is a form of wild growth found mainly on ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/interface/bookmarks/icons/ct_alterash_planet.png) [[ alterash|Alterash ]] planets, that tends to spread uncontrollably and contaminate everything in its path.  
-Warped things can be bioluminescent, but they also tend to be quite venomous too. I wouldn't recommend testing your luck.
+- Alta: This is a natural source of red smoke. Unlike warped fumes, this kind is pretty harmless.
+- Apex: Smoke seems to be coming from somewhere nearby.
+- Avian: This smoke is getting in my feathers!
+- Floran: Floran doessn't like red sssmoke, it lookss like those warpy fumesss. They hurt Floran!
+- Glitch: Confused. This smoke must have an origin.
+- Human: This smoke must be coming from somewhere.
+- Hylotl: Smoke, but no fire? Quite the conundrum.
+- Novakid: I see smoke, did someone leave a kettle boilin'?
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+## Parameters
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+This object **doesn't drop itself** when broken.
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Sources
 
-</details>
+Found naturally in containers:
 
-### Loot
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/chest/icon.png" alt="Warped Chest icon" loading="lazy" width="auto" height="16px"/> [Warped Chest](https://ceterai.github.io/MyEnternia/Wiki/WarpedChest)
 
-Can be found as loot in:
+Can be bought from merchants:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/ct_warped_chest/icon.png) [[ Warped Chest|Warped-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Loot Crate|Warped-Loot-Crate ]]
+- [Warped Merchant](https://ceterai.github.io/MyEnternia/Wiki/WarpedMerchant)
 
-### Found In Biomes
+Can be obtained from special items:
 
-Can be found in following biomes:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_warped_loot.png" alt="Warped Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Warped Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/WarpedLootCrate)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_warped_loot.png) [[ Warped Forest|Warped-Forest ]] - found in chests, spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alterash` `common` `generic` `misc` `warped`  
-Level: 1  
-Race: [Generic](https://starbounder.org/Perfectly_Generic_Item)  
-In-game ID: `ct_warped_smoker`  
-File path (GitHub link): [`/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object)  
+- In-game ID: `ct_warped_smoker`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alterash`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alterash), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`generic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Generic), [`misc`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Misc), [`warped`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Warped)
+- File: [`/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object`](https://github.com/Ceterai/Enternia/blob/main/objects/biome/alterash/warped/ct_warped_smoker/ct_warped_smoker.object)

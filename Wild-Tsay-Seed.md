@@ -1,57 +1,59 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) **Wild Tsay Seed** is a common [[ farmable|Farmables ]].  
-Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-Grows bitter-sour tsay fruits that when cooked properly can taste like meat.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/tsay/icon.png" alt="Wild Tsay Seed icon" loading="lazy" width="auto" height="16px"/> **Wild Tsay Seed** is a common plantable item.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+Grows bitter-sour tsay fruits that when cooked properly can taste like meat.
 
-- [[ Alta|Alta ]]: I wonder if wild tsays taste differently from farmed ones. Welp, perhaps it's time to find out!
-- [Apex](https://starbounder.org/Apex): If I cook this fruit, it'll taste like chicken.
-- [Avian](https://starbounder.org/Avian): I don't really like the taste on this one.
-- [Floran](https://starbounder.org/Floran): Floran likessss cooked tsayssss, they tasssste like meat!
-- [Glitch](https://starbounder.org/Glitch): Confused. Tsays look both green when ripe and when not. How am I supposed to tell?
-- [Human](https://starbounder.org/Human): Is this a lemon?
-- [Hylotl](https://starbounder.org/Hylotl): Tsays can be sweet, but mostly they just taste bitter and sour. Great spice for a meal.
-- [Novakid](https://starbounder.org/Novakid): Heard this one's a doozy!
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- I See That You'Ve Discovered Some Seeds. I Suggest Planting Them In Some Tilled Soil, And Watering Them Until They Grow. The Tools You Need Can Be Built At A Foraging Table.
+- Alta: I wonder if wild tsays taste differently from farmed ones. Welp, perhaps it's time to find out!
+- Apex: If I cook this fruit, it'll taste like chicken.
+- Avian: I don't really like the taste on this one.
+- Floran: Floran likessss cooked tsayssss, they tasssste like meat!
+- Glitch: Confused. Tsays look both green when ripe and when not. How am I supposed to tell?
+- Human: Is this a lemon?
+- Hylotl: Tsays can be sweet, but mostly they just taste bitter and sour. Great spice for a meal.
+- Novakid: Heard this one's a doozy!
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+Radiomessages on pickup:
 
-### Loot
+- I see that you've discovered some seeds. I suggest planting them in some tilled soil, and watering them until they grow. The tools you need can be built at a foraging table.
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+## Parameters
 
-Contains following **harvest** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png) [[ Tsay|Tsay ]] x*1* (weight: 0.89)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 0.1)
+Growing stages:
 
-Contains following **drop option 1** loot:
+1. Lasts from 530 to 1270 seconds.
+2. Lasts from 530 to 1270 seconds.
+3. Lasts from 1140 to 1360 seconds.
+4. Can be harvested:
+   - for threat level **0+** (pool rounds: x*1* (weight: 0.9), x*2* (weight: 0.1)):
+   - loot pool `ct_tsay_harvest` x*1* (weight: 0.89):
+     - for threat level **0+**:
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_tsay.png" alt="Tsay icon" loading="lazy" width="auto" height="16px"/> [Tsay](https://ceterai.github.io/MyEnternia/Wiki/Tsay) x*1* (weight: 0.89)
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/tsay/icon.png" alt="Tsay Seed icon" loading="lazy" width="auto" height="16px"/> [Tsay Seed](https://ceterai.github.io/MyEnternia/Wiki/TsaySeed) x*1* (weight: 0.01)
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [Ionic Ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment) x*1* (weight: 0.1)
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/tsay/icon.png) [[ Tsay Seed|Tsay-Seed ]] x*1* (weight: 1.0)
+## Loot
 
-</details>
+Drops following **drop option 1** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/tsay/icon.png" alt="Tsay Seed icon" loading="lazy" width="auto" height="16px"/> [Tsay Seed](https://ceterai.github.io/MyEnternia/Wiki/TsaySeed) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_yaara_loot.png) [[ Yaara Grove|Yaara-Grove ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gyera_loot.png) [[ Iora Gyera Park|Iora-Gyera-Park ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier2.png) [[ Alterash Prime Gardens|Alterash-Prime-Gardens ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alterash` `common` `nature`  
-Loot table ID(s): `cttsayHarvest`  
-In-game ID: `ct_wild_tsay_seed`  
-File path (GitHub link): [`/objects/farmables/tsay/ct_wild_tsay_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/tsay/ct_wild_tsay_seed.object)  
+- In-game ID: `ct_wild_tsay_seed`
+- Level: `0`
+- Power: `0.5`
+- Rarity: `Common`
+- Colony tags: [`alterash`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alterash), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature)
+- File: [`/objects/farmables/alta/main/tsay/ct_wild_tsay_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/alta/main/tsay/ct_wild_tsay_seed.object)

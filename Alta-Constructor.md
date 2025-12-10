@@ -1,42 +1,47 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) **Alta Constructor** is an uncommon lvl.1 [[ crafting object|Crafting-objects ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-For [[ alta|Alta ]] decorations, furniture, traps and natural objects. [[ Alta|Alta ]]-scan objects crafted here to know more about them!  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png" alt="Alta Constructor icon" loading="lazy" width="auto" height="16px"/> **Alta Constructor** is a common crafting station.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+For [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta) decorations, furniture, traps and natural objects. [alta](https://ceterai.github.io/MyEnternia/Wiki/Alta)-scan objects crafted here to know more about them!
 
-- [[ Alta|Alta ]]: This crafting station contains blueprints for certain alta decorations and small structures.
-- [Apex](https://starbounder.org/Apex): A workbench, presumably for general works with titanium and crystal matters.
-- [Avian](https://starbounder.org/Avian): A crafting bench made of titanium.
-- [Floran](https://starbounder.org/Floran): Floran putsss a crystal in - getsss a shiny out.
-- [Glitch](https://starbounder.org/Glitch): Impressed. Simple yet functional, contains unusual instruments.
-- [Human](https://starbounder.org/Human): A crafting table out of a titanium. Do you need to have another workbench just to create this one?
-- [Hylotl](https://starbounder.org/Hylotl): The simplicity of its design compliments the simplicity of its functionality.
-- [Novakid](https://starbounder.org/Novakid): Basic lookin' bench.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: This crafting station contains blueprints for certain alta decorations and small structures.
+- Apex: A workbench, presumably for general works with titanium and crystal matters.
+- Avian: A crafting bench made of titanium.
+- Floran: Floran putsss a crystal in - getsss a shiny out.
+- Glitch: Impressed. Simple yet functional, contains unusual instruments.
+- Human: A crafting table out of a titanium. Do you need to have another workbench just to create this one?
+- Hylotl: The simplicity of its design compliments the simplicity of its functionality.
+- Novakid: Basic lookin' bench.
 
 </details>
+
+## Usage
 
 ### Crafting
 
+Can be used to craft:
+
+- `ct_alta_constructor2`
+
+## Sources
+
 Can be crafted:
 
-- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [[ Alta Crafting Station ]] (takes 0.0s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png) Alta Constructor x*1*):
-  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" width="14" height="13"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*12*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*8*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*16*
-  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" width="12" height="13"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*2*
+- Tier 1 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon1.png) [Alta Crafting Station](https://ceterai.github.io/MyEnternia/Wiki/AltaCraftingStation) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon1.png" alt="Alta Constructor icon" loading="lazy" width="auto" height="16px"/> Alta Constructor x*1*):
+  - <img src="https://starbounder.org/mediawiki/images/9/94/Titanium_Bar.png" alt="Titanium Bar icon" loading="lazy" width="14px" height="13px"/> [Titanium Bar](https://starbounder.org/Titanium_Bar) x*12*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*8*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*16*
+  - <img src="https://starbounder.org/mediawiki/images/3/3d/Venom_Sample.png" alt="Venom Sample icon" loading="lazy" width="12px" height="13px"/> [Venom Sample](https://starbounder.org/Venom_Sample) x*2*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+## Technical Information
 
-</details>
-
-### Technical Information
-
-Tags: `alta` `bishyn` `crafting` `uncommon`  
-Level: 1  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_constructor`  
-File path (GitHub link): [`/objects/alta/crafting/constructor/ct_alta_constructor.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/constructor/ct_alta_constructor.object)  
+- In-game ID: `ct_alta_constructor`
+- Level: `1`
+- Power: `1.0`
+- Rarity: `Common`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`bishyn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Bishyn), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`crafting`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crafting)
+- File: [`/objects/alta/crafting/constructor/ct_alta_constructor.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/crafting/constructor/ct_alta_constructor.object)

@@ -1,13 +1,22 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png) **Enviro Protection** is a [[ status effect|status-effects ]].  
-Increases your <img src="https://starbounder.org/mediawiki/images/8/82/Fire_%28Attack%29.png" width="16" height="16"/> [fire](https://starbounder.org/Weapons#Elemental_Damage) and <img src="https://starbounder.org/mediawiki/images/d/dd/Poison_%28Attack%29.png" width="16" height="16"/> [poison](https://starbounder.org/Weapons#Elemental_Damage) resistance by 15%.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_enviro_protection.png" alt="Enviro Protection icon" loading="lazy" width="auto" height="16px"/> **Enviro Protection** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Default duration: 30s  
+Increases your [fire](https://ceterai.github.io/MyEnternia/Wiki/Tags/Fire) and [poison](https://ceterai.github.io/MyEnternia/Wiki/Tags/Poison) resistance by 15%.
+
+Applied by following items:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png" alt="Alta Lab Guard Pads icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Guard Pads](https://ceterai.github.io/MyEnternia/Wiki/AltaLabGuardPads)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png" alt="Enviroleggings icon" loading="lazy" width="auto" height="16px"/> [Enviroleggings](https://ceterai.github.io/MyEnternia/Wiki/Enviroleggings)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png" alt="Thermoarmor ★ icon" loading="lazy" width="auto" height="16px"/> [Thermoarmor ★](https://ceterai.github.io/MyEnternia/Wiki/Thermoarmor)
+
+## Parameters
+
+Default Duration: 30s  
 Effect parameters:
 
-- Fire resistance: 0.15  
-- Poison resistance: 0.15  
+- Fire Resistance: 0.15
+- Poison Resistance: 0.15
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_enviro_protection`  
-File path (GitHub link): [`/stats/effects/ct_enviro_protection.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_enviro_protection.statuseffect)  
+- In-game ID: `ct_enviro_protection`
+- File: [`/stats/effects/ct_enviro_protection.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_enviro_protection.statuseffect)

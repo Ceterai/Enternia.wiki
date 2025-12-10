@@ -1,61 +1,85 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png) **Bishyn Gun** is a rare lvl.5 2-handed [physical](https://starbounder.org/Damage) [[ shotgun|active-items#shotguns ]].  
-Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A multishot crystal blaster filled with poisonous shards.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png" alt="Bishyn Gun icon" loading="lazy" width="auto" height="16px"/> **Bishyn Gun** is a rare two-handed shotgun.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+A multishot crystal blaster filled with poisonous shards.
+
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png" alt="Bishyn Cannon ★ icon" loading="lazy" width="auto" height="16px"/> [Bishyn Cannon ★](https://ceterai.github.io/MyEnternia/Wiki/BishynCannon) at the Weapon Upgrade Anvil.
+
+## Ingame
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Bishyn Barrage
 
-**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png" alt="icon" width="16" height="16"/> [bishyn](https://ceterai.github.io/MyEnternia/Wiki/Bishyn) crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.
 
-### Alt Ability
+Parameters:
 
-**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.  
+- Base Dps: 8
+- Energy Usage: 32
+- Fire Time: 0.9
+- Press Type: `burst`
+- Press Params:
+  - Type: `ct_bishyn_shard`
+  - Inaccuracy: 0.18
+  - Params:
+    - Knockback: 20
+    - Time To Live: 5.0
+- Hold Type: `clouds`
+- Hold Params:
+  - Type: `ct_bishyn_shard`
+  - Inaccuracy: 1.81
+  - Count: 12
 
-### Item Variants
+### Bishyn Discharge
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png) **Bishyn Cannon ★** is a legendary lvl.6 2-handed [physical](https://starbounder.org/Damage) [[ shotgun|active-items#shotguns ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-This massive blaster now shoots ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ bishyn|Bishyn ]] crystals encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]].  
+A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.
 
-#### Upgraded Primary Ability
+Parameters:
 
-**Bishyn Barrage**: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/ct_poison_crystal1/icon.png) [[ Bishyn|Bishyn ]] crystals are poisonous - they deal physical damage while applying special effects. Press to burst with shards, hold for a shard discharge.  
+- Base Dps: 8
+- Energy Usage: 36
+- Fire Time: 0.9
+- Press Type: `burst`
+- Press Params:
+  - Type: `acidsweep`
+  - Inaccuracy: 0.11
+  - Params:
+    - Knockback: 20
+    - Time To Live: 5.0
+  - Count: 3
+- Hold Type: `blast`
+- Hold Params:
+  - Type: `poisonproximitymine`
+  - Inaccuracy: 0.01
 
-#### Upgraded Alt Ability
+## Sources
 
-**Bishyn Discharge**: A powerful poisonous discharge - press for a shotgun-like burst of poison, hold to launch a proximity mine.  
+Found naturally in containers:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/chest/icon.png" alt="Bishyn Chest icon" loading="lazy" width="auto" height="16px"/> [Bishyn Chest](https://ceterai.github.io/MyEnternia/Wiki/BishynChest)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be bought from merchants:
 
-</details>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+- [Neiteru Archiver](https://ceterai.github.io/MyEnternia/Wiki/NeiteruArchiver)
 
-### Loot
+Can be obtained from special items:
 
-Can be found as loot in:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_bishyn_loot.png" alt="Bishyn Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Bishyn Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/BishynLootCrate)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/ct_bishyn_chest/icon.png) [[ Bishyn Chest|Bishyn-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Loot Crate|Bishyn-Loot-Crate ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Found In Biomes
+## Technical Information
 
-Can be found in following biomes:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - found in chests
-
-### Technical Information
-
-Tags: `alta` `bishyn` `cannon` `crystal` `minelauncher` `physical` `ranged` `rare` `shotgun` `upgradeableweapon` `weapon`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_bishyn_gun`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.activeitem)  
+- In-game ID: `ct_bishyn_gun`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`bishyn`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Bishyn), [`cannon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Cannon), [`crystal`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Crystal), [`minelauncher`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Minelauncher), [`physical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Physical), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`shotgun`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Shotgun), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.activeitem)

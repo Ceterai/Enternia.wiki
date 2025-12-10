@@ -1,31 +1,30 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png) **Overcharged Air** is a [[ status effect|status-effects ]].  
-Quickly degrades your energy. Once out of energy, damages you repeatedly with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/damage/ct_plasma.png) [plasma](Alternia#damage) strikes.  
-Having <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [electric status immunity](https://starbounder.org/Electric_Resistance) minimizes negative effects, while ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ plasma status immunity|Alternia#immunity ]] blocks the effect completely.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png" alt="Overcharged Air icon" loading="lazy" width="auto" height="16px"/> **Overcharged Air** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Blocking stat: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png) [[ Plasma Status Immunity|Alternia#immunity ]]  
-Default duration: 5s  
+Quickly degrades your energy. Once out of energy, damages you repeatedly with [plasma](https://ceterai.github.io/MyEnternia/Wiki/Tags/Plasma) strikes.  
+Having <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Immunity icon" loading="lazy" width="16px" height="16px"/> [Electric Immunity](https://starbounder.org/Electric_Resistance) minimizes negative effects, while <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_block.png" alt="icon" width="16" height="16"/> [plasma immunity](https://ceterai.github.io/MyEnternia/Wiki/Alternia#immunity) blocks the effect completely.
+
+## Parameters
+
+Blocking Stat: `plasmaStatusImmunity`  
+Default Duration: 5s  
 Effect parameters:
 
 - Animation:
+  - Directives: `fade=5000c0=0.25`
+  - Particles:  `sparks`,  `ember`
+- Movement Modifiers:
+  - Speed Modifier: 0.6
+  - Air Jump Modifier: 0.6
+- Cooldown: 2.0
+- Energy Cost: 40
+- Damage: 80
+- Semi Immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" alt="Electric Status Immunity icon" loading="lazy" width="16px" height="16px"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)
+- Radio Message: `ct_overcharged_air_msg`
+- Radio Message Immune: `ct_overcharged_air_immune_msg`
+- Poison Resistance: -0.1
+- Electric Resistance: -0.2
 
-  - Directives: `fade=5000c0=0.25`  
-  - Particles: `sparks`, `ember`  
+## Technical Information
 
-- Movement modifiers:
-
-  - Speed modifier: 0.6  
-  - Air jump modifier: 0.6  
-
-- Cooldown: 2.0  
-- Energy cost: 40  
-- Damage: 80  
-- Semi immunity: <img src="https://starbounder.org/mediawiki/images/4/42/Status_Electric_Resistance.png" width="16" height="16"/> [Electric Status Immunity](https://starbounder.org/Electric_Resistance)  
-- Radio message: The atmosphere around you is [[ extremely overcharged|extremely-overcharged ]]. **Please leave immediately for your own safety. This area requires proper [[ electric immunity|electric-immunity ]] to proceed.**  
-- Radio message immune: The atmosphere around you is [[ extremely overcharged|extremely-overcharged ]]. **Thankfully, your [[ immunity to electricity|immunity-to-electricity ]] should minimize the negative effects.**  
-- Poison resistance: -0.1  
-- Electric resistance: -0.2  
-
-### Technical Information
-
-In-game ID: `ct_overcharged_air`  
-File path (GitHub link): [`/stats/effects/ct_overcharged_air.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_overcharged_air.statuseffect)  
+- In-game ID: `ct_overcharged_air`
+- File: [`/stats/effects/ct_overcharged_air.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_overcharged_air.statuseffect)

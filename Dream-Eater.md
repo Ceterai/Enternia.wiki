@@ -1,47 +1,63 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_dream_eater.png) **Dream Eater** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/1/15/Electric_%28Attack%29.png" width="16" height="16"/> [electric](https://starbounder.org/Weapons#Elemental_Damage) [[ spear|active-items#spears ]].  
-Can be sold for *504* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_dream_eater.png" alt="Dream Eater icon" loading="lazy" width="auto" height="16px"/> **Dream Eater** is a legendary two-handed electric spear.
+
 **WIP**. Each strike of this tool replenishes your energy. Use it to quickly recharge its special ability!  
-No one really knows the origins of this energy-harvesting tool, except maybe for the ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/sets/ct_dreamer_set.png) [[ dreamers|Dreamer-Set ]]. But they won't tell you, or anyone, so the mystery stays a mystery.  
+No one really knows the origins of this energy-harvesting tool, except maybe for the [dreamers](https://ceterai.github.io/MyEnternia/Wiki/Dreamer). But they won't tell you, or anyone, so the mystery stays a mystery.
 
-Race descriptions:
+## Ingame
 
-- [[ Alta|Alta ]]: This calming, yet nightmarish glow... This tool belongs to a dreamer, doesn't it?..
+Species descriptions:
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+- Alta: This calming, yet nightmarish glow... This tool belongs to a dreamer, doesn't it?..
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Dream Siphon
 
-**Dream Siphon**: **WIP**. A sequence of 4 light physical strikes. Hold to perform a Super Heavy Slash.  
+**WIP**. A sequence of 4 light physical strikes. Hold to perform a Super Heavy Slash.  
 Every strike recharges energy slightly.  
-What tech drives this tool? Is this even technology to begin with? Are dreamers able to comprehend the inner workings of their own tools?..  
+What tech drives this tool? Is this even technology to begin with? Are dreamers able to comprehend the inner workings of their own tools?..
 
-### Alt Ability
+Parameters:
 
-**Nightcharge**: Hold to perform a spear charge.  
-This can only be done with enough energy harvested... Or if you have enough by yourself already. Except... no amount of energy is really enough, right, dreamer?..  
+- Fire Time: 0.6
+- Base Dps: 12
+- Damage Config:
+  - Damage Source Kind: `spear`
+  - Knockback Mode: `aim`
+  - Knockback: 10
+  - Timeout Group: `primary`
+- Hold Damage Multiplier: 0.1
+- Hold Damage Config:
+  - Timeout Group: `hold`
+  - Timeout: 0.5
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+### Nightcharge
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Hold to perform a spear charge.  
+This can only be done with enough energy harvested... Or if you have enough by yourself already. Except... no amount of energy is really enough, right, dreamer?..
 
-</details>
+## Sources
 
-### Loot
+Can be bought from merchants:
 
-Can be found as loot in:
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
+Can be obtained from special items:
 
-### Technical Information
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
 
-Tags: `alta` `dream` `dreamer` `electric` `enternia` `legendary` `melee` `spear` `weapon`  
-Level: 6  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_dream_eater`  
-File path (GitHub link): [`/items/active/weapons/melee/alta/spear/ct_dream_eater.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_dream_eater.activeitem)  
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_dream_eater`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`dream`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Dream), [`dreamer`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Dreamer), [`electric`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electric), [`enternia`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Enternia), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary), [`melee`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Melee), [`spear`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Spear), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/melee/alta/spear/ct_dream_eater.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/melee/alta/spear/ct_dream_eater.activeitem)

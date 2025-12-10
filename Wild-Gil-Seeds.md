@@ -1,57 +1,60 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) **Wild Gil Seeds** is a common [[ farmable|Farmables ]].  
-Can be sold for *4* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A natural source of salt, wow.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/gil/icon.png" alt="Wild Gil Seeds icon" loading="lazy" width="auto" height="16px"/> **Wild Gil Seeds** is a common plantable item.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+A natural source of salt, wow.
 
-- [[ Alta|Alta ]]: A wild gil plant! I should harvest it to get some gils.
-- [Apex](https://starbounder.org/Apex): Tastes like a tomato with spices.
-- [Avian](https://starbounder.org/Avian): The hardest seeds I've seen.
-- [Floran](https://starbounder.org/Floran): ... Sssssssssssssssssssalt.
-- [Glitch](https://starbounder.org/Glitch): Disappointed. A fruit with salt, what an innovation.
-- [Human](https://starbounder.org/Human): A salty tomato!
-- [Hylotl](https://starbounder.org/Hylotl): A salty fruit of unknown origin.
-- [Novakid](https://starbounder.org/Novakid): Have never seen a salty fruit until now.
+## Ingame
 
-</details>
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
-
-- I See That You'Ve Discovered Some Seeds. I Suggest Planting Them In Some Tilled Soil, And Watering Them Until They Grow. The Tools You Need Can Be Built At A Foraging Table.
+- Alta: A wild gil plant! I should harvest it to get some gils.
+- Apex: Tastes like a tomato with spices.
+- Avian: The hardest seeds I've seen.
+- Floran: ... Sssssssssssssssssssalt.
+- Glitch: Disappointed. A fruit with salt, what an innovation.
+- Human: A salty tomato!
+- Hylotl: A salty fruit of unknown origin.
+- Novakid: Have never seen a salty fruit until now.
 
 </details>
 
-This object **doesn't drop itself** when broken.  
+Radiomessages on pickup:
 
-### Loot
+- I see that you've discovered some seeds. I suggest planting them in some tilled soil, and watering them until they grow. The tools you need can be built at a foraging table.
 
-<details><summary>Full list of possible loot: (Expand many items)</summary>
+## Parameters
 
-Contains following **harvest** loot:
+This object **doesn't drop itself** when broken.
 
-- for level **0+** (pool rounds: x*1* (weight: 0.6), x*2* (weight: 0.4)):
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ Gil|Gil ]] x*1* (weight: 0.89)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]] x*1* (weight: 0.01)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png) [[ Ionic Ferment|Ionic-Ferment ]] x*1* (weight: 0.1)
+Growing stages:
 
-Contains following **drop option 1** loot:
+1. Lasts from 680 to 1320 seconds.
+2. Lasts from 680 to 1320 seconds.
+3. Lasts from 1170 to 1230 seconds.
+4. Can be harvested:
+   - for threat level **0+** (pool rounds: x*1* (weight: 0.9), x*2* (weight: 0.1)):
+   - loot pool `ct_gil_harvest` x*1* (weight: 0.89):
+     - for threat level **0+**:
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png" alt="Gil icon" loading="lazy" width="auto" height="16px"/> [Gil](https://ceterai.github.io/MyEnternia/Wiki/Gil) x*1* (weight: 0.89)
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/gil/icon.png" alt="Gil Seeds icon" loading="lazy" width="auto" height="16px"/> [Gil Seeds](https://ceterai.github.io/MyEnternia/Wiki/GilSeeds) x*1* (weight: 0.01)
+     - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_ionic_sap.png" alt="Ionic Ferment icon" loading="lazy" width="auto" height="16px"/> [Ionic Ferment](https://ceterai.github.io/MyEnternia/Wiki/IonicFerment) x*1* (weight: 0.1)
 
-- for level **0+**:
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/gil/icon.png) [[ Gil Seeds|Gil-Seeds ]] x*1* (weight: 1.0)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png) [[ Gil|Gil ]] x*1* (weight: 1.0)
+## Loot
 
-</details>
+Drops following **drop option 1** loot:
 
-### Found In Biomes
+- for threat level **0+**:
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/farmables/alta/main/gil/icon.png" alt="Gil Seeds icon" loading="lazy" width="auto" height="16px"/> [Gil Seeds](https://ceterai.github.io/MyEnternia/Wiki/GilSeeds) x*1* (weight: 1.0)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/produce/ct_gil.png" alt="Gil icon" loading="lazy" width="auto" height="16px"/> [Gil](https://ceterai.github.io/MyEnternia/Wiki/Gil) x*1* (weight: 1.0)
 
-Can be found in following biomes:
+## Sources
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier1.png) [[ Poptop Valley|Poptop-Valley ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_haven_loot.png) [[ Alterash Haven|Alterash-Haven ]] - spawns in the biome
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alterash` `common` `nature`  
-Loot table ID(s): `ctgilHarvest`  
-In-game ID: `ct_wild_gil_seed`  
-File path (GitHub link): [`/objects/farmables/gil/ct_wild_gil_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/gil/ct_wild_gil_seed.object)  
+- In-game ID: `ct_wild_gil_seed`
+- Level: `0`
+- Power: `0.5`
+- Rarity: `Common`
+- Colony tags: [`alterash`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alterash), [`common`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Common), [`nature`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Nature)
+- File: [`/objects/farmables/alta/main/gil/ct_wild_gil_seed.object`](https://github.com/Ceterai/Enternia/blob/main/objects/farmables/alta/main/gil/ct_wild_gil_seed.object)

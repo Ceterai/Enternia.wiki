@@ -1,145 +1,102 @@
-> Main page: [[ Items|items ]]
+> Main pages: [Wearables](https://ceterai.github.io/MyEnternia/Wiki/Wearables)
 
-The mod adds a total of 98 clothing.
+The mod adds a total of 98 clothings:
 
-## Chest Armors
-
-The mod adds a total of 9 chest armors:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/chest/icon.png) [[ C.T. Suit|C.T.-Suit ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/chest/icon.png) [[ Combat Uniform|Combat-Uniform ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/chest/icon.png) [[ Dreamer's Plating|Dreamer's-Plating ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/chest/icon.png) [[ EDS Body Armor|EDS-Body-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/chest/icon.png) [[ Elite Guard Armor|Elite-Guard-Armor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/chest/icon.png) [[ Envirosuit Chestpiece|Envirosuit-Chestpiece ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/chest/icon.png) [[ Ghearun M1 Chest|Ghearun-M1-Chest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/chest/icon.png) [[ Security Armor|Security-Armor ]]
-
-## Head Armors
-
-The mod adds a total of 31 head armors:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/bishyn/helmet/icon.png) [[ Bishyn Helmet ★|Bishyn-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/android_head/icon.png) [[ C.T. Android Head ★|C.T.-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/mindframe/icon.png) [[ C.T. Mindframe ★|C.T.-Mindframe-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/helmet/icon.png) [[ C.T. Visor|C.T.-Visor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/android_head/icon.png) [[ Combat Android Head ★|Combat-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/helmet/icon.png) [[ Combat Helmet ★|Combat-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask_mk2/icon.png) [[ Combat MKII Mask ★★|Combat-MKII-Mask-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/mask/icon.png) [[ Combat Mask|Combat-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/helmet/icon.png) [[ Dreamer's Mask|Dreamer's-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/android_head/icon.png) [[ Dreamer Android Head ★|Dreamer-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_head/icon.png) [[ EDS Android Head ★|EDS-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet/icon.png) [[ EDS Helmet|EDS-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/helmet_mk2/icon.png) [[ EDS MkII Helmet ★★|EDS-MkII-Helmet-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/proto_helmet/icon.png) [[ EDS Proto Helmet ★|EDS-Proto-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/elin/helmet/icon.png) [[ Elin Guard Helmet ★|Elin-Guard-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/android_head/icon.png) [[ Elite Android Head ★|Elite-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/helmet/icon.png) [[ Elite Ceter-Helm|Elite-Ceter-Helm ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/android_head/icon.png) [[ Enviro Android Head ★|Enviro-Android-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet/icon.png) [[ Envirosuit Helmet|Envirosuit-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/helmet_mk2/icon.png) [[ Envirosuit MkII Helmet ★★|Envirosuit-MkII-Helmet-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/rebreather/icon.png) [[ Envirosuit Rebreather ★|Envirosuit-Rebreather-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/helmet/icon.png) [[ Ghearun M1 Helm|Ghearun-M1-Helm ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/industrial/helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/proto/helmet/icon.png) [[ Protohelmet|Protohelmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protea's Mask ★|Protomask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/captain_helmet/icon.png) [[ Security Captain's Helmet ★|Security-Captain's-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_head/icon.png) [[ Security Droid Head ★|Security-Droid-Head-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet/icon.png) [[ Security Helmet|Security-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/helmet_mk2/icon.png) [[ Security MkII Helmet ★|Security-MkII-Helmet-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ Sona Soldier Helmet|Sona-Soldier-Helmet ]]
-
-## Leg Armors
-
-The mod adds a total of 9 leg armors:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png) [[ C.T. Walkers|C.T.-Walkers ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/combat/legwear/icon.png) [[ Combat Off-Roaders|Combat-Off-Roaders ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/legwear/icon.png) [[ Dreamer's Footwear|Dreamer's-Footwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/legwear/icon.png) [[ EDS Armored Greaves|EDS-Armored-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/legwear/icon.png) [[ Elite Energy Greaves|Elite-Energy-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/legwear/icon.png) [[ Enviroleggings|Enviroleggings ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/legwear/icon.png) [[ Ghearun M1 Greaves|Ghearun-M1-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/legwear/icon.png) [[ Security Greaves|Security-Greaves ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]
-
-## Chestwears
-
-The mod adds a total of 8 chestwears:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_croptop/icon.png) [[ Artistic Crop-Top|Artistic-Crop-Top ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_sweater/icon.png) [[ Artistic Sweater|Artistic-Sweater ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_shirt/icon.png) [[ Light Shirt|Light-Shirt ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_sweater/icon.png) [[ Light Sweater Vest|Light-Sweater-Vest ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_jacket/icon.png) [[ Official Jacket|Official-Jacket ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png) [[ Researcher Coat|Researcher-Coat ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_jacket/icon.png) [[ Service Jacket|Service-Jacket ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_top/icon.png) [[ Social Worker Top|Social-Worker-Top ]]
-
-## Headwears
-
-The mod adds a total of 16 headwears:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask_colorful/icon.png) [[ Colored Respiratory Mask|Colored-Respiratory-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png) [[ Crystal Pillar Hat|Crystal-Pillar-Hat ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png) [[ Deprecation Horns|Deprecation-Horns ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png) [[ EDS Duty Beret|EDS-Duty-Beret ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png) [[ EDS Visor|EDS-Visor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png) [[ Energy Mask|Energy-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/hologlasses/icon.png) [[ Hologlasses|Hologlasses ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png) [[ Industrial Collar|Industrial-Collar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png) [[ Omniblue Visor|Omniblue-Visor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png) [[ Oxygen Mask|Oxygen-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png) [[ Pilot Helmet|Pilot-Helmet ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png) [[ Protective Collar|Protective-Collar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask/icon.png) [[ Respiratory Mask|Respiratory-Mask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png) [[ Scientific Visor|Scientific-Visor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/state_beret/icon.png) [[ State Beret|State-Beret ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png) [[ VR Headset|VR-Headset ]]
-
-## Legwears
-
-The mod adds a total of 8 legwears:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_shorts/icon.png) [[ Artistic Shorts|Artistic-Shorts ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_skirt/icon.png) [[ Light Skirt|Light-Skirt ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_skirt/icon.png) [[ Official Skirt|Official-Skirt ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_tights/icon.png) [[ Official Tights|Official-Tights ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) [[ Researcher Skirt|Researcher-Skirt ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_pants/icon.png) [[ Service Pants|Service-Pants ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_skirt/icon.png) [[ Service Skirt|Service-Skirt ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_bottom/icon.png) [[ Social Worker Bottom|Social-Worker-Bottom ]]
-
-## Backwears
-
-The mod adds a total of 8 backwears:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png) [[ Altered Halogen Pack|Altered-Halogen-Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_device/icon.png) [[ Deprecation Device|Deprecation-Device ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png) [[ EDS Android Defensystem ★|EDS-Android-Defensystem-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png) [[ Life Support Pack|Life-Support-Pack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png) [[ Scientific Backpack|Scientific-Backpack ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_back/icon.png) [[ Security Droid Powermod ★|Security-Droid-Powermod-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png) [[ Tidy Backpack|Tidy-Backpack ]]
-
-## Epps
-
-The mod adds a total of 9 EPPs:
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/alternia/epp/icon.png) [[ Alter-EPP|Alter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/core/icon.png) [[ C.T. Energy Core|C.T.-Energy-Core ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceternia/epp/icon.png) [[ Ceter-EPP|Ceter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/stardust_epp/icon.png) [[ Ceterai's Stardust EPP|Ceterai's-Stardust-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) [[ Dreamer's Enhancer|Dreamer's-Enhancer ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/dreamer/enhancer/icon.png) [[ Thermo Thrusters ★|Dreamer's-Enhancer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/generator/icon.png) [[ Elite Generator ★|Elite-Generator-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/elite/protector/icon.png) [[ Elite Protector|Elite-Protector ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/enternia/epp/icon.png) [[ Enter-EPP|Enter-EPP ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ghearun/back/icon.png) [[ Ghearun M1 Forcefield|Ghearun-M1-Forcefield ]]
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="A.R.C.O. Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [A.R.C.O. Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.ResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="A.R.C.O. Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [A.R.C.O. Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.ResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Alta Antennas icon" loading="lazy" width="auto" height="16px"/> [Alta Antennas](https://ceterai.github.io/MyEnternia/Wiki/AltaAntennas)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Alta Breathing Pack icon" loading="lazy" width="auto" height="16px"/> [Alta Breathing Pack](https://ceterai.github.io/MyEnternia/Wiki/AltaBreathingPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Alta Flower icon" loading="lazy" width="auto" height="16px"/> [Alta Flower](https://ceterai.github.io/MyEnternia/Wiki/AltaFlower)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png" alt="Alta Lab Guard Pack icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Guard Pack](https://ceterai.github.io/MyEnternia/Wiki/AltaLabGuardPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Alta Lab Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/AltaLabResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Alta Lab Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/AltaLabResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Alta Pall icon" loading="lazy" width="auto" height="16px"/> [Alta Pall](https://ceterai.github.io/MyEnternia/Wiki/AltaPall)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/events/sonaveil/alta_scarf/icon.png" alt="Alta Scarf icon" loading="lazy" width="auto" height="16px"/> [Alta Scarf](https://ceterai.github.io/MyEnternia/Wiki/AltaScarf)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/halogen_pack/icon.png" alt="Altered Halogen Pack icon" loading="lazy" width="auto" height="16px"/> [Altered Halogen Pack](https://ceterai.github.io/MyEnternia/Wiki/AlteredHalogenPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Archiver Bottom icon" loading="lazy" width="auto" height="16px"/> [Archiver Bottom](https://ceterai.github.io/MyEnternia/Wiki/ArchiverBottom)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Archiver Top icon" loading="lazy" width="auto" height="16px"/> [Archiver Top](https://ceterai.github.io/MyEnternia/Wiki/ArchiverTop)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Aric Headcap icon" loading="lazy" width="auto" height="16px"/> [Aric Headcap](https://ceterai.github.io/MyEnternia/Wiki/AricHeadcap)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Aric Toxicap icon" loading="lazy" width="auto" height="16px"/> [Aric Toxicap](https://ceterai.github.io/MyEnternia/Wiki/AricToxicap)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Artistic Bandana icon" loading="lazy" width="auto" height="16px"/> [Artistic Bandana](https://ceterai.github.io/MyEnternia/Wiki/ArtisticBandana)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_croptop/icon.png" alt="Artistic Crop-Top icon" loading="lazy" width="auto" height="16px"/> [Artistic Crop-Top](https://ceterai.github.io/MyEnternia/Wiki/ArtisticCrop-Top)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Artistic Headband icon" loading="lazy" width="auto" height="16px"/> [Artistic Headband](https://ceterai.github.io/MyEnternia/Wiki/ArtisticHeadband)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Artistic Scarf icon" loading="lazy" width="auto" height="16px"/> [Artistic Scarf](https://ceterai.github.io/MyEnternia/Wiki/ArtisticScarf)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_shorts/icon.png" alt="Artistic Shorts icon" loading="lazy" width="auto" height="16px"/> [Artistic Shorts](https://ceterai.github.io/MyEnternia/Wiki/ArtisticShorts)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/artist_sweater/icon.png" alt="Artistic Sweater icon" loading="lazy" width="auto" height="16px"/> [Artistic Sweater](https://ceterai.github.io/MyEnternia/Wiki/ArtisticSweater)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="C.T. Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [C.T. Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/C.T.ResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="C.T. Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [C.T. Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/C.T.ResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Calin Dress Bottom icon" loading="lazy" width="auto" height="16px"/> [Calin Dress Bottom](https://ceterai.github.io/MyEnternia/Wiki/CalinDressBottom)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Calin Dress Top icon" loading="lazy" width="auto" height="16px"/> [Calin Dress Top](https://ceterai.github.io/MyEnternia/Wiki/CalinDressTop)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Calin Mask icon" loading="lazy" width="auto" height="16px"/> [Calin Mask](https://ceterai.github.io/MyEnternia/Wiki/CalinMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask_colorful/icon.png" alt="Colored Respiratory Mask icon" loading="lazy" width="auto" height="16px"/> [Colored Respiratory Mask](https://ceterai.github.io/MyEnternia/Wiki/ColoredRespiratoryMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/my_enternia/trophies/crippit_head/icon.png" alt="Crippihead icon" loading="lazy" width="auto" height="16px"/> [Crippihead](https://ceterai.github.io/MyEnternia/Wiki/Crippihead)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Crystal Crayon icon" loading="lazy" width="auto" height="16px"/> [Crystal Crayon](https://ceterai.github.io/MyEnternia/Wiki/CrystalCrayon)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_crystal_pillar_hat/icon.png" alt="Crystal Pillar Hat icon" loading="lazy" width="auto" height="16px"/> [Crystal Pillar Hat](https://ceterai.github.io/MyEnternia/Wiki/CrystalPillarHat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Dark Earhood icon" loading="lazy" width="auto" height="16px"/> [Dark Earhood](https://ceterai.github.io/MyEnternia/Wiki/DarkEarhood)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_device/icon.png" alt="Deprecation Device icon" loading="lazy" width="auto" height="16px"/> [Deprecation Device](https://ceterai.github.io/MyEnternia/Wiki/DeprecationDevice)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/misc/ct_misc_deprecation_horns/icon.png" alt="Deprecation Horns icon" loading="lazy" width="auto" height="16px"/> [Deprecation Horns](https://ceterai.github.io/MyEnternia/Wiki/DeprecationHorns)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/eds/android_back/icon.png" alt="EDS Android Defensystem ★ icon" loading="lazy" width="auto" height="16px"/> [EDS Android Defensystem ★](https://ceterai.github.io/MyEnternia/Wiki/EDSAndroidDefensystem)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_beret/icon.png" alt="EDS Duty Beret icon" loading="lazy" width="auto" height="16px"/> [EDS Duty Beret](https://ceterai.github.io/MyEnternia/Wiki/EDSDutyBeret)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="EDS Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [EDS Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/EDSResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="EDS Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [EDS Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/EDSResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png" alt="EDS Visor icon" loading="lazy" width="auto" height="16px"/> [EDS Visor](https://ceterai.github.io/MyEnternia/Wiki/EDSVisor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/energy_mask/icon.png" alt="Energy Mask icon" loading="lazy" width="auto" height="16px"/> [Energy Mask](https://ceterai.github.io/MyEnternia/Wiki/EnergyMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png" alt="Enviroprotector ★ icon" loading="lazy" width="auto" height="16px"/> [Enviroprotector ★](https://ceterai.github.io/MyEnternia/Wiki/Enviroprotector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Felistraza icon" loading="lazy" width="auto" height="16px"/> [Felistraza](https://ceterai.github.io/MyEnternia/Wiki/Felistraza)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Ghearun Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Ghearun Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/GhearunResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Ghearun Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Ghearun Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/GhearunResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Gyera Flower Crown ★ icon" loading="lazy" width="auto" height="16px"/> [Gyera Flower Crown ★](https://ceterai.github.io/MyEnternia/Wiki/GyeraFlowerCrown)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Hevika Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Hevika Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/HevikaResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Hevika Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Hevika Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/HevikaResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/hologlasses/icon.png" alt="Hologlasses icon" loading="lazy" width="auto" height="16px"/> [Hologlasses](https://ceterai.github.io/MyEnternia/Wiki/Hologlasses)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/my_enternia/trophies/impulse_bobfae_head/icon.png" alt="Impulse Bobmask icon" loading="lazy" width="auto" height="16px"/> [Impulse Bobmask](https://ceterai.github.io/MyEnternia/Wiki/ImpulseBobmask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png" alt="Industrial Collar icon" loading="lazy" width="auto" height="16px"/> [Industrial Collar](https://ceterai.github.io/MyEnternia/Wiki/IndustrialCollar)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Koywa Skirt icon" loading="lazy" width="auto" height="16px"/> [Koywa Skirt](https://ceterai.github.io/MyEnternia/Wiki/KoywaSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/pack/icon.png" alt="Life Support Pack icon" loading="lazy" width="auto" height="16px"/> [Life Support Pack](https://ceterai.github.io/MyEnternia/Wiki/LifeSupportPack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_jacket/icon.png" alt="Light Official Jacket icon" loading="lazy" width="auto" height="16px"/> [Light Official Jacket](https://ceterai.github.io/MyEnternia/Wiki/LightOfficialJacket)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_skirt/icon.png" alt="Light Official Skirt icon" loading="lazy" width="auto" height="16px"/> [Light Official Skirt](https://ceterai.github.io/MyEnternia/Wiki/LightOfficialSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_tights/icon.png" alt="Light Official Tights icon" loading="lazy" width="auto" height="16px"/> [Light Official Tights](https://ceterai.github.io/MyEnternia/Wiki/LightOfficialTights)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_jacket/icon.png" alt="Light Service Jacket icon" loading="lazy" width="auto" height="16px"/> [Light Service Jacket](https://ceterai.github.io/MyEnternia/Wiki/LightServiceJacket)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_pants/icon.png" alt="Light Service Pants icon" loading="lazy" width="auto" height="16px"/> [Light Service Pants](https://ceterai.github.io/MyEnternia/Wiki/LightServicePants)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_skirt/icon.png" alt="Light Service Skirt icon" loading="lazy" width="auto" height="16px"/> [Light Service Skirt](https://ceterai.github.io/MyEnternia/Wiki/LightServiceSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_shirt/icon.png" alt="Light Shirt icon" loading="lazy" width="auto" height="16px"/> [Light Shirt](https://ceterai.github.io/MyEnternia/Wiki/LightShirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_skirt/icon.png" alt="Light Skirt icon" loading="lazy" width="auto" height="16px"/> [Light Skirt](https://ceterai.github.io/MyEnternia/Wiki/LightSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/light_sweater/icon.png" alt="Light Sweater Vest icon" loading="lazy" width="auto" height="16px"/> [Light Sweater Vest](https://ceterai.github.io/MyEnternia/Wiki/LightSweaterVest)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Neiteru-1 Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Neiteru-1 Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/Neiteru-1ResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Neiteru-1 Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Neiteru-1 Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/Neiteru-1ResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_jacket/icon.png" alt="Official Jacket icon" loading="lazy" width="auto" height="16px"/> [Official Jacket](https://ceterai.github.io/MyEnternia/Wiki/OfficialJacket)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_skirt/icon.png" alt="Official Skirt icon" loading="lazy" width="auto" height="16px"/> [Official Skirt](https://ceterai.github.io/MyEnternia/Wiki/OfficialSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/official_tights/icon.png" alt="Official Tights icon" loading="lazy" width="auto" height="16px"/> [Official Tights](https://ceterai.github.io/MyEnternia/Wiki/OfficialTights)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/visor/icon.png" alt="Omniblue Visor icon" loading="lazy" width="auto" height="16px"/> [Omniblue Visor](https://ceterai.github.io/MyEnternia/Wiki/OmniblueVisor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png" alt="Oxygen Mask icon" loading="lazy" width="auto" height="16px"/> [Oxygen Mask](https://ceterai.github.io/MyEnternia/Wiki/OxygenMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/pilot_helmet/icon.png" alt="Pilot Helmet icon" loading="lazy" width="auto" height="16px"/> [Pilot Helmet](https://ceterai.github.io/MyEnternia/Wiki/PilotHelmet)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/protective_collar/icon.png" alt="Protective Collar icon" loading="lazy" width="auto" height="16px"/> [Protective Collar](https://ceterai.github.io/MyEnternia/Wiki/ProtectiveCollar)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/ResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/ResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/respiratory_mask/icon.png" alt="Respiratory Mask icon" loading="lazy" width="auto" height="16px"/> [Respiratory Mask](https://ceterai.github.io/MyEnternia/Wiki/RespiratoryMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png" alt="Scientific Backpack icon" loading="lazy" width="auto" height="16px"/> [Scientific Backpack](https://ceterai.github.io/MyEnternia/Wiki/ScientificBackpack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_ocular/icon.png" alt="Scientific Visor icon" loading="lazy" width="auto" height="16px"/> [Scientific Visor](https://ceterai.github.io/MyEnternia/Wiki/ScientificVisor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier4/security/droid_back/icon.png" alt="Security Droid Powermod ★ icon" loading="lazy" width="auto" height="16px"/> [Security Droid Powermod ★](https://ceterai.github.io/MyEnternia/Wiki/SecurityDroidPowermod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_jacket/icon.png" alt="Service Jacket icon" loading="lazy" width="auto" height="16px"/> [Service Jacket](https://ceterai.github.io/MyEnternia/Wiki/ServiceJacket)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_pants/icon.png" alt="Service Pants icon" loading="lazy" width="auto" height="16px"/> [Service Pants](https://ceterai.github.io/MyEnternia/Wiki/ServicePants)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/service_skirt/icon.png" alt="Service Skirt icon" loading="lazy" width="auto" height="16px"/> [Service Skirt](https://ceterai.github.io/MyEnternia/Wiki/ServiceSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/eds_visor/icon.png" alt="Sky Visor icon" loading="lazy" width="auto" height="16px"/> [Sky Visor](https://ceterai.github.io/MyEnternia/Wiki/SkyVisor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_bottom/icon.png" alt="Social Worker Bottom icon" loading="lazy" width="auto" height="16px"/> [Social Worker Bottom](https://ceterai.github.io/MyEnternia/Wiki/SocialWorkerBottom)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/social_top/icon.png" alt="Social Worker Top icon" loading="lazy" width="auto" height="16px"/> [Social Worker Top](https://ceterai.github.io/MyEnternia/Wiki/SocialWorkerTop)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/events/sonaveil/scarf/icon.png" alt="Sonaveil Scarf icon" loading="lazy" width="auto" height="16px"/> [Sonaveil Scarf](https://ceterai.github.io/MyEnternia/Wiki/SonaveilScarf)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Stardust Cape icon" loading="lazy" width="auto" height="16px"/> [Stardust Cape](https://ceterai.github.io/MyEnternia/Wiki/StardustCape)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Stardust Hood icon" loading="lazy" width="auto" height="16px"/> [Stardust Hood](https://ceterai.github.io/MyEnternia/Wiki/StardustHood)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/state_beret/icon.png" alt="State Beret icon" loading="lazy" width="auto" height="16px"/> [State Beret](https://ceterai.github.io/MyEnternia/Wiki/StateBeret)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Striped Cape icon" loading="lazy" width="auto" height="16px"/> [Striped Cape](https://ceterai.github.io/MyEnternia/Wiki/StripedCape)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/backpack/icon.png" alt="Tidy Backpack icon" loading="lazy" width="auto" height="16px"/> [Tidy Backpack](https://ceterai.github.io/MyEnternia/Wiki/TidyBackpack)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Tserera Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Tserera Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/TsereraResearcherCoat)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Tserera Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Tserera Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/TsereraResearcherSkirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/vr_headset/icon.png" alt="VR Headset icon" loading="lazy" width="auto" height="16px"/> [VR Headset](https://ceterai.github.io/MyEnternia/Wiki/VRHeadset)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Warped Glowtail icon" loading="lazy" width="auto" height="16px"/> [Warped Glowtail](https://ceterai.github.io/MyEnternia/Wiki/WarpedGlowtail)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Body Vine ★ icon" loading="lazy" width="auto" height="16px"/> [Yaara Body Vine ★](https://ceterai.github.io/MyEnternia/Wiki/YaaraBodyVine)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Keeper's Mask icon" loading="lazy" width="auto" height="16px"/> [Yaara Keeper's Mask](https://ceterai.github.io/MyEnternia/Wiki/YaaraKeeper'sMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Mask icon" loading="lazy" width="auto" height="16px"/> [Yaara Mask](https://ceterai.github.io/MyEnternia/Wiki/YaaraMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Shaman's Mask ★ icon" loading="lazy" width="auto" height="16px"/> [Yaara Shaman's Mask ★](https://ceterai.github.io/MyEnternia/Wiki/YaaraShaman'sMask)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Shirt icon" loading="lazy" width="auto" height="16px"/> [Yaara Shirt](https://ceterai.github.io/MyEnternia/Wiki/YaaraShirt)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaara Trousers icon" loading="lazy" width="auto" height="16px"/> [Yaara Trousers](https://ceterai.github.io/MyEnternia/Wiki/YaaraTrousers)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier6/ceterai/legwear/icon.png" alt="Yaarafinger's Crown ★ icon" loading="lazy" width="auto" height="16px"/> [Yaarafinger's Crown ★](https://ceterai.github.io/MyEnternia/Wiki/Yaarafinger'sCrown)

@@ -1,43 +1,48 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) **Alta Lab Server** is an uncommon lvl.4 [[ decorative object|Decorative-objects ]].  
-Can be sold for *70* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-It looks like a server. I wonder what kind of games could be hosted on that.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png" alt="Alta Lab Server icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Server** is an uncommon decorative object.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+It looks like a server. I wonder what kind of games could be hosted on that.
 
-- [[ Alta|Alta ]]: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
-- [Apex](https://starbounder.org/Apex): A secure server. Inaccessible.
-- [Avian](https://starbounder.org/Avian): There are many blinking lights.
-- [Floran](https://starbounder.org/Floran): Box of lights makes clicky ssound.
-- [Glitch](https://starbounder.org/Glitch): Ashamed. A server protected by security even I can not bypass.
-- [Human](https://starbounder.org/Human): It looks like a data server. No way we're getting anything from this.
-- [Hylotl](https://starbounder.org/Hylotl): This server would contain enough data to fill a thousand Hylotl libraries.
-- [Novakid](https://starbounder.org/Novakid): This piece of technology stores information.
+## Ingame
+
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: A protected server. The waterproof bionid seal keeps it working even in rough conditions.
+- Apex: A secure server. Inaccessible.
+- Avian: There are many blinking lights.
+- Floran: Box of lights makes clicky ssound.
+- Glitch: Ashamed. A server protected by security even I can not bypass.
+- Human: It looks like a data server. No way we're getting anything from this.
+- Hylotl: This server would contain enough data to fill a thousand Hylotl libraries.
+- Novakid: This piece of technology stores information.
 
 </details>
 
-Health: 2.0  
+## Parameters
 
-### Crafting
+- Health: 2.0
+
+## Sources
 
 Can be crafted:
 
-- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png) Alta Lab Server x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*2*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+- Tier 3 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon3.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/server/icon.png" alt="Alta Lab Server icon" loading="lazy" width="auto" height="16px"/> Alta Lab Server x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*2*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be bought from merchants:
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+- [Alta Engineer](https://ceterai.github.io/MyEnternia/Wiki/AltaEngineer)
+- [Alta Lab Archiver](https://ceterai.github.io/MyEnternia/Wiki/AltaLabArchiver)
+- [Alta Miner](https://ceterai.github.io/MyEnternia/Wiki/AltaMiner)
 
-</details>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-### Technical Information
+## Technical Information
 
-Tags: `alta` `alta_lab` `electronic` `uncommon`  
-Level: 4  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_lab_server`  
-File path (GitHub link): [`/objects/alta/lab/server/ct_alta_lab_server.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/server/ct_alta_lab_server.object)  
+- In-game ID: `ct_alta_lab_server`
+- Level: `4`
+- Power: `2.5`
+- Rarity: `Uncommon`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`electronic`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Electronic), [`uncommon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Uncommon)
+- File: [`/objects/alta/lab/server/ct_alta_lab_server.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/server/ct_alta_lab_server.object)

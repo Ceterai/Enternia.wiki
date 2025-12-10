@@ -1,254 +1,184 @@
-> Main page: [[ Active Items|Active-Items ]]
-
-All weapons added by this mod have extended mechanics and additional functionality.
-
-## Mechanics
-
-Below is the list of all new mechanics that weapons can have in this mod. If you're a modder and like these features - here's some documentation on the scripts in use: [[ Modding: Weapons|Modding-Items#weapons ]]
-
-### Press & Hold
-
-Most weapons can do different things if you press and if you hold a button. This means that a 1-handed weapon can do 2 different things, and a 2-handed can do at least 4.
-
-### Item Bonus
-
-Having a certain amount of items in your inventory can increase damage or decrease energy required for a specific attack of a weapon.
-
-### Ranged Mechanics
-
-#### Firemodes
-
-Some weapons (mostly [[ rifles|Weapons#rifles ]]) can have different firemodes that you can **switch between** using the alt ability.
-
-#### Attachments
-
-Many weapons in this mod have special attachments, or acquire them after an [[ upgrade|Weapons#upgrades ]].  
-Some weapons, mostly [[ rifles|Weapons#rifles ]], are able to **switch** between multiple attacments using the alt ability.
-
-##### Flashlight
-
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/abils/utils/flashlight.png" width="12" height="10"/> A regular flashlight as a weapon attachment. Can have different power, range and color.
-
-##### Laser Pointer
-
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/abils/utils/laser.png" width="12" height="10"/> A laser pointer that can have different length, visibility and color.
-
-##### Stabilizer
-
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/abils/utils/stabilizer.png" width="12" height="10"/>  A special attachment that increases damage by 1.25x times.
-
-##### Bipods
-
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/abils/utils/stand.png" width="16" height="16"/> A sizeable attachment that increases firerate and accuracy by 1.35x times.
-
-### Melee Mechanics
-
-#### Combo Attacks
-
-Most melee weapons in the mod have a series of attacks as their primary press mechanic. Each attack can deal different amounts of damage, have different element, apply effects, etc.
-
-#### Charged Hits
-
-Some melee weapons count how much hits you made, and might give you bonus damage/projectiles every x hits/seconds.
-
-#### Melee Abilities
-
-Most melee weapons have a hold ability in addition to alt abilities. These abilities are mostly similar to original SB ones.
-
-##### Downstab
-
-A simple attack that will make the player fall directly down, while dealing damage. Can only be triggered in air and is often paired with ground-only abilities.
-
-##### Blade Charge
-
-Charges the weapon for a more powerful attack with additional effects. Paired with Downstab.
-
-##### Rising Slash
-
-A melee attack that launches the player vertically into the air, dealing damage in the process. Paired with Downstab.
-
-##### Kunai Blast
-
-Freeze in the middle of the air and fire a series of projectiles under yourself.
-
-##### Trail Dash
-
-An attack that pushes you forward, leaving a trail behind.
-
-##### Spin Slash
-
-A spinning attack that quickly rotates you, rapidly damaging targets on both sides.
-
-##### Super Spin Slash
-
-An improved version of the Spin Slash, that slightly raises you into the air along with the spinning.
-
-### Upgrades
-
-All weapons under level 6 can be upgraded at a <img src="https://starbounder.org/mediawiki/images/3/38/Weapon_Upgrade_Anvil.png" width="12" height="9"/> [Weapon Upgrade Anvil](https://starbounder.org/Weapon_Upgrade_Anvil).
-
-This works for [[ shields|Weapons#shields ]] as well, and even for some [[ armor pieces|Weapons#armor ]].
-
-After upgrade they will have:
-
-- level 6 and a star next to their name (★);
-- increased firepower to match level 6 damage multiplier;
-- some weapons will get an [[ attachment|Weapons#attachments ]] or an additional feature;
-- upgraded abilities and their names & descriptions;
-- a different skin (weapons only, at least for now).
-
-## Shield Mechanics
-
-Shields now can:
-
-- apply effects to you when you hold them;
-- apply effects to you while raised;
-- apply effects to enemies on knockback;
-- launch projectiles on raise;
-- launch projectiles on hold.
-
-They can also be [[ upgraded|Weapons#upgrades ]] now.
-
-## Modding
-
-For script- and modding-related information on weapons, see [[ Modding: Weapons|Modding-Items#weapons ]].
-
-## Weapon List
-
-Checkout full item list here: [[ Items: Active Items|Active-Items ]]
-
-### Ranged
-
-#### Blasters
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png) [[ Scout Emergencer|Scout-Emergencer ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Scout Protector ★|Scout-Emergencer ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster.png) [[ Enchanted Blaster|Enchanted-Blaster ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster_2.png) [[ Enchanted Pulser ★|Enchanted-Blaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png) [[ Isoblaster|Isoblaster ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster_2.png) [[ Isoblaster Prime ★|Isoblaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png) [[ Tsyntex|Tsyntex ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex_2.png) [[ Tsyntex Prime ★|Tsyntex ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus_2.png) [[ Faradeus Prime ★|Faradeus ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_neoblaster.png) [[ Neo Blaster|Neo-Blaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png) [[ Plasmora|Plasmora ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_waterblaster.png) [[ Waterblaster|Waterblaster ]]
-
-#### Wrist Blasters
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter.png) [[ Pulsecutter|Pulsecutter ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter_2.png) [[ Hyperblaster ★|Pulsecutter ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng.png) [[ EDS MNG|EDS-MNG ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng_2.png) [[ Double Point MNG ★|EDS-MNG ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_estralis_vi.png) [[ Estralis Vi|Estralis-Vi ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_estralis_vi_2.png) [[ Estralis Vyurm ★|Estralis-Vi ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_plasmorbs.png) [[ Plasmorbs|Plasmorbs ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower.png) [[ Soniathrower|Soniathrower ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower_2.png) [[ Sonia's Breath ★|Soniathrower ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.png) [[ Magmataur X|Magmataur-X ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_oni_nerus.png) [[ Oni-Nerus ★|Oni-Nerus-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_starburst.png) [[ Starburst ★★|Starburst-★★ ]]
-
-#### Rifles
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle.png) [[ Impulse Rifle NG4|Impulse-Rifle-NG4 ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_2.png) [[ Impulse Rifle NG4X ★|Impulse-Rifle-NG4 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2.png) [[ Impulse Rifle NG4-2|Impulse-Rifle-NG4-2 ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2_2.png) [[ Pulse Railgun ★|Impulse-Rifle-NG4-2 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png) [[ Ionic Rifle NG6|Ionic-Rifle-NG6 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle.png) [[ Plasma Rifle NG5|Plasma-Rifle-NG5 ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) [[ Plasma Rifle NG5X ★|Plasma-Rifle-NG5 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) [[ Sona Rifle SG5|Sona-Rifle-SG5 ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png) [[ Sona Rifle SG5X ★|Sona-Rifle-SG5 ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png) [[ Bipolaris ★|Bipolaris-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_entropy.png) [[ Entropy ★|Entropy-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png) [[ Enal'Nia ★★|Enal'Nia-★★ ]]
-
-#### Cannons
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png) [[ Warped Gun|Warped-Gun ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun_2.png) [[ Biowarper ★|Warped-Gun ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png) [[ Bishyn Gun|Bishyn-Gun ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png) [[ Bishyn Cannon ★|Bishyn-Gun ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png) [[ Haven Storm|Haven-Storm ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm_2.png) [[ Haven Chaos ★|Haven-Storm ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator.png) [[ Phospholiator|Phospholiator ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator_2.png) [[ Phosic Cannon ★|Phospholiator ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png) [[ Brontor|Brontor ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_ion_reaper.png) [[ Ion Reaper ★|Ion-Reaper-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_pulsar.png) [[ Pulsar|Pulsar ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png) [[ Viter-Shai ★|Viter-Shai-★ ]]
-
-#### Heavy Ranged
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png) [[ Sky Lance|Sky-Lance ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance_2.png) [[ Eva Linn ★|Sky-Lance ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster.png) [[ Meteoblaster|Meteoblaster ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster_2.png) [[ Starblaster ★|Meteoblaster ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.png) [[ Ion Launcher|Ion-Launcher ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png) [[ EDS-One ★|EDS-One-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png) [[ FD Scavenger ★|FD-Scavenger-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png) [[ Hevika Turret Gun ★|Hevika-Turret-Gun-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png) [[ NGX-000 ★★|NGX-000-★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.png) [[ Phase Cannon ★★★|Phase-Cannon-★★★ ]]
-
-#### Unique Ranged
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_alistraza.png) [[ Alistraza|Alistraza ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang.png) [[ Ararang|Ararang ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ararang_2.png) [[ Ararangarang ★|Ararang ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ Plasma Chakram|Plasma-Chakram ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram_2.png) [[ Inarus ★|Plasma-Chakram ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_yaara_wand.png) [[ Yaara Wand|Yaara-Wand ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png) [[ Aya Virma|Aya-Virma ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma_2.png) [[ Estralis Vyurm ★|Aya-Virma ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_naghurta.png) [[ Naghurta|Naghurta ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ion_collider.png) [[ Ion Collider ★|Ion-Collider ★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png) [[ Tsentarish ★|Tsentarish ★ ]]
-
-### Melee
-
-#### Light Melee
-
-<!-- -->
-
-#### Heavy Melee
-
-<!-- -->
-
-#### Spears
-
-<!-- -->
-
-#### Unique Melee
-
-<!-- -->
-
-### Shields
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Arknight's Shield|Arknight's-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png) [[ Eva Protos ★|Arknight's-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Calin Shield|Calin-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png) [[ Crystal Heart ★|Calin-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Crystalline Shield|Crystalline-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png) [[ Cave Keeper ★|Crystalline-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Shield|EDS-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png) [[ EDS Protector ★|EDS-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ion Fortress|Ion-Fortress ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png) [[ Ioncore Tower ★|Ion-Fortress ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Energy Blockade ★|Kinetic-Shield ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png) [[ Ikai Protolaris ★|Ikai-Protolaris-★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png) [[ Spacedrifter Shield|Spacedrifter-Shield ]]
-
-### Armor
-
-This section is here only to showcase upgradeable armor.
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protomask|Protomask ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/mask/icon.png) [[ Protea's Mask ★|Protomask ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Scout's Lightwear|Scout's-Lightwear ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/lightwear/icon.png) [[ Protea's Jacket ★|Scout's-Lightwear ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Velocity Eaters|Velocity-Eaters ]]
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier3/scout/velocity_eaters/icon.png) [[ Protea's Vectors ★|Velocity-Eaters ]]
+> Main pages: [AltaWeaponry](https://ceterai.github.io/MyEnternia/Wiki/AltaWeaponry)
+
+The mod adds a total of 161 weapons.
+
+## Shields
+
+The mod adds a total of 26 shields:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png" alt="Arknight's Shield icon" loading="lazy" width="auto" height="16px"/> [Arknight's Shield](https://ceterai.github.io/MyEnternia/Wiki/Arknight'sShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Bishyn Shield ★ icon" loading="lazy" width="auto" height="16px"/> [Bishyn Shield ★](https://ceterai.github.io/MyEnternia/Wiki/BishynShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Calin Shield icon" loading="lazy" width="auto" height="16px"/> [Calin Shield](https://ceterai.github.io/MyEnternia/Wiki/CalinShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Cave Keeper ★ icon" loading="lazy" width="auto" height="16px"/> [Cave Keeper ★](https://ceterai.github.io/MyEnternia/Wiki/CaveKeeper)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Crystal Heart ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Heart ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalHeart)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Crystal Plant Shield icon" loading="lazy" width="auto" height="16px"/> [Crystal Plant Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystalPlantShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Crystalline Shield icon" loading="lazy" width="auto" height="16px"/> [Crystalline Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystallineShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Crystallite icon" loading="lazy" width="auto" height="16px"/> [Crystallite](https://ceterai.github.io/MyEnternia/Wiki/Crystallite)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png" alt="EDS Protector ★ icon" loading="lazy" width="auto" height="16px"/> [EDS Protector ★](https://ceterai.github.io/MyEnternia/Wiki/EDSProtector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png" alt="EDS Shield icon" loading="lazy" width="auto" height="16px"/> [EDS Shield](https://ceterai.github.io/MyEnternia/Wiki/EDSShield)
+- [Enchanted Shield ★](https://ceterai.github.io/MyEnternia/Wiki/EnchantedShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Energy Blockade ★ icon" loading="lazy" width="auto" height="16px"/> [Energy Blockade ★](https://ceterai.github.io/MyEnternia/Wiki/EnergyBlockade)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png" alt="Eva Protos ★ icon" loading="lazy" width="auto" height="16px"/> [Eva Protos ★](https://ceterai.github.io/MyEnternia/Wiki/EvaProtos)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png" alt="Faradea Shield icon" loading="lazy" width="auto" height="16px"/> [Faradea Shield](https://ceterai.github.io/MyEnternia/Wiki/FaradeaShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_protolaris.png" alt="Ikai Protolaris ★ icon" loading="lazy" width="auto" height="16px"/> [Ikai Protolaris ★](https://ceterai.github.io/MyEnternia/Wiki/IkaiProtolaris)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png" alt="Ion Fortress icon" loading="lazy" width="auto" height="16px"/> [Ion Fortress](https://ceterai.github.io/MyEnternia/Wiki/IonFortress)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png" alt="Ioncore Tower ★ icon" loading="lazy" width="auto" height="16px"/> [Ioncore Tower ★](https://ceterai.github.io/MyEnternia/Wiki/IoncoreTower)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/KineticShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Orange Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Orange Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/OrangeKineticShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Red Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Red Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/RedKineticShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png" alt="Security Shield ★ icon" loading="lazy" width="auto" height="16px"/> [Security Shield ★](https://ceterai.github.io/MyEnternia/Wiki/SecurityShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png" alt="Spacedrifter Shield icon" loading="lazy" width="auto" height="16px"/> [Spacedrifter Shield](https://ceterai.github.io/MyEnternia/Wiki/SpacedrifterShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Strong Kinetic Shield ★ icon" loading="lazy" width="auto" height="16px"/> [Strong Kinetic Shield ★](https://ceterai.github.io/MyEnternia/Wiki/StrongKineticShield)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_ioncore_shield.png" alt="Thermoprotector ★ icon" loading="lazy" width="auto" height="16px"/> [Thermoprotector ★](https://ceterai.github.io/MyEnternia/Wiki/Thermoprotector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/buildscripts/ct_mimics/images/uncommon/1.png:nearidle" alt="Vi-Callista ★★ icon" loading="lazy" width="auto" height="16px"/> [Vi-Callista ★★](https://ceterai.github.io/MyEnternia/Wiki/Vi-Callista)
+- [Warped Shield ★](https://ceterai.github.io/MyEnternia/Wiki/WarpedShield)
+
+## Ranged Weapons
+
+The mod adds a total of 66 ranged weapons:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/harpooner/icon.png" alt="Alta Harpooner icon" loading="lazy" width="auto" height="16px"/> [Alta Harpooner](https://ceterai.github.io/MyEnternia/Wiki/AltaHarpooner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun_2.png" alt="Biowarper ★ icon" loading="lazy" width="auto" height="16px"/> [Biowarper ★](https://ceterai.github.io/MyEnternia/Wiki/Biowarper)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png" alt="Bipolaris ★ icon" loading="lazy" width="auto" height="16px"/> [Bipolaris ★](https://ceterai.github.io/MyEnternia/Wiki/Bipolaris)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun_2.png" alt="Bishyn Cannon ★ icon" loading="lazy" width="auto" height="16px"/> [Bishyn Cannon ★](https://ceterai.github.io/MyEnternia/Wiki/BishynCannon)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_bishyn_gun.png" alt="Bishyn Gun icon" loading="lazy" width="auto" height="16px"/> [Bishyn Gun](https://ceterai.github.io/MyEnternia/Wiki/BishynGun)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_brontor.png" alt="Brontor icon" loading="lazy" width="auto" height="16px"/> [Brontor](https://ceterai.github.io/MyEnternia/Wiki/Brontor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/celestial_bow/icon.png" alt="Celestial Bow icon" loading="lazy" width="auto" height="16px"/> [Celestial Bow](https://ceterai.github.io/MyEnternia/Wiki/CelestialBow)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/composite_bow/icon.png" alt="Composite Bow icon" loading="lazy" width="auto" height="16px"/> [Composite Bow](https://ceterai.github.io/MyEnternia/Wiki/CompositeBow)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/composite_harpooner/icon.png" alt="Composite Hunter icon" loading="lazy" width="auto" height="16px"/> [Composite Hunter](https://ceterai.github.io/MyEnternia/Wiki/CompositeHunter)
+- [Cryonic Blaster ★](https://ceterai.github.io/MyEnternia/Wiki/CryonicBlaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng_2.png" alt="Double Point MNG ★ icon" loading="lazy" width="auto" height="16px"/> [Double Point MNG ★](https://ceterai.github.io/MyEnternia/Wiki/DoublePointMNG)
+- [EDS Heavy Blaster ★★](https://ceterai.github.io/MyEnternia/Wiki/EDSHeavyBlaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_eds_mng.png" alt="EDS MNG icon" loading="lazy" width="auto" height="16px"/> [EDS MNG](https://ceterai.github.io/MyEnternia/Wiki/EDSMNG)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_eds_one.png" alt="EDS-One ★ icon" loading="lazy" width="auto" height="16px"/> [EDS-One ★](https://ceterai.github.io/MyEnternia/Wiki/EDS-One)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png" alt="Enal'Nia ★★ icon" loading="lazy" width="auto" height="16px"/> [Enal'Nia ★★](https://ceterai.github.io/MyEnternia/Wiki/Enal'Nia)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster.png" alt="Enchanted Blaster icon" loading="lazy" width="auto" height="16px"/> [Enchanted Blaster](https://ceterai.github.io/MyEnternia/Wiki/EnchantedBlaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster_2.png" alt="Enchanted Pulser ★ icon" loading="lazy" width="auto" height="16px"/> [Enchanted Pulser ★](https://ceterai.github.io/MyEnternia/Wiki/EnchantedPulser)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/composite_bow/icon_upg.png" alt="Enhanced Bow ★ icon" loading="lazy" width="auto" height="16px"/> [Enhanced Bow ★](https://ceterai.github.io/MyEnternia/Wiki/EnhancedBow)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/composite_harpooner/icon_upg.png" alt="Enhanced Harpooner ★ icon" loading="lazy" width="auto" height="16px"/> [Enhanced Harpooner ★](https://ceterai.github.io/MyEnternia/Wiki/EnhancedHarpooner)
+- [Enter-Railgun ★★](https://ceterai.github.io/MyEnternia/Wiki/Enter-Railgun)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_entropy.png" alt="Entropy ★ icon" loading="lazy" width="auto" height="16px"/> [Entropy ★](https://ceterai.github.io/MyEnternia/Wiki/Entropy)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/bows/love/icon.png" alt="Estria's Bow icon" loading="lazy" width="auto" height="16px"/> [Estria's Bow](https://ceterai.github.io/MyEnternia/Wiki/Estria'sBow)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance_2.png" alt="Eva Linn ★ icon" loading="lazy" width="auto" height="16px"/> [Eva Linn ★](https://ceterai.github.io/MyEnternia/Wiki/EvaLinn)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png" alt="Faradeus icon" loading="lazy" width="auto" height="16px"/> [Faradeus](https://ceterai.github.io/MyEnternia/Wiki/Faradeus)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus_2.png" alt="Faradeus Prime ★ icon" loading="lazy" width="auto" height="16px"/> [Faradeus Prime ★](https://ceterai.github.io/MyEnternia/Wiki/FaradeusPrime)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_faradea_scavenger.png" alt="FD Scavenger ★ icon" loading="lazy" width="auto" height="16px"/> [FD Scavenger ★](https://ceterai.github.io/MyEnternia/Wiki/FDScavenger)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/harpooner/icon_upg.png" alt="Harp-M ★ icon" loading="lazy" width="auto" height="16px"/> [Harp-M ★](https://ceterai.github.io/MyEnternia/Wiki/Harp-M)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm_2.png" alt="Haven Chaos ★ icon" loading="lazy" width="auto" height="16px"/> [Haven Chaos ★](https://ceterai.github.io/MyEnternia/Wiki/HavenChaos)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_haven_storm.png" alt="Haven Storm icon" loading="lazy" width="auto" height="16px"/> [Haven Storm](https://ceterai.github.io/MyEnternia/Wiki/HavenStorm)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_hevika_turret_gun.png" alt="Hevika Turret Gun ★ icon" loading="lazy" width="auto" height="16px"/> [Hevika Turret Gun ★](https://ceterai.github.io/MyEnternia/Wiki/HevikaTurretGun)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter_2.png" alt="Hyperblaster ★ icon" loading="lazy" width="auto" height="16px"/> [Hyperblaster ★](https://ceterai.github.io/MyEnternia/Wiki/Hyperblaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle.png" alt="Impulse Rifle NG4 icon" loading="lazy" width="auto" height="16px"/> [Impulse Rifle NG4](https://ceterai.github.io/MyEnternia/Wiki/ImpulseRifleNG4)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2.png" alt="Impulse Rifle NG4-2 icon" loading="lazy" width="auto" height="16px"/> [Impulse Rifle NG4-2](https://ceterai.github.io/MyEnternia/Wiki/ImpulseRifleNG4-2)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_2.png" alt="Impulse Rifle NG4X ★ icon" loading="lazy" width="auto" height="16px"/> [Impulse Rifle NG4X ★](https://ceterai.github.io/MyEnternia/Wiki/ImpulseRifleNG4X)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ion_launcher.png" alt="Ion Launcher WIP icon" loading="lazy" width="auto" height="16px"/> [Ion Launcher WIP](https://ceterai.github.io/MyEnternia/Wiki/IonLauncherWIP)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_ion_reaper.png" alt="Ion Reaper ★ icon" loading="lazy" width="auto" height="16px"/> [Ion Reaper ★](https://ceterai.github.io/MyEnternia/Wiki/IonReaper)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_ionic_rifle.png" alt="Ionic Rifle NG6 icon" loading="lazy" width="auto" height="16px"/> [Ionic Rifle NG6](https://ceterai.github.io/MyEnternia/Wiki/IonicRifleNG6)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster.png" alt="Isoblaster icon" loading="lazy" width="auto" height="16px"/> [Isoblaster](https://ceterai.github.io/MyEnternia/Wiki/Isoblaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_isoblaster_2.png" alt="Isoblaster Prime ★ icon" loading="lazy" width="auto" height="16px"/> [Isoblaster Prime ★](https://ceterai.github.io/MyEnternia/Wiki/IsoblasterPrime)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_magmataur_x.png" alt="Magmataur X icon" loading="lazy" width="auto" height="16px"/> [Magmataur X](https://ceterai.github.io/MyEnternia/Wiki/MagmataurX)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster.png" alt="Meteoblaster WIP icon" loading="lazy" width="auto" height="16px"/> [Meteoblaster WIP](https://ceterai.github.io/MyEnternia/Wiki/MeteoblasterWIP)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_neoblaster.png" alt="Neo Blaster icon" loading="lazy" width="auto" height="16px"/> [Neo Blaster](https://ceterai.github.io/MyEnternia/Wiki/NeoBlaster)
+- [Neo-MP ★](https://ceterai.github.io/MyEnternia/Wiki/Neo-MP)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_ngx000.png" alt="NGX-000 ★★ icon" loading="lazy" width="auto" height="16px"/> [NGX-000 ★★](https://ceterai.github.io/MyEnternia/Wiki/NGX-000)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator_2.png" alt="Phosic Cannon ★ icon" loading="lazy" width="auto" height="16px"/> [Phosic Cannon ★](https://ceterai.github.io/MyEnternia/Wiki/PhosicCannon)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_phospholiator.png" alt="Phospholiator icon" loading="lazy" width="auto" height="16px"/> [Phospholiator](https://ceterai.github.io/MyEnternia/Wiki/Phospholiator)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle.png" alt="Plasma Rifle NG5 icon" loading="lazy" width="auto" height="16px"/> [Plasma Rifle NG5](https://ceterai.github.io/MyEnternia/Wiki/PlasmaRifleNG5)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png" alt="Plasma Rifle NG5X ★ icon" loading="lazy" width="auto" height="16px"/> [Plasma Rifle NG5X ★](https://ceterai.github.io/MyEnternia/Wiki/PlasmaRifleNG5X)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Plasmora icon" loading="lazy" width="auto" height="16px"/> [Plasmora](https://ceterai.github.io/MyEnternia/Wiki/Plasmora)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_pulsar.png" alt="Pulsar icon" loading="lazy" width="auto" height="16px"/> [Pulsar](https://ceterai.github.io/MyEnternia/Wiki/Pulsar)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2_2.png" alt="Pulse Railgun ★ icon" loading="lazy" width="auto" height="16px"/> [Pulse Railgun ★](https://ceterai.github.io/MyEnternia/Wiki/PulseRailgun)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter.png" alt="Pulsecutter icon" loading="lazy" width="auto" height="16px"/> [Pulsecutter](https://ceterai.github.io/MyEnternia/Wiki/Pulsecutter)
+- [R-Power Prototype ★★](https://ceterai.github.io/MyEnternia/Wiki/R-PowerPrototype)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/riftera/icon.png" alt="Riftera-S icon" loading="lazy" width="auto" height="16px"/> [Riftera-S](https://ceterai.github.io/MyEnternia/Wiki/Riftera-S)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png" alt="Sky Lance icon" loading="lazy" width="auto" height="16px"/> [Sky Lance](https://ceterai.github.io/MyEnternia/Wiki/SkyLance)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png" alt="Sona Rifle SG5 icon" loading="lazy" width="auto" height="16px"/> [Sona Rifle SG5](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png" alt="Sona Rifle SG5X ★ icon" loading="lazy" width="auto" height="16px"/> [Sona Rifle SG5X ★](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5X)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_meteoblaster_2.png" alt="Starblaster ★ icon" loading="lazy" width="auto" height="16px"/> [Starblaster ★](https://ceterai.github.io/MyEnternia/Wiki/Starblaster)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_starburst.png" alt="Starburst ★★ icon" loading="lazy" width="auto" height="16px"/> [Starburst ★★](https://ceterai.github.io/MyEnternia/Wiki/Starburst)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png" alt="Tsyntex icon" loading="lazy" width="auto" height="16px"/> [Tsyntex](https://ceterai.github.io/MyEnternia/Wiki/Tsyntex)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex_2.png" alt="Tsyntex Prime ★ icon" loading="lazy" width="auto" height="16px"/> [Tsyntex Prime ★](https://ceterai.github.io/MyEnternia/Wiki/TsyntexPrime)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png" alt="Viter-Shai ★ icon" loading="lazy" width="auto" height="16px"/> [Viter-Shai ★](https://ceterai.github.io/MyEnternia/Wiki/Viter-Shai)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/warped_hunter/icon_upg.png" alt="Warped Bow ★ icon" loading="lazy" width="auto" height="16px"/> [Warped Bow ★](https://ceterai.github.io/MyEnternia/Wiki/WarpedBow)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png" alt="Warped Gun icon" loading="lazy" width="auto" height="16px"/> [Warped Gun](https://ceterai.github.io/MyEnternia/Wiki/WarpedGun)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/warped_hunter/icon.png" alt="Warped Hunter icon" loading="lazy" width="auto" height="16px"/> [Warped Hunter](https://ceterai.github.io/MyEnternia/Wiki/WarpedHunter)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/fireworks/cannon/body.png:default.1" alt="Zephyr Spark Launcher icon" loading="lazy" width="auto" height="16px"/> [Zephyr Spark Launcher](https://ceterai.github.io/MyEnternia/Wiki/ZephyrSparkLauncher)
+
+## Melee Weapons
+
+The mod adds a total of 51 melee weapons:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_baton.png" alt="Alta Baton icon" loading="lazy" width="auto" height="16px"/> [Alta Baton](https://ceterai.github.io/MyEnternia/Wiki/AltaBaton)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword_2.png" alt="Alter-Sword ★★ icon" loading="lazy" width="auto" height="16px"/> [Alter-Sword ★★](https://ceterai.github.io/MyEnternia/Wiki/Alter-Sword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png" alt="Alternia Spear icon" loading="lazy" width="auto" height="16px"/> [Alternia Spear](https://ceterai.github.io/MyEnternia/Wiki/AlterniaSpear)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/ammerax.png" alt="Ammerax ★★★ icon" loading="lazy" width="auto" height="16px"/> [Ammerax ★★★](https://ceterai.github.io/MyEnternia/Wiki/Ammerax)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/asirai.png" alt="Asirai ★★ icon" loading="lazy" width="auto" height="16px"/> [Asirai ★★](https://ceterai.github.io/MyEnternia/Wiki/Asirai)
+- [Asterix](https://ceterai.github.io/MyEnternia/Wiki/Asterix)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_astralis.png" alt="Astralis ★★ icon" loading="lazy" width="auto" height="16px"/> [Astralis ★★](https://ceterai.github.io/MyEnternia/Wiki/Astralis)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_ayaka_stick.png" alt="Ayaka Stick icon" loading="lazy" width="auto" height="16px"/> [Ayaka Stick](https://ceterai.github.io/MyEnternia/Wiki/AyakaStick)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin_2.png" alt="Barracuda's Cry ★ icon" loading="lazy" width="auto" height="16px"/> [Barracuda's Cry ★](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sCry)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png" alt="Barracuda's Fin icon" loading="lazy" width="auto" height="16px"/> [Barracuda's Fin](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sFin)
+- [Barracuda's Horn](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sHorn)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins_2.png" alt="Bi-Blade ★ icon" loading="lazy" width="auto" height="16px"/> [Bi-Blade ★](https://ceterai.github.io/MyEnternia/Wiki/Bi-Blade)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png" alt="Bishyn Spear icon" loading="lazy" width="auto" height="16px"/> [Bishyn Spear](https://ceterai.github.io/MyEnternia/Wiki/BishynSpear)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png" alt="Calin Sword icon" loading="lazy" width="auto" height="16px"/> [Calin Sword](https://ceterai.github.io/MyEnternia/Wiki/CalinSword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png" alt="Celeste ★★★ icon" loading="lazy" width="auto" height="16px"/> [Celeste ★★★](https://ceterai.github.io/MyEnternia/Wiki/Celeste)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword_2.png" alt="Crystal Blade ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Blade ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalBlade)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword_2.png" alt="Crystal Razor ★ icon" loading="lazy" width="auto" height="16px"/> [Crystal Razor ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalRazor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_crystalline_sword.png" alt="Crystalline Sword icon" loading="lazy" width="auto" height="16px"/> [Crystalline Sword](https://ceterai.github.io/MyEnternia/Wiki/CrystallineSword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_dream_eater.png" alt="Dream Eater icon" loading="lazy" width="auto" height="16px"/> [Dream Eater](https://ceterai.github.io/MyEnternia/Wiki/DreamEater)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore_2.png" alt="EDS Cannonsword ★ icon" loading="lazy" width="auto" height="16px"/> [EDS Cannonsword ★](https://ceterai.github.io/MyEnternia/Wiki/EDSCannonsword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png" alt="EDS Claymore icon" loading="lazy" width="auto" height="16px"/> [EDS Claymore](https://ceterai.github.io/MyEnternia/Wiki/EDSClaymore)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png" alt="Elite Stunner ★ icon" loading="lazy" width="auto" height="16px"/> [Elite Stunner ★](https://ceterai.github.io/MyEnternia/Wiki/EliteStunner)
+- [Energo-Orbit ★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Orbit)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png" alt="Entermace icon" loading="lazy" width="auto" height="16px"/> [Entermace](https://ceterai.github.io/MyEnternia/Wiki/Entermace)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/enternia_halberd.png" alt="Enternia Halberd ★ icon" loading="lazy" width="auto" height="16px"/> [Enternia Halberd ★](https://ceterai.github.io/MyEnternia/Wiki/EnterniaHalberd)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk_2.png" alt="Estria's Kiss ★ icon" loading="lazy" width="auto" height="16px"/> [Estria's Kiss ★](https://ceterai.github.io/MyEnternia/Wiki/Estria'sKiss)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword.png" alt="Flowersword icon" loading="lazy" width="auto" height="16px"/> [Flowersword](https://ceterai.github.io/MyEnternia/Wiki/Flowersword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade.png" alt="Gheablade icon" loading="lazy" width="auto" height="16px"/> [Gheablade](https://ceterai.github.io/MyEnternia/Wiki/Gheablade)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_gheablade_2.png" alt="Gheacleaver ★ icon" loading="lazy" width="auto" height="16px"/> [Gheacleaver ★](https://ceterai.github.io/MyEnternia/Wiki/Gheacleaver)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick_2.png" alt="Halter Compact ★ icon" loading="lazy" width="auto" height="16px"/> [Halter Compact ★](https://ceterai.github.io/MyEnternia/Wiki/HalterCompact)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_flowersword_2.png" alt="Haven Clover ★ icon" loading="lazy" width="auto" height="16px"/> [Haven Clover ★](https://ceterai.github.io/MyEnternia/Wiki/HavenClover)
+- [Impulsolver ★](https://ceterai.github.io/MyEnternia/Wiki/Impulsolver)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram_2.png" alt="Inarus ★ icon" loading="lazy" width="auto" height="16px"/> [Inarus ★](https://ceterai.github.io/MyEnternia/Wiki/Inarus)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_lira.png" alt="Lira ★★ icon" loading="lazy" width="auto" height="16px"/> [Lira ★★](https://ceterai.github.io/MyEnternia/Wiki/Lira)
+- [Mirazh ★](https://ceterai.github.io/MyEnternia/Wiki/Mirazh)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_multi_tool.png" alt="Multi-Tool icon" loading="lazy" width="auto" height="16px"/> [Multi-Tool](https://ceterai.github.io/MyEnternia/Wiki/Multi-Tool)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_niverisk.png" alt="Niverisk icon" loading="lazy" width="auto" height="16px"/> [Niverisk](https://ceterai.github.io/MyEnternia/Wiki/Niverisk)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_oni_nerus.png" alt="Oni-Nerus ★ icon" loading="lazy" width="auto" height="16px"/> [Oni-Nerus ★](https://ceterai.github.io/MyEnternia/Wiki/Oni-Nerus)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png" alt="Plasma Chakram icon" loading="lazy" width="auto" height="16px"/> [Plasma Chakram](https://ceterai.github.io/MyEnternia/Wiki/PlasmaChakram)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png" alt="Plasmasword ★ icon" loading="lazy" width="auto" height="16px"/> [Plasmasword ★](https://ceterai.github.io/MyEnternia/Wiki/Plasmasword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear_2.png" alt="Protea's Spear ★ icon" loading="lazy" width="auto" height="16px"/> [Protea's Spear ★](https://ceterai.github.io/MyEnternia/Wiki/Protea'sSpear)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png" alt="Protospear icon" loading="lazy" width="auto" height="16px"/> [Protospear](https://ceterai.github.io/MyEnternia/Wiki/Protospear)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear_2.png" alt="Razhus Az'Ar ★ icon" loading="lazy" width="auto" height="16px"/> [Razhus Az'Ar ★](https://ceterai.github.io/MyEnternia/Wiki/RazhusAz'Ar)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_sinigai.png" alt="Sinigai ★★ icon" loading="lazy" width="auto" height="16px"/> [Sinigai ★★](https://ceterai.github.io/MyEnternia/Wiki/Sinigai)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_spectre.png" alt="Spectre icon" loading="lazy" width="auto" height="16px"/> [Spectre](https://ceterai.github.io/MyEnternia/Wiki/Spectre)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png" alt="Staris Sword ★ icon" loading="lazy" width="auto" height="16px"/> [Staris Sword ★](https://ceterai.github.io/MyEnternia/Wiki/StarisSword)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick.png" alt="Stun Stick icon" loading="lazy" width="auto" height="16px"/> [Stun Stick](https://ceterai.github.io/MyEnternia/Wiki/StunStick)
+- [Suria-Prime ★★](https://ceterai.github.io/MyEnternia/Wiki/Suria-Prime)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_multi_tool_2.png" alt="Ultimate Tool ★ icon" loading="lazy" width="auto" height="16px"/> [Ultimate Tool ★](https://ceterai.github.io/MyEnternia/Wiki/UltimateTool)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png" alt="Vionos Twins icon" loading="lazy" width="auto" height="16px"/> [Vionos Twins](https://ceterai.github.io/MyEnternia/Wiki/VionosTwins)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_winged_halberd.png" alt="Winged Halberd ★ icon" loading="lazy" width="auto" height="16px"/> [Winged Halberd ★](https://ceterai.github.io/MyEnternia/Wiki/WingedHalberd)
+
+## Other Weapons
+
+The mod adds a total of 18 other weapons:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_charger.png" alt="Alta Charger icon" loading="lazy" width="auto" height="16px"/> [Alta Charger](https://ceterai.github.io/MyEnternia/Wiki/AltaCharger)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/lights/tazer/body.png" alt="Alta Tazer icon" loading="lazy" width="auto" height="16px"/> [Alta Tazer](https://ceterai.github.io/MyEnternia/Wiki/AltaTazer)
+- [Alter-Lighting ★★★](https://ceterai.github.io/MyEnternia/Wiki/Alter-Lighting)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma.png" alt="Aya Virma icon" loading="lazy" width="auto" height="16px"/> [Aya Virma](https://ceterai.github.io/MyEnternia/Wiki/AyaVirma)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_estralis_vi.png" alt="Estralis Vi icon" loading="lazy" width="auto" height="16px"/> [Estralis Vi](https://ceterai.github.io/MyEnternia/Wiki/EstralisVi)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_aya_virma_2.png" alt="Estralis Vyurm ★ icon" loading="lazy" width="auto" height="16px"/> [Estralis Vyurm ★](https://ceterai.github.io/MyEnternia/Wiki/EstralisVyurm)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_estralis_vi_2.png" alt="Estria's Vyurm ★ icon" loading="lazy" width="auto" height="16px"/> [Estria's Vyurm ★](https://ceterai.github.io/MyEnternia/Wiki/Estria'sVyurm)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_ion_collider.png" alt="Ion Collider WIP icon" loading="lazy" width="auto" height="16px"/> [Ion Collider WIP](https://ceterai.github.io/MyEnternia/Wiki/IonColliderWIP)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_naghurta.png" alt="Naghurta icon" loading="lazy" width="auto" height="16px"/> [Naghurta](https://ceterai.github.io/MyEnternia/Wiki/Naghurta)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_phase_cannon.png" alt="Phase Cannon ★★★ icon" loading="lazy" width="auto" height="16px"/> [Phase Cannon ★★★](https://ceterai.github.io/MyEnternia/Wiki/PhaseCannon)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_plasmorbs.png" alt="Plasmorbs icon" loading="lazy" width="auto" height="16px"/> [Plasmorbs](https://ceterai.github.io/MyEnternia/Wiki/Plasmorbs)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png" alt="Scout Emergencer icon" loading="lazy" width="auto" height="16px"/> [Scout Emergencer](https://ceterai.github.io/MyEnternia/Wiki/ScoutEmergencer)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Scout Protector ★ icon" loading="lazy" width="auto" height="16px"/> [Scout Protector ★](https://ceterai.github.io/MyEnternia/Wiki/ScoutProtector)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower_2.png" alt="Sonia's Breath ★ icon" loading="lazy" width="auto" height="16px"/> [Sonia's Breath ★](https://ceterai.github.io/MyEnternia/Wiki/Sonia'sBreath)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower.png" alt="Soniathrower icon" loading="lazy" width="auto" height="16px"/> [Soniathrower](https://ceterai.github.io/MyEnternia/Wiki/Soniathrower)
+- [Toxiwarper ★](https://ceterai.github.io/MyEnternia/Wiki/Toxiwarper)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png" alt="Tsentarish ★ WIP icon" loading="lazy" width="auto" height="16px"/> [Tsentarish ★ WIP](https://ceterai.github.io/MyEnternia/Wiki/TsentarishWIP)
+- [Venomous Warper](https://ceterai.github.io/MyEnternia/Wiki/VenomousWarper)

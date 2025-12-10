@@ -1,15 +1,18 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.png) **Asirai's Energy** is a [[ status effect|status-effects ]].  
-Damages nearby enemies with electricity.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.png" alt="Asirai's Energy icon" loading="lazy" width="auto" height="16px"/> **Asirai's Energy** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Default duration: 0.8s  
+Damages nearby enemies with electricity.
+
+## Parameters
+
+Default Duration: 0.8s  
 Effect parameters:
 
-- Bolt interval: 0.5  
-- Jump distance: 10  
-- Health damage factor: 0.1  
-- Damage clamp range: 5, 15  
+- Bolt Interval: 0.5
+- Jump Distance: 10
+- Health Damage Factor: 0.1
+- Damage Clamp Range:  5,  15
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_asirai_energy`  
-File path (GitHub link): [`/stats/effects/asirai/ct_asirai_potential/asirai_energy.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.statuseffect)  
+- In-game ID: `ct_asirai_energy`
+- File: [`/stats/effects/asirai/ct_asirai_potential/asirai_energy.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/asirai/ct_asirai_potential/asirai_energy.statuseffect)

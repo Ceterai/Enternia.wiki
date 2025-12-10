@@ -1,24 +1,47 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_astera_augment.png) **Astera Augment** is a legendary lvl.6 [[ EPP augment|enhancement-items#EPP-augments ]].  
-Can be sold for *1960* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-An ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] EPP module that gives you additional protection.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_astera_augment.png" alt="Astera Augment icon" loading="lazy" width="auto" height="16px"/> **Astera Augment** is a legendary EPP augment.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+An [Astera](https://ceterai.github.io/MyEnternia/Wiki/Astera) EPP module that gives you additional protection.
 
-- You Obtained An Augment. These Modules Can Provide A Wide Range Of Benefits. Install Them To An Enviro Protection Pack (Epp) With A Right-Click.
+## Ingame
 
-</details>
+Radiomessages on pickup:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- You obtained an augment. These modules can provide a wide range of benefits. Install them to an Enviro Protection Pack (EPP) with a right-click.
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+## Parameters
 
-</details>
+Applies effects:
 
-### Technical Information
+- <img src="https://starbounder.org/mediawiki/images/9/91/Poison_Resist_Augment.png" alt="Poison Block icon" loading="lazy" width="11px" height="16px"/> [Poison Block (Augment)](https://starbounder.org/Poison_Resist_Augment)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_poisoncloud.png" alt="Poison Clouds icon" loading="lazy" width="auto" height="16px"/> [Poison Clouds](https://ceterai.github.io/MyEnternia/Wiki/PoisonClouds)
 
-Tags: `astera` `augment` `enhancement` `legendary`  
-Level: 6  
-In-game ID: `ct_astera_augment`  
-File path (GitHub link): [`/items/augments/back/ct_astera_augment.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_astera_augment.augment)  
+## Usage
+
+Can be inserted into an EPP or any other back item with an augment slot.
+
+### Combining Augments
+
+Can be combined with other augments with <img src="https://steamuserimages-a.akamaihd.net/ugc/492401650192978081/D36F8189998DD6C50ADDD04DE064D84870C0A9DE/" alt="Combineable Augments icon" width="16" height="16"/> [Combineable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=739151610) installed.
+
+### Swapping Augments
+
+Can be swapped with other augments with <img src="https://steamuserimages-a.akamaihd.net/ugc/2356013941929363543/DB06D6F43E428335A3B6E567CC64498DB56C3692/" alt="Swappable Augments icon" width="16" height="16"/> [Swappable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=2967291460) installed.
+
+### Extracting Augments
+
+Can be extracted from EPPs with <img src="https://steamuserimages-a.akamaihd.net/ugc/170410764603380456/965B40D7069D38F5220D2BED17CFF797F73C775A/" alt="Augment Extractor icon" width="16" height="16"/> [Augment Extractor](https://steamcommunity.com/sharedfiles/filedetails/?id=855668523) installed.
+
+## Sources
+
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
+
+Can be crafted in crafting stations from <img src="https://steamuserimages-a.akamaihd.net/ugc/1725415622662508240/E93CFAFD3B8C3CECA31CCAD9D803E03084024897/" alt="Augment Crafting Table icon" width="16" height="16"/> [Augment Crafting Table](https://steamcommunity.com/sharedfiles/filedetails/?id=2131697647) or <img src="https://steamuserimages-a.akamaihd.net/ugc/1860565926560529947/95E90B5B87E61148665672A6BEF957C94ADD0123/" alt="Craftable Augments icon" width="16" height="16"/> [Craftable Augments](https://steamcommunity.com/sharedfiles/filedetails/?id=2828132232) (if you have one of them installed).
+
+## Technical Information
+
+- In-game ID: `ct_astera_augment`
+- Level: `6`
+- Power: `3.5`
+- Rarity: `Legendary`
+- Tags: [`astera`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Astera), [`augment`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Augment), [`enhancement`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Enhancement), [`legendary`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Legendary)
+- File: [`/items/augments/back/ct_astera_augment.augment`](https://github.com/Ceterai/Enternia/blob/main/items/augments/back/ct_astera_augment.augment)

@@ -1,70 +1,98 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png) **Sona Rifle SG5** is a rare lvl.5 2-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
-Can be sold for *432* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A rifled cryo energy blaster, mostly used by ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/sona/helmet/icon.png) [[ sona soldiers|Sona-Soldier-Helmet ]] operating in ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ tavriya|Tavriya ]].  
-Its compact cryogenic core is able to produce energy blasts at different rates, allowing for multiple firemodes.  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png" alt="Sona Rifle SG5 icon" loading="lazy" width="auto" height="16px"/> **Sona Rifle SG5** is a rare two-handed cryogenic assault rifle.
 
-Race descriptions:
+A rifled cryo energy blaster, mostly used by [sona soldiers](https://ceterai.github.io/MyEnternia/Wiki/SonaSoldier) operating in [tavriya](https://ceterai.github.io/MyEnternia/Wiki/Tavriya).  
+Its compact cryogenic core is able to produce energy blasts at different rates, allowing for multiple firemodes.
 
-- [[ Alta|Alta ]]: A very useful thing to have one you when its exceptionally hot outside. Like right now.
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png" alt="Sona Rifle SG5X ★ icon" loading="lazy" width="auto" height="16px"/> [Sona Rifle SG5X ★](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5X) at the Weapon Upgrade Anvil.
 
-<details><summary>Pickup Messages: (Expand 1 items)</summary>
+## Ingame
+
+Species descriptions:
+
+- Alta: A very useful thing to have one you when its exceptionally hot outside. Like right now.
+
+Radiomessages on pickup:
 
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
-</details>
+## Parameters
 
-### Primary Ability
+### Cryo Blast
 
-**Cryo Blast**: Phosicore of this weapon can produce sona energy.  
+Phosicore of this weapon can produce sona energy.  
 Firemodes: burst, auto, charge.  
-Letting it hold on the charge mode will produce a cryoplasma rocket and launch it at a decent speed.  
+Letting it hold on the charge mode will produce a cryoplasma rocket and launch it at a decent speed.
 
-### Alt Ability
+Parameters:
 
-**Tactical Cryonics**: A set of functions for tavriya environments.  
+- Base Dps: 8
+- Fire Time: 0.15
+- Energy Usage: 32
+- Default Fire Type: `burst`
+- Fire Types:
+  - Auto:
+    - Press Type: `blast`
+    - Press Params:
+      - Type: `iceplasma`
+    - Hold Time Max:
+  - Charge:
+    - Press Type: `blast`
+    - Press Params:
+      - Type: `iceplasma`
+    - Hold Type: `rocket`
+    - Hold Params:
+      - Type: `iceplasmarocket`
+  - Burst:
+    - Press Type: `burst`
+    - Press Params:
+      - Type: `iceplasma`
+      - Count: 3
+      - Sound: `primary_hold`
+      - Fire Time: 0.65
+    - Hold Time Max:
+
+### Tactical Cryonics
+
+A set of functions for tavriya environments.  
 Press - launch an Ice Cloud Nade;  
 Hold - change firemodes.  
-Works especially well against targets vulnerable to low temperatures.  
+Works especially well against targets vulnerable to low temperatures.
 
-### Item Variants
+Parameters:
 
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png) **Sona Rifle SG5X ★** is a legendary lvl.6 2-handed <img src="https://starbounder.org/mediawiki/images/3/35/Frost_%28Attack%29.png" width="16" height="16"/> [ice](https://starbounder.org/Weapons#Elemental_Damage) [[ assault rifle|active-items#assault-rifles ]].  
-Can be sold for *560* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
-A sona rifle encrusted with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png) [[ stardust|Stardust ]] crystals.  
-Can produce more powerful sona charges while using the same amount of energy.  
+- Base Dps: 8
+- Energy Usage: 36
+- Fire Time: 0.5
+- Press Type: `nade`
+- Press Params:
+  - Type: `icecloudgrenade`
+- Hold Firemodes: `True`
+- Fire Types:  `auto`,  `charge`,  `burst`
 
-#### Upgraded Primary Ability
+## Sources
 
-**Cryo Blast**: Phosicore of this weapon can produce sona energy.  
-Firemodes: burst, auto, charge.  
-Letting it hold on the charge mode will produce a cryoplasma rocket and launch it at a decent speed.  
+Found naturally in containers:
 
-#### Upgraded Alt Ability
+- `icechest`
+- `icespherechest`
 
-**Tactical Cryonics**: A set of functions for tavriya environments.  
-Press - launch an Ice Cloud Nade;  
-Hold - change firemodes.  
-Works especially well against targets vulnerable to low temperatures.  
+Can be bought from merchants:
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/crafting_station/icon5.png) [[ Ultimate Crafting Station|Alta-Crafting-Station ]]
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
+Can be obtained from special items:
 
-</details>
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/other/gsr.png" alt="GSR Pod ★★★ icon" loading="lazy" width="auto" height="16px"/> [GSR Pod ★★★](https://ceterai.github.io/MyEnternia/Wiki/GSRPod)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_sona_loot.png" alt="Sona Loot Crate icon" loading="lazy" width="auto" height="16px"/> [Sona Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/SonaLootCrate)
 
-### Loot
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-Can be found as loot in:
+## Technical Information
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/other/ct_gsr_pod.png) [[ GSR Pod ★★★|GSR-Pod-★★★ ]]
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_sona_loot.png) [[ Sona Loot Crate|Sona-Loot-Crate ]]
-
-### Technical Information
-
-Tags: `alta` `assaultrifle` `ice` `ranged` `rare` `sona` `tavriya` `upgradeableweapon` `weapon`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_sona_rifle`  
-File path (GitHub link): [`/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.activeitem)  
+- In-game ID: `ct_alta_sona_rifle`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`assaultrifle`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Assaultrifle), [`ice`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ice), [`ranged`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Ranged), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`sona`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Sona), [`tavriya`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Tavriya), [`upgradeableWeapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/UpgradeableWeapon), [`weapon`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Weapon)
+- File: [`/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.activeitem`](https://github.com/Ceterai/Enternia/blob/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.activeitem)

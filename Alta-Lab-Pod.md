@@ -1,165 +1,128 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) **Alta Lab Pod** is a rare lvl.5 [[ storage object|Storage-objects ]].  
-Can be sold for *60* <img src="https://starbounder.org/mediawiki/images/2/21/Pixel.png" width="12" height="16"/> [pixels](https://starbounder.org/Pixel).  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png" alt="Alta Lab Pod icon" loading="lazy" width="auto" height="16px"/> **Alta Lab Pod** is a rare storage unit.
+
 A protected bionid pod with isolated airtight space that can be used for storage.  
+Portable alta containers, or alta pods for short, are a standardized way of transporting equipment in a safe, airtight environment.
 
-<details><summary>Race descriptions: (Expand 8 items)</summary>
+## Ingame
 
-- [[ Alta|Alta ]]: A high-tech containment pod with isolated environment. Used in alta labs for special equipment.
-- [Apex](https://starbounder.org/Apex): A pod chest. What's inside?
-- [Avian](https://starbounder.org/Avian): These chests are built strong, to protect the contents.
-- [Floran](https://starbounder.org/Floran): Let'ss get chesst open! Maybe food insside.
-- [Glitch](https://starbounder.org/Glitch): Eager. No time to waste, open it up!
-- [Human](https://starbounder.org/Human): A pod chest is always a welcome sight.
-- [Hylotl](https://starbounder.org/Hylotl): Presents are most exciting when they're still wrapped.
-- [Novakid](https://starbounder.org/Novakid): A pod chest. Wonder what's inside...
+<details markdown="1"><summary>Species descriptions: (Expand 8 items)</summary>
+
+- Alta: A high-tech containment pod with isolated environment. Used in alta labs for special equipment.
+- Apex: A pod chest. What's inside?
+- Avian: These chests are built strong, to protect the contents.
+- Floran: Let'ss get chesst open! Maybe food insside.
+- Glitch: Eager. No time to waste, open it up!
+- Human: A pod chest is always a welcome sight.
+- Hylotl: Presents are most exciting when they're still wrapped.
+- Novakid: A pod chest. Wonder what's inside...
 
 </details>
 
-Slot count: 24  
+## Parameters
 
-Health: 2.5  
+- Slot Count: 24
+
+- Health: 3.5
+
+## Usage
 
 ### Crafting
 
+Can be used to craft:
+
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/arco/pod/icon.png" alt="Enviro Pod ★★ icon" loading="lazy" width="auto" height="16px"/> [Enviro Pod ★★](https://ceterai.github.io/MyEnternia/Wiki/EnviroPod)
+
+### Storage
+
+Can store items, slot count is outlined in parameters. Does **NOT** preserve food.
+
+#### Enhanced Storage
+
+The amount of slots can be extended by installing <img src="https://steamuserimages-a.akamaihd.net/ugc/1759188247844907066/5E39527D4F5A703B1C1A3D3C4F23912ACE01BA04/" alt="Enhanced Storage icon" width="16" height="16"/> [Enhanced Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=731220462) and <img src="https://steamuserimages-a.akamaihd.net/ugc/2536171416446224897/121F4BD59A80D194E06AB1E25B7FE5DB46381E34/" alt="Enhanced Storage Patch icon" width="16" height="16"/> [My Enternia Enhanced Storage Patch](https://ceterai.github.io/MyEnternia/Mods/MyEnterniaEnhancedStoragePatch/).
+
+#### Sorting & More
+
+You can sort items and have them not drop when destroyed with <img src="https://steamuserimages-a.akamaihd.net/ugc/447365001613662375/EDF6BC015301AF4EE92EB95442DCFF0FB6D6B480/" alt="Improved Containers icon" width="16" height="16"/> [Improved Containers](https://steamcommunity.com/sharedfiles/filedetails/?id=729427606) (if you have it installed).
+
+## Loot
+
+Contains following treasure when found naturally in biomes:
+
+- for threat level **0+**:
+  - loot pool `ct_alta_pod_3`:
+    - for threat level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.3), x*5* (weight: 0.4), x*6* (weight: 0.2)):
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/eds.png" alt="EDS Armor icon" loading="lazy" width="auto" height="16px"/> [EDS Armor](https://ceterai.github.io/MyEnternia/Wiki/EDSArmor) x*1* (weight: 0.14)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*1* (weight: 0.14)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*1* (weight: 0.14)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/watcher.png" alt="Watcher Drone icon" loading="lazy" width="auto" height="16px"/> [Watcher Drone](https://ceterai.github.io/MyEnternia/Wiki/WatcherDrone) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/droids/spider.png" alt="Spider Droid icon" loading="lazy" width="auto" height="16px"/> [Spider Droid](https://ceterai.github.io/MyEnternia/Wiki/SpiderDroid) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png" alt="Impulse Stim Pack icon" loading="lazy" width="auto" height="16px"/> [Impulse Stim Pack](https://ceterai.github.io/MyEnternia/Wiki/ImpulseStimPack) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png" alt="Ionic Stim Pack icon" loading="lazy" width="auto" height="16px"/> [Ionic Stim Pack](https://ceterai.github.io/MyEnternia/Wiki/IonicStimPack) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png" alt="Plasma Stim Pack icon" loading="lazy" width="auto" height="16px"/> [Plasma Stim Pack](https://ceterai.github.io/MyEnternia/Wiki/PlasmaStimPack) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_impulse_nade.png" alt="Impulse Nade icon" loading="lazy" width="auto" height="16px"/> [Impulse Nade](https://ceterai.github.io/MyEnternia/Wiki/ImpulseNade) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png" alt="Ion Nade icon" loading="lazy" width="auto" height="16px"/> [Ion Nade](https://ceterai.github.io/MyEnternia/Wiki/IonNade) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png" alt="Plasma Nade icon" loading="lazy" width="auto" height="16px"/> [Plasma Nade](https://ceterai.github.io/MyEnternia/Wiki/PlasmaNade) x*1* (weight: 0.05)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/dyes/alta/ct_bion_dye.png" alt="Bion Dye icon" loading="lazy" width="auto" height="16px"/> [Bion Dye](https://ceterai.github.io/MyEnternia/Wiki/BionDye) x*2* (weight: 0.025)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/lab.png" alt="Alta Lab Android icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Android](https://ceterai.github.io/MyEnternia/Wiki/AltaLabAndroid) x*1* (weight: 0.004)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/helpers/arco.png" alt="Enviroscanner icon" loading="lazy" width="auto" height="16px"/> [Enviroscanner](https://ceterai.github.io/MyEnternia/Wiki/Enviroscanner) x*1* (weight: 0.001)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png" alt="Hevikai Antidote ★★ icon" loading="lazy" width="auto" height="16px"/> [Hevikai Antidote ★★](https://ceterai.github.io/MyEnternia/Wiki/HevikaiAntidote) x*1* (weight: 0.1)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png" alt="Alta Lab Bed icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Bed](https://ceterai.github.io/MyEnternia/Wiki/AltaLabBed) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png" alt="Alta Lab Chair icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Chair](https://ceterai.github.io/MyEnternia/Wiki/AltaLabChair) x*1* (weight: 0.04)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png" alt="Alta Lab Table icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Table](https://ceterai.github.io/MyEnternia/Wiki/AltaLabTable) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png" alt="Alta Lab Tanks icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Tanks](https://ceterai.github.io/MyEnternia/Wiki/AltaLabTanks) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png" alt="Alta Lab Capsule icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsule) x*4* (weight: 0.04)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png" alt="Alta Lab Capsule With Mical icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule With Mical](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsuleWithMical) x*2* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png" alt="Alta Lab Capsule With Alcal icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule With Alcal](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsuleWithAlcal) x*2* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png" alt="Alta Lab Capsule With Yonnur icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Capsule With Yonnur](https://ceterai.github.io/MyEnternia/Wiki/AltaLabCapsuleWithYonnur) x*2* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png" alt="Alta Lab Sapling icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaLabSapling) x*1* (weight: 0.02)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/hologlasses/icon.png" alt="Hologlasses icon" loading="lazy" width="auto" height="16px"/> [Hologlasses](https://ceterai.github.io/MyEnternia/Wiki/Hologlasses) x*1* (weight: 0.01)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="Researcher Coat icon" loading="lazy" width="auto" height="16px"/> [Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/ResearcherCoat) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png" alt="Researcher Skirt icon" loading="lazy" width="auto" height="16px"/> [Researcher Skirt](https://ceterai.github.io/MyEnternia/Wiki/ResearcherSkirt) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png" alt="Industrial Collar icon" loading="lazy" width="auto" height="16px"/> [Industrial Collar](https://ceterai.github.io/MyEnternia/Wiki/IndustrialCollar) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png" alt="Oxygen Mask icon" loading="lazy" width="auto" height="16px"/> [Oxygen Mask](https://ceterai.github.io/MyEnternia/Wiki/OxygenMask) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/industrial/helmet/icon.png" alt="Industrial Dura-Helmet icon" loading="lazy" width="auto" height="16px"/> [Industrial Dura-Helmet](https://ceterai.github.io/MyEnternia/Wiki/IndustrialDura-Helmet) x*1* (weight: 0.01)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png" alt="Enviroprotector ★ icon" loading="lazy" width="auto" height="16px"/> [Enviroprotector ★](https://ceterai.github.io/MyEnternia/Wiki/Enviroprotector) x*1* (weight: 0.01)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png" alt="Companion Helmet icon" loading="lazy" width="auto" height="16px"/> [Companion Helmet](https://ceterai.github.io/MyEnternia/Wiki/CompanionHelmet) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png" alt="Faradeus icon" loading="lazy" width="auto" height="16px"/> [Faradeus](https://ceterai.github.io/MyEnternia/Wiki/Faradeus) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Kinetic Shield icon" loading="lazy" width="auto" height="16px"/> [Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/KineticShield) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png" alt="Plasma Chakram icon" loading="lazy" width="auto" height="16px"/> [Plasma Chakram](https://ceterai.github.io/MyEnternia/Wiki/PlasmaChakram) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png" alt="A.R.C.O. Research icon" loading="lazy" width="auto" height="16px"/> [A.R.C.O. Research](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Research) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png" alt="Combat Protocol Datamass icon" loading="lazy" width="auto" height="16px"/> [Combat Protocol Datamass](https://ceterai.github.io/MyEnternia/Wiki/CombatProtocolDatamass) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png" alt="EDS Database icon" loading="lazy" width="auto" height="16px"/> [EDS Database](https://ceterai.github.io/MyEnternia/Wiki/EDSDatabase) x*1* (weight: 0.03)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png" alt="Elite Protection Order icon" loading="lazy" width="auto" height="16px"/> [Elite Protection Order](https://ceterai.github.io/MyEnternia/Wiki/EliteProtectionOrder) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png" alt="Ceterai Project Database icon" loading="lazy" width="auto" height="16px"/> [Ceterai Project Database](https://ceterai.github.io/MyEnternia/Wiki/CeteraiProjectDatabase) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png" alt="Prototype: The Dreamer icon" loading="lazy" width="auto" height="16px"/> [Prototype: The Dreamer](https://ceterai.github.io/MyEnternia/Wiki/Prototype-TheDreamer) x*1* (weight: 0.005)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png" alt="Alta Chef's Guide icon" loading="lazy" width="auto" height="16px"/> [Alta Chef's Guide](https://ceterai.github.io/MyEnternia/Wiki/AltaChef'sGuide) x*1* (weight: 0.015)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png" alt="What Is Esetera icon" loading="lazy" width="auto" height="16px"/> [What Is Esetera](https://ceterai.github.io/MyEnternia/Wiki/WhatIsEsetera) x*1* (weight: 0.015)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png" alt="Alta History - Born With A Purpose icon" loading="lazy" width="auto" height="16px"/> [Alta History - Born With A Purpose](https://ceterai.github.io/MyEnternia/Wiki/AltaHistory-BornWithAPurpose) x*1* (weight: 0.015)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png" alt="Alta Labs icon" loading="lazy" width="auto" height="16px"/> [Alta Labs](https://ceterai.github.io/MyEnternia/Wiki/AltaLabs) x*1* (weight: 0.015)
+    - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/tier3.png" alt="Tier 3 Pad icon" loading="lazy" width="auto" height="16px"/> [Tier 3 Pad](https://ceterai.github.io/MyEnternia/Wiki/Tier3Pad) x*1* (weight: 0.02)
+    - loot pool `ct_alta_codexes_3` x*1* (always present):
+      - for threat level **0+** (pool rounds: x*1* (weight: 1.0)):
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png" alt="A.R.C.O. Research icon" loading="lazy" width="auto" height="16px"/> [A.R.C.O. Research](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Research) x*1* (weight: 0.03)
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png" alt="Combat Protocol Datamass icon" loading="lazy" width="auto" height="16px"/> [Combat Protocol Datamass](https://ceterai.github.io/MyEnternia/Wiki/CombatProtocolDatamass) x*1* (weight: 0.03)
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png" alt="EDS Database icon" loading="lazy" width="auto" height="16px"/> [EDS Database](https://ceterai.github.io/MyEnternia/Wiki/EDSDatabase) x*1* (weight: 0.03)
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png" alt="Elite Protection Order icon" loading="lazy" width="auto" height="16px"/> [Elite Protection Order](https://ceterai.github.io/MyEnternia/Wiki/EliteProtectionOrder) x*1* (weight: 0.005)
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png" alt="Ceterai Project Database icon" loading="lazy" width="auto" height="16px"/> [Ceterai Project Database](https://ceterai.github.io/MyEnternia/Wiki/CeteraiProjectDatabase) x*1* (weight: 0.005)
+      - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png" alt="Prototype: The Dreamer icon" loading="lazy" width="auto" height="16px"/> [Prototype: The Dreamer](https://ceterai.github.io/MyEnternia/Wiki/Prototype-TheDreamer) x*1* (weight: 0.005)
+
+## Sources
+
 Can be crafted:
 
-- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [[ Alta Constructor ]] (takes 0.25s, outputs ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png) Alta Lab Pod x*1*):
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*8*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" width="12" height="16"/> [Crystal](https://starbounder.org/Crystal) x*4*
-  - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_alta_energy_cell.png) [[ Energy Cell|Energy-Cell ]] x*1*
+- Tier 4 ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon4.png) [Alta Constructor](https://ceterai.github.io/MyEnternia/Wiki/AltaConstructor) (takes 0.25s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/pod/icon.png" alt="Alta Lab Pod icon" loading="lazy" width="auto" height="16px"/> Alta Lab Pod x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/bion.png" alt="Bion Compound icon" loading="lazy" width="auto" height="16px"/> [Bion Compound](https://ceterai.github.io/MyEnternia/Wiki/BionCompound) x*8*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/phosicore.png" alt="Phosicore icon" loading="lazy" width="auto" height="16px"/> [Phosicore](https://ceterai.github.io/MyEnternia/Wiki/Phosicore) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/alta/energy_cell.png" alt="Energy Cell icon" loading="lazy" width="auto" height="16px"/> [Energy Cell](https://ceterai.github.io/MyEnternia/Wiki/EnergyCell) x*1*
 
-<details><summary>Can be accquired in cheat/creative crafting tables: (Expand 3 items)</summary>
+Can be obtained via <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" alt="Spawnable Item Pack icon" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104) or <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have any of them installed).
 
-- <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/)
-- <img src="https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/interface/sip/iconSmall.png" width="18" height="14"/> [Spawnable Item Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=733665104)
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/constructor/icon5.png) [[ Ultimate Constructor|Alta-Constructor ]]
+## Technical Information
 
-</details>
-
-### Loot
-
-<details><summary>Full list of possible loot: (Expand many items)</summary>
-
-Contains following `ct_alta_pod_tier3` treasure:
-
-- for planet level **0+**:
-  - loot pool `ct_alta_pod_loot_tier3`:
-    - for level **0+** (pool rounds: x*3* (weight: 0.1), x*4* (weight: 0.3), x*5* (weight: 0.4), x*6* (weight: 0.2)):
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_eds_armor.png) [[ EDS Armor Unit|EDS-Armor-Unit ]] x*1* (weight: 0.15)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_phosicore.png) [[ Phosicore|Phosicore ]] x*1* (weight: 0.15)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_bion.png) [[ Bion Compound|Bion-Compound ]] x*1* (weight: 0.15)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_watcher_drone.png) [[ Watcher Drone|Watcher-Drone ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/spawner/ct_alta_spider_droid.png) [[ Spider Droid|Spider-Droid ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_impulse_stim.png) [[ Impulse Stim Pack|Impulse-Stim-Pack ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_ionic_stim.png) [[ Ionic Stim Pack|Ionic-Stim-Pack ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_plasma_stim.png) [[ Plasma Stim Pack|Plasma-Stim-Pack ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_impulse_nade.png) [[ Impulse Nade|Impulse-Nade ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_ionic_nade.png) [[ Ion Nade|Ion-Nade ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_plasma_nade.png) [[ Plasma Nade|Plasma-Nade ]] x*1* (weight: 0.05)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_antidote.png) [[ Hevikai Antidote ★★|Hevikai-Antidote-★★ ]] x*1* (weight: 0.1)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/bed/icon.png) [[ Alta Lab Bed|Alta-Lab-Bed ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/chair/icon.png) [[ Alta Lab Chair|Alta-Lab-Chair ]] x*1* (weight: 0.04)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/table/icon.png) [[ Alta Lab Table|Alta-Lab-Table ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/tanks/icon.png) [[ Alta Lab Tanks|Alta-Lab-Tanks ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_icon.png) [[ Alta Lab Capsule|Alta-Lab-Capsule ]] x*4* (weight: 0.04)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_red_icon.png) [[ Alta Lab Capsule With Mical|Alta-Lab-Capsule-With-Mical ]] x*2* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_blue_icon.png) [[ Alta Lab Capsule With Alcal|Alta-Lab-Capsule-With-Alcal ]] x*2* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/capsules/ct_capsule_purple_icon.png) [[ Alta Lab Capsule With Yonnur|Alta-Lab-Capsule-With-Yonnur ]] x*2* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/sapling/icon.png) [[ Alta Lab Sapling|Alta-Lab-Sapling ]] x*1* (weight: 0.02)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/hologlasses/icon.png) [[ Hologlasses|Hologlasses ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png) [[ Researcher Coat|Researcher-Coat ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_skirt/icon.png) [[ Researcher Skirt|Researcher-Skirt ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/industrial_collar/icon.png) [[ Industrial Collar|Industrial-Collar ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/oxygen_mask/icon.png) [[ Oxygen Mask|Oxygen-Mask ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/industrial/helmet/icon.png) [[ Industrial Dura-Helmet|Industrial-Dura-Helmet ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/arco/protector/icon.png) [[ Enviroprotector ★|Enviroprotector-★ ]] x*1* (weight: 0.01)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/tier5/misc/companion/helmet/icon.png) [[ Companion Helmet|Companion-Helmet ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png) [[ Faradeus|Faradeus ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png) [[ Kinetic Shield|Kinetic-Shield ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_plasma_chakram.png) [[ Plasma Chakram Projectile|Plasma-Chakram-Projectile ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png) [[ A.R.C.O. Research|A.R.C.O.-Research ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/combat.png) [[ Combat Protocol Datamass|Combat-Protocol-Datamass ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Database|EDS-Database ]] x*1* (weight: 0.03)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Elite Protection Order|Elite-Protection-Order ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ Ceterai Project Database|Ceterai-Project-Database ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/ionic.png) [[ Prototype The Dreamer|Prototype-The-Dreamer ]] x*1* (weight: 0.005)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Chef's Guide|Alta-Chef's-Guide ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ What Is Esetera|What-Is-Esetera ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta History - Born With A Purpose|Alta-History---Born-With-A-Purpose ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/lab.png) [[ Alta Labs|Alta-Labs ]] x*1* (weight: 0.015)
-    - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Tier 3 Loot Crate|Alta-Tier-3-Loot-Crate ]] x*1* (weight: 0.02)
-    - loot pool `ct_alta_pod_loot` x*1* (weight: always present):
-      - for level **0+** (pool rounds: x*1* (weight: 0.1), x*2* (weight: 0.4), x*3* (weight: 0.4), x*4* (weight: 0.1)):
-      - <img src="https://starbounder.org/mediawiki/images/3/3a/Blue-Stim-Pack.png" width="7" height="14"/> [Blue Stim Pack](https://starbounder.org/Blue_Stim_Pack) x*1* (weight: 0.04)
-      - <img src="https://starbounder.org/mediawiki/images/7/7c/Nanowrap_Bandage.png" width="16" height="10"/> [Nanowrap Bandage](https://starbounder.org/Nanowrap_Bandage) x*1* (weight: 0.02)
-      - `ct_aid_mimic` x*1* (weight: 0.12)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_hevikai_stim.png) [[ Hevikai Stim Pack|Hevikai-Stim-Pack ]] x*1* (weight: 0.06)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_catalyst.png) [[ Catalyst ★★★|Catalyst-★★★ ]] x*1* (weight: 0.04)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/cttsaycola.png) [[ Tsay-Cola|Tsay-Cola ]] x*1* (weight: 0.12)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctayasoda.png) [[ Ayoda|Ayoda ]] x*1* (weight: 0.12)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ct_gheanade.png) [[ Gheanade|Gheanade ]] x*1* (weight: 0.12)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ct_vmax.png) [[ V-Max|V-Max ]] x*1* (weight: 0.1)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/shop/ctcannedfood.png) [[ Canned Altasoup|Canned-Altasoup ]] x*1* (weight: 0.08)
-      - loot pool `ct_alta_other_loot` x*1* (weight: 0.1):
-        - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-        - <img src="https://starbounder.org/mediawiki/images/2/20/Weapon_Chest.png" width="18" height="10.5"/> [Weapon Treasure](https://starbounder.org/Treasure#Weapon) x*1* (weight: 0.05)
-        - <img src="https://starbounder.org/mediawiki/images/6/67/Platinum_Drill.png" width="24" height="11.25"/> [Instrument Treasure](https://starbounder.org/Tool_(treasure)) x*1* (weight: 0.25)
-        - <img src="https://starbounder.org/mediawiki/images/9/93/Crystal_Backpack_Icon.png" width="16" height="16"/> [Costume Treasure](https://starbounder.org/Treasure#Costume) x*1* (weight: 0.01)
-        - <img src="https://starbounder.org/mediawiki/images/6/68/Manipulator_Module.png" width="10" height="16"/> [Manipulator Module](https://starbounder.org/Manipulator_Module) x*1* (weight: 0.05)
-        - <img src="https://starbounder.org/mediawiki/images/6/6f/Tech_Card.png" width="14" height="10"/> [Tech Card](https://starbounder.org/Tech_Card) x*1* (weight: 0.05)
-        - <img src="https://starbounder.org/mediawiki/images/2/2e/Upgrade_Module.png" width="16" height="15"/> [Upgrade Module](https://starbounder.org/Upgrade_Module) x*1* (weight: 0.05)
-      - loot pool `ct_alta_codexes` x*1* (weight: 0.04):
-        - for level **0+** (pool rounds: x*1* (weight: 1.0)):
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/title.png) [[ CEN Referencing Guide|CEN-Referencing-Guide ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Data & Datamasses|Tech-Docs-Data-&-Datamasses ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Drones & Droids|Tech-Docs-Drones-&-Droids ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/short.png) [[ Tech Docs Energy|Tech-Docs-Energy ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Calin Cuisine Book|Calin-Cuisine-Book ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Nia Cuisine Book|Nia-Cuisine-Book ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Runeva Cuisine Book|Runeva-Cuisine-Book ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/gyera.png) [[ Yava Cuisine Book|Yava-Cuisine-Book ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Scout Set|Tech-Docs-Scout-Set ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Security Set|Tech-Docs-Security-Set ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Enviro Set|Tech-Docs-Enviro-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Combat Set|Tech-Docs-Combat-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs EDS Set|Tech-Docs-EDS-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Elite Set|Tech-Docs-Elite-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Alternia Set|Tech-Docs-Alternia-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/paper/long.png) [[ Tech Docs Dreamer Set|Tech-Docs-Dreamer-Set ]] x*1* (weight: 0.04)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Command Communication Log|EDS-Command-Communication-Log ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Server Connector Log|EDS-Server-Connector-Log ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png) [[ EDS Status Analysis|EDS-Status-Analysis ]] x*1* (weight: 0.08)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/plasma.png) [[ CEN-7 Reapplication Request|CEN-7-Reapplication-Request ]] x*1* (weight: 0.06)
-        - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/impulse.png) [[ Evacuation Notes|Evacuation-Notes ]] x*1* (weight: 0.06)
-      - [[ Pet Ball|Pet-Ball ]] x*1* (weight: 0.015)
-      - ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_alta_testing_ball.png) [[ Gyrocore|Gyrocore ]] x*1* (weight: 0.015)
-      - <img src="https://starbounder.org/mediawiki/images/5/5c/Space_Synth.png" width="18" height="15"/> [Space Synth](https://starbounder.org/Space_Synth) x*1* (weight: 0.005)
-      - <img src="https://starbounder.org/mediawiki/images/1/1b/Square_Wave.png" width="18" height="15"/> [Square Wave](https://starbounder.org/Square_Wave) x*1* (weight: 0.005)
-
-</details>
-
-### Found In Biomes
-
-<details><summary>Can be found in following biomes: (Expand 10 items)</summary>
-
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bionid_loot.png) [[ Tonnova Grove|Tonnova-Grove ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Ionic Hive|Ionic-Hive ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevikara|Hevikara ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_hevika_loot.png) [[ Hevika Tunnels|Hevika-Tunnels ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_gheatsyn_loot.png) [[ Gheatorn|Gheatorn ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_eva_loot.png) [[ Eva Prime|Eva-Prime ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_bishyn_loot.png) [[ Bishyn Halls|Bishyn-Halls ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_astera_loot.png) [[ Astera|Astera ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_shroomic_loot.png) [[ Aric|Aric ]] - spawns in the biome
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/unsorted/alta/loot/ct_alta_loot_tier3.png) [[ Alta Lab Debris|Alta-Lab-Debris ]] - spawns in the biome
-
-</details>
-
-### Technical Information
-
-Tags: `alta` `alta_lab` `mechanical` `rare` `storage`  
-Level: 5  
-Race: [[ Alta|Alta ]]  
-In-game ID: `ct_alta_lab_pod`  
-File path (GitHub link): [`/objects/alta/lab/pod/ct_alta_lab_pod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/pod/ct_alta_lab_pod.object)  
+- In-game ID: `ct_alta_lab_pod`
+- Level: `5`
+- Power: `3.0`
+- Rarity: `Rare`
+- Colony tags: [`alta`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Alta), [`alta_lab`](https://ceterai.github.io/MyEnternia/Wiki/Tags/AltaLab), [`mechanical`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Mechanical), [`pod`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Pod), [`rare`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Rare), [`storage`](https://ceterai.github.io/MyEnternia/Wiki/Tags/Storage)
+- File: [`/objects/alta/lab/pod/ct_alta_lab_pod.object`](https://github.com/Ceterai/Enternia/blob/main/objects/alta/lab/pod/ct_alta_lab_pod.object)

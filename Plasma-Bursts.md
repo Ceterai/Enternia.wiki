@@ -1,15 +1,18 @@
-![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png) **Plasma Bursts** is a [[ status effect|status-effects ]].  
-Periodically burst with ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ pure plasma|Pure-Plasma ]].  
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_mind.png" alt="Plasma Bursts icon" loading="lazy" width="auto" height="16px"/> **Plasma Bursts** is a neutral [effect](https://ceterai.github.io/MyEnternia/Wiki/Effects).
 
-Default duration: 60s  
+Periodically burst with [pure plasma](https://ceterai.github.io/MyEnternia/Wiki/pureplasma).
+
+## Parameters
+
+Default Duration: 60s  
 Effect parameters:
 
-- Range: 3  
-- Type: ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_plasma_burn.png) [[ Pure Plasma|Pure-Plasma ]]  
-- Damage multiplier: 1  
-- Cooldown: 4.0  
+- Range: 3
+- Type: <img src="/damage/ct_plasma.png" alt="Plasma icon" loading="lazy" width="16px" height="16px"/> [Plasma](Alternia#damage)
+- Damage Multiplier: 1
+- Cooldown: 4.0
 
-### Technical Information
+## Technical Information
 
-In-game ID: `ct_plasma_bursts`  
-File path (GitHub link): [`/stats/effects/ct_plasma_bursts.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_plasma_bursts.statuseffect)  
+- In-game ID: `ct_plasma_bursts`
+- File: [`/stats/effects/ct_plasma_bursts.statuseffect`](https://github.com/Ceterai/Enternia/blob/main/stats/effects/ct_plasma_bursts.statuseffect)
