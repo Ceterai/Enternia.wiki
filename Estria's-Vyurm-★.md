@@ -21,23 +21,23 @@ This device now generates Staris Strains instead of plasmic ones:
 
 Parameters:
 
-- Chain:
-  - Taper: 0.5
-  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_estralis_vi_2_s.png`
-  - Segment Size: 1.0
-  - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_estralis_vi_2_e.png`
-- Projectile Type: `ct_plasma_strain`
-- Max Projectiles: 10
-- Inaccuracy: 0.01
-- Energy Usage: 16
 - Projectile Parameters:
   - Knockback: 5
   - Speed: 40
   - Time To Live: 10
-- Guide Projectiles: `True`
 - Base Dps: 4
-- Max Length: 24
+- Chain:
+  - Taper: 0.5
+  - Segment Size: 1.0
+  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_estralis_vi_2_s.png`
+  - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_estralis_vi_2_e.png`
+- Projectile Type: `ct_plasma_strain`
 - Fire Time: 0.2
+- Inaccuracy: 0.01
+- Guide Projectiles: `True`
+- Max Projectiles: 10
+- Max Length: 24
+- Energy Usage: 16
 
 ## Sources
 

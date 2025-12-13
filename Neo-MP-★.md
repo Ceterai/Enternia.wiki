@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/unrand/neouzi/neouzi.png" alt="Neo-MP ★ icon" loading="lazy" width="auto" height="16px"> **Neo-MP ★** is a rare one-handed poisonous machine gun.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-neo_mp.png" alt="Neo-MP ★ icon" loading="lazy" width="auto" height="16px"> **Neo-MP ★** is a rare one-handed poisonous machine gun.
 
 A neo model fuzed with alta tech an various protocols. Its batteries generate plasma with high levels of acidity.
 
@@ -16,14 +16,14 @@ Rapid fire of elemental projectiles that leave a negative effect on the target.
 
 Parameters:
 
-- Fire Type: `auto`
-- Projectile Type: `neotommygunbullet`
-- Muzzle Flash Variants: 1
-- Inaccuracy: 0.05
-- Energy Usage: 20
-- Projectile Count: 1
 - Base Dps: 6.5
+- Projectile Type: `neotommygunbullet`
 - Fire Time: 0.13
+- Fire Type: `auto`
+- Inaccuracy: 0.05
+- Muzzle Flash Variants: 1
+- Projectile Count: 1
+- Energy Usage: 20
 
 ## Sources
 

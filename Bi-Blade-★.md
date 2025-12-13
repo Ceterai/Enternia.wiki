@@ -24,6 +24,20 @@ Full resonation engaged! A perfect viona anomaly to rule them all.
 
 Parameters:
 
+- Base Dps: 12
+- Hold Params:
+  - Damage Config:
+    - Status Effects:  `frostslow`
+    - Damage Source Kind: `icebroadsword`
+    - Ranged:
+      - Type: `smallicecloud`
+      - Offset:  5.0,  -0.85
+      - Count: 5
+      - Params:
+        - Speed: 15
+      - Inaccuracy: 1.57
+      - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"> [Ice](https://starbounder.org/Ice)
+  - Charge Border: `FF33FF88`
 - Steps: 
 - Damage Factor: 1.0
 - Energy Factor:
@@ -60,28 +74,14 @@ Parameters:
   - Inaccuracy: 1.57
   - Offset:  5.0,  -0.85
   - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"> [Ice](https://starbounder.org/Ice)
-- Hold Params:
-  - Damage Config:
-    - Damage Source Kind: `icebroadsword`
-    - Ranged:
-      - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"> [Ice](https://starbounder.org/Ice)
-      - Offset:  5.0,  -0.85
-      - Type: `smallicecloud`
-      - Count: 5
-      - Inaccuracy: 1.57
-      - Params:
-        - Speed: 15
-    - Status Effects:  `frostslow`
-  - Charge Border: `FF33FF88`
-- Energy Usage: 32
+- Fire Time: 0.93
 - Damage Config:
   - Base Damage: 22.5
   - Knockback: 40
   - Damage Source Kind: `broadsword`
   - Knockback Mode: `facing`
   - Timeout: 0.5
-- Base Dps: 12
-- Fire Time: 0.93
+- Energy Usage: 32
 
 ### Enchanted Resonation
 

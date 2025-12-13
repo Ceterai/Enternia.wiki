@@ -23,16 +23,16 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
-- Fire Type: `auto`
-- Projectile Type: `iceplasma`
-- Muzzle Flash Variants: 1
-- Inaccuracy: 0.13
-- Energy Usage: 30
-- Projectile Count: 5
 - Projectile Parameters:
   - Knockback Range:  10,  40
 - Base Dps: 10
+- Projectile Type: `iceplasma`
 - Fire Time: 0.8
+- Fire Type: `auto`
+- Inaccuracy: 0.13
+- Muzzle Flash Variants: 1
+- Projectile Count: 5
+- Energy Usage: 30
 
 ## Sources
 

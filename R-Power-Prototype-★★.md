@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/exmachina/exmachina.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> **R-Power Prototype ★★** is a legendary two-handed poisonous rocket launcher.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-r_power.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> **R-Power Prototype ★★** is a legendary two-handed poisonous rocket launcher.
 
 A powerful cannon that utilizes <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png" alt="icon" width="16" height="16"/> [isoslime](https://ceterai.github.io/MyEnternia/Wiki/Isoslime) both as coolant and as missile component.  
 This heavy energy tool has outside origins and was simply altered in a Neiteru alta lab.
@@ -23,15 +23,15 @@ Launches a special mix of toxins and enhanced slime as a rocket.
 
 Parameters:
 
-- Fire Type: `auto`
-- Projectile Type: `poisonplasmarocket`
-- Inaccuracy:
-- Energy Usage: 40
-- Projectile Count: 1
 - Projectile Parameters:
   - Knockback: 40
 - Base Dps: 10
+- Projectile Type: `poisonplasmarocket`
 - Fire Time: 1.5
+- Fire Type: `auto`
+- Inaccuracy:
+- Projectile Count: 1
+- Energy Usage: 40
 
 ### Secondary Ability
 

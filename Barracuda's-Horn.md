@@ -33,8 +33,8 @@ Launches a poison wave, dealing damage to all targets in its path.
 Parameters:
 
 - Projectile Type: `webblast`
-- Energy Usage: 80
 - Projectile Offset:  4.5,  0.5
+- Energy Usage: 80
 - Base Damage: 1
 
 ## Sources

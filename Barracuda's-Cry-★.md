@@ -24,7 +24,10 @@ The fin is pretty heavy, so any of this might take some additional effort.
 
 Parameters:
 
-- Hold Time Max: 0.35
+- Base Dps: 12
+- Hold Params:
+  - Cooldown Time: 0.8
+  - Energy Factor: 1.0
 - Press Params:
   - Flash:
     - Time: 0.15
@@ -53,17 +56,13 @@ Parameters:
 - Swoosh: `swoosh1`
 - Swoosh Offset:  3.0,  -0.5,  6.5,  2.0
 - Swoosh Sound: `primary_hold`
-- Hold Params:
-  - Cooldown Time: 0.8
-  - Energy Factor: 1.0
-- Energy Usage: 32
+- Fire Time: 0.7
 - Damage Config:
   - Base Damage: 22.5
   - Knockback: 40
   - Damage Source Kind: `broadsword`
   - Knockback Mode: `facing`
   - Timeout: 0.5
-- Base Dps: 12
 - Downstab Params:
   - Cooldown Time: 0.5
   - Energy Factor: 0.2
@@ -76,7 +75,8 @@ Parameters:
     - Knockback: ,  -35
     - Timeout: 0.2
     - Timeout Group: `primary`
-- Fire Time: 0.7
+- Hold Time Max: 0.35
+- Energy Usage: 32
 
 ### Steelspin
 

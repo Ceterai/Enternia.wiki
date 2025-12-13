@@ -37,14 +37,14 @@ Hold - launch an Icy Cloud Nade.
 
 Parameters:
 
+- Base Dps: 9
+- Hold Type: `nade`
 - Hold Params:
   - Type: `icecloudgrenade`
-- Energy Usage: 32
-- Hold Type: `nade`
-- Press Attachments: `True`
-- Attachments:  `none`,  `laser`,  `stabilizer`
-- Base Dps: 9
 - Fire Time: 0.5
+- Attachments:  `none`,  `laser`,  `stabilizer`
+- Press Attachments: `True`
+- Energy Usage: 32
 
 ## Sources
 

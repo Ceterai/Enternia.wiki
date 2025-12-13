@@ -26,7 +26,12 @@ The combo itself is very familiar to any alta soldier as it follows standard [co
 
 Parameters:
 
-- Hold Time Max: 0.3
+- Base Dps: 13
+- Hold Params:
+  - Charge Border: `b0e0fc88`
+  - Charge Time: 0.7
+  - Energy Factor: 1.0
+  - Cooldown Time: 0.5
 - Steps: 
 - Damage Factor: 1.0
 - Energy Factor: 0.5
@@ -56,20 +61,15 @@ Parameters:
 - Swoosh: `swoosh1`
 - Swoosh Offset:  0.75, ,  4.25,  5.0
 - Status Effects:  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_overcharged_air.png" alt="Overcharged Air icon" loading="lazy" width="auto" height="16px"> [Overcharged Air](https://ceterai.github.io/MyEnternia/Wiki/OverchargedAir)
-- Hold Params:
-  - Charge Time: 0.7
-  - Charge Border: `b0e0fc88`
-  - Energy Factor: 1.0
-  - Cooldown Time: 0.5
-- Energy Usage: 36
+- Fire Time: 0.9
 - Damage Config:
   - Base Damage: 22.5
   - Knockback: 40
   - Damage Source Kind: `electricbroadsword`
   - Knockback Mode: `facing`
   - Timeout: 0.5
-- Base Dps: 13
-- Fire Time: 0.9
+- Hold Time Max: 0.3
+- Energy Usage: 36
 
 ### Enhanced Energy Aura
 

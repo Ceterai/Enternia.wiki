@@ -24,32 +24,32 @@ Firemodes: charge, semiauto.
 
 Parameters:
 
-- Default Fire Type: `charge`
-- Energy Usage: 32
 - Base Dps: 6
 - Fire Types:
   - Semi:
+    - Press Type: `semi`
     - Hold Time Max:
     - Press Params:
+      - Type: `ct_impulse_medium`
       - Interval: 0.1
-      - Inaccuracy: 0.001
-      - Type: `ct_impulse_medium`
       - Count: 2
-    - Press Type: `semi`
+      - Inaccuracy: 0.001
   - Charge:
-    - Hold Start: `charge`
-    - Hold Params:
-      - Sound: `primary_hold`
-      - Inaccuracy: 0.001
-      - Type: `ct_impulse_large`
-    - Press Params:
-      - Sound: `primary_press`
-      - Inaccuracy: 0.001
-      - Type: `ct_impulse_medium`
-    - Hold Loop: `charging`
-    - Hold Type: `blast`
     - Press Type: `blast`
+    - Press Params:
+      - Type: `ct_impulse_medium`
+      - Inaccuracy: 0.001
+      - Sound: `primary_press`
+    - Hold Loop: `charging`
+    - Hold Params:
+      - Type: `ct_impulse_large`
+      - Inaccuracy: 0.001
+      - Sound: `primary_hold`
+    - Hold Type: `blast`
+    - Hold Start: `charge`
+- Default Fire Type: `charge`
 - Fire Time: 0.7
+- Energy Usage: 32
 
 ### Security Switch
 
@@ -59,8 +59,8 @@ Hold - change firemodes.
 
 Parameters:
 
-- Fire Types:  `charge`,  `semi`
 - Attachments:  `none`,  `laser`,  `flashlight`
+- Fire Types:  `charge`,  `semi`
 
 ## Sources
 

@@ -12,16 +12,16 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
-- Fire Type: `auto`
-- Projectile Type: `ct_foam_spray`
-- Muzzle Flash Variants: 1
-- Inaccuracy: 0.1
-- Energy Usage: 28
-- Projectile Count: 1
 - Projectile Parameters:
   - Knockback Range:  10,  40
 - Base Dps: 10
+- Projectile Type: `ct_foam_spray`
 - Fire Time: 0.12
+- Fire Type: `auto`
+- Inaccuracy: 0.1
+- Muzzle Flash Variants: 1
+- Projectile Count: 1
+- Energy Usage: 28
 
 ## Sources
 

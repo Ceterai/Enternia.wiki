@@ -3,7 +3,7 @@
 A powerful cannon that utilizes <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png" alt="icon" width="16" height="16"/> [isoslime](https://ceterai.github.io/MyEnternia/Wiki/Isoslime) both as coolant and as missile component.  
 This heavy energy tool has outside origins and was simply altered in a Neiteru alta lab.
 
-An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/exmachina/exmachina.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> [R-Power Prototype ★★](https://ceterai.github.io/MyEnternia/Wiki/R-PowerPrototype).
+An upgrade for <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-r_power.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> [R-Power Prototype ★★](https://ceterai.github.io/MyEnternia/Wiki/R-PowerPrototype).
 
 ## Ingame
 
@@ -23,15 +23,15 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
-- Fire Type: `auto`
-- Projectile Type: `poisonplasmarocket`
-- Inaccuracy:
-- Energy Usage: 40
-- Projectile Count: 1
 - Projectile Parameters:
   - Knockback: 40
 - Base Dps: 10
+- Projectile Type: `poisonplasmarocket`
 - Fire Time: 1.5
+- Fire Type: `auto`
+- Inaccuracy:
+- Projectile Count: 1
+- Energy Usage: 40
 
 ### Secondary Ability
 

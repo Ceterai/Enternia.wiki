@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/protectorate/violiumshortsword/violiumshortswordicon.png" alt="Mirazh ★ icon" loading="lazy" width="auto" height="16px"> **Mirazh ★** is a rare one-handed electric shortsword.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-mirazh.png" alt="Mirazh ★ icon" loading="lazy" width="auto" height="16px"> **Mirazh ★** is a rare one-handed electric shortsword.
 
 An energy sword wrapped in sturdy heat-reducing astera materials. A favorite of any spacedrifter.
 
@@ -16,8 +16,8 @@ Simple plasmic attacks that might take additional energy to generate.
 
 Parameters:
 
-- Base Dps: 7.5
 - Fire Time: 0.625
+- Base Dps: 7.5
 
 ## Sources
 

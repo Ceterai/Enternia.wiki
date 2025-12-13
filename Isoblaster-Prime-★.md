@@ -18,18 +18,18 @@ Press to burst with slime! Hold to charge up a semiauto burst of [isoslime balls
 
 Parameters:
 
-- Hold Time Max: 0.35
+- Press Type: `semi`
+- Base Dps: 4
 - Press Params:
   - Type: `ct_isoslime_squirt`
   - Inaccuracy:
+- Hold Type: `semi`
 - Hold Params:
   - Type: `ct_isoslime_charge`
   - Inaccuracy: 0.01
-- Energy Usage: 16
-- Hold Type: `semi`
-- Press Type: `semi`
-- Base Dps: 4
 - Fire Time: 0.2
+- Hold Time Max: 0.35
+- Energy Usage: 16
 
 ## Sources
 
