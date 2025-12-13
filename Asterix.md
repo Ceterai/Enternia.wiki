@@ -1,4 +1,4 @@
- **Asterix** is a legendary poisonous shortsword.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/boomerang/boomerang.png" alt="Asterix icon" loading="lazy" width="auto" height="16px"> **Asterix** is a legendary one-handed poisonous shortsword.
 
 Reinforced titanium blade polished with pure stardust... It shimmers in the dark, as if reflecting light that's not there.
 
@@ -9,6 +9,8 @@ Radiomessages on pickup:
 - You've just picked up an alta weapon, or an "energy tool", as they call it. According to my database, these usually have an extended set of features. I suggest reading its description.
 
 ## Parameters
+
+- Cooldown: 0.6s
 
 ### Starblade
 

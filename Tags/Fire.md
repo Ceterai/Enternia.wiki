@@ -14,7 +14,7 @@ Following objects have this colony tag:
 
 <details markdown="1"><summary>Following items have this item tag: (Expand 14 items)</summary>
 
-- [EDS Heavy Blaster ★★](https://ceterai.github.io/MyEnternia/Wiki/EDSHeavyBlaster)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-eds_heavy.png" alt="EDS Heavy Blaster ★★ icon" loading="lazy" width="auto" height="16px"> [EDS Heavy Blaster ★★](https://ceterai.github.io/MyEnternia/Wiki/EDSHeavyBlaster)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/engineer.png" alt="Engineer Drone ★★★ icon" loading="lazy" width="auto" height="16px"> [Engineer Drone ★★★](https://ceterai.github.io/MyEnternia/Wiki/EngineerDrone)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_thermomix_nade-diy.png" alt="Handmade Thermomix icon" loading="lazy" width="auto" height="16px"> [Handmade Thermomix](https://ceterai.github.io/MyEnternia/Wiki/HandmadeThermomix)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/lava.png" alt="Lava Drone ★★ icon" loading="lazy" width="auto" height="16px"> [Lava Drone ★★](https://ceterai.github.io/MyEnternia/Wiki/LavaDrone)

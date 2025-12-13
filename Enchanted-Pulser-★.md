@@ -27,12 +27,8 @@ It's important to not overhold to not create an out-of-control [miazma](https://
 
 Parameters:
 
-- Energy Usage: 14
-- Hold Time Max: 0.55
-- Fire Time: 0.2
-- Press Type: `semi`
 - Base Dps: 3
-- Hold Type: `blast`
+- Press Type: `semi`
 - Press Params:
   - Type: `blueplasmabullet`
   - Count: 4
@@ -41,6 +37,10 @@ Parameters:
     - Time To Live: 5.0
     - Speed: 60
     - Damage Kind: `iceplasma`
+- Fire Time: 0.2
+- Energy Usage: 14
+- Hold Type: `blast`
+- Hold Time Max: 0.55
 - Hold Params:
   - Type: `wobbleshot`
   - Inaccuracy: 0.01

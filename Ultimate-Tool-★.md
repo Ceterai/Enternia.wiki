@@ -24,11 +24,11 @@ This one got enhanced with extra switches and was re-weighted to make each swing
 
 Parameters:
 
+- Base Dps: 6
 - Fire Time: 0.625
 - Block Radius: 2
-- Base Dps: 6
-- Tool Range: 3.5
 - Tile Damage: 1.8
+- Tool Range: 3.5
 
 ## Sources
 

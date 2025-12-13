@@ -19,15 +19,15 @@ Enhanced pulses with higher damage output.
 
 Parameters:
 
-- Energy Usage: 16
-- Hold Time Max: 0.75
-- Fire Time: 0.2
-- Press Type: `semi`
 - Base Dps: 4
-- Hold Type: `blast`
+- Press Type: `semi`
 - Press Params:
   - Type: `ct_impulse_small`
   - Inaccuracy: 0.01
+- Fire Time: 0.2
+- Energy Usage: 16
+- Hold Type: `blast`
+- Hold Time Max: 0.75
 - Hold Params:
   - Type: `ct_impulse_medium`
   - Inaccuracy: 0.01

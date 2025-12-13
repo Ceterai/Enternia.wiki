@@ -24,24 +24,24 @@ Now packing a special accelerator module ran on stardust, it speeds up tsyntex s
 
 Parameters:
 
-- Energy Usage: 16
-- Hold Time Max: 0.45
-- Fire Time: 0.1
-- Press Type: `semi`
 - Base Dps: 4
-- Hold Type: `semi`
+- Press Type: `semi`
 - Press Params:
   - Type: `ct_impulse_small`
-  - Inaccuracy: 0.04
   - Count: 4
+  - Inaccuracy: 0.04
+- Fire Time: 0.1
+- Energy Usage: 16
+- Hold Type: `semi`
+- Hold Time Max: 0.45
 - Hold Params:
   - Type: `ct_gheatsyn_charge`
+  - Count: 2
   - Item Bonus:
     - Type: <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_gheatsyn_shard.png" alt="Gheatsyn Shard icon" loading="lazy" width="auto" height="16px"> [Gheatsyn Shard](https://ceterai.github.io/MyEnternia/Wiki/GheatsynShard)
     - Damage Factor: 0.002
     - Max: 300
   - Inaccuracy: 0.01
-  - Count: 2
 
 ## Sources
 

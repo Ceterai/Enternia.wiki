@@ -20,16 +20,16 @@ Compact phosicore of this weapon is able to rapidly generate small accelerated [
 
 Parameters:
 
-- Energy Usage: 16
-- Hold Time Max:
-- Fire Time: 0.11
-- Press Type: `blast`
 - Base Dps: 4
-- Hold Time Min: 0.9
+- Press Type: `blast`
 - Press Params:
   - Type: `ct_ionic_small`
-  - Inaccuracy: 0.06
   - Count: 2
+  - Inaccuracy: 0.06
+- Fire Time: 0.11
+- Hold Time Min: 0.9
+- Energy Usage: 16
+- Hold Time Max:
 
 ## Sources
 

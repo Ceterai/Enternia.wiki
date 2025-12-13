@@ -26,30 +26,30 @@ Parameters:
 
 - Fire Types:
   - Semi:
+    - Press Type: `semi`
     - Press Params:
-      - Type: `ct_impulse_medium`
       - Inaccuracy: 0.001
+      - Type: `ct_impulse_medium`
       - Interval: 0.1
       - Count: 2
-    - Press Type: `semi`
     - Hold Time Max:
   - Charge:
+    - Press Type: `blast`
     - Press Params:
+      - Inaccuracy: 0.001
       - Type: `ct_impulse_medium`
       - Sound: `primary_press`
-      - Inaccuracy: 0.001
+    - Hold Loop: `charging`
+    - Hold Start: `charge`
     - Hold Params:
+      - Inaccuracy: 0.001
       - Type: `ct_impulse_large`
       - Sound: `primary_hold`
-      - Inaccuracy: 0.001
-    - Hold Start: `charge`
-    - Hold Loop: `charging`
-    - Press Type: `blast`
     - Hold Type: `blast`
-- Energy Usage: 32
+- Base Dps: 6
 - Fire Time: 0.7
 - Default Fire Type: `charge`
-- Base Dps: 6
+- Energy Usage: 32
 
 ### Security Switch
 
