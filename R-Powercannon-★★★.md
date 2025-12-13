@@ -23,15 +23,15 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
+- Projectile Count: 1
+- Fire Type: `auto`
 - Projectile Parameters:
   - Knockback: 40
 - Base Dps: 10
-- Projectile Type: `poisonplasmarocket`
-- Fire Time: 1.5
-- Fire Type: `auto`
 - Inaccuracy:
-- Projectile Count: 1
+- Fire Time: 1.5
 - Energy Usage: 40
+- Projectile Type: `poisonplasmarocket`
 
 ### Secondary Ability
 

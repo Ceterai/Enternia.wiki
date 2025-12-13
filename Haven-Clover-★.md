@@ -26,11 +26,11 @@ The clover concentrates its power on the ends of the petals, making them more ye
 
 Parameters:
 
-- Base Dps: 6
-- Fire Time: 0.625
 - Damage Config:
   - Damage Source Kind: `shortsword`
   - Timeout: 0.5
+- Base Dps: 6
+- Fire Time: 0.625
 - Steps: 
 - Damage Factor: 1.0
 - Energy Factor:

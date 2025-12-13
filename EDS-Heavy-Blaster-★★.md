@@ -25,15 +25,15 @@ Generates periodic bursts of condensed burning energy using the enhanced energen
 
 Parameters:
 
+- Projectile Count: 7
+- Fire Type: `auto`
 - Projectile Parameters:
   - Knockback: 20
 - Base Dps: 10
-- Projectile Type: `fireplasma`
-- Fire Time: 0.9
-- Fire Type: `auto`
 - Inaccuracy: 0.11
-- Projectile Count: 7
+- Fire Time: 0.9
 - Energy Usage: 40
+- Projectile Type: `fireplasma`
 
 ### Physnade
 
@@ -41,11 +41,11 @@ Launches a simple physical nade.
 
 Parameters:
 
+- Energy Usage: 20
 - Elemental Config:
   - Physical:
     - Projectile Type: `doomgrenade`
 - Projectile Type: `grenade`
-- Energy Usage: 20
 
 ## Sources
 

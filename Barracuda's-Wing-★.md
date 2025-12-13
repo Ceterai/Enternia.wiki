@@ -32,10 +32,10 @@ Alternative ability of the item, activated with right mouse button.
 
 Parameters:
 
-- Projectile Type: `webblast`
 - Projectile Offset:  4.5,  0.5
 - Energy Usage: 80
 - Base Damage: 1
+- Projectile Type: `webblast`
 
 ## Sources
 

@@ -26,9 +26,9 @@ Parameters:
 
 - Base Dps: 6
 - Fire Time: 0.625
+- Tile Damage: 1.8
 - Tool Range: 3.5
 - Block Radius: 2
-- Tile Damage: 1.8
 
 ## Sources
 

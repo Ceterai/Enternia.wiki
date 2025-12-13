@@ -22,14 +22,14 @@ This is only possible with the use of advanced power redirectors and multiple al
 
 Parameters:
 
-- Fire Time: 0.9
-- Damage Config:
-  - Damage Source Kind: `electric`
-- Energy Usage: 44
 - Chain Dps: 8
 - Base Dps: 16
+- Energy Usage: 44
 - Projectile Type: `whipcrackelectric`
 - Crack Dps: 16
+- Damage Config:
+  - Damage Source Kind: `electric`
+- Fire Time: 0.9
 
 ### Secondary Ability
 

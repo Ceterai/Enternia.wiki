@@ -20,23 +20,23 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
+- Max Projectiles: 10
 - Projectile Parameters:
   - Knockback: 5
   - Speed: 40
   - Time To Live: 10
+- Guide Projectiles: `True`
 - Base Dps: 6.0
+- Max Length: 20
+- Fire Time: 0.2
+- Inaccuracy: 0.01
+- Energy Usage: 40
 - Chain:
   - Taper: 0.5
   - Segment Image: `/items/active/weapons/other/tentaclegun/wormsegment.png`
   - End Segment Image: `/items/active/weapons/other/tentaclegun/wormend.png`
   - Segment Size: 1.0
 - Projectile Type: `invisibletentaclefist`
-- Fire Time: 0.2
-- Inaccuracy: 0.01
-- Guide Projectiles: `True`
-- Max Projectiles: 10
-- Max Length: 20
-- Energy Usage: 40
 
 ### Secondary Ability
 

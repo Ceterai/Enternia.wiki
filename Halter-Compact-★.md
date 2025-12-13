@@ -24,15 +24,15 @@ Although a lot of improvements are purely technical and don't rely on stardust d
 
 Parameters:
 
-- Chain Dps: 1.0
-- Base Dps: 6
 - Crack Dps: 7.2
-- Projectile Type: `whipcrackelectric`
-- Fire Time: 0.625
+- Chain Dps: 1.0
 - Damage Config:
   - Damage Source Kind: `electric`
   - Timeout Group: `primary`
   - Timeout: 0.3
+- Base Dps: 6
+- Fire Time: 0.625
+- Projectile Type: `whipcrackelectric`
 
 ## Sources
 

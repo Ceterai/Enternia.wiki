@@ -16,14 +16,14 @@ Rapid fire of elemental projectiles that leave a negative effect on the target.
 
 Parameters:
 
-- Base Dps: 6.5
-- Projectile Type: `neotommygunbullet`
-- Fire Time: 0.13
-- Fire Type: `auto`
-- Inaccuracy: 0.05
-- Muzzle Flash Variants: 1
 - Projectile Count: 1
+- Fire Type: `auto`
+- Muzzle Flash Variants: 1
+- Base Dps: 6.5
+- Inaccuracy: 0.05
+- Fire Time: 0.13
 - Energy Usage: 20
+- Projectile Type: `neotommygunbullet`
 
 ## Sources
 
