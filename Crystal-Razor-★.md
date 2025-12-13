@@ -49,11 +49,11 @@ Parameters:
 - Swoosh: `swoosh1`
 - Swoosh Offset:  3.0,  -0.5,  6.5,  2.0
 - Swoosh Sound: `primary_hold`
-- Base Dps: 12
-- Fire Time: 0.9
 - Energy Usage: 32
 - Damage Config:
   - Status Effects:  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis)
+- Base Dps: 12
+- Fire Time: 0.9
 
 ### Sinara's Blast
 

@@ -1,4 +1,4 @@
-The tag `electric` contains 114 total entries.
+The tag `electric` contains 117 total entries.
 
 ## Objects
 
@@ -29,7 +29,7 @@ Following tenants require this colony tag:
 
 ## Items
 
-<details markdown="1"><summary>Following items have this item tag: (Expand 99 items)</summary>
+<details markdown="1"><summary>Following items have this item tag: (Expand 102 items)</summary>
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_alistraza.png" alt="Alistraza icon" loading="lazy" width="auto" height="16px"> [Alistraza](https://ceterai.github.io/MyEnternia/Wiki/Alistraza)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_charger.png" alt="Alta Charger icon" loading="lazy" width="auto" height="16px"> [Alta Charger](https://ceterai.github.io/MyEnternia/Wiki/AltaCharger)
@@ -65,6 +65,7 @@ Following tenants require this colony tag:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png" alt="Elite Stunner ★ icon" loading="lazy" width="auto" height="16px"> [Elite Stunner ★](https://ceterai.github.io/MyEnternia/Wiki/EliteStunner)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/frigate_empty.png" alt="Empty EDS Frigate Drone ★★★ icon" loading="lazy" width="auto" height="16px"> [Empty EDS Frigate Drone ★★★](https://ceterai.github.io/MyEnternia/Wiki/EmptyEDSFrigateDrone)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png" alt="Enal'Nia ★★ icon" loading="lazy" width="auto" height="16px"> [Enal'Nia ★★](https://ceterai.github.io/MyEnternia/Wiki/Enal'Nia)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram_l6.png" alt="Energo-Aperture ★★ icon" loading="lazy" width="auto" height="16px"> [Energo-Aperture ★★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Aperture)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram.png" alt="Energo-Orbit ★ icon" loading="lazy" width="auto" height="16px"> [Energo-Orbit ★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Orbit)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_kinetic_shield-upgrade.png" alt="Energy Blockade ★ icon" loading="lazy" width="auto" height="16px"> [Energy Blockade ★](https://ceterai.github.io/MyEnternia/Wiki/EnergyBlockade)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/other/ct_energy_shielder.png" alt="Energy Shielder ★ icon" loading="lazy" width="auto" height="16px"> [Energy Shielder ★](https://ceterai.github.io/MyEnternia/Wiki/EnergyShielder)
@@ -111,12 +112,14 @@ Following tenants require this colony tag:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle.png" alt="Plasma Rifle NG5 icon" loading="lazy" width="auto" height="16px"> [Plasma Rifle NG5](https://ceterai.github.io/MyEnternia/Wiki/PlasmaRifleNG5)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_plasma_rifle_2.png" alt="Plasma Rifle NG5X ★ icon" loading="lazy" width="auto" height="16px"> [Plasma Rifle NG5X ★](https://ceterai.github.io/MyEnternia/Wiki/PlasmaRifleNG5X)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png" alt="Plasmasword ★ icon" loading="lazy" width="auto" height="16px"> [Plasmasword ★](https://ceterai.github.io/MyEnternia/Wiki/Plasmasword)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_ioncore_shield-koywa-upgrade.png" alt="Plasmic Heater ★★ icon" loading="lazy" width="auto" height="16px"> [Plasmic Heater ★★](https://ceterai.github.io/MyEnternia/Wiki/PlasmicHeater)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Plasmora icon" loading="lazy" width="auto" height="16px"> [Plasmora](https://ceterai.github.io/MyEnternia/Wiki/Plasmora)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_plasmorbs.png" alt="Plasmorbs icon" loading="lazy" width="auto" height="16px"> [Plasmorbs](https://ceterai.github.io/MyEnternia/Wiki/Plasmorbs)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear_2.png" alt="Protea's Spear ★ icon" loading="lazy" width="auto" height="16px"> [Protea's Spear ★](https://ceterai.github.io/MyEnternia/Wiki/Protea'sSpear)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png" alt="Protospear icon" loading="lazy" width="auto" height="16px"> [Protospear](https://ceterai.github.io/MyEnternia/Wiki/Protospear)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_pulsar.png" alt="Pulsar icon" loading="lazy" width="auto" height="16px"> [Pulsar](https://ceterai.github.io/MyEnternia/Wiki/Pulsar)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2_2.png" alt="Pulse Railgun ★ icon" loading="lazy" width="auto" height="16px"> [Pulse Railgun ★](https://ceterai.github.io/MyEnternia/Wiki/PulseRailgun)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-baton-upgrade.png" alt="Pulse Rejector ★★ icon" loading="lazy" width="auto" height="16px"> [Pulse Rejector ★★](https://ceterai.github.io/MyEnternia/Wiki/PulseRejector)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter.png" alt="Pulsecutter icon" loading="lazy" width="auto" height="16px"> [Pulsecutter](https://ceterai.github.io/MyEnternia/Wiki/Pulsecutter)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_kinetic_shield-red.png" alt="Red Kinetic Shield icon" loading="lazy" width="auto" height="16px"> [Red Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/RedKineticShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster.png" alt="Scout Emergencer icon" loading="lazy" width="auto" height="16px"> [Scout Emergencer](https://ceterai.github.io/MyEnternia/Wiki/ScoutEmergencer)

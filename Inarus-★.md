@@ -20,15 +20,15 @@ Now has more distance and spin time.
 Parameters:
 
 - Type: `ct_inarus`
-- Base Dps: 4
 - Fire Time: 0.6
 - Energy Usage: 16
+- Base Dps: 4
 - Params:
-  - Damage Repeat Timeout: 0.2
-  - Return On Hit:
   - Hover Max Distance: 18
   - Hover Time: 1.0
   - Pickup Distance: 1.0
+  - Return On Hit:
+  - Damage Repeat Timeout: 0.2
 
 ## Sources
 

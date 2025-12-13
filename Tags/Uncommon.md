@@ -1,4 +1,4 @@
-The tag `uncommon` contains 713 total entries.
+The tag `uncommon` contains 716 total entries.
 
 ## Objects
 
@@ -301,7 +301,7 @@ The tag `uncommon` contains 713 total entries.
 
 ## Items
 
-<details markdown="1"><summary>Following items have this item tag: (Expand 423 items)</summary>
+<details markdown="1"><summary>Following items have this item tag: (Expand 426 items)</summary>
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/paintings/ct_bionid_art.png" alt="A Friendly Glow icon" loading="lazy" width="auto" height="16px"> [A Friendly Glow](https://ceterai.github.io/MyEnternia/Wiki/AFriendlyGlow)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/basic.png" alt="A Perfect Riverside Date icon" loading="lazy" width="auto" height="16px"> [A Perfect Riverside Date](https://ceterai.github.io/MyEnternia/Wiki/APerfectRiversideDate)
@@ -443,6 +443,7 @@ The tag `uncommon` contains 713 total entries.
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_crystalline_prime_loot.png" alt="Crystalline Prime Loot Crate icon" loading="lazy" width="auto" height="16px"> [Crystalline Prime Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/CrystallinePrimeLootCrate)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Crystalline Shield icon" loading="lazy" width="auto" height="16px"> [Crystalline Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystallineShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_calin_shield-amethyst.png" alt="Crystallite icon" loading="lazy" width="auto" height="16px"> [Crystallite](https://ceterai.github.io/MyEnternia/Wiki/Crystallite)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_calin_shield-amethyst-upgrade.png" alt="Crystallite Prime ★ icon" loading="lazy" width="auto" height="16px"> [Crystallite Prime ★](https://ceterai.github.io/MyEnternia/Wiki/CrystallitePrime)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/crystal.png" alt="Crystallized Scout Drone ★ icon" loading="lazy" width="auto" height="16px"> [Crystallized Scout Drone ★](https://ceterai.github.io/MyEnternia/Wiki/CrystallizedScoutDrone)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_koywa_tea-dreamer.png" alt="Dreamer's Tea icon" loading="lazy" width="auto" height="16px"> [Dreamer's Tea](https://ceterai.github.io/MyEnternia/Wiki/Dreamer'sTea)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/eds.png" alt="EDS Command Communication Log icon" loading="lazy" width="auto" height="16px"> [EDS Command Communication Log](https://ceterai.github.io/MyEnternia/Wiki/EDSCommandCommunicationLog)
@@ -463,6 +464,7 @@ The tag `uncommon` contains 713 total entries.
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_elin_loot.png" alt="Elin Loot Crate icon" loading="lazy" width="auto" height="16px"> [Elin Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/ElinLootCrate)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/elin.png" alt="Elin's Invite icon" loading="lazy" width="auto" height="16px"> [Elin's Invite](https://ceterai.github.io/MyEnternia/Wiki/Elin'sInvite)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_alta_mini_drone-elite.png" alt="Elite Mini Drone icon" loading="lazy" width="auto" height="16px"> [Elite Mini Drone](https://ceterai.github.io/MyEnternia/Wiki/EliteMiniDrone)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_eds_shield-security-upgrade.png" alt="Elite Shield ★★ icon" loading="lazy" width="auto" height="16px"> [Elite Shield ★★](https://ceterai.github.io/MyEnternia/Wiki/EliteShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_enchanted_blaster.png" alt="Enchanted Blaster icon" loading="lazy" width="auto" height="16px"> [Enchanted Blaster](https://ceterai.github.io/MyEnternia/Wiki/EnchantedBlaster)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/enchanted.png" alt="Enchanted Datamass icon" loading="lazy" width="auto" height="16px"> [Enchanted Datamass](https://ceterai.github.io/MyEnternia/Wiki/EnchantedDatamass)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_enchanted_loot.png" alt="Enchanted Loot Crate icon" loading="lazy" width="auto" height="16px"> [Enchanted Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/EnchantedLootCrate)
@@ -585,6 +587,7 @@ The tag `uncommon` contains 713 total entries.
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/loot/biome/ct_phospholion_loot.png" alt="Phospholion Loot Crate icon" loading="lazy" width="auto" height="16px"> [Phospholion Loot Crate](https://ceterai.github.io/MyEnternia/Wiki/PhospholionLootCrate)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_phosphonade.png" alt="Phosphonade icon" loading="lazy" width="auto" height="16px"> [Phosphonade](https://ceterai.github.io/MyEnternia/Wiki/Phosphonade)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/fertilize/ct_plasma_fertilizer.png" alt="Plasma Fertilizer ★ icon" loading="lazy" width="auto" height="16px"> [Plasma Fertilizer ★](https://ceterai.github.io/MyEnternia/Wiki/PlasmaFertilizer)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_ioncore_shield-koywa-upgrade.png" alt="Plasmic Heater ★★ icon" loading="lazy" width="auto" height="16px"> [Plasmic Heater ★★](https://ceterai.github.io/MyEnternia/Wiki/PlasmicHeater)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plushies/ct_poi_plush.png" alt="Poi Plushie icon" loading="lazy" width="auto" height="16px"> [Poi Plushie](https://ceterai.github.io/MyEnternia/Wiki/PoiPlushie)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_food_mimic-poi_tea.png" alt="Poi Tea icon" loading="lazy" width="auto" height="16px"> [Poi Tea](https://ceterai.github.io/MyEnternia/Wiki/PoiTea)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/paper/plane/ct_alta_plane_pretty.png" alt="Pretty Alta Plane icon" loading="lazy" width="auto" height="16px"> [Pretty Alta Plane](https://ceterai.github.io/MyEnternia/Wiki/PrettyAltaPlane)

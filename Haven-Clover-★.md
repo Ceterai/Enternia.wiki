@@ -51,11 +51,11 @@ Parameters:
 - Swoosh: `swoosh_small1`
 - Swoosh Offset:  -0.5,  -0.75,  2.0,  1.5
 - Swoosh Sound: `primary_press`
-- Base Dps: 6
-- Fire Time: 0.625
 - Damage Config:
   - Damage Source Kind: `shortsword`
   - Timeout: 0.5
+- Base Dps: 6
+- Fire Time: 0.625
 
 ## Sources
 

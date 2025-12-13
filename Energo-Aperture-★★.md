@@ -2,6 +2,8 @@
 
 Crackling with destructive energy.
 
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram.png" alt="Energo-Orbit ★ icon" loading="lazy" width="auto" height="16px"> [Energo-Orbit ★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Orbit).
+
 ## Ingame
 
 Radiomessages on pickup:
@@ -18,7 +20,7 @@ Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/2638439
 
 ## Technical Information
 
-- In-game ID: `neochakram-upgrade`
+- In-game ID: `ct_tool_mimic-neo_orbit-upgrade`
 - Level: `6`
 - Power: `4.2`
 - Rarity: `Legendary`

@@ -3,6 +3,8 @@
 This armored cannon containing a powerful phosic energen can generate multiple accelerated blasts at once.  
 All the armor hide a complex cooling system needed to contain and redirect all the energy from the phosicores inside.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-eds_heavy-upgrade.png" alt="Vermillion ★★★ icon" loading="lazy" width="auto" height="16px"> [Vermillion ★★★](https://ceterai.github.io/MyEnternia/Wiki/Vermillion) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Species descriptions:
@@ -23,15 +25,15 @@ Generates periodic bursts of condensed burning energy using the enhanced energen
 
 Parameters:
 
-- Base Dps: 10
-- Projectile Count: 7
-- Inaccuracy: 0.11
-- Fire Time: 0.9
 - Fire Type: `auto`
-- Energy Usage: 40
 - Projectile Type: `fireplasma`
+- Inaccuracy: 0.11
+- Energy Usage: 40
+- Projectile Count: 7
 - Projectile Parameters:
   - Knockback: 20
+- Base Dps: 10
+- Fire Time: 0.9
 
 ### Physnade
 
@@ -39,8 +41,8 @@ Launches a simple physical nade.
 
 Parameters:
 
-- Energy Usage: 20
 - Projectile Type: `grenade`
+- Energy Usage: 20
 - Elemental Config:
   - Physical:
     - Projectile Type: `doomgrenade`

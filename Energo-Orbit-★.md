@@ -2,6 +2,8 @@
 
 Crackling with destructive energy.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram_l6.png" alt="Energo-Aperture ★★ icon" loading="lazy" width="auto" height="16px"> [Energo-Aperture ★★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Aperture) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Radiomessages on pickup:

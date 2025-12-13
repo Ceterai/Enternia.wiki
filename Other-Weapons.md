@@ -1,6 +1,6 @@
 > Main pages: [Weapons](https://ceterai.github.io/MyEnternia/Wiki/Weapons)
 
-The mod adds a total of 17 other weapons:
+The mod adds a total of 18 other weapons:
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_charger.png" alt="Alta Charger icon" loading="lazy" width="auto" height="16px"> [Alta Charger](https://ceterai.github.io/MyEnternia/Wiki/AltaCharger)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/lights/tazer/body.png" alt="Alta Tazer icon" loading="lazy" width="auto" height="16px"> [Alta Tazer](https://ceterai.github.io/MyEnternia/Wiki/AltaTazer)
@@ -17,5 +17,6 @@ The mod adds a total of 17 other weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Scout Protector ★ icon" loading="lazy" width="auto" height="16px"> [Scout Protector ★](https://ceterai.github.io/MyEnternia/Wiki/ScoutProtector)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower_2.png" alt="Sonia's Breath ★ icon" loading="lazy" width="auto" height="16px"> [Sonia's Breath ★](https://ceterai.github.io/MyEnternia/Wiki/Sonia'sBreath)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower.png" alt="Soniathrower icon" loading="lazy" width="auto" height="16px"> [Soniathrower](https://ceterai.github.io/MyEnternia/Wiki/Soniathrower)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun_l6.png" alt="Toxiwarper ★ icon" loading="lazy" width="auto" height="16px"> [Toxiwarper ★](https://ceterai.github.io/MyEnternia/Wiki/Toxiwarper)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png" alt="Tsentarish ★ WIP icon" loading="lazy" width="auto" height="16px"> [Tsentarish ★ WIP](https://ceterai.github.io/MyEnternia/Wiki/TsentarishWIP)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun.png" alt="Venomous Warper icon" loading="lazy" width="auto" height="16px"> [Venomous Warper](https://ceterai.github.io/MyEnternia/Wiki/VenomousWarper)

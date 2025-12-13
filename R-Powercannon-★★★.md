@@ -1,7 +1,9 @@
-<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/exmachina-upgrade.png" alt="R-Powercannon ★★★ icon" loading="lazy" width="auto" height="16px"> **R-Powercannon ★★★** is a legendary two-handed poisonous rocket launcher.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-r_power-upgrade.png" alt="R-Powercannon ★★★ icon" loading="lazy" width="auto" height="16px"> **R-Powercannon ★★★** is a legendary two-handed poisonous rocket launcher.
 
 A powerful cannon that utilizes <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/ct_isoslime_ball.png" alt="icon" width="16" height="16"/> [isoslime](https://ceterai.github.io/MyEnternia/Wiki/Isoslime) both as coolant and as missile component.  
 This heavy energy tool has outside origins and was simply altered in a Neiteru alta lab.
+
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/exmachina/exmachina.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> [R-Power Prototype ★★](https://ceterai.github.io/MyEnternia/Wiki/R-PowerPrototype).
 
 ## Ingame
 
@@ -22,14 +24,14 @@ Main ability of the item, activated with left mouse button.
 Parameters:
 
 - Fire Type: `auto`
-- Base Dps: 10
+- Projectile Type: `poisonplasmarocket`
+- Inaccuracy:
 - Energy Usage: 40
+- Projectile Count: 1
 - Projectile Parameters:
   - Knockback: 40
-- Inaccuracy:
-- Projectile Count: 1
+- Base Dps: 10
 - Fire Time: 1.5
-- Projectile Type: `poisonplasmarocket`
 
 ### Secondary Ability
 
@@ -41,11 +43,16 @@ Parameters:
 
 ## Sources
 
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+
 Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have it installed).
 
 ## Technical Information
 
-- In-game ID: `exmachina-upgrade`
+- In-game ID: `ct_tool_mimic-r_power-upgrade`
 - Level: `6`
 - Power: `4.56`
 - Rarity: `Legendary`

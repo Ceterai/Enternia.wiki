@@ -1,4 +1,4 @@
-The tag `ice` contains 38 total entries.
+The tag `ice` contains 39 total entries.
 
 ## Objects
 
@@ -12,7 +12,7 @@ Following tenants require this colony tag:
 
 ## Items
 
-<details markdown="1"><summary>Following items have this item tag: (Expand 35 items)</summary>
+<details markdown="1"><summary>Following items have this item tag: (Expand 36 items)</summary>
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/snow/blaster/ct_alta_snowthrower.png" alt="Alta Snowthrower icon" loading="lazy" width="auto" height="16px"> [Alta Snowthrower](https://ceterai.github.io/MyEnternia/Wiki/AltaSnowthrower)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tsay_icecream-warped.png" alt="Archi Ice Cream icon" loading="lazy" width="auto" height="16px"> [Archi Ice Cream](https://ceterai.github.io/MyEnternia/Wiki/ArchiIceCream)
@@ -36,6 +36,7 @@ Following tenants require this colony tag:
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tsay_icecream-dessert.png" alt="Iced Tsay Dessert ★ icon" loading="lazy" width="auto" height="16px"> [Iced Tsay Dessert ★](https://ceterai.github.io/MyEnternia/Wiki/IcedTsayDessert)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_biomix_icecream-red.png" alt="Keromix Ice Cream icon" loading="lazy" width="auto" height="16px"> [Keromix Ice Cream](https://ceterai.github.io/MyEnternia/Wiki/KeromixIceCream)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_oni_nerus.png" alt="Oni-Nerus ★ icon" loading="lazy" width="auto" height="16px"> [Oni-Nerus ★](https://ceterai.github.io/MyEnternia/Wiki/Oni-Nerus)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> [S'urysk ★★](https://ceterai.github.io/MyEnternia/Wiki/S'urysk)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/drones/shield.png" alt="Shieldrone ★★★ icon" loading="lazy" width="auto" height="16px"> [Shieldrone ★★★](https://ceterai.github.io/MyEnternia/Wiki/Shieldrone)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png" alt="Sky Lance icon" loading="lazy" width="auto" height="16px"> [Sky Lance](https://ceterai.github.io/MyEnternia/Wiki/SkyLance)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png" alt="Sona Rifle SG5 icon" loading="lazy" width="auto" height="16px"> [Sona Rifle SG5](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5)

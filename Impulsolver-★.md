@@ -3,6 +3,8 @@
 This literal energy tool is meant to be used for diffusing enchanted traps and reacting to miazmas.  
 Generally used by scientific alta groups, its design is secondary to its function.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-baton-upgrade.png" alt="Pulse Rejector ★★ icon" loading="lazy" width="auto" height="16px"> [Pulse Rejector ★★](https://ceterai.github.io/MyEnternia/Wiki/PulseRejector) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Species descriptions:
@@ -21,11 +23,11 @@ The energy-generated "blade" of this tool deals electric damage on impact. Be ca
 
 Parameters:
 
-- Base Dps: 7.5
-- Fire Time: 0.8
 - Damage Config:
   - Damage Source Kind: `electrobaton`
   - Status Effects:  <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" alt="Electrified icon" loading="lazy" width="16px" height="16px"> [Electrified](https://starbounder.org/Electrified)
+- Base Dps: 7.5
+- Fire Time: 0.8
 
 ## Sources
 

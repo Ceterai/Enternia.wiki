@@ -3,6 +3,8 @@
 A compact non-standard energy tool for producing cryonic energy bursts. Very easy to pack in an alta pad.  
 Popular among sona soldiers and aspiring faradea legends, as well as kaiter raiders.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> [S'urysk ★★](https://ceterai.github.io/MyEnternia/Wiki/S'urysk) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Species descriptions:
@@ -21,16 +23,16 @@ Swiftly projects a burst of icy plasma charges onto the targets.
 
 Parameters:
 
-- Base Dps: 10
-- Projectile Count: 5
-- Inaccuracy: 0.13
-- Fire Time: 0.8
 - Fire Type: `auto`
-- Energy Usage: 30
 - Projectile Type: `iceplasma`
+- Muzzle Flash Variants: 1
+- Inaccuracy: 0.13
+- Energy Usage: 30
+- Projectile Count: 5
 - Projectile Parameters:
   - Knockback Range:  10,  40
-- Muzzle Flash Variants: 1
+- Base Dps: 10
+- Fire Time: 0.8
 
 ### Secondary Ability
 

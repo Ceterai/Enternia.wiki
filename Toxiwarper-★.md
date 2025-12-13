@@ -2,6 +2,8 @@
 
 A full on creature that you can wear on your hand. Be careful - its tentacles are pretty venomous...
 
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun.png" alt="Venomous Warper icon" loading="lazy" width="auto" height="16px"> [Venomous Warper](https://ceterai.github.io/MyEnternia/Wiki/VenomousWarper).
+
 ## Ingame
 
 Radiomessages on pickup:
@@ -12,31 +14,31 @@ Warped things can be bioluminescent, but they also tend to be quite venomous too
 
 ## Parameters
 
-### Venomous Kiss
+### Primary Ability
 
-Exposes its tentacles one by one, each touch equally dangerous.
+Main ability of the item, activated with left mouse button.
 
 Parameters:
 
-- Base Dps: 6.0
-- Max Projectiles: 10
-- Energy Usage: 40
-- Projectile Parameters:
-  - Knockback: 5
-  - Speed: 40
-  - Time To Live: 10
-- Inaccuracy: 0.01
-- Guide Projectiles: `True`
-- Fire Time: 0.2
-- Projectile Type: `invisibletentaclefist`
 - Chain:
   - Taper: 0.5
   - Segment Image: `/items/active/weapons/other/tentaclegun/wormsegment.png`
   - End Segment Image: `/items/active/weapons/other/tentaclegun/wormend.png`
   - Segment Size: 1.0
+- Projectile Type: `invisibletentaclefist`
+- Max Projectiles: 10
+- Inaccuracy: 0.01
+- Energy Usage: 40
+- Projectile Parameters:
+  - Knockback: 5
+  - Speed: 40
+  - Time To Live: 10
+- Guide Projectiles: `True`
+- Base Dps: 6.0
 - Max Length: 20
+- Fire Time: 0.2
 
-### Tentacle Burst
+### Secondary Ability
 
 Alternative ability of the item, activated with right mouse button.
 
@@ -72,7 +74,7 @@ Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/2638439
 
 ## Technical Information
 
-- In-game ID: `wormgun-upgrade`
+- In-game ID: `ct_tool_mimic-warper-upgrade`
 - Level: `6`
 - Power: `3.85`
 - Rarity: `Legendary`

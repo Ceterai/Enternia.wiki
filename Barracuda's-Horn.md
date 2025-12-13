@@ -3,6 +3,8 @@
 A horn from an especially massive cuda lurking in the flooded alterash caves.  
 It looks polished due to special cover that can be found on some appendages of rare cudas.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-horn-upgrade.png" alt="Barracuda's Wing ★ icon" loading="lazy" width="auto" height="16px"> [Barracuda's Wing ★](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sWing) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Species descriptions:
@@ -30,10 +32,10 @@ Launches a poison wave, dealing damage to all targets in its path.
 
 Parameters:
 
+- Projectile Type: `webblast`
+- Energy Usage: 80
 - Projectile Offset:  4.5,  0.5
 - Base Damage: 1
-- Energy Usage: 80
-- Projectile Type: `webblast`
 
 ## Sources
 

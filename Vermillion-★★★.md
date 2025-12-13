@@ -1,7 +1,9 @@
-<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/doomcannon-upgrade.png" alt="Vermillion ★★★ icon" loading="lazy" width="auto" height="16px"> **Vermillion ★★★** is a legendary two-handed fiery shotgun.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-eds_heavy-upgrade.png" alt="Vermillion ★★★ icon" loading="lazy" width="auto" height="16px"> **Vermillion ★★★** is a legendary two-handed fiery shotgun.
 
 An impressive, massive energy tool, able to produce enhaced energy pellets. This great power often comes a lot of weight, so make sure to bring an exo-skeleton.  
 Named after a major EDS center that emraced enternia technology, this tool reflects that energy by isolating that anargy from all the <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust).
+
+An upgrade for <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-eds_heavy.png" alt="EDS Heavy Blaster ★★ icon" loading="lazy" width="auto" height="16px"> [EDS Heavy Blaster ★★](https://ceterai.github.io/MyEnternia/Wiki/EDSHeavyBlaster).
 
 ## Ingame
 
@@ -24,14 +26,14 @@ Provides an improved burst power thanks to all of the enhancements and an update
 Parameters:
 
 - Fire Type: `auto`
-- Base Dps: 10
+- Projectile Type: `fireplasma`
+- Inaccuracy: 0.11
 - Energy Usage: 40
+- Projectile Count: 7
 - Projectile Parameters:
   - Knockback: 20
-- Projectile Count: 7
-- Inaccuracy: 0.11
+- Base Dps: 10
 - Fire Time: 0.9
-- Projectile Type: `fireplasma`
 
 ### Secondary Ability
 
@@ -39,19 +41,24 @@ Alternative ability of the item, activated with right mouse button.
 
 Parameters:
 
-- Energy Usage: 20
 - Projectile Type: `grenade`
+- Energy Usage: 20
 - Elemental Config:
   - Physical:
     - Projectile Type: `doomgrenade`
 
 ## Sources
 
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
+
 Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have it installed).
 
 ## Technical Information
 
-- In-game ID: `doomcannon-upgrade`
+- In-game ID: `ct_tool_mimic-eds_heavy-upgrade`
 - Level: `6`
 - Power: `4.56`
 - Rarity: `Legendary`

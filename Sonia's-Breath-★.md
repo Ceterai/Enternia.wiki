@@ -18,20 +18,20 @@ An advanced cooling mechanism that's able to generate a stream of cold gas mass 
 
 Parameters:
 
-- Hold Cooldown:
-- Base Dps: 4
-- Fire Time: 0.065
-- Hold Time Min:
-- Energy Usage: 16
-- Hold Type: `thrower`
 - Hold Time Max:
 - Loop: `True`
 - Hold Params:
-  - Type: `icethrower`
   - Interval:
+  - Type: `icethrower`
   - Params:
     - Time To Live: 0.98
     - Animation Cycle: 1
+- Energy Usage: 16
+- Hold Type: `thrower`
+- Hold Time Min:
+- Hold Cooldown:
+- Base Dps: 4
+- Fire Time: 0.065
 
 ## Sources
 

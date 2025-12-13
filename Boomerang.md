@@ -3,6 +3,8 @@
 A simple alta toy with powerful thrusters. You won't use it for hurting anyone, right?  
 Its simple shape and common alta colors make it a staple in alta culture and a common item at [alterash riverside](https://ceterai.github.io/MyEnternia/Wiki/AlterashRiversides) resorts.
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/boomerang/boomerang_l6.png" alt="Powerang ★ icon" loading="lazy" width="auto" height="16px"> [Powerang ★](https://ceterai.github.io/MyEnternia/Wiki/Powerang) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Species descriptions:

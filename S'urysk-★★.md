@@ -1,7 +1,9 @@
-<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/neoshotgun-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> **S'urysk ★★** is a rare two-handed cryogenic shotgun.
+<img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> **S'urysk ★★** is a rare two-handed cryogenic shotgun.
 
 A compact non-standard energy tool for producing cryonic energy bursts. Very easy to pack in an alta pad.  
 Popular among sona soldiers and aspiring faradea legends, as well as kaiter raiders.
+
+An upgrade for <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo.png" alt="Cryonic Blaster ★ icon" loading="lazy" width="auto" height="16px"> [Cryonic Blaster ★](https://ceterai.github.io/MyEnternia/Wiki/CryonicBlaster).
 
 ## Ingame
 
@@ -22,23 +24,28 @@ Main ability of the item, activated with left mouse button.
 Parameters:
 
 - Fire Type: `auto`
-- Base Dps: 10
+- Projectile Type: `iceplasma`
+- Muzzle Flash Variants: 1
+- Inaccuracy: 0.13
 - Energy Usage: 30
+- Projectile Count: 5
 - Projectile Parameters:
   - Knockback Range:  10,  40
-- Projectile Count: 5
-- Inaccuracy: 0.13
-- Muzzle Flash Variants: 1
+- Base Dps: 10
 - Fire Time: 0.8
-- Projectile Type: `iceplasma`
 
 ## Sources
+
+Can be bought from merchants:
+
+- [Alta Agent](https://ceterai.github.io/MyEnternia/Wiki/AltaAgent)
+- [Alta Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaMerchant)
 
 Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/263843960696222713/3EC9A7C005541F7D577EBCB8C5736B4EFC9973D6/" alt="icon" width="8" height="12"/> [Tabula Rasa](https://community.playstarbound.com/resources/the-tabula-rasa.3222/) (if you have it installed).
 
 ## Technical Information
 
-- In-game ID: `neoshotgun-upgrade`
+- In-game ID: `ct_tool_mimic-cryo-upgrade`
 - Level: `6`
 - Power: `4.2`
 - Rarity: `Rare`

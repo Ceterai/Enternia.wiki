@@ -2,6 +2,8 @@
 
 A full on creature that you can wear on your hand. Be careful - its tentacles are pretty venomous...
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun_l6.png" alt="Toxiwarper ★ icon" loading="lazy" width="auto" height="16px"> [Toxiwarper ★](https://ceterai.github.io/MyEnternia/Wiki/Toxiwarper) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Radiomessages on pickup:
@@ -18,23 +20,23 @@ Exposes its tentacles one by one, each touch equally dangerous.
 
 Parameters:
 
-- Base Dps: 6.0
-- Inaccuracy: 0.01
 - Chain:
   - Taper: 0.5
   - Segment Image: `/items/active/weapons/other/tentaclegun/wormsegment.png`
   - End Segment Image: `/items/active/weapons/other/tentaclegun/wormend.png`
   - Segment Size: 1.0
-- Guide Projectiles: `True`
-- Fire Time: 0.2
-- Energy Usage: 40
 - Projectile Type: `invisibletentaclefist`
+- Max Projectiles: 10
+- Inaccuracy: 0.01
+- Energy Usage: 40
 - Projectile Parameters:
   - Knockback: 5
   - Speed: 40
   - Time To Live: 10
-- Max Projectiles: 10
+- Guide Projectiles: `True`
+- Base Dps: 6.0
 - Max Length: 20
+- Fire Time: 0.2
 
 ### Tentacle Burst
 

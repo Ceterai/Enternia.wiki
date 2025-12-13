@@ -2,6 +2,8 @@
 
 This energy saber produces a very special type of plasma of unknown polarity - sura-plasma. Similar to enternia, you can feel the air around you go static...
 
+Can be upgraded to <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/bossdrop/soluskatana/soluskatanaicon_l6.png" alt="Solus Katana ★ icon" loading="lazy" width="auto" height="16px"> [Solus Katana ★](https://ceterai.github.io/MyEnternia/Wiki/SolusKatana) at the Weapon Upgrade Anvil.
+
 ## Ingame
 
 Radiomessages on pickup:

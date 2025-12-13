@@ -1,4 +1,4 @@
-The mod adds a total of 51 toys:
+The mod adds a total of 52 toys:
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/bows/basic/icon.png" alt="Alta Bow icon" loading="lazy" width="auto" height="16px"> [Alta Bow](https://ceterai.github.io/MyEnternia/Wiki/AltaBow)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/bubble/cannon/icon.png" alt="Alta Bubble Cannon icon" loading="lazy" width="auto" height="16px"> [Alta Bubble Cannon](https://ceterai.github.io/MyEnternia/Wiki/AltaBubbleCannon)
@@ -36,6 +36,7 @@ The mod adds a total of 51 toys:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plushies/ct_omni_narfin_plush.png" alt="Omni Narfin Plushie icon" loading="lazy" width="auto" height="16px"> [Omni Narfin Plushie](https://ceterai.github.io/MyEnternia/Wiki/OmniNarfinPlushie)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/dart/ct_alta_dart_omniblue.png" alt="Omniblue Dart icon" loading="lazy" width="auto" height="16px"> [Omniblue Dart](https://ceterai.github.io/MyEnternia/Wiki/OmniblueDart)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plushies/ct_poi_plush.png" alt="Poi Plushie icon" loading="lazy" width="auto" height="16px"> [Poi Plushie](https://ceterai.github.io/MyEnternia/Wiki/PoiPlushie)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/boomerang/boomerang_l6.png" alt="Powerang ★ icon" loading="lazy" width="auto" height="16px"> [Powerang ★](https://ceterai.github.io/MyEnternia/Wiki/Powerang)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/paper/plane/ct_alta_plane_pretty.png" alt="Pretty Alta Plane icon" loading="lazy" width="auto" height="16px"> [Pretty Alta Plane](https://ceterai.github.io/MyEnternia/Wiki/PrettyAltaPlane)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/paint/paintgunpurple.png" alt="Purple Paintgun icon" loading="lazy" width="auto" height="16px"> [Purple Paintgun](https://ceterai.github.io/MyEnternia/Wiki/PurplePaintgun)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/confetti/poppers/ct_alta_rainbow_popper.png" alt="Rainbow Alta Popper icon" loading="lazy" width="auto" height="16px"> [Rainbow Alta Popper](https://ceterai.github.io/MyEnternia/Wiki/RainbowAltaPopper)

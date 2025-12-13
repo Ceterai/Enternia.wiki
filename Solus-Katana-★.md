@@ -2,6 +2,8 @@
 
 This energy saber produces a very special type of plasma of unknown polarity - sura-plasma. Similar to enternia, you can feel the air around you go static...
 
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/bossdrop/soluskatana/soluskatanaicon.png" alt="Suria-Prime ★★ icon" loading="lazy" width="auto" height="16px"> [Suria-Prime ★★](https://ceterai.github.io/MyEnternia/Wiki/Suria-Prime).
+
 ## Ingame
 
 Radiomessages on pickup:
@@ -25,7 +27,7 @@ Can be obtained via <img src="https://steamuserimages-a.akamaihd.net/ugc/2638439
 
 ## Technical Information
 
-- In-game ID: `soluskatana-upgrade`
+- In-game ID: `ct_tool_mimic-suria-upgrade`
 - Level: `6`
 - Power: `3.85`
 - Rarity: `Legendary`

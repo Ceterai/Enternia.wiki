@@ -26,21 +26,21 @@ All enhanced capabilities are partially achieved due to the slightly increased s
 
 Parameters:
 
-- Base Dps: 1.5
-- Press Type: `tazer`
+- Hold Time Max: 0.55
 - Press Params:
   - Params:
-    - Time To Live: 2.0
-    - Speed: 5
     - Status Effects:  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_ionic_shock.png" alt="Ionic Shock icon" loading="lazy" width="auto" height="16px"> [Ionic Shock](https://ceterai.github.io/MyEnternia/Wiki/IonicShock),  <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/stats/effects/ct_pulse_paralysis.png" alt="Pulse Paralysis icon" loading="lazy" width="auto" height="16px"> [Pulse Paralysis](https://ceterai.github.io/MyEnternia/Wiki/PulseParalysis)
-- Fire Time: 1.2
+    - Speed: 5
+    - Time To Live: 2.0
+- Hold Params:
+  - Interval: 0.1
+  - Type: `ct_emergencer_charge`
+  - Count: 2
 - Energy Usage: 10
 - Hold Type: `rocket`
-- Hold Time Max: 0.55
-- Hold Params:
-  - Type: `ct_emergencer_charge`
-  - Interval: 0.1
-  - Count: 2
+- Press Type: `tazer`
+- Base Dps: 1.5
+- Fire Time: 1.2
 
 ## Sources
 

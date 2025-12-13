@@ -1,4 +1,4 @@
-The tag `warped` contains 54 total entries.
+The tag `warped` contains 55 total entries.
 
 ## Objects
 
@@ -45,7 +45,7 @@ Following tenants require this colony tag:
 
 ## Items
 
-<details markdown="1"><summary>Following items have this item tag: (Expand 23 items)</summary>
+<details markdown="1"><summary>Following items have this item tag: (Expand 24 items)</summary>
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/ebook/warped.png" alt="A Sentia's Crown icon" loading="lazy" width="auto" height="16px"> [A Sentia's Crown](https://ceterai.github.io/MyEnternia/Wiki/ASentia'sCrown)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun_2.png" alt="Biowarper ★ icon" loading="lazy" width="auto" height="16px"> [Biowarper ★](https://ceterai.github.io/MyEnternia/Wiki/Biowarper)
@@ -58,6 +58,7 @@ Following tenants require this colony tag:
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_food_mimic-red_archulins.png" alt="Red Archulins icon" loading="lazy" width="auto" height="16px"> [Red Archulins](https://ceterai.github.io/MyEnternia/Wiki/RedArchulins)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/spookypie.png" alt="Sentia's Crown Pie ★ icon" loading="lazy" width="auto" height="16px"> ["Sentia's Crown" Pie ★](https://ceterai.github.io/MyEnternia/Wiki/Sentia'sCrownPie)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/events/ceternity/ct_warped_spider_candy.png" alt="Spidy Candy icon" loading="lazy" width="auto" height="16px"> [Spidy Candy](https://ceterai.github.io/MyEnternia/Wiki/SpidyCandy)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun_l6.png" alt="Toxiwarper ★ icon" loading="lazy" width="auto" height="16px"> [Toxiwarper ★](https://ceterai.github.io/MyEnternia/Wiki/Toxiwarper)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun.png" alt="Venomous Warper icon" loading="lazy" width="auto" height="16px"> [Venomous Warper](https://ceterai.github.io/MyEnternia/Wiki/VenomousWarper)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_warpball.png" alt="Warpball icon" loading="lazy" width="auto" height="16px"> [Warpball](https://ceterai.github.io/MyEnternia/Wiki/Warpball)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/augments/back/ct_warped_augment.png" alt="Warped Augment ★ icon" loading="lazy" width="auto" height="16px"> [Warped Augment ★](https://ceterai.github.io/MyEnternia/Wiki/WarpedAugment)

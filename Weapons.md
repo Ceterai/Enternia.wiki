@@ -1,21 +1,24 @@
 > Main pages: [AltaWeaponry](https://ceterai.github.io/MyEnternia/Wiki/AltaWeaponry)
 
-The mod adds a total of 161 weapons.
+The mod adds a total of 171 weapons.
 
 ## Shields
 
-The mod adds a total of 26 shields:
+The mod adds a total of 30 shields:
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_arknight_shield.png" alt="Arknight's Shield icon" loading="lazy" width="auto" height="16px"> [Arknight's Shield](https://ceterai.github.io/MyEnternia/Wiki/Arknight'sShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_crystalline_shield-bishyn.png" alt="Bishyn Shield ★ icon" loading="lazy" width="auto" height="16px"> [Bishyn Shield ★](https://ceterai.github.io/MyEnternia/Wiki/BishynShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_calin_shield.png" alt="Calin Shield icon" loading="lazy" width="auto" height="16px"> [Calin Shield](https://ceterai.github.io/MyEnternia/Wiki/CalinShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_crystalline_shield-upgrade.png" alt="Cave Keeper ★ icon" loading="lazy" width="auto" height="16px"> [Cave Keeper ★](https://ceterai.github.io/MyEnternia/Wiki/CaveKeeper)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_crystalline_shield-bishyn-upgrade.png" alt="Centavra ★★ icon" loading="lazy" width="auto" height="16px"> [Centavra ★★](https://ceterai.github.io/MyEnternia/Wiki/Centavra)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_calin_shield-upgrade.png" alt="Crystal Heart ★ icon" loading="lazy" width="auto" height="16px"> [Crystal Heart ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalHeart)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_crystalline_shield-carel.png" alt="Crystal Plant Shield icon" loading="lazy" width="auto" height="16px"> [Crystal Plant Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystalPlantShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_crystalline_shield.png" alt="Crystalline Shield icon" loading="lazy" width="auto" height="16px"> [Crystalline Shield](https://ceterai.github.io/MyEnternia/Wiki/CrystallineShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_calin_shield-amethyst.png" alt="Crystallite icon" loading="lazy" width="auto" height="16px"> [Crystallite](https://ceterai.github.io/MyEnternia/Wiki/Crystallite)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_calin_shield-amethyst-upgrade.png" alt="Crystallite Prime ★ icon" loading="lazy" width="auto" height="16px"> [Crystallite Prime ★](https://ceterai.github.io/MyEnternia/Wiki/CrystallitePrime)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_eds_shield-upgrade.png" alt="EDS Protector ★ icon" loading="lazy" width="auto" height="16px"> [EDS Protector ★](https://ceterai.github.io/MyEnternia/Wiki/EDSProtector)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_eds_shield.png" alt="EDS Shield icon" loading="lazy" width="auto" height="16px"> [EDS Shield](https://ceterai.github.io/MyEnternia/Wiki/EDSShield)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_eds_shield-security-upgrade.png" alt="Elite Shield ★★ icon" loading="lazy" width="auto" height="16px"> [Elite Shield ★★](https://ceterai.github.io/MyEnternia/Wiki/EliteShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/images/eyepatch.png:nearidle" alt="Enchanted Shield ★ icon" loading="lazy" width="auto" height="16px"> [Enchanted Shield ★](https://ceterai.github.io/MyEnternia/Wiki/EnchantedShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_kinetic_shield-upgrade.png" alt="Energy Blockade ★ icon" loading="lazy" width="auto" height="16px"> [Energy Blockade ★](https://ceterai.github.io/MyEnternia/Wiki/EnergyBlockade)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_arknight_shield-upgrade.png" alt="Eva Protos ★ icon" loading="lazy" width="auto" height="16px"> [Eva Protos ★](https://ceterai.github.io/MyEnternia/Wiki/EvaProtos)
@@ -25,6 +28,7 @@ The mod adds a total of 26 shields:
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_ioncore_shield-upgrade.png" alt="Ioncore Tower ★ icon" loading="lazy" width="auto" height="16px"> [Ioncore Tower ★](https://ceterai.github.io/MyEnternia/Wiki/IoncoreTower)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_kinetic_shield.png" alt="Kinetic Shield icon" loading="lazy" width="auto" height="16px"> [Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/KineticShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_kinetic_shield-orange.png" alt="Orange Kinetic Shield icon" loading="lazy" width="auto" height="16px"> [Orange Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/OrangeKineticShield)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_ioncore_shield-koywa-upgrade.png" alt="Plasmic Heater ★★ icon" loading="lazy" width="auto" height="16px"> [Plasmic Heater ★★](https://ceterai.github.io/MyEnternia/Wiki/PlasmicHeater)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_kinetic_shield-red.png" alt="Red Kinetic Shield icon" loading="lazy" width="auto" height="16px"> [Red Kinetic Shield](https://ceterai.github.io/MyEnternia/Wiki/RedKineticShield)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_eds_shield-security.png" alt="Security Shield ★ icon" loading="lazy" width="auto" height="16px"> [Security Shield ★](https://ceterai.github.io/MyEnternia/Wiki/SecurityShield)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/shields/ct_spacedrifter_shield.png" alt="Spacedrifter Shield icon" loading="lazy" width="auto" height="16px"> [Spacedrifter Shield](https://ceterai.github.io/MyEnternia/Wiki/SpacedrifterShield)
@@ -35,8 +39,9 @@ The mod adds a total of 26 shields:
 
 ## Ranged Weapons
 
-The mod adds a total of 66 ranged weapons:
+The mod adds a total of 69 ranged weapons:
 
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/fireworks/cannon/body.png:default.1" alt="Alta Firework Cannon icon" loading="lazy" width="auto" height="16px"> [Alta Firework Cannon](https://ceterai.github.io/MyEnternia/Wiki/AltaFireworkCannon)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/harpooner/icon.png" alt="Alta Harpooner icon" loading="lazy" width="auto" height="16px"> [Alta Harpooner](https://ceterai.github.io/MyEnternia/Wiki/AltaHarpooner)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun_2.png" alt="Biowarper ★ icon" loading="lazy" width="auto" height="16px"> [Biowarper ★](https://ceterai.github.io/MyEnternia/Wiki/Biowarper)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_bipolaris.png" alt="Bipolaris ★ icon" loading="lazy" width="auto" height="16px"> [Bipolaris ★](https://ceterai.github.io/MyEnternia/Wiki/Bipolaris)
@@ -90,7 +95,9 @@ The mod adds a total of 66 ranged weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_mk2_2.png" alt="Pulse Railgun ★ icon" loading="lazy" width="auto" height="16px"> [Pulse Railgun ★](https://ceterai.github.io/MyEnternia/Wiki/PulseRailgun)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_pulsecutter.png" alt="Pulsecutter icon" loading="lazy" width="auto" height="16px"> [Pulsecutter](https://ceterai.github.io/MyEnternia/Wiki/Pulsecutter)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/exmachina/exmachina.png" alt="R-Power Prototype ★★ icon" loading="lazy" width="auto" height="16px"> [R-Power Prototype ★★](https://ceterai.github.io/MyEnternia/Wiki/R-PowerPrototype)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-r_power-upgrade.png" alt="R-Powercannon ★★★ icon" loading="lazy" width="auto" height="16px"> [R-Powercannon ★★★](https://ceterai.github.io/MyEnternia/Wiki/R-Powercannon)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/riftera/icon.png" alt="Riftera-S icon" loading="lazy" width="auto" height="16px"> [Riftera-S](https://ceterai.github.io/MyEnternia/Wiki/Riftera-S)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> [S'urysk ★★](https://ceterai.github.io/MyEnternia/Wiki/S'urysk)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png" alt="Sky Lance icon" loading="lazy" width="auto" height="16px"> [Sky Lance](https://ceterai.github.io/MyEnternia/Wiki/SkyLance)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle.png" alt="Sona Rifle SG5 icon" loading="lazy" width="auto" height="16px"> [Sona Rifle SG5](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_sona_rifle_2.png" alt="Sona Rifle SG5X ★ icon" loading="lazy" width="auto" height="16px"> [Sona Rifle SG5X ★](https://ceterai.github.io/MyEnternia/Wiki/SonaRifleSG5X)
@@ -98,30 +105,29 @@ The mod adds a total of 66 ranged weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_starburst.png" alt="Starburst ★★ icon" loading="lazy" width="auto" height="16px"> [Starburst ★★](https://ceterai.github.io/MyEnternia/Wiki/Starburst)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex.png" alt="Tsyntex icon" loading="lazy" width="auto" height="16px"> [Tsyntex](https://ceterai.github.io/MyEnternia/Wiki/Tsyntex)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_tsyntex_2.png" alt="Tsyntex Prime ★ icon" loading="lazy" width="auto" height="16px"> [Tsyntex Prime ★](https://ceterai.github.io/MyEnternia/Wiki/TsyntexPrime)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-eds_heavy-upgrade.png" alt="Vermillion ★★★ icon" loading="lazy" width="auto" height="16px"> [Vermillion ★★★](https://ceterai.github.io/MyEnternia/Wiki/Vermillion)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_vitershai.png" alt="Viter-Shai ★ icon" loading="lazy" width="auto" height="16px"> [Viter-Shai ★](https://ceterai.github.io/MyEnternia/Wiki/Viter-Shai)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/warped_hunter/icon_upg.png" alt="Warped Bow ★ icon" loading="lazy" width="auto" height="16px"> [Warped Bow ★](https://ceterai.github.io/MyEnternia/Wiki/WarpedBow)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/cannon/ct_warped_gun.png" alt="Warped Gun icon" loading="lazy" width="auto" height="16px"> [Warped Gun](https://ceterai.github.io/MyEnternia/Wiki/WarpedGun)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/hunt/warped_hunter/icon.png" alt="Warped Hunter icon" loading="lazy" width="auto" height="16px"> [Warped Hunter](https://ceterai.github.io/MyEnternia/Wiki/WarpedHunter)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/fireworks/cannon/body.png:default.1" alt="Zephyr Spark Launcher icon" loading="lazy" width="auto" height="16px"> [Zephyr Spark Launcher](https://ceterai.github.io/MyEnternia/Wiki/ZephyrSparkLauncher)
 
 ## Melee Weapons
 
-The mod adds a total of 52 melee weapons:
+The mod adds a total of 54 melee weapons:
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_baton.png" alt="Alta Baton icon" loading="lazy" width="auto" height="16px"> [Alta Baton](https://ceterai.github.io/MyEnternia/Wiki/AltaBaton)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword_2.png" alt="Alter-Sword ★★ icon" loading="lazy" width="auto" height="16px"> [Alter-Sword ★★](https://ceterai.github.io/MyEnternia/Wiki/Alter-Sword)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/alternia_spear.png" alt="Alternia Spear icon" loading="lazy" width="auto" height="16px"> [Alternia Spear](https://ceterai.github.io/MyEnternia/Wiki/AlterniaSpear)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/ammerax.png" alt="Ammerax ★★★ icon" loading="lazy" width="auto" height="16px"> [Ammerax ★★★](https://ceterai.github.io/MyEnternia/Wiki/Ammerax)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/asirai.png" alt="Asirai ★★ icon" loading="lazy" width="auto" height="16px"> [Asirai ★★](https://ceterai.github.io/MyEnternia/Wiki/Asirai)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/boomerang/boomerang.png" alt="Asterix icon" loading="lazy" width="auto" height="16px"> [Asterix](https://ceterai.github.io/MyEnternia/Wiki/Asterix)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_astralis.png" alt="Astralis ★★ icon" loading="lazy" width="auto" height="16px"> [Astralis ★★](https://ceterai.github.io/MyEnternia/Wiki/Astralis)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_ayaka_stick.png" alt="Ayaka Stick icon" loading="lazy" width="auto" height="16px"> [Ayaka Stick](https://ceterai.github.io/MyEnternia/Wiki/AyakaStick)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin_2.png" alt="Barracuda's Cry ★ icon" loading="lazy" width="auto" height="16px"> [Barracuda's Cry ★](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sCry)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_barracuda_fin.png" alt="Barracuda's Fin icon" loading="lazy" width="auto" height="16px"> [Barracuda's Fin](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sFin)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-horn.png" alt="Barracuda's Horn icon" loading="lazy" width="auto" height="16px"> [Barracuda's Horn](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sHorn)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-horn-upgrade.png" alt="Barracuda's Wing ★ icon" loading="lazy" width="auto" height="16px"> [Barracuda's Wing ★](https://ceterai.github.io/MyEnternia/Wiki/Barracuda'sWing)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins_2.png" alt="Bi-Blade ★ icon" loading="lazy" width="auto" height="16px"> [Bi-Blade ★](https://ceterai.github.io/MyEnternia/Wiki/Bi-Blade)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear.png" alt="Bishyn Spear icon" loading="lazy" width="auto" height="16px"> [Bishyn Spear](https://ceterai.github.io/MyEnternia/Wiki/BishynSpear)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/boomerang/boomerang_l6.png" alt="Boomerang ★ icon" loading="lazy" width="auto" height="16px"> [Boomerang ★](https://ceterai.github.io/MyEnternia/Wiki/Boomerang)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword.png" alt="Calin Sword icon" loading="lazy" width="auto" height="16px"> [Calin Sword](https://ceterai.github.io/MyEnternia/Wiki/CalinSword)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_celeste.png" alt="Celeste ★★★ icon" loading="lazy" width="auto" height="16px"> [Celeste ★★★](https://ceterai.github.io/MyEnternia/Wiki/Celeste)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_calin_sword_2.png" alt="Crystal Blade ★ icon" loading="lazy" width="auto" height="16px"> [Crystal Blade ★](https://ceterai.github.io/MyEnternia/Wiki/CrystalBlade)
@@ -131,6 +137,7 @@ The mod adds a total of 52 melee weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore_2.png" alt="EDS Cannonsword ★ icon" loading="lazy" width="auto" height="16px"> [EDS Cannonsword ★](https://ceterai.github.io/MyEnternia/Wiki/EDSCannonsword)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_eds_claymore.png" alt="EDS Claymore icon" loading="lazy" width="auto" height="16px"> [EDS Claymore](https://ceterai.github.io/MyEnternia/Wiki/EDSClaymore)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_elite_stunner.png" alt="Elite Stunner ★ icon" loading="lazy" width="auto" height="16px"> [Elite Stunner ★](https://ceterai.github.io/MyEnternia/Wiki/EliteStunner)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram_l6.png" alt="Energo-Aperture ★★ icon" loading="lazy" width="auto" height="16px"> [Energo-Aperture ★★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Aperture)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/chakram/neochakram.png" alt="Energo-Orbit ★ icon" loading="lazy" width="auto" height="16px"> [Energo-Orbit ★](https://ceterai.github.io/MyEnternia/Wiki/Energo-Orbit)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_entermace.png" alt="Entermace icon" loading="lazy" width="auto" height="16px"> [Entermace](https://ceterai.github.io/MyEnternia/Wiki/Entermace)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/asirai/enternia_halberd.png" alt="Enternia Halberd ★ icon" loading="lazy" width="auto" height="16px"> [Enternia Halberd ★](https://ceterai.github.io/MyEnternia/Wiki/EnterniaHalberd)
@@ -151,8 +158,10 @@ The mod adds a total of 52 melee weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_plasmasword.png" alt="Plasmasword ★ icon" loading="lazy" width="auto" height="16px"> [Plasmasword ★](https://ceterai.github.io/MyEnternia/Wiki/Plasmasword)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear_2.png" alt="Protea's Spear ★ icon" loading="lazy" width="auto" height="16px"> [Protea's Spear ★](https://ceterai.github.io/MyEnternia/Wiki/Protea'sSpear)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_protospear.png" alt="Protospear icon" loading="lazy" width="auto" height="16px"> [Protospear](https://ceterai.github.io/MyEnternia/Wiki/Protospear)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-baton-upgrade.png" alt="Pulse Rejector ★★ icon" loading="lazy" width="auto" height="16px"> [Pulse Rejector ★★](https://ceterai.github.io/MyEnternia/Wiki/PulseRejector)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/spear/ct_bishyn_spear_2.png" alt="Razhus Az'Ar ★ icon" loading="lazy" width="auto" height="16px"> [Razhus Az'Ar ★](https://ceterai.github.io/MyEnternia/Wiki/RazhusAz'Ar)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_sinigai.png" alt="Sinigai ★★ icon" loading="lazy" width="auto" height="16px"> [Sinigai ★★](https://ceterai.github.io/MyEnternia/Wiki/Sinigai)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/bossdrop/soluskatana/soluskatanaicon_l6.png" alt="Solus Katana ★ icon" loading="lazy" width="auto" height="16px"> [Solus Katana ★](https://ceterai.github.io/MyEnternia/Wiki/SolusKatana)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_spectre.png" alt="Spectre icon" loading="lazy" width="auto" height="16px"> [Spectre](https://ceterai.github.io/MyEnternia/Wiki/Spectre)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_staris_sword.png" alt="Staris Sword ★ icon" loading="lazy" width="auto" height="16px"> [Staris Sword ★](https://ceterai.github.io/MyEnternia/Wiki/StarisSword)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/light/ct_alta_stun_stick.png" alt="Stun Stick icon" loading="lazy" width="auto" height="16px"> [Stun Stick](https://ceterai.github.io/MyEnternia/Wiki/StunStick)
@@ -163,7 +172,7 @@ The mod adds a total of 52 melee weapons:
 
 ## Other Weapons
 
-The mod adds a total of 17 other weapons:
+The mod adds a total of 18 other weapons:
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/other/ct_alta_charger.png" alt="Alta Charger icon" loading="lazy" width="auto" height="16px"> [Alta Charger](https://ceterai.github.io/MyEnternia/Wiki/AltaCharger)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/lights/tazer/body.png" alt="Alta Tazer icon" loading="lazy" width="auto" height="16px"> [Alta Tazer](https://ceterai.github.io/MyEnternia/Wiki/AltaTazer)
@@ -180,5 +189,6 @@ The mod adds a total of 17 other weapons:
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_alta_scout_blaster_2.png" alt="Scout Protector ★ icon" loading="lazy" width="auto" height="16px"> [Scout Protector ★](https://ceterai.github.io/MyEnternia/Wiki/ScoutProtector)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower_2.png" alt="Sonia's Breath ★ icon" loading="lazy" width="auto" height="16px"> [Sonia's Breath ★](https://ceterai.github.io/MyEnternia/Wiki/Sonia'sBreath)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/wrist/ct_soniathrower.png" alt="Soniathrower icon" loading="lazy" width="auto" height="16px"> [Soniathrower](https://ceterai.github.io/MyEnternia/Wiki/Soniathrower)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun_l6.png" alt="Toxiwarper ★ icon" loading="lazy" width="auto" height="16px"> [Toxiwarper ★](https://ceterai.github.io/MyEnternia/Wiki/Toxiwarper)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/unique/ct_tsentarish.png" alt="Tsentarish ★ WIP icon" loading="lazy" width="auto" height="16px"> [Tsentarish ★ WIP](https://ceterai.github.io/MyEnternia/Wiki/TsentarishWIP)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/other/tentaclegun/wormgun.png" alt="Venomous Warper icon" loading="lazy" width="auto" height="16px"> [Venomous Warper](https://ceterai.github.io/MyEnternia/Wiki/VenomousWarper)

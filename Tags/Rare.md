@@ -1,4 +1,4 @@
-The tag `rare` contains 517 total entries.
+The tag `rare` contains 519 total entries.
 
 ## Objects
 
@@ -175,7 +175,7 @@ The tag `rare` contains 517 total entries.
 
 ## Items
 
-<details markdown="1"><summary>Following items have this item tag: (Expand 358 items)</summary>
+<details markdown="1"><summary>Following items have this item tag: (Expand 360 items)</summary>
 
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/codex/alta/datamass/arco.png" alt="A.R.C.O. Research icon" loading="lazy" width="auto" height="16px"> [A.R.C.O. Research](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Research)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/clothing/researcher_coat/icon.png" alt="A.R.C.O. Researcher Coat icon" loading="lazy" width="auto" height="16px"> [A.R.C.O. Researcher Coat](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.ResearcherCoat)
@@ -255,6 +255,7 @@ The tag `rare` contains 517 total entries.
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_caliopa-stuffed.png" alt="Caliopa Stuffed Crust Slice ★ icon" loading="lazy" width="auto" height="16px"> [Caliopa Stuffed Crust Slice ★](https://ceterai.github.io/MyEnternia/Wiki/CaliopaStuffedCrustSlice)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/capture/pod/body.png" alt="Capture Pod icon" loading="lazy" width="auto" height="16px"> [Capture Pod](https://ceterai.github.io/MyEnternia/Wiki/CapturePod)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_alta_dinner-caretaker.png" alt="Caretaker's Love icon" loading="lazy" width="auto" height="16px"> [Caretaker's Love](https://ceterai.github.io/MyEnternia/Wiki/Caretaker'sLove)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_crystalline_shield-bishyn-upgrade.png" alt="Centavra ★★ icon" loading="lazy" width="auto" height="16px"> [Centavra ★★](https://ceterai.github.io/MyEnternia/Wiki/Centavra)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_ceternia_core.png" alt="Ceternia Core icon" loading="lazy" width="auto" height="16px"> [Ceternia Core](https://ceterai.github.io/MyEnternia/Wiki/CeterniaCore)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/events/ceternity/ct_ceternity_candy.png" alt="Ceternity Candy icon" loading="lazy" width="auto" height="16px"> [Ceternity Candy](https://ceterai.github.io/MyEnternia/Wiki/CeternityCandy)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_ion_cake-alien.png" alt="Ciranga Cake ★★ icon" loading="lazy" width="auto" height="16px"> [Ciranga Cake ★★](https://ceterai.github.io/MyEnternia/Wiki/CirangaCake)
@@ -480,6 +481,7 @@ The tag `rare` contains 517 total entries.
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/throwables/toys/ct_alta_toy_runeva_ball.png" alt="Runeva Ball icon" loading="lazy" width="auto" height="16px"> [Runeva Ball](https://ceterai.github.io/MyEnternia/Wiki/RunevaBall)
 - <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_aya_gil_pie-runeva.png" alt="Runeva Pie ★★ icon" loading="lazy" width="auto" height="16px"> [Runeva Pie ★★](https://ceterai.github.io/MyEnternia/Wiki/RunevaPie)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/pineapplepizzaslice.png" alt="Ruvikva Pizza Slice ★★ icon" loading="lazy" width="auto" height="16px"> ["Ruvikva" Pizza Slice ★★](https://ceterai.github.io/MyEnternia/Wiki/RuvikvaPizzaSlice)
+- <img src="https://raw.githubusercontent.com/wiki/Ceterai/Enternia/images/icons/ct_tool_mimic-cryo-upgrade.png" alt="S'urysk ★★ icon" loading="lazy" width="auto" height="16px"> [S'urysk ★★](https://ceterai.github.io/MyEnternia/Wiki/S'urysk)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/armors/alta/other/science_pack/icon.png" alt="Scientific Backpack icon" loading="lazy" width="auto" height="16px"> [Scientific Backpack](https://ceterai.github.io/MyEnternia/Wiki/ScientificBackpack)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/food/tier3/spookypie.png" alt="Sentia's Crown Pie ★ icon" loading="lazy" width="auto" height="16px"> ["Sentia's Crown" Pie ★](https://ceterai.github.io/MyEnternia/Wiki/Sentia'sCrownPie)
 - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/heavy/ct_sky_lance.png" alt="Sky Lance icon" loading="lazy" width="auto" height="16px"> [Sky Lance](https://ceterai.github.io/MyEnternia/Wiki/SkyLance)

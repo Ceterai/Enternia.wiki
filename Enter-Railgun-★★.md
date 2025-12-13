@@ -21,17 +21,17 @@ Creates powerful ionic charges able to quickly travel on significant distances t
 
 Parameters:
 
-- Base Dps: 10
-- Inaccuracy: 0.008
-- Projectile Count: 1
-- Fire Time: 1.5
 - Fire Type: `auto`
-- Energy Usage: 40
 - Projectile Type: `railgunlightning`
+- Inaccuracy: 0.008
+- Energy Usage: 40
 - Projectile Parameters:
   - Knockback: 40
   - Speed: 100
   - Status Effects:  <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" alt="Electrified icon" loading="lazy" width="16px" height="16px"> [Electrified](https://starbounder.org/Electrified)
+- Projectile Count: 1
+- Base Dps: 10
+- Fire Time: 1.5
 
 ### Avida's Mark
 
