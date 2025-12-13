@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/combat.png" alt="Combat Android ★ icon" loading="lazy" width="auto" height="16px"/> **Combat Android ★** is a rare throwable item.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/combat.png" alt="Combat Android ★ icon" loading="lazy" width="auto" height="16px"> **Combat Android ★** is a rare throwable item.
 
 ## Sources
 

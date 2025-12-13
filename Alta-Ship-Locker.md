@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png" alt="Alta Ship Locker icon" loading="lazy" width="auto" height="16px"/> **Alta Ship Locker** is a rare storage unit.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/special/locker/icon.png" alt="Alta Ship Locker icon" loading="lazy" width="auto" height="16px"> **Alta Ship Locker** is a rare storage unit.
 
 A locker. Store some stuff, why don't you?
 

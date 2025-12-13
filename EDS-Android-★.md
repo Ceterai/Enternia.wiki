@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/eds.png" alt="EDS Android ★ icon" loading="lazy" width="auto" height="16px"/> **EDS Android ★** is a rare throwable item.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/eds.png" alt="EDS Android ★ icon" loading="lazy" width="auto" height="16px"> **EDS Android ★** is a rare throwable item.
 
 ## Ingame
 

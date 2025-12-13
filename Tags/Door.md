@@ -1,32 +1,32 @@
-The tag `door` contains 204 total entries.
+The tag `door` contains 206 total entries.
 
 ## Objects
 
 <details markdown="1"><summary>Following objects have this colony tag: (Expand 23 items)</summary>
 
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png" alt="Alta Door icon" loading="lazy" width="auto" height="16px"/> [Alta Door](https://ceterai.github.io/MyEnternia/Wiki/AltaDoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png" alt="Alta Gateway icon" loading="lazy" width="auto" height="16px"/> [Alta Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/hatch/icon.png" alt="Alta Hatch icon" loading="lazy" width="auto" height="16px"/> [Alta Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png" alt="Alta Lab Barrier icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Barrier](https://ceterai.github.io/MyEnternia/Wiki/AltaLabBarrier)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/door/icon.png" alt="Alta Lab Door icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Door](https://ceterai.github.io/MyEnternia/Wiki/AltaLabDoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png" alt="Alta Lab Gateway icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaLabGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/hatch/icon.png" alt="Alta Lab Hatch icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaLabHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/trapdoor/icon.png" alt="Alta Lab Trapdoor icon" loading="lazy" width="auto" height="16px"/> [Alta Lab Trapdoor](https://ceterai.github.io/MyEnternia/Wiki/AltaLabTrapdoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/security/barrier/icon.png" alt="Alta Security Barrier icon" loading="lazy" width="auto" height="16px"/> [Alta Security Barrier](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityBarrier)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png" alt="Alta Ship Gateway icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaShipGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png" alt="Alta Ship Hatch icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaShipHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/door/icon.png" alt="Bishyn Door icon" loading="lazy" width="auto" height="16px"/> [Bishyn Door](https://ceterai.github.io/MyEnternia/Wiki/BishynDoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/hatch/icon.png" alt="Bishyn Hatch icon" loading="lazy" width="auto" height="16px"/> [Bishyn Hatch](https://ceterai.github.io/MyEnternia/Wiki/BishynHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/gateway/icon.png" alt="Calin Gateway icon" loading="lazy" width="auto" height="16px"/> [Calin Gateway](https://ceterai.github.io/MyEnternia/Wiki/CalinGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/hatch/icon.png" alt="Calin Hatch icon" loading="lazy" width="auto" height="16px"/> [Calin Hatch](https://ceterai.github.io/MyEnternia/Wiki/CalinHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png" alt="EDS Gateway icon" loading="lazy" width="auto" height="16px"/> [EDS Gateway](https://ceterai.github.io/MyEnternia/Wiki/EDSGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png" alt="EDS Hatch icon" loading="lazy" width="auto" height="16px"/> [EDS Hatch](https://ceterai.github.io/MyEnternia/Wiki/EDSHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/door/icon.png" alt="Gheatsyn Door icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Door](https://ceterai.github.io/MyEnternia/Wiki/GheatsynDoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/gateway/icon.png" alt="Gheatsyn Gateway icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Gateway](https://ceterai.github.io/MyEnternia/Wiki/GheatsynGateway)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/hatch/icon.png" alt="Gheatsyn Hatch icon" loading="lazy" width="auto" height="16px"/> [Gheatsyn Hatch](https://ceterai.github.io/MyEnternia/Wiki/GheatsynHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/hatch/icon.png" alt="Hevika Hatch icon" loading="lazy" width="auto" height="16px"/> [Hevika Hatch](https://ceterai.github.io/MyEnternia/Wiki/HevikaHatch)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/door/icon.png" alt="Warped Door icon" loading="lazy" width="auto" height="16px"/> [Warped Door](https://ceterai.github.io/MyEnternia/Wiki/WarpedDoor)
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/door/icon.png" alt="Yaara Door icon" loading="lazy" width="auto" height="16px"/> [Yaara Door](https://ceterai.github.io/MyEnternia/Wiki/YaaraDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/basic/door/icon.png" alt="Alta Door icon" loading="lazy" width="auto" height="16px"> [Alta Door](https://ceterai.github.io/MyEnternia/Wiki/AltaDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/gateway/icon.png" alt="Alta Gateway icon" loading="lazy" width="auto" height="16px"> [Alta Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/city/hatch/icon.png" alt="Alta Hatch icon" loading="lazy" width="auto" height="16px"> [Alta Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/barrier/icon.png" alt="Alta Lab Barrier icon" loading="lazy" width="auto" height="16px"> [Alta Lab Barrier](https://ceterai.github.io/MyEnternia/Wiki/AltaLabBarrier)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/door/icon.png" alt="Alta Lab Door icon" loading="lazy" width="auto" height="16px"> [Alta Lab Door](https://ceterai.github.io/MyEnternia/Wiki/AltaLabDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/gateway/icon.png" alt="Alta Lab Gateway icon" loading="lazy" width="auto" height="16px"> [Alta Lab Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaLabGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/hatch/icon.png" alt="Alta Lab Hatch icon" loading="lazy" width="auto" height="16px"> [Alta Lab Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaLabHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/lab/trapdoor/icon.png" alt="Alta Lab Trapdoor icon" loading="lazy" width="auto" height="16px"> [Alta Lab Trapdoor](https://ceterai.github.io/MyEnternia/Wiki/AltaLabTrapdoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/security/barrier/icon.png" alt="Alta Security Barrier icon" loading="lazy" width="auto" height="16px"> [Alta Security Barrier](https://ceterai.github.io/MyEnternia/Wiki/AltaSecurityBarrier)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/gateway/icon.png" alt="Alta Ship Gateway icon" loading="lazy" width="auto" height="16px"> [Alta Ship Gateway](https://ceterai.github.io/MyEnternia/Wiki/AltaShipGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/hatch/icon.png" alt="Alta Ship Hatch icon" loading="lazy" width="auto" height="16px"> [Alta Ship Hatch](https://ceterai.github.io/MyEnternia/Wiki/AltaShipHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/door/icon.png" alt="Bishyn Door icon" loading="lazy" width="auto" height="16px"> [Bishyn Door](https://ceterai.github.io/MyEnternia/Wiki/BishynDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/bishyn/decorative/hatch/icon.png" alt="Bishyn Hatch icon" loading="lazy" width="auto" height="16px"> [Bishyn Hatch](https://ceterai.github.io/MyEnternia/Wiki/BishynHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/gateway/icon.png" alt="Calin Gateway icon" loading="lazy" width="auto" height="16px"> [Calin Gateway](https://ceterai.github.io/MyEnternia/Wiki/CalinGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/calin/decorative/hatch/icon.png" alt="Calin Hatch icon" loading="lazy" width="auto" height="16px"> [Calin Hatch](https://ceterai.github.io/MyEnternia/Wiki/CalinHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/gateway/icon.png" alt="EDS Gateway icon" loading="lazy" width="auto" height="16px"> [EDS Gateway](https://ceterai.github.io/MyEnternia/Wiki/EDSGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/eds/decorative/hatch/icon.png" alt="EDS Hatch icon" loading="lazy" width="auto" height="16px"> [EDS Hatch](https://ceterai.github.io/MyEnternia/Wiki/EDSHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/door/icon.png" alt="Gheatsyn Door icon" loading="lazy" width="auto" height="16px"> [Gheatsyn Door](https://ceterai.github.io/MyEnternia/Wiki/GheatsynDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/gateway/icon.png" alt="Gheatsyn Gateway icon" loading="lazy" width="auto" height="16px"> [Gheatsyn Gateway](https://ceterai.github.io/MyEnternia/Wiki/GheatsynGateway)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/gheatsyn/decorative/hatch/icon.png" alt="Gheatsyn Hatch icon" loading="lazy" width="auto" height="16px"> [Gheatsyn Hatch](https://ceterai.github.io/MyEnternia/Wiki/GheatsynHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash_prime/hevika/decorative/hatch/icon.png" alt="Hevika Hatch icon" loading="lazy" width="auto" height="16px"> [Hevika Hatch](https://ceterai.github.io/MyEnternia/Wiki/HevikaHatch)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/warped/decorative/door/icon.png" alt="Warped Door icon" loading="lazy" width="auto" height="16px"> [Warped Door](https://ceterai.github.io/MyEnternia/Wiki/WarpedDoor)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/biome/alterash/yaara/decorative/door/icon.png" alt="Yaara Door icon" loading="lazy" width="auto" height="16px"> [Yaara Door](https://ceterai.github.io/MyEnternia/Wiki/YaaraDoor)
 
 </details>
 
@@ -36,7 +36,7 @@ Following vanilla objects have this colony tag: [Starbounder: Tags: Door](https:
 
 ## Tenants
 
-<details markdown="1"><summary>Following tenants require this colony tag: (Expand 181 items)</summary>
+<details markdown="1"><summary>Following tenants require this colony tag: (Expand 183 items)</summary>
 
 - [A.R.C.O. Android](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Android)
 - [A.R.C.O. Archiver](https://ceterai.github.io/MyEnternia/Wiki/A.R.C.O.Archiver)
@@ -141,6 +141,8 @@ Following vanilla objects have this colony tag: [Starbounder: Tags: Door](https:
 - [Alta Social Worker](https://ceterai.github.io/MyEnternia/Wiki/AltaSocialWorker)
 - [Alta Solarium Protecta](https://ceterai.github.io/MyEnternia/Wiki/AltaSolariumProtecta)
 - [Alta Soldier](https://ceterai.github.io/MyEnternia/Wiki/AltaSoldier)
+- [Alta Sonaveil Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaSonaveilGirl)
+- [Alta Sonaveil Merchant](https://ceterai.github.io/MyEnternia/Wiki/AltaSonaveilMerchant)
 - [Alta Spooky Girl](https://ceterai.github.io/MyEnternia/Wiki/AltaSpookyGirl)
 - [Alta Stone Gardener](https://ceterai.github.io/MyEnternia/Wiki/AltaStoneGardener)
 - [Alta Supervisor](https://ceterai.github.io/MyEnternia/Wiki/AltaSupervisor)

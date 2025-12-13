@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_2.png" alt="Impulse Rifle NG4X ★ icon" loading="lazy" width="auto" height="16px"/> **Impulse Rifle NG4X ★** is a legendary two-handed electric assault rifle.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle_2.png" alt="Impulse Rifle NG4X ★ icon" loading="lazy" width="auto" height="16px"> **Impulse Rifle NG4X ★** is a legendary two-handed electric assault rifle.
 
-An NG4 with added laser pointer and scope, as well as increased firerate and precision due to the use of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy.  
+An NG4 with added laser pointer and scope, as well as increased firerate and precision due to the use of <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy.  
 This long-range high-precision energy instrument can generate long-lasting impulses, able to travel without losing height.
 
-An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle.png" alt="Impulse Rifle NG4 icon" loading="lazy" width="auto" height="16px"/> [Impulse Rifle NG4](https://ceterai.github.io/MyEnternia/Wiki/ImpulseRifleNG4).
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/rifle/ct_alta_impulse_rifle.png" alt="Impulse Rifle NG4 icon" loading="lazy" width="auto" height="16px"> [Impulse Rifle NG4](https://ceterai.github.io/MyEnternia/Wiki/ImpulseRifleNG4).
 
 ## Ingame
 
@@ -24,14 +24,16 @@ Firemodes: charge, semiauto.
 
 Parameters:
 
-- Base Dps: 6
-- Default Fire Type: `charge`
 - Fire Types:
+  - Semi:
+    - Press Params:
+      - Type: `ct_impulse_medium`
+      - Inaccuracy: 0.001
+      - Interval: 0.1
+      - Count: 2
+    - Press Type: `semi`
+    - Hold Time Max:
   - Charge:
-    - Hold Type: `blast`
-    - Press Type: `blast`
-    - Hold Loop: `charging`
-    - Hold Start: `charge`
     - Press Params:
       - Type: `ct_impulse_medium`
       - Sound: `primary_press`
@@ -40,16 +42,14 @@ Parameters:
       - Type: `ct_impulse_large`
       - Sound: `primary_hold`
       - Inaccuracy: 0.001
-  - Semi:
-    - Hold Time Max:
-    - Press Params:
-      - Type: `ct_impulse_medium`
-      - Count: 2
-      - Interval: 0.1
-      - Inaccuracy: 0.001
-    - Press Type: `semi`
+    - Hold Start: `charge`
+    - Hold Loop: `charging`
+    - Press Type: `blast`
+    - Hold Type: `blast`
 - Energy Usage: 32
 - Fire Time: 0.7
+- Default Fire Type: `charge`
+- Base Dps: 6
 
 ### Security Switch
 

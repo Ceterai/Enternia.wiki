@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus_2.png" alt="Faradeus Prime ★ icon" loading="lazy" width="auto" height="16px"/> **Faradeus Prime ★** is a legendary one-handed electric machine gun.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus_2.png" alt="Faradeus Prime ★ icon" loading="lazy" width="auto" height="16px"> **Faradeus Prime ★** is a legendary one-handed electric machine gun.
 
-These [Faradea](https://ceterai.github.io/MyEnternia/Wiki/Tags/Faradea) weapons were enhanced with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"/> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy, increasing their potential to the maximum.  
+These [Faradea](https://ceterai.github.io/MyEnternia/Wiki/Tags/Faradea) weapons were enhanced with <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/generic/crafting/ct_stardust.png" alt="Stardust icon" loading="lazy" width="auto" height="16px"> [stardust](https://ceterai.github.io/MyEnternia/Wiki/Stardust) energy, increasing their potential to the maximum.  
 A find like this is pretty rare even among the mercs, but can sometimes be seen being wielded by some [faradea legends](https://ceterai.github.io/MyEnternia/Wiki/FaradeaLegend).
 
-An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png" alt="Faradeus icon" loading="lazy" width="auto" height="16px"/> [Faradeus](https://ceterai.github.io/MyEnternia/Wiki/Faradeus).
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/ranged/alta/blaster/ct_faradeus.png" alt="Faradeus icon" loading="lazy" width="auto" height="16px"> [Faradeus](https://ceterai.github.io/MyEnternia/Wiki/Faradeus).
 
 ## Ingame
 
@@ -25,11 +25,11 @@ Instructions are simple - just hold the trigger until mission is clear! Your [pl
 Parameters:
 
 - Energy Usage: 12
+- Hold Time Max:
 - Fire Time: 0.11
+- Press Type: `blast`
 - Base Dps: 3.5
 - Hold Time Min: 0.9
-- Press Type: `blast`
-- Hold Time Max:
 - Press Params:
   - Type: `ct_plasma_small`
   - Params:

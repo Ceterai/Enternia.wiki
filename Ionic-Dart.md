@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/dart/ct_alta_dart_ionic.png" alt="Ionic Dart icon" loading="lazy" width="auto" height="16px"/> **Ionic Dart** is a common throwable item.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/toys/dart/ct_alta_dart_ionic.png" alt="Ionic Dart icon" loading="lazy" width="auto" height="16px"> **Ionic Dart** is a common throwable item.
 
 A throwing dart, aim for the bullseye.
 

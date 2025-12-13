@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/emblems/faradea/body.png" alt="Faradea Emblem icon" loading="lazy" width="auto" height="16px"/> **Faradea Emblem** is a common decorative object.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/emblems/faradea/body.png" alt="Faradea Emblem icon" loading="lazy" width="auto" height="16px"> **Faradea Emblem** is a common decorative object.
 
 A symbol of freedon and striving to your own path.
 

@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_mical_tree.png" alt="Mical Tree icon" loading="lazy" width="auto" height="16px"/> **Mical Tree** is a legendary tree sapling.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_mical_tree.png" alt="Mical Tree icon" loading="lazy" width="auto" height="16px"> **Mical Tree** is a legendary tree sapling.
 
 A tree you would only find on enterash planets, hidden among explosive nature and terrain.  
 This tree consists of a special type of wood often used in decorative furniture crafting.
@@ -22,7 +22,7 @@ This tree consists of a special type of wood often used in decorative furniture 
 
 - Health: 7.5
 
-- Stem/Stipe: <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" alt="Geode icon" loading="lazy" width="12px" height="11px"/> [Geode](https://starbounder.org/Geode)
+- Stem/Stipe: <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" alt="Geode icon" loading="lazy" width="12px" height="11px"> [Geode](https://starbounder.org/Geode)
 - Foliage/Cap: `geodefoliage`
 
 Growing stages:
@@ -41,17 +41,17 @@ Growing stages:
 
 Blueprint unlocked by obtaining:
 
-- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png" alt="Alta Ship Sapling icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaShipSapling)
+- <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png" alt="Alta Ship Sapling icon" loading="lazy" width="auto" height="16px"> [Alta Ship Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaShipSapling)
 
 Can be crafted:
 
-- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/dendrarium/icon.png) [Alta Dendrarium](https://ceterai.github.io/MyEnternia/Wiki/AltaDendrarium) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_mical_tree.png" alt="Mical Tree icon" loading="lazy" width="auto" height="16px"/> Mical Tree x*1*):
-  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png" alt="Alta Ship Sapling icon" loading="lazy" width="auto" height="16px"/> [Alta Ship Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaShipSapling) x*1*
-  - <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" alt="Geode icon" loading="lazy" width="12px" height="11px"/> [Geode](https://starbounder.org/Geode) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"/> [Crystal](https://starbounder.org/Crystal) x*4*
-  - <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" alt="Obsidian icon" loading="lazy" width="10px" height="10px"/> [Obsidian](https://starbounder.org/Obsidian) x*4*
-  - `liquidlava` x*4*
-  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/fertilize/ct_calin_fertilizer.png" alt="Calin Fertilizer ★ icon" loading="lazy" width="auto" height="16px"/> [Calin Fertilizer ★](https://ceterai.github.io/MyEnternia/Wiki/CalinFertilizer) x*1*
+- ![ ](https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/crafting/dendrarium/icon.png) [Alta Dendrarium](https://ceterai.github.io/MyEnternia/Wiki/AltaDendrarium) (takes 0.0s, outputs <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/plants/trees/ct_mical_tree.png" alt="Mical Tree icon" loading="lazy" width="auto" height="16px"> Mical Tree x*1*):
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/ship/sapling/icon.png" alt="Alta Ship Sapling icon" loading="lazy" width="auto" height="16px"> [Alta Ship Sapling](https://ceterai.github.io/MyEnternia/Wiki/AltaShipSapling) x*1*
+  - <img src="https://starbounder.org/mediawiki/images/4/43/Geode.png" alt="Geode icon" loading="lazy" width="12px" height="11px"> [Geode](https://starbounder.org/Geode) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/3/31/Crystal.png" alt="Crystal icon" loading="lazy" width="12px" height="16px"> [Crystal](https://starbounder.org/Crystal) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/2/23/Obsidian.png" alt="Obsidian icon" loading="lazy" width="10px" height="10px"> [Obsidian](https://starbounder.org/Obsidian) x*4*
+  - <img src="https://starbounder.org/mediawiki/images/2/27/Lava.png" alt="Lava icon" loading="lazy" width="16px" height="16px"> [Lava](https://starbounder.org/Lava) x*4*
+  - <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/tools/fertilize/ct_calin_fertilizer.png" alt="Calin Fertilizer ★ icon" loading="lazy" width="auto" height="16px"> [Calin Fertilizer ★](https://ceterai.github.io/MyEnternia/Wiki/CalinFertilizer) x*1*
 
 Can be bought from merchants:
 

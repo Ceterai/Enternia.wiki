@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins_2.png" alt="Bi-Blade ★ icon" loading="lazy" width="auto" height="16px"/> **Bi-Blade ★** is a legendary two-handed electric broadsword.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins_2.png" alt="Bi-Blade ★ icon" loading="lazy" width="auto" height="16px"> **Bi-Blade ★** is a legendary two-handed electric broadsword.
 
 A weapon that combines different energies into one, long, powerful paired blade.  
 You can feel slight pressure if you put your hand between the blades. If you move it slowly, you will feel how gravity is wavering from side to side, sliding from end to end, as if some kind of uneven surface.
 
-An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png" alt="Vionos Twins icon" loading="lazy" width="auto" height="16px"/> [Vionos Twins](https://ceterai.github.io/MyEnternia/Wiki/VionosTwins).
+An upgrade for <img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/weapons/melee/alta/heavy/ct_enchanted_twins.png" alt="Vionos Twins icon" loading="lazy" width="auto" height="16px"> [Vionos Twins](https://ceterai.github.io/MyEnternia/Wiki/VionosTwins).
 
 ## Ingame
 
@@ -24,6 +24,7 @@ Full resonation engaged! A perfect viona anomaly to rule them all.
 
 Parameters:
 
+- Energy Usage: 32
 - Steps: 
 - Damage Factor: 1.0
 - Energy Factor:
@@ -59,28 +60,27 @@ Parameters:
     - Speed: 5
   - Inaccuracy: 1.57
   - Offset:  5.0,  -0.85
-  - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"/> [Ice](https://starbounder.org/Ice)
+  - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"> [Ice](https://starbounder.org/Ice)
+- Fire Time: 0.93
+- Base Dps: 12
 - Damage Config:
   - Base Damage: 22.5
   - Knockback: 40
   - Damage Source Kind: `broadsword`
   - Knockback Mode: `facing`
   - Timeout: 0.5
-- Fire Time: 0.93
-- Energy Usage: 32
-- Base Dps: 12
 - Hold Params:
   - Damage Config:
-    - Status Effects:  `frostslow`
-    - Damage Source Kind: `icebroadsword`
     - Ranged:
       - Type: `smallicecloud`
-      - Offset:  5.0,  -0.85
       - Inaccuracy: 1.57
-      - Count: 5
-      - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"/> [Ice](https://starbounder.org/Ice)
       - Params:
         - Speed: 15
+      - Sound: <img src="https://starbounder.org/mediawiki/images/7/77/Ice.png" alt="Ice icon" loading="lazy" width="10px" height="10px"> [Ice](https://starbounder.org/Ice)
+      - Count: 5
+      - Offset:  5.0,  -0.85
+    - Damage Source Kind: `icebroadsword`
+    - Status Effects:  `frostslow`
   - Charge Border: `FF33FF88`
 
 ### Enchanted Resonation

@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/dreamer.png" alt="Dreamer Android ★ icon" loading="lazy" width="auto" height="16px"/> **Dreamer Android ★** is a legendary throwable item.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/items/active/alta/spawners/androids/dreamer.png" alt="Dreamer Android ★ icon" loading="lazy" width="auto" height="16px"> **Dreamer Android ★** is a legendary throwable item.
 
 ## Sources
 

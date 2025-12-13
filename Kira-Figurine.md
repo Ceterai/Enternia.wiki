@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/figurines/other/ct_kira_af.png" alt="Kira Figurine icon" loading="lazy" width="auto" height="16px"/> **Kira Figurine** is an uncommon figurine.
+<img src="https://raw.githubusercontent.com/Ceterai/Enternia/main/objects/alta/special/figurines/other/ct_kira_af.png" alt="Kira Figurine icon" loading="lazy" width="auto" height="16px"> **Kira Figurine** is an uncommon figurine.
 
 The label reads, "A figurine of a popular alta cartoon character."
 
