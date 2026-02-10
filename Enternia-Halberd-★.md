@@ -18,14 +18,15 @@ Main ability of the item, activated with left mouse button.
 
 Parameters:
 
-- Projectile Count:
-- Dash Max Speed: 120
-- Swoosh Offset Regions:   3.0,  -0.5,  4.5,  5.0,   1.5,  -1.0,  5.5,  1.0,   0.75, ,  6.25,  5.0
 - Combo Cooldown: 1.0
 - Damage Config:
   - Damage Source Kind: `axe`
-- Power: 16
+- Dash Max Speed: 120
 - Energy Usage: 50
+- Hold Cooldown: 1.6
+- Max Dash Time: 0.25
+- Power: 16
+- Projectile Count:
 - Step Damage Config: 
 - Base Damage Factor: 1.35
 - Knockback: 5, 
@@ -36,8 +37,7 @@ Parameters:
 - Base Damage Factor: 2.2
 - Knockback: 15
 - Status Effects:  `paralysis`
-- Hold Cooldown: 1.6
-- Max Dash Time: 0.25
+- Swoosh Offset Regions:   3.0,  -0.5,  4.5,  5.0,   1.5,  -1.0,  5.5,  1.0,   0.75, ,  6.25,  5.0
 
 ### Energy Seeker
 
@@ -45,13 +45,13 @@ Alternative ability of the item, activated with right mouse button.
 
 Parameters:
 
+- Damage Config:
+
+- Lightning Charge Levels:   0.8, ,  0.02,   32,  128,  240,  75,   0.9, ,  0.04,   32,  128,  240,  100,   1.0, ,  0.06,   32,  128,  240,  125,   1.1, ,  0.08,   32,  128,  240,  150,   1.2, ,  0.1,   80,  240,  175
 - Power: 4
 - Projectile Parameters:
   - Knockback: 25
   - Time To Live: 2.5
-- Damage Config:
-
-- Lightning Charge Levels:   0.8, ,  0.02,   32,  128,  240,  75,   0.9, ,  0.04,   32,  128,  240,  100,   1.0, ,  0.06,   32,  128,  240,  125,   1.1, ,  0.08,   32,  128,  240,  150,   1.2, ,  0.1,   80,  240,  175
 
 ## Sources
 

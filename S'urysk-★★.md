@@ -17,22 +17,26 @@ Radiomessages on pickup:
 
 ## Parameters
 
-### Primary Ability
+### Cryo-Blitz
 
-Main ability of the item, activated with left mouse button.
+Swiftly projects a burst of icy plasma charges onto the targets.
 
 Parameters:
 
-- Projectile Count: 5
+- Base Dps: 10
+- Energy Usage: 30
+- Fire Time: 0.8
 - Fire Type: `auto`
+- Inaccuracy: 0.13
+- Muzzle Flash Variants: 1
+- Projectile Count: 5
 - Projectile Parameters:
   - Knockback Range:  10,  40
-- Muzzle Flash Variants: 1
-- Base Dps: 10
-- Inaccuracy: 0.13
-- Fire Time: 0.8
-- Energy Usage: 30
 - Projectile Type: `iceplasma`
+
+### Secondary Ability
+
+Launches a shrapnel blast pack.
 
 ## Sources
 

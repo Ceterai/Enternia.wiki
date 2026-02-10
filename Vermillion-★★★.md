@@ -25,26 +25,26 @@ Provides an improved burst power thanks to all of the enhancements and an update
 
 Parameters:
 
-- Projectile Count: 7
+- Base Dps: 10
+- Energy Usage: 40
+- Fire Time: 0.9
 - Fire Type: `auto`
+- Inaccuracy: 0.11
+- Projectile Count: 7
 - Projectile Parameters:
   - Knockback: 20
-- Base Dps: 10
-- Inaccuracy: 0.11
-- Fire Time: 0.9
-- Energy Usage: 40
 - Projectile Type: `fireplasma`
 
-### Secondary Ability
+### Physnade
 
-Alternative ability of the item, activated with right mouse button.
+Launches a simple physical nade.
 
 Parameters:
 
-- Energy Usage: 20
 - Elemental Config:
   - Physical:
     - Projectile Type: `doomgrenade`
+- Energy Usage: 20
 - Projectile Type: `grenade`
 
 ## Sources

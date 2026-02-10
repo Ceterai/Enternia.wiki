@@ -21,22 +21,22 @@ The plant has evolved and its vines are more powerful now:
 
 Parameters:
 
+- Base Dps: 4
+- Chain:
+  - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_e.png`
+  - Segment Size: 1.0
+  - Taper: 0.5
+  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_s.png`
+- Energy Usage: 16
+- Fire Time: 0.2
+- Guide Projectiles: `True`
+- Inaccuracy: 0.01
+- Max Length: 24
 - Max Projectiles: 10
 - Projectile Parameters:
   - Knockback: 5
   - Speed: 40
   - Time To Live: 10
-- Guide Projectiles: `True`
-- Base Dps: 4
-- Inaccuracy: 0.01
-- Fire Time: 0.2
-- Max Length: 24
-- Energy Usage: 16
-- Chain:
-  - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_e.png`
-  - Taper: 0.5
-  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_s.png`
-  - Segment Size: 1.0
 - Projectile Type: `ct_plasma_strain`
 
 ## Sources

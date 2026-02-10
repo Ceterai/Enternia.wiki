@@ -7,7 +7,7 @@ The markings on the side mention Avida - possibly a dreamer, or an alta recearch
 
 Species descriptions:
 
-- Alta: It's interesting how someone can makeshift a tool so powerful, it ends up among craftable blueprints in a crafting station. This honestly looks like some kind of a [neiteru-1](https://ceterai.github.io/MyEnternia/Wiki/neiteru-1) development.
+- Alta: It's interesting how someone can makeshift a tool so powerful, it ends up among craftable blueprints in a crafting station. This honestly looks like some kind of a neiteru-1 development.
 
 Radiomessages on pickup:
 
@@ -21,16 +21,16 @@ Creates powerful ionic charges able to quickly travel on significant distances t
 
 Parameters:
 
-- Projectile Count: 1
+- Base Dps: 10
+- Energy Usage: 40
+- Fire Time: 1.5
 - Fire Type: `auto`
+- Inaccuracy: 0.008
+- Projectile Count: 1
 - Projectile Parameters:
   - Knockback: 40
   - Speed: 100
   - Status Effects:  <img src="https://starbounder.org/mediawiki/images/3/34/Status_Electrified.png" alt="Electrified icon" loading="lazy" width="16px" height="16px"> [Electrified](https://starbounder.org/Electrified)
-- Base Dps: 10
-- Inaccuracy: 0.008
-- Fire Time: 1.5
-- Energy Usage: 40
 - Projectile Type: `railgunlightning`
 
 ### Avida's Mark
