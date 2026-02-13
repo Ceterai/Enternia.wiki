@@ -24,9 +24,9 @@ Parameters:
 - Base Dps: 4
 - Chain:
   - End Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_e.png`
+  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_s.png`
   - Segment Size: 1.0
   - Taper: 0.5
-  - Segment Image: `/items/active/weapons/ranged/alta/abils/tentacles/ct_aya_virma_2_s.png`
 - Energy Usage: 16
 - Fire Time: 0.2
 - Guide Projectiles: `True`

@@ -26,9 +26,9 @@ Parameters:
 - Hold Time Max:
 - Hold Time Min: 0.9
 - Press Params:
+  - Count: 2
   - Inaccuracy: 0.06
   - Type: `ct_ionic_small`
-  - Count: 2
 - Press Type: `blast`
 
 ## Sources

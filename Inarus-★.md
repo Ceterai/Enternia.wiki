@@ -23,11 +23,11 @@ Parameters:
 - Energy Usage: 16
 - Fire Time: 0.6
 - Params:
-  - Hover Max Distance: 18
   - Damage Repeat Timeout: 0.2
-  - Return On Hit:
+  - Hover Max Distance: 18
   - Hover Time: 1.0
   - Pickup Distance: 1.0
+  - Return On Hit:
 - Type: `ct_inarus`
 
 ## Sources

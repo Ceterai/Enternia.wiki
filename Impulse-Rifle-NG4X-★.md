@@ -29,27 +29,27 @@ Parameters:
 - Energy Usage: 32
 - Fire Time: 0.7
 - Fire Types:
-  - Semi:
-    - Press Type: `semi`
-    - Hold Time Max:
-    - Press Params:
-      - Interval: 0.1
-      - Count: 2
-      - Inaccuracy: 0.001
-      - Type: `ct_impulse_medium`
   - Charge:
-    - Press Params:
-      - Inaccuracy: 0.001
-      - Type: `ct_impulse_medium`
-      - Sound: `primary_press`
-    - Hold Start: `charge`
-    - Hold Type: `blast`
-    - Press Type: `blast`
     - Hold Loop: `charging`
     - Hold Params:
       - Inaccuracy: 0.001
-      - Type: `ct_impulse_large`
       - Sound: `primary_hold`
+      - Type: `ct_impulse_large`
+    - Hold Start: `charge`
+    - Hold Type: `blast`
+    - Press Params:
+      - Inaccuracy: 0.001
+      - Sound: `primary_press`
+      - Type: `ct_impulse_medium`
+    - Press Type: `blast`
+  - Semi:
+    - Hold Time Max:
+    - Press Params:
+      - Count: 2
+      - Inaccuracy: 0.001
+      - Interval: 0.1
+      - Type: `ct_impulse_medium`
+    - Press Type: `semi`
 
 ### Security Switch
 

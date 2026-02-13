@@ -25,8 +25,8 @@ Parameters:
 - Hold Params:
   - Interval:
   - Params:
-    - Time To Live: 0.98
     - Animation Cycle: 1
+    - Time To Live: 0.98
   - Type: `icethrower`
 - Hold Time Max:
 - Hold Time Min:
